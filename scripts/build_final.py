@@ -53,12 +53,16 @@ MODEL = genanki.Model(
     fields=[{"name": n} for n in ["Sentence", "Word", "Reading", "Meaning",
                                    "English", "Official", "POS", "Chapter", "Speaker", "UID",
                                    "FullLine", "WordAudio", "SentenceAudio", "Furigana",
-                                   "SentenceFurigana"]],
+                                   "SentenceFurigana", "Retired"]],
     templates=[{
         "name": "Recognition",
-        "qfmt": '<div class="sent">{{Sentence}}</div><div class="spk">{{Speaker}} · Ch.{{Chapter}}</div>',
+        # a retired note says so on the card itself: an import updates fields and tags but
+        # never an existing card's scheduling, so it can't suspend a card you already study
+        "qfmt": '{{#Retired}}<div class="retired">{{Retired}}</div>{{/Retired}}'
+                '<div class="sent">{{Sentence}}</div><div class="spk">{{Speaker}} · Ch.{{Chapter}}</div>',
         # back repeats the sentence with ruby that shows per word on hover (tap on mobile)
-        "afmt": '<div class="sent rb">{{SentenceFurigana}}</div>'
+        "afmt": '{{#Retired}}<div class="retired">{{Retired}}</div>{{/Retired}}'
+                '<div class="sent rb">{{SentenceFurigana}}</div>'
                 '<div class="spk">{{Speaker}} · Ch.{{Chapter}}</div>'
                 '<hr id="answer"><div class="word">{{furigana:Furigana}}</div>'
                 '{{WordAudio}}<div class="mean">{{Meaning}}</div>'
@@ -81,11 +85,17 @@ MODEL = genanki.Model(
         "border-top:1px solid #ddd;color:#444}"
         ".full .hl{background:#fff1a8;color:#111}.full .hl b{background:#ffc94d;color:#111;font-weight:700}"
         ".nightMode .full{color:#bbb;border-color:#444}.nightMode .full .hl{background:#5a4d12;color:#eee}"
-        ".nightMode .full .hl b{background:#a0700a;color:#fff}",
+        ".nightMode .full .hl b{background:#a0700a;color:#fff}"
+        ".retired{margin:0 auto 12px;padding:8px 12px;max-width:30em;font-size:16px;color:#7a1010;"
+        "background:#fde2e2;border:1px solid #e0a0a0;border-radius:6px}"
+        ".nightMode .retired{color:#ffd0d0;background:#4a1414;border-color:#8a3a3a}",
 )
 
 out = os.path.join(DATA, "decks"); os.makedirs(out, exist_ok=True)
 path = os.path.join(out, f"yakuza0_ch{lo}" + ("_pilot" if subset else "") + ".apkg")
+
+RETIRED = ("Retired: this card is no longer part of the deck. Suspend or delete it "
+           "(Browse: tag:yakuza::retired selects every retired card).")
 
 def full_line(full, sent):
     """The whole text box with the card's sub-line highlighted. The cached box from
@@ -136,12 +146,12 @@ for c in cards:
               c["pos"], str(c["chapter"]), c.get("speaker", ""), c["uid"],
               full_line(sa.get("full", ""), sent), f"[sound:{wa}]" if wa else "",
               f'[sound:{sa["clip"]}]' if sa.get("clip") else "", word_html,
-              sentence_ruby(sent, c["word"], c["reading"])]
+              sentence_ruby(sent, c["word"], c["reading"]), RETIRED if retired else ""]
     # data/guids.json pins every released card's note by its permanent chapter:order id
     note = genanki.Note(model=MODEL, fields=fields, guid=note_guid(lo, c),
                         tags=["yakuza::retired"] if retired else [])
-    for card in note.cards:                  # a fresh import never shows a retired card
-        card.suspend = retired               # (an existing note keeps its own scheduling)
+    for card in note.cards:                  # kept only by an import WITH learning progress;
+        card.suspend = retired               # otherwise the Retired banner + tag do the job
     deck.add_note(note)
     added += 1
 
