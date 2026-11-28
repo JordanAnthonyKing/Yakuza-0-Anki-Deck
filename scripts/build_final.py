@@ -86,6 +86,17 @@ MODEL = genanki.Model(
 out = os.path.join(DATA, "decks"); os.makedirs(out, exist_ok=True)
 path = os.path.join(out, f"yakuza0_ch{lo}" + ("_pilot" if subset else "") + ".apkg")
 
+def full_line(full, sent):
+    """The whole text box with the card's sub-line highlighted. The cached box from
+    sentence_audio.py carries the bold of the card as it was when the audio was built, so
+    the highlight is redone from this build's sentence (same word, same widened span)."""
+    box = re.sub(r'<span class="hl">(.*?)</span>', lambda m: re.sub(r"<[^>]*>", "", m.group(1)), full)
+    s = re.sub(r"<[^>]*>", "", sent).strip()
+    i = box.find(s) if s else -1
+    if i < 0:
+        return ""
+    return box[:i] + '<span class="hl">' + sent.strip() + "</span>" + box[i + len(s):]
+
 from deck_names import chapter as chapter_deck
 deck = genanki.Deck(2059400110 + lo, chapter_deck(lo) + (" (pilot)" if subset else ""))
 n_eng = n_off = added = 0
@@ -120,7 +131,7 @@ for c in cards:
         word_html += f'<span class="alt">（{c["kanji"]}）</span>'
     fields = [sent, c["word"], c["reading"], meaning, english, official,
               c["pos"], str(c["chapter"]), c.get("speaker", ""), c["uid"],
-              sa.get("full", ""), f"[sound:{wa}]" if wa else "",
+              full_line(sa.get("full", ""), sent), f"[sound:{wa}]" if wa else "",
               f'[sound:{sa["clip"]}]' if sa.get("clip") else "", word_html,
               sentence_ruby(sent, c["word"], c["reading"])]
     # data/guids.json pins every released card's note by its permanent chapter:order id
