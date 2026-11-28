@@ -410,7 +410,12 @@ def _unit(t, entries, kind, why, know, start=None, end=None, surface=None, text=
     reading = ""
     if e0:
         rs = [k for k in e0["kana"] if norm_reading(k) in (norm_reading(t["lform"]), norm_reading(t["kana"]))]
-        reading = hira(rs[0] if rs else e0["kana"][0])
+        reading = rs[0] if rs else e0["kana"][0]
+        # a loanword keeps its katakana reading (オープン, not おーぷん); a native word written in
+        # katakana for effect reads in hiragana (ワシ わし) -- JMdict's primary kana tells them apart
+        loan = _is_kata(e0["kana"][0]) if e0["kana"] else False
+        reading = (written if written in e0["kana"] else reading) if loan and _is_kata(written) \
+            else hira(reading)
     reading = reading or t["lform"] or t["kana"]
     kanji = ""
     if e0 and e0["kanji"] and written not in e0["kanji"]:
@@ -426,7 +431,8 @@ def _unit(t, entries, kind, why, know, start=None, end=None, surface=None, text=
             "pos": "noise" if kind == "noise" else (gloss_pos([p for s in e0["senses"] for p in s["pos"]]) if e0 else ""),
             "kind": kind, "candidates": candidates(entries, t["p1"] if kind != "noise" else None),
             "meaning": "", "known": known, "why": "; ".join(t["why"] + ([why] if why else [])),
-            "forms": (e0["kanji"] + e0["kana"]) if e0 else [], "lemma": t["lemma"]}
+            "forms": (e0["kanji"] + e0["kana"]) if e0 else [], "lemma": t["lemma"],
+            "readings": list(e0["kana"]) if e0 else []}
 
 def _phrase(text, atoms, i, know, content_new):
     """Rule 4: the longest JMdict word starting at atom i, as (j, entries, form, kind)."""
@@ -496,6 +502,10 @@ def _transparent(entries, new_parts, span):
     if all(a["p1"] in ("名詞", "接頭辞", "接尾辞") for a in span):
         return False
     phrase = _stems(g for e in entries[:1] for s in e["senses"] for g in s["glosses"])
+    # a part matching several dictionary entries (しょう: 商, 性, 賞 ...) is a misread, not a
+    # word whose meaning the phrase repeats
+    if any("," in (re.match(r"^\(([^)]*)\)", c) or [None, ""])[1] for u in new_parts for c in u["candidates"]):
+        return False
     part = _stems(re.sub(r"^\([^)]*\)\s*", "", c) for u in new_parts for c in u["candidates"])
     return bool(phrase & part)
 

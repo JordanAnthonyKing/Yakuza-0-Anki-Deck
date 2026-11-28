@@ -119,6 +119,7 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
     know = Knowledge()
     for w, t in terms.items():                 # the Ch0 and minigame decks come first
         know.taught[(w, norm_reading(t["reading"]))] = "ch0"
+        know.taught[(hira(w), norm_reading(t["reading"]))] = "ch0"
         know.words.add(w)
     by_word = overrides.get("_by_word", {})
     dia = load("dialogue_by_chapter.json", {})
@@ -148,9 +149,11 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
             elif (text, u["start"], u["end"]) in spans_here:
                 status, why = "retire", f"same word as {spans_here[(text, u['start'], u['end'])]} on this line"
             elif u["known"] or ukey(u) in taught_here:
-                prior = know.taught.get(ukey(u)) or (know.taught.get((u["kanji"], norm_reading(u["reading"])))
-                                                     if u.get("kanji") else None) or taught_here.get(ukey(u))
-                word0 = u["word"] if u["word"] in terms else u.get("kanji") if u.get("kanji") in terms else None
+                r_ = norm_reading(u["reading"])
+                # every KANJI spelling of the word (喰らう = 食らう); kana spellings are homophones
+                spellings = [u["word"], hira(u["word"]), u.get("kanji")] +                     [f for f in u.get("forms", []) if re.search(r"[一-龯々]", f)]
+                prior = next((know.taught[(f, r_)] for f in spellings if (f, r_) in know.taught), None)                     or taught_here.get(ukey(u))
+                word0 = next((w for w in (u["word"], u.get("kanji"), c["word"]) if w in terms), None)
                 if c["word"] in divergent or u["word"] in divergent:
                     status, why = "keep", "sense-divergent reteach"
                 elif prior == "ch0" and word0 and terms[word0]["divergent"]:
@@ -179,7 +182,17 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
                 status, why = "keep", "override: " + ov.get("note", "")
             if u is not None and status == "keep" and not (same_word(c, u) and (u["start"], u["end"]) == (a, b)):
                 status = "repoint"
-            card = dict(c, id=cid, status=status, why=why)
+            card = dict(c, id=cid, status=status, why=why, old_word=c["word"], old_reading=c["reading"])
+            if u is not None and status == "keep" and same_word(c, u):
+                # an unchanged word keeps its released reading when that is the dictionary's
+                # primary one (the tokenizer sometimes picks a rarer reading: 手札 しゅさつ);
+                # a secondary reading there was the misread (吐け つく -> はく, 先に さっき -> さき)
+                rs = u.get("readings") or []
+                if rs and norm_reading(c["reading"]) == norm_reading(rs[0]):
+                    u = dict(u, reading=c["reading"])
+                u = dict(u, pos=c["pos"])
+            if u is not None and (ov.get("reading") or re.fullmatch(r"[Ａ-Ｚａ-ｚA-Za-z]+", c["word"])):
+                u = dict(u, reading=ov.get("reading") or c["reading"])   # hand-checked / acronym
             if u is not None and status in ("keep", "repoint"):
                 own = polish.get(c["word"]) if same_word(c, u) else ""
                 meaning = ov.get("meaning") or u.get("meaning") or own or ""
@@ -226,8 +239,8 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
             best = {}
             for idx, r in enumerate(dia.get(str(ch), [])):
                 text = strip_orphan_brackets(r["line"])
-                if not text:
-                    continue
+                if not text or re.search(r"[#~_]|置換", text):
+                    continue                    # script placeholders (#出し, ~（, _Caution_)
                 # story order too: not before the cards of earlier lines
                 p_script = next((k for k in spine if card_line[k] > idx), len(out))
                 news = [x for x in analyze(text, know_start) if not x["known_loose"] and x["counts"]]
@@ -246,6 +259,8 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
             for key, (p, r, text, u) in best.items():
                 lk = line_key(r["uid"], text)
                 order = ids.get(ch, lk, u["word"], max(c["order"] for c in locked) + 1000)
+                if f"{ch}:{order}" in overrides.get("_skip_insert", {}):
+                    continue
                 card = {"order": order, "kind": "i+1", "standalone": False,
                         "sentence": with_bold(text, u["start"], u["end"]), "word": u["word"],
                         "kanji": u.get("kanji", ""), "reading": u["reading"], "meaning": u.get("meaning", ""),

@@ -1,0 +1,37 @@
+You are writing the MEANING line for cards of a Yakuza 0 Japanese vocab deck (i+1 sentence
+cards). These cards are new, or their word was corrected (the old card taught the wrong word),
+so each needs a meaning that fits how the word is used in its sentence.
+
+Input: the JSON list at the input path. Each entry = {id, word, kanji, reading, kind, sentence,
+english, old_meaning, candidates[]}.
+  - sentence: the in-game line, target in <b>...</b>
+  - english: a literal translation of the whole line (context only; may be empty)
+  - kind: word | phrase | compound | noise | term | name
+  - candidates: dictionary senses, "(pos[, headword・reading]) gloss; gloss". When several
+    dictionary entries compete (homographs like ガン = gun / cancer / wild goose), each
+    candidate names its headword -- pick the sense of the RIGHT word for this sentence.
+  - old_meaning: what the card said before the fix (often wrong; never just copy it)
+
+For each entry write ONE gloss:
+- Normally: the candidate that fits this sentence, with the leading "(...)" tag removed, its
+  "; "-joined synonyms kept as they are. Register is gangster/street/Kansai dialogue: judge the
+  meaning in context, not the dictionary's order.
+- kind=phrase or compound: gloss the WHOLE expression (腹を割って話す "to speak frankly; to have a
+  heart-to-heart"). If it is an idiom, you may add the literal image in brackets, short:
+  "to forgive and forget (lit. let it flow away in the water)".
+- kind=noise (a laugh, grunt, click, "hey hey"): describe the sound briefly, e.g.
+  "heh (scoffing laugh)", "tch (annoyed click of the tongue)", "gah (pained grunt)",
+  "oh yeah, right (casual acknowledgement)".
+- If NO candidate fits (or there are none), write a short gloss yourself in the same style
+  (lowercase, "; "-separated, under ~70 characters) and list the id under "__flags__" with
+  "no candidate fit".
+- A word used in a slang or yakuza sense gets that sense (シマ "turf; territory (yakuza)").
+- Never translate the whole sentence; gloss only the target word.
+
+MISREADS: the tokenizer sometimes makes a fake "word" out of dialect, grammar, a stutter or a
+name (e.g. Kansai negation へん/ひん, copula や, ねん; a fragment of a compound or name; a
+stuttered syllable). If the target is NOT really a word here, still give your best gloss, and
+list the id under "__flags__" with a short reason ("stutter of しょうがねえ", "Kansai 言うた").
+
+Output ONLY one JSON object: {"<id>": "<gloss>", ..., "__flags__": {"<id>": "<reason>"}}
+(omit "__flags__" if empty). Write it once, at the end, to the output path given. No prose.

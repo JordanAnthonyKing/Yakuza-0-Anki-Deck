@@ -4,8 +4,12 @@ Pipeline: ordered dialogue -> fugashi tokens -> drop known/function words ->
 JMdict gloss -> i+1 selection (introduce each new word in a sentence whose only
 unknown is that word) -> genanki .apkg. Target word(s) go in a separate field.
 
-Usage: python build_deck.py 1            # chapter 1
-       python build_deck.py 1 3          # chapters 1..3
+Words are decided by analyze.py (the same rules reconcile.py applies to released chapters).
+A released chapter's card file is a lock: this refuses to overwrite it.
+
+Usage: python build_deck.py 18           # a new chapter / range (e.g. substories)
+       python build_deck.py 18 20        # chapters 18..20
+       python build_deck.py 5 --dry      # preview only, writes nothing
        python build_deck.py 0 0 system_by_chapter.json   # alt source (e.g. system/UI terms)
 """
 import os, re, json, glob, sys, pickle
@@ -121,80 +125,60 @@ def content_tokens(line, tagger, known_w, known_r, jm):
         yield {"lemma": lemma, "surface": t.surface, "reading": reading, "base_reading": base}
 
 # ---------- main ----------
-def main():
-    ch_lo = int(sys.argv[1]); ch_hi = int(sys.argv[2]) if len(sys.argv) > 2 else ch_lo
-    dia_file = sys.argv[3] if len(sys.argv) > 3 else "dialogue_by_chapter.json"
-    known = json.load(open(os.path.join(DATA, "known_words.json"), encoding="utf-8"))
-    known_w = set(known["words"]); known_r = set(known["readings"])
-    # words pre-taught by the Chapter 0 / minigame term decks are treated as known here,
-    # so they aren't re-mined -- EXCEPT the sense-divergent set (deliberately left out of
-    # this file) which we WANT to reappear later in its other meaning. Ch0 builds skip this.
-    pre_path = os.path.join(DATA, "pretaught_words.json")
-    if os.path.exists(pre_path) and dia_file == "dialogue_by_chapter.json":
-        pre = json.load(open(pre_path, encoding="utf-8"))
-        known_w |= set(pre["words"]); known_r |= set(pre["readings"])
-    # Name-collision blocklist: character/place names the POS tagger mistags as common nouns
-    # because the surface IS a real word (e.g. 錦 = Nishiki, also 'brocade'). The 固有名詞 filter
-    # can't catch these, so we suppress them explicitly here. Per entry, a non-empty surface is
-    # folded into known_w and a non-empty reading into known_r (leave reading "" when it is too
-    # broad to block safely, e.g. 李/り). Add new colliding names/aliases to data/name_block.json.
-    nb_path = os.path.join(DATA, "name_block.json")
-    if os.path.exists(nb_path) and dia_file == "dialogue_by_chapter.json":
-        for e in json.load(open(nb_path, encoding="utf-8")):
-            if e.get("surface"): known_w.add(e["surface"])
-            if e.get("reading"): known_r.add(e["reading"])
-    # Cumulative cross-chapter suppression: words introduced by EARLIER story-chapter decks
-    # are treated as known here so we don't re-teach them -- EXCEPT words flagged sense-divergent
-    # for this chapter (data/sense_divergent_ch{lo}.json), which reappear in their new meaning.
-    # Words first taught within [lo,hi] itself are NOT suppressed (they're this deck's content).
+def knowledge_for(ch_lo, dia_file):
+    """What the learner knows before chapter ch_lo: N5/N4 + Ch0/minigame terms + blocked
+    fragments (analyze.Knowledge) + every word taught by an earlier chapter (the ledger),
+    except the words the sense-divergence gate reteaches in this chapter."""
+    from analyze import Knowledge, norm_reading
+    know = Knowledge(pretaught=dia_file == "dialogue_by_chapter.json")
     if dia_file == "dialogue_by_chapter.json":
-        from taught_ledger import load_ledger, load_divergent, suppression_sets
+        from taught_ledger import load_ledger, load_divergent
         divergent = load_divergent(ch_lo)
-        sup_w, sup_r = suppression_sets(load_ledger(), before_chapter=ch_lo, keep=divergent)
-        known_w |= sup_w; known_r |= sup_r
-        if sup_w:
-            print(f"cross-chapter suppression: {len(sup_w)} earlier-taught words hidden"
-                  f"{f', {len(divergent)} sense-divergent kept' if divergent else ''}")
-    dia = json.load(open(os.path.join(DATA, dia_file), encoding="utf-8"))
-    jm = load_jmdict()
-    tagger = fugashi.Tagger()
+        for w, e in load_ledger()["entries"].items():
+            if e["chapter"] < ch_lo and w not in divergent:
+                know.taught[(w, norm_reading(e.get("reading", "")))] = f"ch{e['chapter']}"
+                know.words.add(w)
+    return know
 
-    # gather ordered lines for range, tokenize once
+def main():
+    """Build a NEW chapter's cards with the shared rules in analyze.py (the released story
+    chapters are locked: see reconcile.py). i+1 first (iterated to convergence), then lines
+    with 2-3 new words back to back, 4+ as standalone cards, then speaker-label words."""
+    from analyze import analyze, norm_reading
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    ch_lo = int(args[0]); ch_hi = int(args[1]) if len(args) > 1 else ch_lo
+    dia_file = args[2] if len(args) > 2 else "dialogue_by_chapter.json"
+    out_p = os.path.join(DATA, f"cards_ch{ch_lo}_{ch_hi}.json")
+    dry = "--dry" in sys.argv
+    if os.path.exists(out_p) and not dry and "--force" not in sys.argv:
+        sys.exit(f"{out_p} exists: a released chapter's cards are a LOCK (reconcile.py re-derives "
+                 f"them). Use --dry to preview, --force only for an unreleased chapter.")
+    know = knowledge_for(ch_lo, dia_file)
+    dia = json.load(open(os.path.join(DATA, dia_file), encoding="utf-8"))
+    key = lambda u: (u["word"], norm_reading(u["reading"]))
     lines = []
     for ch in range(ch_lo, ch_hi + 1):
         for row in dia.get(str(ch), []):
-            toks = list(content_tokens(row["line"], tagger, known_w, known_r, jm))
-            lines.append({**row, "chapter": ch, "toks": toks})
+            text = strip_orphan_brackets(row["line"])
+            units = [u for u in analyze(text, know) if not u["known_loose"] and u["counts"]]
+            lines.append({**row, "chapter": ch, "text": text, "units": units})
 
-    # Phase 1 - i+1: iterate to convergence (introduce word when it's a sentence's ONLY unknown)
-    introduced = {}   # lemma -> card
-    order = 0
+    introduced, order = {}, 0
     changed = True
-    while changed:
+    while changed:                       # Phase 1 - i+1
         changed = False
         for ln in lines:
-            uniq = {t["lemma"] for t in ln["toks"] if t["lemma"] not in introduced}
-            if len(uniq) == 1:
-                t = next(t for t in ln["toks"] if t["lemma"] not in introduced)
-                introduced[t["lemma"]] = make_card(ln, t, jm, order, "i+1"); order += 1; changed = True
-    # Phase 2 - leftovers: forward pass, introduce each line's remaining new words BACK-TO-BACK
-    # (group of 2-3 share the sentence; groups of 4+ become standalone word cards)
-    for ln in lines:
-        new = []
-        seen = set()
-        for t in ln["toks"]:
-            if t["lemma"] not in introduced and t["lemma"] not in seen:
-                new.append(t); seen.add(t["lemma"])
-        if not new:
-            continue
-        kind = f"grp{len(new)}" if len(new) <= 3 else "solo"
-        for t in new:
-            introduced[t["lemma"]] = make_card(ln, t, jm, order, kind, standalone=(kind == "solo"))
-            order += 1
-
-    # Phase 3 - speaker-descriptor labels: APPENDED after all dialogue cards so existing card
-    # orders (and the order-keyed translations of already-finalized chapters) are never disturbed.
-    if dia_file == "dialogue_by_chapter.json":
+            new = {key(u): u for u in ln["units"] if key(u) not in introduced}
+            if len(new) == 1:
+                u = next(iter(new.values()))
+                introduced[key(u)] = make_card(ln, u, order, "i+1"); order += 1; changed = True
+    for ln in lines:                     # Phase 2 - leftovers back to back / standalone
+        new = list({key(u): u for u in ln["units"] if key(u) not in introduced}.values())
+        if new:
+            kind = f"grp{len(new)}" if len(new) <= 3 else "solo"
+            for u in new:
+                introduced[key(u)] = make_card(ln, u, order, kind, standalone=kind == "solo"); order += 1
+    if dia_file == "dialogue_by_chapter.json":   # Phase 3 - speaker-descriptor labels
         for ch in range(ch_lo, ch_hi + 1):
             seen_lab = set()
             for row in dia.get(str(ch), []):
@@ -202,43 +186,34 @@ def main():
                 if not s or s in seen_lab or re.search(r"[0-9０-９]", s) or not DESC_HEAD.search(s):
                     continue
                 seen_lab.add(s)
-                pseudo = {"line": s, "uid": f"label-ch{ch}", "speaker": "〔人物呼称〕", "chapter": ch}
-                for t in content_tokens(s, tagger, known_w, known_r, jm):
-                    if t["lemma"] not in introduced and (s, t["lemma"]) not in LABEL_SKIP:
-                        introduced[t["lemma"]] = make_card(pseudo, t, jm, order, "label", standalone=True)
-                        order += 1
+                pseudo = {"text": s, "uid": f"label-ch{ch}", "speaker": "〔人物呼称〕", "chapter": ch}
+                for u in analyze(s, know):
+                    if not u["known_loose"] and u["counts"] and key(u) not in introduced                             and (s, u["word"]) not in LABEL_SKIP:
+                        introduced[key(u)] = make_card(pseudo, u, order, "label", standalone=True); order += 1
 
     cards = sorted(introduced.values(), key=lambda c: c["order"])
-    n_i1  = sum(1 for c in cards if c["kind"] == "i+1")
-    n_grp = sum(1 for c in cards if c["kind"].startswith("grp"))
-    n_solo = sum(1 for c in cards if c["kind"] == "solo")
-    n_lab = sum(1 for c in cards if c["kind"] == "label")
-    print(f"chapters {ch_lo}-{ch_hi}: {len(lines)} lines -> {len(cards)} new words "
-          f"({n_i1} i+1, {n_grp} back-to-back, {n_solo} standalone, {n_lab} speaker-label)")
-    json.dump(cards, open(os.path.join(DATA, f"cards_ch{ch_lo}_{ch_hi}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    kinds = {k: sum(1 for c in cards if c["kind"].startswith(k)) for k in ("i+1", "grp", "solo", "label")}
+    print(f"chapters {ch_lo}-{ch_hi}: {len(lines)} lines -> {len(cards)} new words {kinds}")
+    if dry:
+        for c in cards[:15]:
+            print(f"  [{c['kind']:5}] {c['word']} ({c['reading']}) {c['unit_kind']} | {re.sub('<[^>]+>', '', c['sentence'])[:40]}")
+        return
+    json.dump(cards, open(out_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     build_apkg(cards, ch_lo, ch_hi)
-    print("\nfirst 12 cards:")
-    for c in cards[:12]:
-        print(f"  [{c['kind']:5}] {c['word']} ({c['reading']}) = {c['meaning'][:38]} | {re.sub('<[^>]+>','',c['sentence'])[:42]}")
 
-def make_card(ln, t, jm, order, kind, standalone=False):
-    e = jm[t["lemma"]]
-    sent = strip_orphan_brackets(ln["line"])
-    if t["surface"] in sent:
-        sent = sent.replace(t["surface"], f"<b>{t['surface']}</b>", 1)
-    s0 = e["senses"][0]
-    # candidate senses text for the polish subagent to choose among
-    cand = [f"({gloss_pos(s['pos'])}) " + "; ".join(s["glosses"]) for s in e["senses"]]
+def make_card(ln, u, order, kind, standalone=False):
+    """A card from an analyze.py unit: the word in the game's spelling, the usual kanji
+    spelling when different, the dictionary reading, and every candidate sense (first one as
+    the default meaning until the polish stage picks)."""
+    text = ln["text"]
+    cand = u["candidates"]
+    meaning = u.get("meaning") or (re.sub(r"^\([^)]*\)\s*", "", cand[0]) if cand else "")
     return {
         "order": order, "kind": kind, "standalone": standalone,
-        "sentence": sent,
-        "word": t["lemma"],
-        "reading": e["reading"] or t["reading"],
-        "meaning": "; ".join(s0["glosses"]),        # default = first sense; overwritten by polish
-        "pos": gloss_pos(s0["pos"]),
-        "chapter": ln["chapter"],
-        "speaker": ln.get("speaker") or "",
-        "uid": ln["uid"],
+        "sentence": f"{text[:u['start']]}<b>{text[u['start']:u['end']]}</b>{text[u['end']:]}",
+        "word": u["word"], "kanji": u.get("kanji", ""), "reading": u["reading"],
+        "meaning": meaning, "pos": u["pos"], "unit_kind": u["kind"],
+        "chapter": ln["chapter"], "speaker": ln.get("speaker") or "", "uid": ln["uid"],
         "candidates": cand,
     }
 

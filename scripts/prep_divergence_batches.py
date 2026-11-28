@@ -9,42 +9,36 @@ or the same one (=> keep suppressed)?
 Usage: python prep_divergence_batches.py 2 [nbatches]
 """
 import os, json, sys
-import fugashi
-from build_deck import content_tokens, load_jmdict, strip_orphan_brackets
+from build_deck import strip_orphan_brackets
 from taught_ledger import DATA, load_ledger
+from analyze import Knowledge, analyze
 
 SCRATCH = os.path.join(DATA, "work", f"ch{int(sys.argv[1])}")   # batch inputs live in the repo
 
 ch = int(sys.argv[1]); nb = sys.argv[2] if len(sys.argv) > 2 else "auto"   # "auto" = ~60 words per batch
 
-known = json.load(open(os.path.join(DATA, "known_words.json"), encoding="utf-8"))
-known_w = set(known["words"]); known_r = set(known["readings"])
-pre = json.load(open(os.path.join(DATA, "pretaught_words.json"), encoding="utf-8"))
-known_w |= set(pre["words"]); known_r |= set(pre["readings"])
-# NOTE: deliberately do NOT fold in the taught ledger here -- we WANT to see taught words.
-
+# N5/N4 + Ch0/minigame terms only: deliberately NOT the taught ledger -- we WANT to see taught words
+know = Knowledge()
 led = load_ledger()
 taught_multi = {w: e for w, e in led["entries"].items()
-                if e["chapter"] < ch and e.get("multi_sense")}
+                if 0 < e["chapter"] < ch and e.get("multi_sense")}
 
 dia = json.load(open(os.path.join(DATA, "dialogue_by_chapter.json"), encoding="utf-8"))
-jm = load_jmdict()
-tagger = fugashi.Tagger()
 
 found = {}   # word -> review item; first occurrence in the chapter wins
 for row in dia.get(str(ch), []):
-    for t in content_tokens(row["line"], tagger, known_w, known_r, jm):
-        w = t["lemma"]
-        if w in taught_multi and w not in found:
-            sent = strip_orphan_brackets(row["line"])
-            if t["surface"] in sent:
-                sent = sent.replace(t["surface"], f"<b>{t['surface']}</b>", 1)
+    text = strip_orphan_brackets(row["line"])
+    for u in analyze(text, know):
+        if not u["counts"]:
+            continue
+        w = next((x for x in (u["word"], u.get("kanji")) if x in taught_multi), None)
+        if w and w not in found:
             e = taught_multi[w]
             found[w] = {
                 "word": w, "reading": e["reading"],
                 "taught_gloss": "; ".join(e["glosses"]),
                 "candidates": e["candidates"],
-                "sentence": sent,
+                "sentence": f"{text[:u['start']]}<b>{text[u['start']:u['end']]}</b>{text[u['end']:]}",
             }
 
 items = list(found.values())

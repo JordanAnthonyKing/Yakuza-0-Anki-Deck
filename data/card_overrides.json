@@ -1,5 +1,5 @@
 {
- "_doc": "Per-card and per-word decisions reconcile.py applies on every run. Card keys are '<chapter>:<order>'. action keep|retire; or set word/reading/kanji/meaning/pos with 'bold' (the text to highlight) for a one-off the rules can't read; note says why. _by_word: retire/keep every card of a word.",
+ "_doc": "Per-card and per-word decisions reconcile.py applies on every run. Card keys are '<chapter>:<order>'. action keep|retire; or set word/reading/kanji/meaning/pos with 'bold' (the text to highlight) for a one-off the rules can't read; note says why. _by_word: retire/keep every card of a word. _skip_insert: ids of re-taught cards the insertion pass must not create.",
  "_by_word": {
   "男": "retire",
   "女": "retire",
@@ -52,5 +52,153 @@
  },
  "_insert": [
   "但し"
- ]
+ ],
+ "1:213": {
+  "action": "retire",
+  "note": "mumbled speech (mouth full); no real word on this line"
+ },
+ "2:152": {
+  "reading": "ゆうべ",
+  "note": "the tokenizer misreads 昨夜 here; keep ゆうべ"
+ },
+ "4:233": {
+  "reading": "てふだ",
+  "note": "the tokenizer misreads 手札 here; keep てふだ"
+ },
+ "10:83": {
+  "reading": "からだ",
+  "note": "the tokenizer misreads 身体 here; keep からだ"
+ },
+ "10:206": {
+  "reading": "たね",
+  "note": "the tokenizer misreads 種 here; keep たね"
+ },
+ "17:44": {
+  "reading": "たわごと",
+  "note": "the tokenizer misreads 戯言 here; keep たわごと"
+ },
+ "17:201": {
+  "reading": "おも",
+  "note": "the tokenizer misreads 主 here; keep おも"
+ },
+ "17:220": {
+  "reading": "さつ",
+  "note": "the tokenizer misreads 札 here; keep さつ"
+ },
+ "1:380": {
+  "word": "退く",
+  "reading": "ひく",
+  "pos": "verb",
+  "bold": "退け",
+  "meaning": "to back down; to pull out (退けやしねえ = can't back out now)",
+  "note": "退けやしねえ = ひけやしねえ, not のける/しりぞける"
+ },
+ "5:141": {
+  "reading": "もん",
+  "meaning": "mon (old coin); ビタ一文 = not a single penny",
+  "note": "ビタ一文 reads いちもん"
+ },
+ "_skip_insert": {
+  "17:1293": "棒 here is part of 棒さばき (stick-handling)",
+  "17:1294": "死にさらせ = 死ぬ + さらす ('die!'), not the noun 死"
+ },
+ "10:2": {
+  "meaning": "inclination; leanings (そっちのケ = 'inclined that way'; ケ = 気)",
+  "note": "polish flagged: ケ = 気"
+ },
+ "1:125": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (技 'move, technique' = the Ch0 sense)"
+ },
+ "14:15": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (再生 'play (a song)' = the Ch0 sense)"
+ },
+ "17:207": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (封印 'seal' = the Ch0 sense)"
+ },
+ "1:462": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (ポーズ 'pause menu' = Ch0)"
+ },
+ "1:632": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (セーブ = Ch0)"
+ },
+ "5:236": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (クリア = Ch0)"
+ },
+ "10:52": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (ウィー(ビング) 'weaving' = Ch0)"
+ },
+ "10:61": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (ヒート = Ch0)"
+ },
+ "10:189": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (ダウン 'knockdown' = Ch0)"
+ },
+ "10:196": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (スタイル 'fighting style' = Ch0)"
+ },
+ "10:33": {
+  "action": "retire",
+  "note": "sense check: same sense as the Ch0 deck card (スウェイ 'sway' = Ch0 スウェー)"
+ },
+ "1:239": {
+  "action": "keep",
+  "note": "sense check: a different sense from the Ch0 deck card — 打つ in 手を打つ 'take measures' (Ch0: to strike / play mahjong)",
+  "meaning": "to take (measures); 手を打つ = to take action; to make a move"
+ },
+ "2:117": {
+  "action": "keep",
+  "note": "sense check: a different sense from the Ch0 deck card — 親 'parent' (Ch0: dealer)"
+ },
+ "2:165": {
+  "action": "keep",
+  "note": "sense check: a different sense from the Ch0 deck card — かまえる 'set up (an office)' (Ch0: assume a stance)"
+ },
+ "3:39": {
+  "action": "keep",
+  "note": "sense check: a different sense from the Ch0 deck card — 決定 'decision' (Ch0: the UI confirm button)"
+ },
+ "4:254": {
+  "action": "keep",
+  "note": "sense check: a different sense from the Ch0 deck card — アガリ 'takings, the cut' (Ch0: winnings in a game)"
+ },
+ "1:120": {
+  "action": "keep",
+  "note": "sense check: a different sense from the Ch0 deck card — ヒット 'land a punch' (minigame deck: blackjack hit)"
+ },
+ "17:189": {
+  "action": "keep",
+  "note": "sense check: a different sense from the Ch0 deck card — ステージ 'stage (platform)' (Ch0: game stage/level)"
+ },
+ "3:200": {
+  "action": "retire",
+  "note": "アカン = あかん (Kansai 'no good'); read as 開く"
+ },
+ "17:5": {
+  "action": "retire",
+  "note": "深けえ = 深い (rough speech); read as 深ける"
+ },
+ "8:29": {
+  "word": "たまらん",
+  "kanji": "堪らん",
+  "reading": "たまらん",
+  "pos": "expression",
+  "bold": "たまらん",
+  "meaning": "irresistible; too good to bear (= 堪らない; here, sheer bliss)",
+  "note": "たまらん = 堪らない; the rules read 溜まる (a Ch0 word)"
+ },
+ "6:26": {
+  "action": "keep",
+  "meaning": "to dawn; (夜が明ける) day breaks",
+  "note": "明ける 'dawn', not the 空ける 'to empty' entry that also lists 明ける"
+ }
 }

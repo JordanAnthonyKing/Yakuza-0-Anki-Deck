@@ -247,6 +247,15 @@
    "expect": {
     "word": "ビビる"
    }
+  },
+  {
+   "id": "25 しょうがねえ is the phrase しょうがない, not 仕様 or a homograph of しょう",
+   "text": "フッ……　しょうがねえな。",
+   "unit": "しょう",
+   "expect": {
+    "word": "しょうがない",
+    "kind": "phrase"
+   }
   }
  ],
  "highlight": [

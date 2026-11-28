@@ -192,7 +192,7 @@
    "why": "",
    "flag": "",
    "new": "オープン",
-   "new_reading": "おーぷん",
+   "new_reading": "オープン",
    "unit_kind": "word"
   },
   {
@@ -244,7 +244,7 @@
    "why": "",
    "flag": "",
    "new": "テナント",
-   "new_reading": "てなんと",
+   "new_reading": "テナント",
    "unit_kind": "word"
   },
   {
@@ -413,7 +413,7 @@
    "why": "",
    "flag": "",
    "new": "ヤンキー",
-   "new_reading": "やんきー",
+   "new_reading": "ヤンキー",
    "unit_kind": "word"
   },
   {
@@ -530,7 +530,7 @@
    "why": "",
    "flag": "",
    "new": "ヤクザ",
-   "new_reading": "やくざ",
+   "new_reading": "ヤクザ",
    "unit_kind": "word"
   },
   {
@@ -663,7 +663,7 @@
    "why": "",
    "flag": "",
    "new": "フッ",
-   "new_reading": "ふっ",
+   "new_reading": "フッ",
    "unit_kind": "noise"
   },
   {
@@ -702,7 +702,7 @@
    "why": "",
    "flag": "",
    "new": "ムショ",
-   "new_reading": "むしょ",
+   "new_reading": "ムショ",
    "unit_kind": "word"
   },
   {
@@ -780,7 +780,7 @@
    "why": "",
    "flag": "",
    "new": "ナンバー",
-   "new_reading": "なんばー",
+   "new_reading": "ナンバー",
    "unit_kind": "word"
   },
   {
@@ -806,7 +806,7 @@
    "why": "",
    "flag": "",
    "new": "チッ",
-   "new_reading": "ちっ",
+   "new_reading": "チェッ",
    "unit_kind": "noise"
   },
   {
@@ -832,7 +832,7 @@
    "why": "",
    "flag": "",
    "new": "ピンク",
-   "new_reading": "ぴんく",
+   "new_reading": "ピンク",
    "unit_kind": "word"
   },
   {
@@ -949,7 +949,7 @@
    "why": "",
    "flag": "",
    "new": "アイドル",
-   "new_reading": "あいどる",
+   "new_reading": "アイドル",
    "unit_kind": "word"
   },
   {
@@ -988,7 +988,7 @@
    "why": "",
    "flag": "",
    "new": "ズキズキ",
-   "new_reading": "ずきずき",
+   "new_reading": "ズキズキ",
    "unit_kind": "word"
   },
   {
@@ -1274,7 +1274,7 @@
    "why": "",
    "flag": "",
    "new": "ボーイ",
-   "new_reading": "ぼーい",
+   "new_reading": "ボーイ",
    "unit_kind": "word"
   },
   {
@@ -1313,7 +1313,7 @@
    "why": "",
    "flag": "",
    "new": "ジジイ",
-   "new_reading": "じじい",
+   "new_reading": "じじ",
    "unit_kind": "word"
   },
   {
@@ -1430,7 +1430,7 @@
    "why": "",
    "flag": "",
    "new": "ゴロゴロ",
-   "new_reading": "ごろごろ",
+   "new_reading": "ゴロゴロ",
    "unit_kind": "word"
   },
   {
@@ -1443,7 +1443,7 @@
    "why": "",
    "flag": "",
    "new": "オーケイ",
-   "new_reading": "おーけー",
+   "new_reading": "オッケー",
    "unit_kind": "word"
   },
   {
@@ -1508,7 +1508,7 @@
    "why": "",
    "flag": "",
    "new": "ファイティング",
-   "new_reading": "ふぁいてぃんぐ",
+   "new_reading": "ファイティング",
    "unit_kind": "word"
   },
   {
@@ -1570,10 +1570,10 @@
    "line": "向こうのパンチ、全然ヒットしてないネ。",
    "kind": "i+1",
    "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
+   "why": "override: sense check: a different sense from the Ch0 deck card — ヒット 'land a punch' (minigame deck: blackjack hit)",
+   "flag": "sense_check",
    "new": "ヒット",
-   "new_reading": "ひっと",
+   "new_reading": "ヒット",
    "unit_kind": "word"
   },
   {
@@ -1586,7 +1586,7 @@
    "why": "",
    "flag": "",
    "new": "ホームレス",
-   "new_reading": "ほーむれす",
+   "new_reading": "ホームレス",
    "unit_kind": "word"
   },
   {
@@ -1611,9 +1611,9 @@
    "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "しょう",
-   "new_reading": "しょう",
-   "unit_kind": "word"
+   "new": "しょうがない",
+   "new_reading": "しょうがない",
+   "unit_kind": "phrase"
   },
   {
    "id": "1:124",
@@ -1634,12 +1634,12 @@
    "old_reading": "わざ",
    "line": "アイツの技見ちまったら気が変わったぜ……",
    "kind": "i+1",
-   "status": "keep",
-   "why": "Ch0 term; story sense to be checked",
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (技 'move, technique' = the Ch0 sense)",
    "flag": "sense_check",
-   "new": "技",
-   "new_reading": "わざ",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "1:126",
@@ -1703,7 +1703,7 @@
    "why": "",
    "flag": "",
    "new": "クレジット",
-   "new_reading": "くれじっと",
+   "new_reading": "クレジット",
    "unit_kind": "word"
   },
   {
@@ -1729,7 +1729,7 @@
    "why": "",
    "flag": "",
    "new": "オフィス",
-   "new_reading": "おふぃす",
+   "new_reading": "オフィス",
    "unit_kind": "word"
   },
   {
@@ -1742,7 +1742,7 @@
    "why": "",
    "flag": "",
    "new": "チャラ",
-   "new_reading": "ちゃら",
+   "new_reading": "チャラ",
    "unit_kind": "word"
   },
   {
@@ -1846,7 +1846,7 @@
    "why": "",
    "flag": "",
    "new": "エッセンス",
-   "new_reading": "えっせんす",
+   "new_reading": "エッセンス",
    "unit_kind": "word"
   },
   {
@@ -1872,7 +1872,7 @@
    "why": "",
    "flag": "",
    "new": "パーク",
-   "new_reading": "ぱーく",
+   "new_reading": "パーク",
    "unit_kind": "word"
   },
   {
@@ -1947,7 +1947,7 @@
    "line": "あと、ガンで撃たれるのもアブナイよ！",
    "kind": "i+1",
    "status": "retire",
-   "why": "misread: really ガン, which is known",
+   "why": "already taught (ch0)",
    "flag": "",
    "new": "",
    "new_reading": "",
@@ -2015,7 +2015,7 @@
    "why": "",
    "flag": "",
    "new": "チンピラ",
-   "new_reading": "ちんぴら",
+   "new_reading": "チンピラ",
    "unit_kind": "word"
   },
   {
@@ -2496,7 +2496,7 @@
    "why": "",
    "flag": "",
    "new": "スパイ",
-   "new_reading": "すぱい",
+   "new_reading": "スパイ",
    "unit_kind": "word"
   },
   {
@@ -2726,12 +2726,12 @@
    "old_reading": "さい",
    "line": "ほうぐうぎわっふぁわ。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "",
+   "status": "retire",
+   "why": "override: mumbled speech (mouth full); no real word on this line",
    "flag": "",
-   "new": "ぎわ",
-   "new_reading": "きわ",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "1:214",
@@ -3065,7 +3065,7 @@
    "line": "今は何も手が打てねえ。",
    "kind": "i+1",
    "status": "keep",
-   "why": "Ch0 term; story sense to be checked",
+   "why": "override: sense check: a different sense from the Ch0 deck card — 打つ in 手を打つ 'take measures' (Ch0: to strike / play mahjong)",
    "flag": "sense_check",
    "new": "打つ",
    "new_reading": "うつ",
@@ -3435,7 +3435,7 @@
    "why": "",
    "flag": "",
    "new": "タイプ",
-   "new_reading": "たいぷ",
+   "new_reading": "タイプ",
    "unit_kind": "word"
   },
   {
@@ -3626,12 +3626,12 @@
    "old_reading": "あわせる",
    "line": "少し痛い目にあわせてから金を取立ててくれって。",
    "kind": "i+1",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "あわせる",
-   "new_reading": "あわせる",
-   "unit_kind": "word"
+   "new": "痛い目にあわせる",
+   "new_reading": "いたいめにあわせる",
+   "unit_kind": "phrase"
   },
   {
    "id": "1:282",
@@ -3880,7 +3880,7 @@
    "why": "",
    "flag": "",
    "new": "ノー",
-   "new_reading": "のー",
+   "new_reading": "ノー",
    "unit_kind": "word"
   },
   {
@@ -3906,7 +3906,7 @@
    "why": "",
    "flag": "",
    "new": "チャンス",
-   "new_reading": "ちゃんす",
+   "new_reading": "チャンス",
    "unit_kind": "word"
   },
   {
@@ -3958,7 +3958,7 @@
    "why": "",
    "flag": "",
    "new": "スカウト",
-   "new_reading": "すかうと",
+   "new_reading": "スカウト",
    "unit_kind": "word"
   },
   {
@@ -3971,7 +3971,7 @@
    "why": "",
    "flag": "",
    "new": "ボクシング",
-   "new_reading": "ぼくしんぐ",
+   "new_reading": "ボクシング",
    "unit_kind": "word"
   },
   {
@@ -3984,7 +3984,7 @@
    "why": "",
    "flag": "",
    "new": "プロモーター",
-   "new_reading": "ぷろもーたー",
+   "new_reading": "プロモーター",
    "unit_kind": "word"
   },
   {
@@ -4442,7 +4442,7 @@
    "why": "",
    "flag": "",
    "new": "リッチ",
-   "new_reading": "りっち",
+   "new_reading": "リッチ",
    "unit_kind": "word"
   },
   {
@@ -4455,7 +4455,7 @@
    "why": "",
    "flag": "",
    "new": "バイト",
-   "new_reading": "ばいと",
+   "new_reading": "バイト",
    "unit_kind": "word"
   },
   {
@@ -4601,7 +4601,7 @@
    "why": "",
    "flag": "",
    "new": "ベロベロ",
-   "new_reading": "べろべろ",
+   "new_reading": "ベロベロ",
    "unit_kind": "word"
   },
   {
@@ -4627,7 +4627,7 @@
    "why": "",
    "flag": "",
    "new": "メンズ",
-   "new_reading": "めんず",
+   "new_reading": "メンズ",
    "unit_kind": "word"
   },
   {
@@ -4666,7 +4666,7 @@
    "why": "",
    "flag": "",
    "new": "ファイト",
-   "new_reading": "ふぁいと",
+   "new_reading": "ファイト",
    "unit_kind": "word"
   },
   {
@@ -4692,7 +4692,7 @@
    "why": "",
    "flag": "",
    "new": "フェア",
-   "new_reading": "ふぇあ",
+   "new_reading": "フェア",
    "unit_kind": "word"
   },
   {
@@ -4705,7 +4705,7 @@
    "why": "",
    "flag": "",
    "new": "タイマン",
-   "new_reading": "たいまん",
+   "new_reading": "タイマン",
    "unit_kind": "word"
   },
   {
@@ -4731,7 +4731,7 @@
    "why": "",
    "flag": "",
    "new": "レッツ",
-   "new_reading": "れっつ",
+   "new_reading": "レッツ",
    "unit_kind": "word"
   },
   {
@@ -4783,7 +4783,7 @@
    "why": "",
    "flag": "",
    "new": "ストリート",
-   "new_reading": "すとりーと",
+   "new_reading": "ストリート",
    "unit_kind": "word"
   },
   {
@@ -4796,7 +4796,7 @@
    "why": "",
    "flag": "",
    "new": "ポケベル",
-   "new_reading": "ぽけべる",
+   "new_reading": "ポケベル",
    "unit_kind": "word"
   },
   {
@@ -4861,7 +4861,7 @@
    "why": "",
    "flag": "",
    "new": "チクる",
-   "new_reading": "ちくる",
+   "new_reading": "チクる",
    "unit_kind": "word"
   },
   {
@@ -4935,11 +4935,11 @@
    "old_reading": "のける",
    "line": "一坪１０億だろうがいまさら退けやしねえ。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "",
+   "status": "repoint",
+   "why": "override: 退けやしねえ = ひけやしねえ, not のける/しりぞける",
    "flag": "",
-   "new": "退ける",
-   "new_reading": "しりぞける",
+   "new": "退く",
+   "new_reading": "ひく",
    "unit_kind": "word"
   },
   {
@@ -5160,7 +5160,7 @@
    "why": "",
    "flag": "",
    "new": "ブレンド",
-   "new_reading": "ぶれんど",
+   "new_reading": "ブレンド",
    "unit_kind": "word"
   },
   {
@@ -5173,7 +5173,7 @@
    "why": "",
    "flag": "",
    "new": "サテン",
-   "new_reading": "さてん",
+   "new_reading": "サテン",
    "unit_kind": "word"
   },
   {
@@ -5212,7 +5212,7 @@
    "why": "",
    "flag": "",
    "new": "マッハ",
-   "new_reading": "まっは",
+   "new_reading": "マッハ",
    "unit_kind": "word"
   },
   {
@@ -5225,7 +5225,7 @@
    "why": "",
    "flag": "",
    "new": "ボウル",
-   "new_reading": "ぼうる",
+   "new_reading": "ボウル",
    "unit_kind": "word"
   },
   {
@@ -5342,7 +5342,7 @@
    "why": "",
    "flag": "",
    "new": "ラッキー",
-   "new_reading": "らっきー",
+   "new_reading": "ラッキー",
    "unit_kind": "word"
   },
   {
@@ -5407,7 +5407,7 @@
    "why": "",
    "flag": "",
    "new": "リヤカー",
-   "new_reading": "りやかー",
+   "new_reading": "リヤカー",
    "unit_kind": "word"
   },
   {
@@ -5641,7 +5641,7 @@
    "why": "",
    "flag": "",
    "new": "ライター",
-   "new_reading": "らいたー",
+   "new_reading": "ライター",
    "unit_kind": "word"
   },
   {
@@ -5667,7 +5667,7 @@
    "why": "",
    "flag": "",
    "new": "ケチケチ",
-   "new_reading": "けちけち",
+   "new_reading": "ケチケチ",
    "unit_kind": "word"
   },
   {
@@ -5680,7 +5680,7 @@
    "why": "",
    "flag": "",
    "new": "エンブレム",
-   "new_reading": "えんぶれむ",
+   "new_reading": "エンブレム",
    "unit_kind": "word"
   },
   {
@@ -5693,7 +5693,7 @@
    "why": "",
    "flag": "",
    "new": "ブランド",
-   "new_reading": "ぶらんど",
+   "new_reading": "ブランド",
    "unit_kind": "word"
   },
   {
@@ -5914,7 +5914,7 @@
    "why": "",
    "flag": "",
    "new": "ＣＰ",
-   "new_reading": "しーぴー",
+   "new_reading": "シー・ピー",
    "unit_kind": "word"
   },
   {
@@ -5927,7 +5927,7 @@
    "why": "",
    "flag": "",
    "new": "コンプリート",
-   "new_reading": "こんぷりーと",
+   "new_reading": "コンプリート",
    "unit_kind": "word"
   },
   {
@@ -5940,7 +5940,7 @@
    "why": "",
    "flag": "",
    "new": "ポイント",
-   "new_reading": "ぽいんと",
+   "new_reading": "ポイント",
    "unit_kind": "word"
   },
   {
@@ -5962,12 +5962,12 @@
    "old_reading": "ポーズ",
    "line": "お題はポーズメニューの「達成目録」項目から確認できます。",
    "kind": "grp2",
-   "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
-   "new": "ポーズ",
-   "new_reading": "ぽーず",
-   "unit_kind": "word"
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (ポーズ 'pause menu' = Ch0)",
+   "flag": "sense_check",
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "1:463",
@@ -5992,7 +5992,7 @@
    "why": "",
    "flag": "",
    "new": "プレイ",
-   "new_reading": "ぷれい",
+   "new_reading": "プレイ",
    "unit_kind": "word"
   },
   {
@@ -6083,7 +6083,7 @@
    "why": "",
    "flag": "",
    "new": "ダッシュ",
-   "new_reading": "だっしゅ",
+   "new_reading": "ダッシュ",
    "unit_kind": "word"
   },
   {
@@ -6330,7 +6330,7 @@
    "why": "",
    "flag": "",
    "new": "フィッシュ",
-   "new_reading": "ふぃっしゅ",
+   "new_reading": "フィッシュ",
    "unit_kind": "word"
   },
   {
@@ -6343,7 +6343,7 @@
    "why": "",
    "flag": "",
    "new": "ハート",
-   "new_reading": "はーと",
+   "new_reading": "ハート",
    "unit_kind": "word"
   },
   {
@@ -6356,7 +6356,7 @@
    "why": "",
    "flag": "",
    "new": "ウォーター",
-   "new_reading": "うぉーたー",
+   "new_reading": "ウォーター",
    "unit_kind": "word"
   },
   {
@@ -6395,7 +6395,7 @@
    "why": "",
    "flag": "",
    "new": "フゥ",
-   "new_reading": "ふう",
+   "new_reading": "に",
    "unit_kind": "word"
   },
   {
@@ -6408,7 +6408,7 @@
    "why": "",
    "flag": "",
    "new": "ビビる",
-   "new_reading": "びびる",
+   "new_reading": "ビビる",
    "unit_kind": "word"
   },
   {
@@ -6447,7 +6447,7 @@
    "why": "",
    "flag": "",
    "new": "グッド",
-   "new_reading": "ぐっど",
+   "new_reading": "グッド",
    "unit_kind": "word"
   },
   {
@@ -6486,7 +6486,7 @@
    "why": "",
    "flag": "",
    "new": "ギブアップ",
-   "new_reading": "ぎぶあっぷ",
+   "new_reading": "ギブアップ",
    "unit_kind": "word"
   },
   {
@@ -6512,7 +6512,7 @@
    "why": "",
    "flag": "",
    "new": "ドクター",
-   "new_reading": "どくたー",
+   "new_reading": "ドクター",
    "unit_kind": "word"
   },
   {
@@ -6525,7 +6525,7 @@
    "why": "",
    "flag": "",
    "new": "ストップ",
-   "new_reading": "すとっぷ",
+   "new_reading": "ストップ",
    "unit_kind": "word"
   },
   {
@@ -6551,7 +6551,7 @@
    "why": "",
    "flag": "",
    "new": "ショー",
-   "new_reading": "しょー",
+   "new_reading": "ショー",
    "unit_kind": "word"
   },
   {
@@ -6564,7 +6564,7 @@
    "why": "",
    "flag": "",
    "new": "ラウンド",
-   "new_reading": "らうんど",
+   "new_reading": "ラウンド",
    "unit_kind": "word"
   },
   {
@@ -6655,7 +6655,7 @@
    "why": "",
    "flag": "",
    "new": "ズバリ",
-   "new_reading": "ずばり",
+   "new_reading": "ズバリ",
    "unit_kind": "word"
   },
   {
@@ -6707,7 +6707,7 @@
    "why": "",
    "flag": "",
    "new": "ＳＭ",
-   "new_reading": "えすえむ",
+   "new_reading": "エス・エム",
    "unit_kind": "word"
   },
   {
@@ -6798,7 +6798,7 @@
    "why": "",
    "flag": "",
    "new": "ワールド",
-   "new_reading": "わーるど",
+   "new_reading": "ワールド",
    "unit_kind": "word"
   },
   {
@@ -6811,7 +6811,7 @@
    "why": "",
    "flag": "",
    "new": "チャンピオン",
-   "new_reading": "ちゃんぴおん",
+   "new_reading": "チャンピオン",
    "unit_kind": "word"
   },
   {
@@ -6889,7 +6889,7 @@
    "why": "",
    "flag": "",
    "new": "スポットライト",
-   "new_reading": "すぽっとらいと",
+   "new_reading": "スポットライト",
    "unit_kind": "word"
   },
   {
@@ -6915,7 +6915,7 @@
    "why": "",
    "flag": "",
    "new": "トレーナー",
-   "new_reading": "とれーなー",
+   "new_reading": "トレーナー",
    "unit_kind": "word"
   },
   {
@@ -7019,7 +7019,7 @@
    "why": "",
    "flag": "",
    "new": "パクる",
-   "new_reading": "ぱくる",
+   "new_reading": "パクる",
    "unit_kind": "word"
   },
   {
@@ -7370,7 +7370,7 @@
    "why": "",
    "flag": "",
    "new": "バラバラ",
-   "new_reading": "ばらばら",
+   "new_reading": "バラバラ",
    "unit_kind": "word"
   },
   {
@@ -7695,7 +7695,7 @@
    "why": "",
    "flag": "",
    "new": "ボトルキープ",
-   "new_reading": "ぼとるきーぷ",
+   "new_reading": "ボトルキープ",
    "unit_kind": "word"
   },
   {
@@ -7743,12 +7743,12 @@
    "old_reading": "よる",
    "line": "おい桐生。お前ぇ、よりによって",
    "kind": "grp1",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "よる",
-   "new_reading": "よる",
-   "unit_kind": "word"
+   "new": "よりによって",
+   "new_reading": "よりによって",
+   "unit_kind": "phrase"
   },
   {
    "id": "1:604",
@@ -8081,12 +8081,12 @@
    "old_reading": "セーブ",
    "line": "「セーブ」「アイテムボックスの使用」が",
    "kind": "solo",
-   "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
-   "new": "セーブ",
-   "new_reading": "せーぶ",
-   "unit_kind": "word"
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (セーブ = Ch0)",
+   "flag": "sense_check",
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "1:636",
@@ -8098,7 +8098,7 @@
    "why": "",
    "flag": "",
    "new": "ポン引き",
-   "new_reading": "ぽんびき",
+   "new_reading": "ポンびき",
    "unit_kind": "word"
   },
   {
@@ -8465,7 +8465,7 @@
    "why": "",
    "flag": "",
    "new": "シャンパン",
-   "new_reading": "しゃんぱん",
+   "new_reading": "シャンパン",
    "unit_kind": "word"
   },
   {
@@ -8478,7 +8478,7 @@
    "why": "",
    "flag": "",
    "new": "クリスマス",
-   "new_reading": "くりすます",
+   "new_reading": "クリスマス",
    "unit_kind": "word"
   },
   {
@@ -8556,7 +8556,7 @@
    "why": "",
    "flag": "",
    "new": "ウイスキー",
-   "new_reading": "ういすきー",
+   "new_reading": "ウイスキー",
    "unit_kind": "word"
   },
   {
@@ -8569,7 +8569,7 @@
    "why": "",
    "flag": "",
    "new": "スコッチ",
-   "new_reading": "すこっち",
+   "new_reading": "スコッチ",
    "unit_kind": "word"
   },
   {
@@ -8634,7 +8634,7 @@
    "why": "",
    "flag": "",
    "new": "サラリーマン",
-   "new_reading": "さらりーまん",
+   "new_reading": "サラリーマン",
    "unit_kind": "word"
   },
   {
@@ -9075,9 +9075,9 @@
    "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "コケ",
-   "new_reading": "こけ",
-   "unit_kind": "word"
+   "new": "コケにする",
+   "new_reading": "こけにする",
+   "unit_kind": "phrase"
   },
   {
    "id": "2:61",
@@ -9401,7 +9401,7 @@
    "why": "",
    "flag": "",
    "new": "カツアゲ",
-   "new_reading": "かつあげ",
+   "new_reading": "カツあげ",
    "unit_kind": "word"
   },
   {
@@ -9622,7 +9622,7 @@
    "why": "",
    "flag": "",
    "new": "マスター",
-   "new_reading": "ますたー",
+   "new_reading": "マスター",
    "unit_kind": "word"
   },
   {
@@ -9801,7 +9801,7 @@
    "line": "親の居場所に娘の学校……",
    "kind": "i+1",
    "status": "keep",
-   "why": "Ch0 term; story sense to be checked",
+   "why": "override: sense check: a different sense from the Ch0 deck card — 親 'parent' (Ch0: dealer)",
    "flag": "sense_check",
    "new": "親",
    "new_reading": "おや",
@@ -10246,7 +10246,7 @@
    "why": "",
    "flag": "",
    "new": "昨夜",
-   "new_reading": "さくや",
+   "new_reading": "ゆうべ",
    "unit_kind": "word"
   },
   {
@@ -10412,7 +10412,7 @@
    "line": "立華不動産は、街に事務所かまえてるような",
    "kind": "i+1",
    "status": "keep",
-   "why": "Ch0 term; story sense to be checked",
+   "why": "override: sense check: a different sense from the Ch0 deck card — かまえる 'set up (an office)' (Ch0: assume a stance)",
    "flag": "sense_check",
    "new": "かまえる",
    "new_reading": "かまえる",
@@ -10727,7 +10727,7 @@
    "why": "",
    "flag": "",
    "new": "オーナー",
-   "new_reading": "おーなー",
+   "new_reading": "オーナー",
    "unit_kind": "word"
   },
   {
@@ -10922,7 +10922,7 @@
    "why": "",
    "flag": "",
    "new": "スペシャリスト",
-   "new_reading": "すぺしゃりすと",
+   "new_reading": "スペシャリスト",
    "unit_kind": "word"
   },
   {
@@ -11377,7 +11377,7 @@
    "why": "",
    "flag": "",
    "new": "トレーニング",
-   "new_reading": "とれーにんぐ",
+   "new_reading": "トレーニング",
    "unit_kind": "word"
   },
   {
@@ -11494,7 +11494,7 @@
    "why": "",
    "flag": "",
    "new": "スナック",
-   "new_reading": "すなっく",
+   "new_reading": "スナック",
    "unit_kind": "word"
   },
   {
@@ -11650,7 +11650,7 @@
    "why": "",
    "flag": "",
    "new": "ポリシー",
-   "new_reading": "ぽりしー",
+   "new_reading": "ポリシー",
    "unit_kind": "word"
   },
   {
@@ -11936,7 +11936,7 @@
    "why": "",
    "flag": "",
    "new": "プラス",
-   "new_reading": "ぷらす",
+   "new_reading": "プラス",
    "unit_kind": "word"
   },
   {
@@ -12193,7 +12193,7 @@
    "why": "",
    "flag": "",
    "new": "ヴィンテージ",
-   "new_reading": "ゔぃんてーじ",
+   "new_reading": "ヴィンテージ",
    "unit_kind": "word"
   },
   {
@@ -12206,7 +12206,7 @@
    "why": "",
    "flag": "",
    "new": "ブランデー",
-   "new_reading": "ぶらんでー",
+   "new_reading": "ブランデー",
    "unit_kind": "word"
   },
   {
@@ -12258,7 +12258,7 @@
    "why": "",
    "flag": "",
    "new": "アホ",
-   "new_reading": "あほ",
+   "new_reading": "アホ",
    "unit_kind": "word"
   },
   {
@@ -12388,7 +12388,7 @@
    "why": "",
    "flag": "",
    "new": "ノルマ",
-   "new_reading": "のるま",
+   "new_reading": "ノルマ",
    "unit_kind": "word"
   },
   {
@@ -12541,7 +12541,7 @@
    "line": "分かっとる。せやけどオーナー様のご決定や。",
    "kind": "i+1",
    "status": "keep",
-   "why": "Ch0 term; story sense to be checked",
+   "why": "override: sense check: a different sense from the Ch0 deck card — 決定 'decision' (Ch0: the UI confirm button)",
    "flag": "sense_check",
    "new": "決定",
    "new_reading": "けってい",
@@ -12570,7 +12570,7 @@
    "why": "",
    "flag": "",
    "new": "ダントツ",
-   "new_reading": "だんとつ",
+   "new_reading": "だんトツ",
    "unit_kind": "word"
   },
   {
@@ -12583,7 +12583,7 @@
    "why": "",
    "flag": "",
    "new": "ライバル",
-   "new_reading": "らいばる",
+   "new_reading": "ライバル",
    "unit_kind": "word"
   },
   {
@@ -12726,7 +12726,7 @@
    "why": "",
    "flag": "",
    "new": "ＡＤ",
-   "new_reading": "えーでぃー",
+   "new_reading": "エー・ディー",
    "unit_kind": "word"
   },
   {
@@ -12752,7 +12752,7 @@
    "why": "",
    "flag": "",
    "new": "バランス",
-   "new_reading": "ばらんす",
+   "new_reading": "バランス",
    "unit_kind": "word"
   },
   {
@@ -13025,7 +13025,7 @@
    "why": "",
    "flag": "",
    "new": "グランド",
-   "new_reading": "ぐらんど",
+   "new_reading": "グラウンド",
    "unit_kind": "word"
   },
   {
@@ -13152,7 +13152,7 @@
    "line": "せやからウチら、そないな人と話合わせるために、",
    "kind": "i+1",
    "status": "keep",
-   "why": "sense-divergent reteach",
+   "why": "",
    "flag": "",
    "new": "合わせる",
    "new_reading": "あわせる",
@@ -13164,12 +13164,12 @@
    "old_reading": "うけ",
    "line": "そういうお客さんからウケが良くて、",
    "kind": "i+1",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "ウケ",
-   "new_reading": "うけ",
-   "unit_kind": "word"
+   "new": "ウケが良い",
+   "new_reading": "うけがいい",
+   "unit_kind": "phrase"
   },
   {
    "id": "3:87",
@@ -13376,7 +13376,7 @@
    "why": "",
    "flag": "",
    "new": "トップ",
-   "new_reading": "とっぷ",
+   "new_reading": "トップ",
    "unit_kind": "word"
   },
   {
@@ -13571,7 +13571,7 @@
    "why": "",
    "flag": "",
    "new": "バント",
-   "new_reading": "ばんと",
+   "new_reading": "バント",
    "unit_kind": "word"
   },
   {
@@ -13753,7 +13753,7 @@
    "why": "",
    "flag": "",
    "new": "シフト",
-   "new_reading": "しふと",
+   "new_reading": "シフト",
    "unit_kind": "word"
   },
   {
@@ -13788,12 +13788,12 @@
    "old_reading": "より",
    "line": "よりによってウチのＮｏ．１を引き抜くたあ、",
    "kind": "i+1",
-   "status": "keep",
+   "status": "repoint",
    "why": "sense-divergent reteach",
    "flag": "",
-   "new": "より",
-   "new_reading": "より",
-   "unit_kind": "word"
+   "new": "よりによって",
+   "new_reading": "よりによって",
+   "unit_kind": "compound"
   },
   {
    "id": "3:136",
@@ -13961,7 +13961,7 @@
    "why": "",
    "flag": "",
    "new": "ウェア",
-   "new_reading": "うぇあ",
+   "new_reading": "ウェア",
    "unit_kind": "word"
   },
   {
@@ -14065,7 +14065,7 @@
    "why": "",
    "flag": "",
    "new": "フロア",
-   "new_reading": "ふろあ",
+   "new_reading": "フロア",
    "unit_kind": "word"
   },
   {
@@ -14104,7 +14104,7 @@
    "why": "",
    "flag": "",
    "new": "モチベーション",
-   "new_reading": "もちべーしょん",
+   "new_reading": "モチベーション",
    "unit_kind": "word"
   },
   {
@@ -14117,7 +14117,7 @@
    "why": "",
    "flag": "",
    "new": "ガタ落ち",
-   "new_reading": "がたおち",
+   "new_reading": "ガタおち",
    "unit_kind": "word"
   },
   {
@@ -14169,7 +14169,7 @@
    "why": "",
    "flag": "",
    "new": "トンズラ",
-   "new_reading": "とんずら",
+   "new_reading": "トンズラ",
    "unit_kind": "word"
   },
   {
@@ -14221,7 +14221,7 @@
    "why": "",
    "flag": "",
    "new": "スタッフ",
-   "new_reading": "すたっふ",
+   "new_reading": "スタッフ",
    "unit_kind": "word"
   },
   {
@@ -14377,7 +14377,7 @@
    "why": "",
    "flag": "",
    "new": "マウス",
-   "new_reading": "まうす",
+   "new_reading": "マウス",
    "unit_kind": "word"
   },
   {
@@ -14494,7 +14494,7 @@
    "why": "",
    "flag": "",
    "new": "ディレクター",
-   "new_reading": "でぃれくたー",
+   "new_reading": "ディレクター",
    "unit_kind": "word"
   },
   {
@@ -14594,12 +14594,12 @@
    "old_reading": "あく",
    "line": "アカン、俺は何を普通に話し込んでるんや……！",
    "kind": "grp2",
-   "status": "keep",
-   "why": "known word (kept; your call)",
+   "status": "retire",
+   "why": "override: アカン = あかん (Kansai 'no good'); read as 開く",
    "flag": "known_kept",
-   "new": "アク",
-   "new_reading": "あく",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "3:201",
@@ -14689,7 +14689,7 @@
    "why": "",
    "flag": "",
    "new": "ケース",
-   "new_reading": "けーす",
+   "new_reading": "ケース",
    "unit_kind": "word"
   },
   {
@@ -14698,12 +14698,12 @@
    "old_reading": "めいじつ",
    "line": "名実ともにトップレディっちゅうワケやな。",
    "kind": "grp3",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "名実",
-   "new_reading": "めいじつ",
-   "unit_kind": "word"
+   "new": "名実ともに",
+   "new_reading": "めいじつともに",
+   "unit_kind": "phrase"
   },
   {
    "id": "3:210",
@@ -14715,7 +14715,7 @@
    "why": "",
    "flag": "",
    "new": "レディ",
-   "new_reading": "れでぃー",
+   "new_reading": "レディー",
    "unit_kind": "word"
   },
   {
@@ -14897,7 +14897,7 @@
    "why": "",
    "flag": "",
    "new": "イメージ",
-   "new_reading": "いめーじ",
+   "new_reading": "イメージ",
    "unit_kind": "word"
   },
   {
@@ -14923,7 +14923,7 @@
    "why": "",
    "flag": "",
    "new": "テーブル",
-   "new_reading": "てーぶる",
+   "new_reading": "テーブル",
    "unit_kind": "word"
   },
   {
@@ -14936,7 +14936,7 @@
    "why": "",
    "flag": "",
    "new": "マンツーマン",
-   "new_reading": "まんつーまん",
+   "new_reading": "マンツーマン",
    "unit_kind": "word"
   },
   {
@@ -14945,12 +14945,12 @@
    "old_reading": "ばあい",
    "line": "場合によってはクレームがきてもおかしない。",
    "kind": "grp3",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "場合",
-   "new_reading": "ばあい",
-   "unit_kind": "word"
+   "new": "場合によって",
+   "new_reading": "ばあいによって",
+   "unit_kind": "phrase"
   },
   {
    "id": "3:229",
@@ -14962,7 +14962,7 @@
    "why": "",
    "flag": "",
    "new": "クレーム",
-   "new_reading": "くれーむ",
+   "new_reading": "クレーム",
    "unit_kind": "word"
   },
   {
@@ -15066,7 +15066,7 @@
    "why": "",
    "flag": "",
    "new": "バッター",
-   "new_reading": "ばったー",
+   "new_reading": "バッター",
    "unit_kind": "word"
   },
   {
@@ -15164,7 +15164,7 @@
    "id": "3:1248",
    "status": "new",
    "new": "ボトル",
-   "new_reading": "ぼとる",
+   "new_reading": "ボトル",
    "line": "ボトルも入れとるし、かなりの常連や",
    "unit_kind": "word",
    "why": "",
@@ -15348,7 +15348,7 @@
    "why": "",
    "flag": "",
    "new": "ゲームオーバー",
-   "new_reading": "げーむおーばー",
+   "new_reading": "ゲームオーバー",
    "unit_kind": "word"
   },
   {
@@ -15595,7 +15595,7 @@
    "why": "",
    "flag": "",
    "new": "トレード",
-   "new_reading": "とれーど",
+   "new_reading": "トレード",
    "unit_kind": "word"
   },
   {
@@ -15946,7 +15946,7 @@
    "why": "",
    "flag": "",
    "new": "タフ",
-   "new_reading": "たふ",
+   "new_reading": "タフ",
    "unit_kind": "word"
   },
   {
@@ -16284,7 +16284,7 @@
    "why": "sense-divergent reteach",
    "flag": "",
    "new": "ゴロゴロ",
-   "new_reading": "ごろごろ",
+   "new_reading": "ゴロゴロ",
    "unit_kind": "word"
   },
   {
@@ -16453,7 +16453,7 @@
    "why": "",
    "flag": "",
    "new": "フリー",
-   "new_reading": "ふりー",
+   "new_reading": "フリー",
    "unit_kind": "word"
   },
   {
@@ -16505,7 +16505,7 @@
    "why": "",
    "flag": "",
    "new": "プライベート",
-   "new_reading": "ぷらいべーと",
+   "new_reading": "プライベート",
    "unit_kind": "word"
   },
   {
@@ -16596,7 +16596,7 @@
    "why": "",
    "flag": "",
    "new": "ビデオ",
-   "new_reading": "びでお",
+   "new_reading": "ビデオ",
    "unit_kind": "word"
   },
   {
@@ -16778,7 +16778,7 @@
    "why": "",
    "flag": "",
    "new": "ゲーセン",
-   "new_reading": "げーせん",
+   "new_reading": "ゲーセン",
    "unit_kind": "word"
   },
   {
@@ -16791,7 +16791,7 @@
    "why": "",
    "flag": "",
    "new": "ゲームセンター",
-   "new_reading": "げーむせんたー",
+   "new_reading": "ゲームセンター",
    "unit_kind": "word"
   },
   {
@@ -16947,7 +16947,7 @@
    "why": "",
    "flag": "",
    "new": "バッチリ",
-   "new_reading": "ばっちり",
+   "new_reading": "バッチリ",
    "unit_kind": "word"
   },
   {
@@ -17090,7 +17090,7 @@
    "why": "",
    "flag": "",
    "new": "ウリ",
-   "new_reading": "うり",
+   "new_reading": "ウリ",
    "unit_kind": "word"
   },
   {
@@ -17207,7 +17207,7 @@
    "why": "",
    "flag": "",
    "new": "ＵＦＯキャッチャー",
-   "new_reading": "ゆーふぉーきゃっちゃー",
+   "new_reading": "ユーフォー",
    "unit_kind": "compound"
   },
   {
@@ -17259,7 +17259,7 @@
    "why": "",
    "flag": "",
    "new": "ボコボコ",
-   "new_reading": "ぼこぼこ",
+   "new_reading": "ボコボコ",
    "unit_kind": "word"
   },
   {
@@ -17311,7 +17311,7 @@
    "why": "",
    "flag": "",
    "new": "サンドバッグ",
-   "new_reading": "さんどばっぐ",
+   "new_reading": "サンドバッグ",
    "unit_kind": "word"
   },
   {
@@ -17324,7 +17324,7 @@
    "why": "",
    "flag": "",
    "new": "セレブ",
-   "new_reading": "せれぶ",
+   "new_reading": "セレブ",
    "unit_kind": "word"
   },
   {
@@ -17558,7 +17558,7 @@
    "why": "sense-divergent reteach",
    "flag": "",
    "new": "ボーイ",
-   "new_reading": "ぼーい",
+   "new_reading": "ボーイ",
    "unit_kind": "word"
   },
   {
@@ -17623,7 +17623,7 @@
    "why": "",
    "flag": "",
    "new": "素性",
-   "new_reading": "そせい",
+   "new_reading": "すじょう",
    "unit_kind": "word"
   },
   {
@@ -17792,7 +17792,7 @@
    "why": "",
    "flag": "",
    "new": "はったり",
-   "new_reading": "はったり",
+   "new_reading": "ハッタリ",
    "unit_kind": "word"
   },
   {
@@ -17987,7 +17987,7 @@
    "why": "",
    "flag": "",
    "new": "ベテラン",
-   "new_reading": "べてらん",
+   "new_reading": "ベテラン",
    "unit_kind": "word"
   },
   {
@@ -18065,7 +18065,7 @@
    "why": "",
    "flag": "",
    "new": "手札",
-   "new_reading": "しゅさつ",
+   "new_reading": "てふだ",
    "unit_kind": "word"
   },
   {
@@ -18322,7 +18322,7 @@
    "line": "そのアガリを吸い上げてる。",
    "kind": "grp2",
    "status": "keep",
-   "why": "Ch0 term; story sense to be checked",
+   "why": "override: sense check: a different sense from the Ch0 deck card — アガリ 'takings, the cut' (Ch0: winnings in a game)",
    "flag": "sense_check",
    "new": "アガリ",
    "new_reading": "あがり",
@@ -18581,12 +18581,12 @@
    "old_reading": "だし",
    "line": "男をダシにして金稼ぐのも程々にしときや。",
    "kind": "grp2",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "ダシ",
-   "new_reading": "だし",
-   "unit_kind": "word"
+   "new": "ダシにする",
+   "new_reading": "だしにする",
+   "unit_kind": "phrase"
   },
   {
    "id": "4:275",
@@ -18611,7 +18611,7 @@
    "why": "",
    "flag": "",
    "new": "ＶＩＰ",
-   "new_reading": "ぶいあいぴー",
+   "new_reading": "ブイ・アイ・ピー",
    "unit_kind": "word"
   },
   {
@@ -18624,7 +18624,7 @@
    "why": "",
    "flag": "",
    "new": "ルーム",
-   "new_reading": "るーむ",
+   "new_reading": "ルーム",
    "unit_kind": "word"
   },
   {
@@ -18637,7 +18637,7 @@
    "why": "",
    "flag": "",
    "new": "ドレスコード",
-   "new_reading": "どれすこーど",
+   "new_reading": "ドレスコード",
    "unit_kind": "word"
   },
   {
@@ -18724,12 +18724,12 @@
    "old_reading": "アマ",
    "line": "自分もこのアマのお守りなんか？",
    "kind": "grp2",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "アマ",
-   "new_reading": "あま",
-   "unit_kind": "word"
+   "new": "このアマ",
+   "new_reading": "このあま",
+   "unit_kind": "compound"
   },
   {
    "id": "4:287",
@@ -18793,7 +18793,7 @@
    "why": "",
    "flag": "",
    "new": "ブレイクダンス",
-   "new_reading": "ぶれいくだんす",
+   "new_reading": "ブレイクダンス",
    "unit_kind": "word"
   },
   {
@@ -18923,7 +18923,7 @@
    "why": "",
    "flag": "",
    "new": "パンパン",
-   "new_reading": "ぱんぱん",
+   "new_reading": "パンパン",
    "unit_kind": "word"
   },
   {
@@ -19001,7 +19001,7 @@
    "why": "",
    "flag": "",
    "new": "施術",
-   "new_reading": "しじゅつ",
+   "new_reading": "せじゅつ",
    "unit_kind": "word"
   },
   {
@@ -19027,7 +19027,7 @@
    "why": "",
    "flag": "",
    "new": "ゴッドハンド",
-   "new_reading": "ごっどはんど",
+   "new_reading": "ゴッドハンド",
    "unit_kind": "word"
   },
   {
@@ -19107,6 +19107,16 @@
   },
   {
    "id": "4:1321",
+   "status": "new",
+   "new": "場合",
+   "new_reading": "ばあい",
+   "line": "もしそれを超えた場合……",
+   "unit_kind": "word",
+   "why": "",
+   "after": 78
+  },
+  {
+   "id": "4:1322",
    "status": "new",
    "new": "裏",
    "new_reading": "うら",
@@ -19322,7 +19332,7 @@
    "why": "",
    "flag": "",
    "new": "ヒステリック",
-   "new_reading": "ひすてりっく",
+   "new_reading": "ヒステリック",
    "unit_kind": "word"
   },
   {
@@ -19348,7 +19358,7 @@
    "why": "",
    "flag": "",
    "new": "ヘマ",
-   "new_reading": "へま",
+   "new_reading": "ヘマ",
    "unit_kind": "word"
   },
   {
@@ -19465,7 +19475,7 @@
    "why": "",
    "flag": "",
    "new": "コネ",
-   "new_reading": "こね",
+   "new_reading": "コネ",
    "unit_kind": "word"
   },
   {
@@ -19556,7 +19566,7 @@
    "why": "",
    "flag": "",
    "new": "ビジネス",
-   "new_reading": "びじねす",
+   "new_reading": "ビジネス",
    "unit_kind": "word"
   },
   {
@@ -19621,7 +19631,7 @@
    "why": "",
    "flag": "",
    "new": "センス",
-   "new_reading": "せんす",
+   "new_reading": "センス",
    "unit_kind": "word"
   },
   {
@@ -19660,7 +19670,7 @@
    "why": "",
    "flag": "",
    "new": "ラペル",
-   "new_reading": "らぺる",
+   "new_reading": "ラペル",
    "unit_kind": "word"
   },
   {
@@ -19699,7 +19709,7 @@
    "why": "",
    "flag": "",
    "new": "リーマン",
-   "new_reading": "りーまん",
+   "new_reading": "リーマン",
    "unit_kind": "word"
   },
   {
@@ -19907,7 +19917,7 @@
    "why": "",
    "flag": "",
    "new": "グル",
-   "new_reading": "ぐる",
+   "new_reading": "グル",
    "unit_kind": "word"
   },
   {
@@ -19959,7 +19969,7 @@
    "why": "",
    "flag": "",
    "new": "オーダー",
-   "new_reading": "おーだー",
+   "new_reading": "オーダー",
    "unit_kind": "word"
   },
   {
@@ -19998,7 +20008,7 @@
    "why": "",
    "flag": "",
    "new": "バック",
-   "new_reading": "ばっく",
+   "new_reading": "バック",
    "unit_kind": "word"
   },
   {
@@ -20024,7 +20034,7 @@
    "why": "",
    "flag": "",
    "new": "ビジネスマナー",
-   "new_reading": "びじねすまなー",
+   "new_reading": "ビジネスマナー",
    "unit_kind": "word"
   },
   {
@@ -20284,7 +20294,7 @@
    "why": "",
    "flag": "",
    "new": "クラブ",
-   "new_reading": "くらぶ",
+   "new_reading": "クラブ",
    "unit_kind": "word"
   },
   {
@@ -20310,7 +20320,7 @@
    "why": "",
    "flag": "",
    "new": "マイボール",
-   "new_reading": "まいぼーる",
+   "new_reading": "マイボール",
    "unit_kind": "word"
   },
   {
@@ -20619,8 +20629,8 @@
    "line": "返事がねえときは……　“狩り”を始める。",
    "kind": "i+1",
    "status": "keep",
-   "why": "",
-   "flag": "",
+   "why": "known word (kept; your call)",
+   "flag": "known_kept",
    "new": "狩り",
    "new_reading": "かり",
    "unit_kind": "word"
@@ -20765,7 +20775,7 @@
    "why": "",
    "flag": "",
    "new": "ジョーク",
-   "new_reading": "じょーく",
+   "new_reading": "ジョーク",
    "unit_kind": "word"
   },
   {
@@ -20778,7 +20788,7 @@
    "why": "",
    "flag": "",
    "new": "プンプン",
-   "new_reading": "ぷんぷん",
+   "new_reading": "プンプン",
    "unit_kind": "word"
   },
   {
@@ -20934,7 +20944,7 @@
    "why": "",
    "flag": "",
    "new": "文",
-   "new_reading": "ぶん",
+   "new_reading": "もん",
    "unit_kind": "word"
   },
   {
@@ -20973,7 +20983,7 @@
    "why": "",
    "flag": "",
    "new": "エキスパート",
-   "new_reading": "えきすぱーと",
+   "new_reading": "エキスパート",
    "unit_kind": "word"
   },
   {
@@ -21233,7 +21243,7 @@
    "why": "",
    "flag": "",
    "new": "ファイブ",
-   "new_reading": "ふぁいぶ",
+   "new_reading": "ファイブ",
    "unit_kind": "word"
   },
   {
@@ -21298,7 +21308,7 @@
    "why": "",
    "flag": "",
    "new": "エリア",
-   "new_reading": "えりあ",
+   "new_reading": "エリア",
    "unit_kind": "word"
   },
   {
@@ -21314,7 +21324,7 @@
    "why": "",
    "flag": "",
    "new": "コマ",
-   "new_reading": "こま",
+   "new_reading": "コマ",
    "unit_kind": "word"
   },
   {
@@ -21704,7 +21714,7 @@
    "why": "",
    "flag": "",
    "new": "ギラギラ",
-   "new_reading": "ぎらぎら",
+   "new_reading": "ギラギラ",
    "unit_kind": "word"
   },
   {
@@ -21756,7 +21766,7 @@
    "why": "",
    "flag": "",
    "new": "プロ",
-   "new_reading": "ぷろ",
+   "new_reading": "プロ",
    "unit_kind": "word"
   },
   {
@@ -21821,7 +21831,7 @@
    "why": "",
    "flag": "",
    "new": "ルーズ",
-   "new_reading": "るーず",
+   "new_reading": "ルーズ",
    "unit_kind": "word"
   },
   {
@@ -21873,7 +21883,7 @@
    "why": "",
    "flag": "",
    "new": "ミュージック",
-   "new_reading": "みゅーじっく",
+   "new_reading": "ミュージック",
    "unit_kind": "word"
   },
   {
@@ -22016,7 +22026,7 @@
    "why": "",
    "flag": "",
    "new": "コリジョン",
-   "new_reading": "こりじょん",
+   "new_reading": "コリジョン",
    "unit_kind": "word"
   },
   {
@@ -22042,7 +22052,7 @@
    "why": "",
    "flag": "",
    "new": "アジト",
-   "new_reading": "あじと",
+   "new_reading": "アジト",
    "unit_kind": "word"
   },
   {
@@ -22081,7 +22091,7 @@
    "why": "",
    "flag": "",
    "new": "レクチャー",
-   "new_reading": "れくちゃー",
+   "new_reading": "レクチャー",
    "unit_kind": "word"
   },
   {
@@ -22094,7 +22104,7 @@
    "why": "",
    "flag": "",
    "new": "アイランド",
-   "new_reading": "あいらんど",
+   "new_reading": "アイランド",
    "unit_kind": "word"
   },
   {
@@ -22120,7 +22130,7 @@
    "why": "",
    "flag": "",
    "new": "ヘルプ",
-   "new_reading": "へるぷ",
+   "new_reading": "ヘルプ",
    "unit_kind": "word"
   },
   {
@@ -22146,7 +22156,7 @@
    "why": "",
    "flag": "",
    "new": "アクセス",
-   "new_reading": "あくせす",
+   "new_reading": "アクセス",
    "unit_kind": "word"
   },
   {
@@ -22155,12 +22165,12 @@
    "old_reading": "クリア",
    "line": "「クリアデータ」を作成することができます。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
-   "new": "クリア",
-   "new_reading": "くりあ",
-   "unit_kind": "word"
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (クリア = Ch0)",
+   "flag": "sense_check",
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "5:237",
@@ -22198,7 +22208,7 @@
    "why": "",
    "flag": "",
    "new": "マフィア",
-   "new_reading": "まふぃあ",
+   "new_reading": "マフィア",
    "unit_kind": "word"
   },
   {
@@ -22484,7 +22494,7 @@
    "why": "",
    "flag": "",
    "new": "ストーリー",
-   "new_reading": "すとーりー",
+   "new_reading": "ストーリー",
    "unit_kind": "word"
   },
   {
@@ -22549,7 +22559,7 @@
    "why": "",
    "flag": "",
    "new": "ランチ",
-   "new_reading": "らんち",
+   "new_reading": "ランチ",
    "unit_kind": "word"
   },
   {
@@ -22770,7 +22780,7 @@
    "why": "",
    "flag": "",
    "new": "ホスト",
-   "new_reading": "ほすと",
+   "new_reading": "ホスト",
    "unit_kind": "word"
   },
   {
@@ -22783,7 +22793,7 @@
    "why": "",
    "flag": "",
    "new": "コーディネイト",
-   "new_reading": "こーでぃねーと",
+   "new_reading": "コーディネート",
    "unit_kind": "word"
   },
   {
@@ -23069,7 +23079,7 @@
    "why": "",
    "flag": "",
    "new": "シノギ",
-   "new_reading": "しのぎ",
+   "new_reading": "シノギ",
    "unit_kind": "word"
   },
   {
@@ -23082,7 +23092,7 @@
    "why": "",
    "flag": "",
    "new": "パー",
-   "new_reading": "ぱー",
+   "new_reading": "パー",
    "unit_kind": "word"
   },
   {
@@ -23160,7 +23170,7 @@
    "why": "",
    "flag": "",
    "new": "タメ口",
-   "new_reading": "ためぐち",
+   "new_reading": "タメぐち",
    "unit_kind": "word"
   },
   {
@@ -23589,7 +23599,7 @@
    "why": "",
    "flag": "",
    "new": "ダウンロードコンテンツ",
-   "new_reading": "だうんろーどこんてんつ",
+   "new_reading": "ダウンロードコンテンツ",
    "unit_kind": "word"
   },
   {
@@ -23615,7 +23625,7 @@
    "why": "",
    "flag": "",
    "new": "インストール",
-   "new_reading": "いんすとーる",
+   "new_reading": "インストール",
    "unit_kind": "word"
   },
   {
@@ -23654,7 +23664,7 @@
    "why": "",
    "flag": "",
    "new": "タクシー",
-   "new_reading": "たくしー",
+   "new_reading": "タクシー",
    "unit_kind": "word"
   },
   {
@@ -23680,7 +23690,7 @@
    "why": "",
    "flag": "",
    "new": "プレミアム",
-   "new_reading": "ぷれみあむ",
+   "new_reading": "プレミアム",
    "unit_kind": "word"
   },
   {
@@ -23693,7 +23703,7 @@
    "why": "",
    "flag": "",
    "new": "アドベンチャー",
-   "new_reading": "あどべんちゃー",
+   "new_reading": "アドベンチャー",
    "unit_kind": "word"
   },
   {
@@ -23823,7 +23833,7 @@
    "why": "",
    "flag": "",
    "new": "タイミング",
-   "new_reading": "たいみんぐ",
+   "new_reading": "タイミング",
    "unit_kind": "word"
   },
   {
@@ -23849,7 +23859,7 @@
    "why": "",
    "flag": "",
    "new": "ジタバタ",
-   "new_reading": "じたばた",
+   "new_reading": "ジタバタ",
    "unit_kind": "word"
   },
   {
@@ -23953,7 +23963,7 @@
    "why": "",
    "flag": "",
    "new": "キャットファイト",
-   "new_reading": "きゃっとふぁいと",
+   "new_reading": "キャットファイト",
    "unit_kind": "word"
   },
   {
@@ -24122,7 +24132,7 @@
    "why": "",
    "flag": "",
    "new": "ストリッパー",
-   "new_reading": "すとりっぱー",
+   "new_reading": "ストリッパー",
    "unit_kind": "word"
   },
   {
@@ -24132,8 +24142,8 @@
    "line": "夜が明けたら、街で情報を探ってみよう",
    "kind": "i+1",
    "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
+   "why": "override: 明ける 'dawn', not the 空ける 'to empty' entry that also lists 明ける",
+   "flag": "",
    "new": "明ける",
    "new_reading": "あける",
    "unit_kind": "word"
@@ -24512,7 +24522,7 @@
    "why": "",
    "flag": "",
    "new": "ハイリスク",
-   "new_reading": "はいりすく",
+   "new_reading": "ハイリスク",
    "unit_kind": "word"
   },
   {
@@ -24525,7 +24535,7 @@
    "why": "",
    "flag": "",
    "new": "ハイリターン",
-   "new_reading": "はいりたーん",
+   "new_reading": "ハイリターン",
    "unit_kind": "word"
   },
   {
@@ -24564,7 +24574,7 @@
    "why": "",
    "flag": "",
    "new": "カントリークラブ",
-   "new_reading": "かんとりーくらぶ",
+   "new_reading": "カントリークラブ",
    "unit_kind": "word"
   },
   {
@@ -24590,7 +24600,7 @@
    "why": "",
    "flag": "",
    "new": "カレー",
-   "new_reading": "かれー",
+   "new_reading": "カレー",
    "unit_kind": "word"
   },
   {
@@ -24603,7 +24613,7 @@
    "why": "",
    "flag": "",
    "new": "サウナ",
-   "new_reading": "さうな",
+   "new_reading": "サウナ",
    "unit_kind": "word"
   },
   {
@@ -24748,7 +24758,7 @@
    "why": "",
    "flag": "",
    "new": "サンシャイン",
-   "new_reading": "さんしゃいん",
+   "new_reading": "サンシャイン",
    "unit_kind": "word"
   },
   {
@@ -24757,12 +24767,12 @@
    "old_reading": "ちょい",
    "line": "いいや。もうちょい待ってくれ。",
    "kind": "i+1",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "ちょい",
-   "new_reading": "ちょい",
-   "unit_kind": "word"
+   "new": "もうちょい",
+   "new_reading": "もうちょい",
+   "unit_kind": "compound"
   },
   {
    "id": "7:3",
@@ -24868,7 +24878,7 @@
    "why": "",
    "flag": "",
    "new": "フォロー",
-   "new_reading": "ふぉろー",
+   "new_reading": "フォロー",
    "unit_kind": "word"
   },
   {
@@ -24894,7 +24904,7 @@
    "why": "",
    "flag": "",
    "new": "マッサージ",
-   "new_reading": "まっさーじ",
+   "new_reading": "マッサージ",
    "unit_kind": "word"
   },
   {
@@ -24907,7 +24917,7 @@
    "why": "",
    "flag": "",
    "new": "バキバキ",
-   "new_reading": "ばきばき",
+   "new_reading": "バキバキ",
    "unit_kind": "word"
   },
   {
@@ -25206,7 +25216,7 @@
    "why": "",
    "flag": "",
    "new": "オルゴール",
-   "new_reading": "おるごーる",
+   "new_reading": "オルゴール",
    "unit_kind": "word"
   },
   {
@@ -25559,9 +25569,9 @@
    "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "いっぺん",
-   "new_reading": "いっぺん",
-   "unit_kind": "word"
+   "new": "もういっぺん",
+   "new_reading": "もういっぺん",
+   "unit_kind": "phrase"
   },
   {
    "id": "7:66",
@@ -25849,7 +25859,7 @@
    "why": "",
    "flag": "",
    "new": "トラブル",
-   "new_reading": "とらぶる",
+   "new_reading": "トラブル",
    "unit_kind": "word"
   },
   {
@@ -26018,7 +26028,7 @@
    "why": "",
    "flag": "",
    "new": "ルート",
-   "new_reading": "るーと",
+   "new_reading": "ルート",
    "unit_kind": "word"
   },
   {
@@ -26122,7 +26132,7 @@
    "why": "",
    "flag": "",
    "new": "着替える",
-   "new_reading": "きかえる",
+   "new_reading": "きがえる",
    "unit_kind": "word"
   },
   {
@@ -26317,7 +26327,7 @@
    "why": "",
    "flag": "",
    "new": "目途",
-   "new_reading": "もくと",
+   "new_reading": "めど",
    "unit_kind": "word"
   },
   {
@@ -26369,7 +26379,7 @@
    "why": "",
    "flag": "",
    "new": "ロン",
-   "new_reading": "ろん",
+   "new_reading": "ロン",
    "unit_kind": "word"
   },
   {
@@ -26421,7 +26431,7 @@
    "why": "",
    "flag": "",
    "new": "ホール",
-   "new_reading": "ほーる",
+   "new_reading": "ホール",
    "unit_kind": "word"
   },
   {
@@ -26564,7 +26574,7 @@
    "why": "",
    "flag": "",
    "new": "コツコツ",
-   "new_reading": "こつこつ",
+   "new_reading": "コツコツ",
    "unit_kind": "word"
   },
   {
@@ -26642,7 +26652,7 @@
    "why": "",
    "flag": "",
    "new": "キャスト",
-   "new_reading": "きゃすと",
+   "new_reading": "キャスト",
    "unit_kind": "word"
   },
   {
@@ -26746,7 +26756,7 @@
    "why": "",
    "flag": "",
    "new": "ファイブスター",
-   "new_reading": "ふぁいぶすたー",
+   "new_reading": "ファイブスター",
    "unit_kind": "word"
   },
   {
@@ -26850,7 +26860,7 @@
    "why": "",
    "flag": "",
    "new": "バックヤード",
-   "new_reading": "ばっくやーど",
+   "new_reading": "バックヤード",
    "unit_kind": "word"
   },
   {
@@ -27246,7 +27256,7 @@
    "why": "",
    "flag": "",
    "new": "コントロール",
-   "new_reading": "こんとろーる",
+   "new_reading": "コントロール",
    "unit_kind": "word"
   },
   {
@@ -27532,7 +27542,7 @@
    "why": "",
    "flag": "",
    "new": "マーク",
-   "new_reading": "まーく",
+   "new_reading": "マーク",
    "unit_kind": "word"
   },
   {
@@ -27857,7 +27867,7 @@
    "why": "",
    "flag": "",
    "new": "ファン",
-   "new_reading": "ふぁん",
+   "new_reading": "ファン",
    "unit_kind": "word"
   },
   {
@@ -27883,7 +27893,7 @@
    "why": "",
    "flag": "",
    "new": "サポート",
-   "new_reading": "さぽーと",
+   "new_reading": "サポート",
    "unit_kind": "word"
   },
   {
@@ -28386,7 +28396,7 @@
    "why": "",
    "flag": "",
    "new": "トラブルメーカー",
-   "new_reading": "とらぶるめーかー",
+   "new_reading": "トラブルメーカー",
    "unit_kind": "word"
   },
   {
@@ -28447,12 +28457,12 @@
    "old_reading": "たまる",
    "line": "ああ……　たまらんでぇ……",
    "kind": "i+1",
-   "status": "retire",
-   "why": "already taught (ch0)",
+   "status": "repoint",
+   "why": "override: たまらん = 堪らない; the rules read 溜まる (a Ch0 word)",
    "flag": "",
-   "new": "",
-   "new_reading": "",
-   "unit_kind": ""
+   "new": "たまらん",
+   "new_reading": "たまらん",
+   "unit_kind": "word"
   },
   {
    "id": "8:30",
@@ -28594,7 +28604,7 @@
    "why": "",
    "flag": "",
    "new": "カリカリ",
-   "new_reading": "かりかり",
+   "new_reading": "カリカリ",
    "unit_kind": "word"
   },
   {
@@ -28633,7 +28643,7 @@
    "why": "",
    "flag": "",
    "new": "ドス",
-   "new_reading": "どす",
+   "new_reading": "ドス",
    "unit_kind": "word"
   },
   {
@@ -28763,7 +28773,7 @@
    "why": "",
    "flag": "",
    "new": "ビクビク",
-   "new_reading": "びくびく",
+   "new_reading": "ビクビク",
    "unit_kind": "word"
   },
   {
@@ -29194,7 +29204,7 @@
    "why": "",
    "flag": "",
    "new": "エレベーター",
-   "new_reading": "えれべーたー",
+   "new_reading": "エレベーター",
    "unit_kind": "word"
   },
   {
@@ -29324,7 +29334,7 @@
    "why": "",
    "flag": "",
    "new": "シラフ",
-   "new_reading": "しらふ",
+   "new_reading": "シラフ",
    "unit_kind": "word"
   },
   {
@@ -29376,7 +29386,7 @@
    "why": "",
    "flag": "",
    "new": "ペーパードライバー",
-   "new_reading": "ぺーぱーどらいばー",
+   "new_reading": "ペーパードライバー",
    "unit_kind": "word"
   },
   {
@@ -29758,7 +29768,7 @@
    "why": "",
    "flag": "",
    "new": "アドバイス",
-   "new_reading": "あどばいす",
+   "new_reading": "アドバイス",
    "unit_kind": "word"
   },
   {
@@ -29784,7 +29794,7 @@
    "why": "",
    "flag": "",
    "new": "ドキドキ",
-   "new_reading": "どきどき",
+   "new_reading": "ドキドキ",
    "unit_kind": "word"
   },
   {
@@ -29836,7 +29846,7 @@
    "why": "",
    "flag": "",
    "new": "ポン",
-   "new_reading": "ぽん",
+   "new_reading": "ポン",
    "unit_kind": "word"
   },
   {
@@ -29871,12 +29881,12 @@
    "old_reading": "スウェー",
    "line": "「カウンタースウェイ」を習得した",
    "kind": "i+1",
-   "status": "keep",
-   "why": "known word (kept; your call)",
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (スウェイ 'sway' = Ch0 スウェー)",
    "flag": "known_kept",
-   "new": "スウェイ",
-   "new_reading": "すうぇー",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "10:34",
@@ -29914,7 +29924,7 @@
    "why": "sense-divergent reteach",
    "flag": "",
    "new": "バック",
-   "new_reading": "ばっく",
+   "new_reading": "バック",
    "unit_kind": "word"
   },
   {
@@ -30083,7 +30093,7 @@
    "why": "",
    "flag": "",
    "new": "スリル",
-   "new_reading": "すりる",
+   "new_reading": "スリル",
    "unit_kind": "word"
   },
   {
@@ -30092,12 +30102,12 @@
    "old_reading": "くらう",
    "line": "攻撃を喰らった時は、焦らず頭を振るだぁよ。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
-   "new": "喰らう",
-   "new_reading": "くらう",
-   "unit_kind": "word"
+   "status": "retire",
+   "why": "already taught (1:553)",
+   "flag": "",
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "10:52",
@@ -30105,12 +30115,12 @@
    "old_reading": "ウィー",
    "line": "頭を振る……　ウィービングってヤツか。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
-   "new": "ウィー",
-   "new_reading": "うぃー",
-   "unit_kind": "word"
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (ウィー(ビング) 'weaving' = Ch0)",
+   "flag": "sense_check",
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "10:53",
@@ -30200,7 +30210,7 @@
    "why": "",
    "flag": "",
    "new": "スピリット",
-   "new_reading": "すぴりっと",
+   "new_reading": "スピリット",
    "unit_kind": "word"
   },
   {
@@ -30209,12 +30219,12 @@
    "old_reading": "ヒート",
    "line": "ヒートゲージが溜まる。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
-   "new": "ヒート",
-   "new_reading": "ひーと",
-   "unit_kind": "word"
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (ヒート = Ch0)",
+   "flag": "sense_check",
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "10:62",
@@ -30236,8 +30246,8 @@
    "line": "２勝ですね。",
    "kind": "i+1",
    "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
+   "why": "",
+   "flag": "",
    "new": "勝",
    "new_reading": "しょう",
    "unit_kind": "word"
@@ -30502,7 +30512,7 @@
    "why": "",
    "flag": "",
    "new": "身体",
-   "new_reading": "しんたい",
+   "new_reading": "からだ",
    "unit_kind": "word"
   },
   {
@@ -30632,7 +30642,7 @@
    "why": "",
    "flag": "",
    "new": "ムード",
-   "new_reading": "むーど",
+   "new_reading": "ムード",
    "unit_kind": "word"
   },
   {
@@ -30749,7 +30759,7 @@
    "why": "",
    "flag": "",
    "new": "ネットワーク",
-   "new_reading": "ねっとわーく",
+   "new_reading": "ネットワーク",
    "unit_kind": "word"
   },
   {
@@ -30762,7 +30772,7 @@
    "why": "",
    "flag": "",
    "new": "ウェイト",
-   "new_reading": "うぇいと",
+   "new_reading": "ウェイト",
    "unit_kind": "word"
   },
   {
@@ -30804,7 +30814,7 @@
    "why": "",
    "flag": "",
    "new": "ボス",
-   "new_reading": "ぼす",
+   "new_reading": "ボス",
    "unit_kind": "word"
   },
   {
@@ -31483,7 +31493,7 @@
    "why": "",
    "flag": "",
    "new": "ブルーシート",
-   "new_reading": "ぶるーしーと",
+   "new_reading": "ブルーシート",
    "unit_kind": "word"
   },
   {
@@ -31691,7 +31701,7 @@
    "why": "",
    "flag": "",
    "new": "フェイント",
-   "new_reading": "ふぇいんと",
+   "new_reading": "フェイント",
    "unit_kind": "word"
   },
   {
@@ -31717,7 +31727,7 @@
    "why": "",
    "flag": "",
    "new": "テクニカル",
-   "new_reading": "てくにかる",
+   "new_reading": "テクニカル",
    "unit_kind": "word"
   },
   {
@@ -31752,12 +31762,12 @@
    "old_reading": "ふい",
    "line": "折角の儲け話をフイにしやがって……",
    "kind": "grp2",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "フイ",
-   "new_reading": "ふい",
-   "unit_kind": "word"
+   "new": "フイにする",
+   "new_reading": "ふいにする",
+   "unit_kind": "phrase"
   },
   {
    "id": "10:178",
@@ -31882,12 +31892,12 @@
    "old_reading": "ダウン",
    "line": "オラをダウンさせたりノックアウトできたら",
    "kind": "grp2",
-   "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
-   "new": "ダウン",
-   "new_reading": "だうん",
-   "unit_kind": "word"
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (ダウン 'knockdown' = Ch0)",
+   "flag": "sense_check",
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "10:190",
@@ -31899,7 +31909,7 @@
    "why": "",
    "flag": "",
    "new": "ノックアウト",
-   "new_reading": "のっくあうと",
+   "new_reading": "ノックアウト",
    "unit_kind": "word"
   },
   {
@@ -31973,12 +31983,12 @@
    "old_reading": "スタイル",
    "line": "この前思いついたスタイルの手本になるかもな",
    "kind": "grp2",
-   "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
-   "new": "スタイル",
-   "new_reading": "すたいる",
-   "unit_kind": "word"
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (スタイル 'fighting style' = Ch0)",
+   "flag": "sense_check",
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "10:197",
@@ -32107,7 +32117,7 @@
    "why": "",
    "flag": "",
    "new": "種",
-   "new_reading": "しゅ",
+   "new_reading": "たね",
    "unit_kind": "word"
   },
   {
@@ -32212,11 +32222,11 @@
    "id": "10:1218",
    "status": "new",
    "new": "リスク",
-   "new_reading": "りすく",
-   "line": "同じ額を払うんだろ？　リスクが高すぎる。",
+   "new_reading": "リスク",
+   "line": "リスク以上の金を払ってる。",
    "unit_kind": "word",
    "why": "",
-   "after": 75
+   "after": 91
   },
   {
    "id": "10:1219",
@@ -32266,7 +32276,7 @@
    "why": "",
    "flag": "",
    "new": "リング",
-   "new_reading": "りんぐ",
+   "new_reading": "リング",
    "unit_kind": "word"
   },
   {
@@ -32474,7 +32484,7 @@
    "why": "",
    "flag": "",
    "new": "ダチ",
-   "new_reading": "だち",
+   "new_reading": "ダチ",
    "unit_kind": "word"
   },
   {
@@ -32487,7 +32497,7 @@
    "why": "",
    "flag": "",
    "new": "バリバリ",
-   "new_reading": "ばりばり",
+   "new_reading": "バリバリ",
    "unit_kind": "word"
   },
   {
@@ -32763,7 +32773,7 @@
    "why": "",
    "flag": "",
    "new": "ジンジャー",
-   "new_reading": "じんじゃー",
+   "new_reading": "ジンジャー",
    "unit_kind": "word"
   },
   {
@@ -33127,7 +33137,7 @@
    "why": "",
    "flag": "",
    "new": "ＫＧＢ",
-   "new_reading": "けーじーびー",
+   "new_reading": "カー・ゲー・ベー",
    "unit_kind": "word"
   },
   {
@@ -33153,7 +33163,7 @@
    "why": "",
    "flag": "",
    "new": "ガラ",
-   "new_reading": "がら",
+   "new_reading": "ガラ",
    "unit_kind": "word"
   },
   {
@@ -33491,7 +33501,7 @@
    "why": "",
    "flag": "",
    "new": "ルーキー",
-   "new_reading": "るーきー",
+   "new_reading": "ルーキー",
    "unit_kind": "word"
   },
   {
@@ -33673,7 +33683,7 @@
    "why": "",
    "flag": "",
    "new": "テロリスト",
-   "new_reading": "てろりすと",
+   "new_reading": "テロリスト",
    "unit_kind": "word"
   },
   {
@@ -33777,7 +33787,7 @@
    "why": "",
    "flag": "",
    "new": "ＣＩＡ",
-   "new_reading": "しーあいえー",
+   "new_reading": "シー・アイ・エー",
    "unit_kind": "word"
   },
   {
@@ -33857,6 +33867,16 @@
    "new": "我が家",
    "new_reading": "わがや",
    "unit_kind": "word"
+  },
+  {
+   "id": "11:1134",
+   "status": "new",
+   "new": "際",
+   "new_reading": "さい",
+   "line": "ほんなら、この際知っとること全部吐いてもらうで！",
+   "unit_kind": "word",
+   "why": "",
+   "after": 33
   }
  ],
  "12": [
@@ -34312,7 +34332,7 @@
    "why": "",
    "flag": "",
    "new": "ヒーロー",
-   "new_reading": "ひーろー",
+   "new_reading": "ヒーロー",
    "unit_kind": "word"
   },
   {
@@ -34636,7 +34656,7 @@
    "why": "",
    "flag": "",
    "new": "ケチ",
-   "new_reading": "けち",
+   "new_reading": "ケチ",
    "unit_kind": "word"
   },
   {
@@ -34857,7 +34877,7 @@
    "why": "",
    "flag": "",
    "new": "ドンパチ",
-   "new_reading": "どんぱち",
+   "new_reading": "ドンパチ",
    "unit_kind": "word"
   },
   {
@@ -34899,7 +34919,7 @@
    "why": "",
    "flag": "",
    "new": "きょろきょろ",
-   "new_reading": "きょろきょろ",
+   "new_reading": "キョロキョロ",
    "unit_kind": "word"
   },
   {
@@ -35029,7 +35049,7 @@
    "why": "",
    "flag": "",
    "new": "メンバー",
-   "new_reading": "めんばー",
+   "new_reading": "メンバー",
    "unit_kind": "word"
   },
   {
@@ -35453,12 +35473,12 @@
    "old_reading": "さいせい",
    "line": "再生する楽曲は、アジトや自分の家の中にある",
    "kind": "i+1",
-   "status": "keep",
-   "why": "Ch0 term; story sense to be checked",
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (再生 'play (a song)' = the Ch0 sense)",
    "flag": "sense_check",
-   "new": "再生",
-   "new_reading": "さいせい",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "14:16",
@@ -35470,7 +35490,7 @@
    "why": "",
    "flag": "",
    "new": "ウォークマン",
-   "new_reading": "うぉーくまん",
+   "new_reading": "ウォークマン",
    "unit_kind": "word"
   },
   {
@@ -35483,7 +35503,7 @@
    "why": "",
    "flag": "",
    "new": "ルンギー",
-   "new_reading": "るんぎー",
+   "new_reading": "ルンギー",
    "unit_kind": "word"
   },
   {
@@ -35531,6 +35551,9 @@
    "old_reading": "きょうけん",
    "line": "着替え衣装「嶋野の狂犬」を貰った",
    "kind": "i+1",
+   "i+2": [
+    "着替える"
+   ],
    "status": "retire",
    "why": "a name",
    "flag": "",
@@ -35548,7 +35571,7 @@
    "why": "",
    "flag": "",
    "new": "ぬるぬる",
-   "new_reading": "ぬるぬる",
+   "new_reading": "ヌルヌル",
    "unit_kind": "word"
   },
   {
@@ -35561,7 +35584,7 @@
    "why": "",
    "flag": "",
    "new": "バール",
-   "new_reading": "ばーる",
+   "new_reading": "バール",
    "unit_kind": "word"
   },
   {
@@ -35587,7 +35610,7 @@
    "why": "",
    "flag": "",
    "new": "ステー",
-   "new_reading": "すてい",
+   "new_reading": "ステイ",
    "unit_kind": "word"
   },
   {
@@ -35600,7 +35623,7 @@
    "why": "",
    "flag": "",
    "new": "スタンガン",
-   "new_reading": "すたんがん",
+   "new_reading": "スタンガン",
    "unit_kind": "word"
   },
   {
@@ -35609,6 +35632,9 @@
    "old_reading": "おうじ",
    "line": "着替え衣装「２４時間王子様」を貰った",
    "kind": "i+1",
+   "i+2": [
+    "着替える"
+   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -35704,7 +35730,7 @@
    "why": "",
    "flag": "",
    "new": "プラチナ",
-   "new_reading": "ぷらちな",
+   "new_reading": "プラチナ",
    "unit_kind": "word"
   },
   {
@@ -35743,7 +35769,7 @@
    "why": "",
    "flag": "",
    "new": "ダイヤモンド",
-   "new_reading": "だいやもんど",
+   "new_reading": "ダイヤモンド",
    "unit_kind": "word"
   },
   {
@@ -35782,7 +35808,7 @@
    "why": "",
    "flag": "",
    "new": "パック",
-   "new_reading": "ぱっく",
+   "new_reading": "パック",
    "unit_kind": "word"
   },
   {
@@ -35795,7 +35821,7 @@
    "why": "",
    "flag": "",
    "new": "エンジョイ",
-   "new_reading": "えんじょい",
+   "new_reading": "エンジョイ",
    "unit_kind": "word"
   },
   {
@@ -35808,7 +35834,7 @@
    "why": "",
    "flag": "",
    "new": "プレイヤー",
-   "new_reading": "ぷれいやー",
+   "new_reading": "プレイヤー",
    "unit_kind": "word"
   },
   {
@@ -36412,7 +36438,7 @@
    "why": "",
    "flag": "",
    "new": "シナリオ",
-   "new_reading": "しなりお",
+   "new_reading": "シナリオ",
    "unit_kind": "word"
   },
   {
@@ -36438,7 +36464,7 @@
    "why": "",
    "flag": "",
    "new": "クレッシェンド",
-   "new_reading": "くれっしぇんど",
+   "new_reading": "クレッシェンド",
    "unit_kind": "word"
   },
   {
@@ -36451,7 +36477,7 @@
    "why": "",
    "flag": "",
    "new": "タイトル",
-   "new_reading": "たいとる",
+   "new_reading": "タイトル",
    "unit_kind": "word"
   },
   {
@@ -36529,7 +36555,7 @@
    "why": "",
    "flag": "",
    "new": "マネージャー",
-   "new_reading": "まねーじゃー",
+   "new_reading": "マネージャー",
    "unit_kind": "word"
   },
   {
@@ -36620,7 +36646,7 @@
    "why": "",
    "flag": "",
    "new": "ラジカセ",
-   "new_reading": "らじかせ",
+   "new_reading": "ラジカセ",
    "unit_kind": "word"
   },
   {
@@ -36711,7 +36737,7 @@
    "why": "",
    "flag": "",
    "new": "モデルガン",
-   "new_reading": "もでるがん",
+   "new_reading": "モデルガン",
    "unit_kind": "word"
   },
   {
@@ -36724,7 +36750,7 @@
    "why": "",
    "flag": "",
    "new": "タフネス",
-   "new_reading": "たふねす",
+   "new_reading": "タフネス",
    "unit_kind": "word"
   },
   {
@@ -36737,7 +36763,7 @@
    "why": "",
    "flag": "",
    "new": "エンペラー",
-   "new_reading": "えんぺらー",
+   "new_reading": "エンペラー",
    "unit_kind": "word"
   },
   {
@@ -36776,7 +36802,7 @@
    "why": "",
    "flag": "",
    "new": "ハイパー",
-   "new_reading": "はいぱー",
+   "new_reading": "ハイパー",
    "unit_kind": "word"
   },
   {
@@ -36789,7 +36815,7 @@
    "why": "",
    "flag": "",
    "new": "ミドル",
-   "new_reading": "みどる",
+   "new_reading": "ミドル",
    "unit_kind": "word"
   },
   {
@@ -36802,7 +36828,7 @@
    "why": "",
    "flag": "",
    "new": "スピード",
-   "new_reading": "すぴーど",
+   "new_reading": "スピード",
    "unit_kind": "word"
   },
   {
@@ -36815,7 +36841,7 @@
    "why": "",
    "flag": "",
    "new": "フィン",
-   "new_reading": "ふぃん",
+   "new_reading": "フィン",
    "unit_kind": "word"
   },
   {
@@ -36828,7 +36854,7 @@
    "why": "",
    "flag": "",
    "new": "フォトン",
-   "new_reading": "ふぉとん",
+   "new_reading": "フォトン",
    "unit_kind": "word"
   },
   {
@@ -36841,7 +36867,7 @@
    "why": "",
    "flag": "",
    "new": "ブレード",
-   "new_reading": "ぶれーど",
+   "new_reading": "ブレード",
    "unit_kind": "word"
   },
   {
@@ -36893,7 +36919,7 @@
    "why": "",
    "flag": "",
    "new": "ＴＶ",
-   "new_reading": "てぃーぶい",
+   "new_reading": "ティー・ブイ",
    "unit_kind": "word"
   },
   {
@@ -36906,7 +36932,7 @@
    "why": "",
    "flag": "",
    "new": "プロデューサー",
-   "new_reading": "ぷろでゅーさー",
+   "new_reading": "プロデューサー",
    "unit_kind": "word"
   },
   {
@@ -36945,7 +36971,7 @@
    "why": "",
    "flag": "",
    "new": "クイック",
-   "new_reading": "くいっく",
+   "new_reading": "クイック",
    "unit_kind": "word"
   },
   {
@@ -37584,7 +37610,7 @@
    "why": "",
    "flag": "",
    "new": "ハッピー",
-   "new_reading": "はっぴー",
+   "new_reading": "ハッピー",
    "unit_kind": "word"
   },
   {
@@ -37814,12 +37840,12 @@
    "old_reading": "ただす",
    "line": "今は直系の嶋野組も元をただしゃ堂島組の系列。",
    "kind": "grp2",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "ただす",
-   "new_reading": "ただす",
-   "unit_kind": "word"
+   "new": "元をただす",
+   "new_reading": "もとをただす",
+   "unit_kind": "phrase"
   },
   {
    "id": "15:50",
@@ -38184,7 +38210,7 @@
    "why": "",
    "flag": "",
    "new": "テラス",
-   "new_reading": "てらす",
+   "new_reading": "テラス",
    "unit_kind": "word"
   }
  ],
@@ -38264,7 +38290,7 @@
    "why": "",
    "flag": "",
    "new": "プレイヤーキャラクター",
-   "new_reading": "ぷれいやーきゃらくたー",
+   "new_reading": "プレイヤーキャラクター",
    "unit_kind": "word"
   },
   {
@@ -38325,12 +38351,12 @@
    "old_reading": "ふける",
    "line": "てめぇは極道の……　一番深けえところに",
    "kind": "i+1",
-   "status": "keep",
-   "why": "known word (kept; your call)",
+   "status": "retire",
+   "why": "override: 深けえ = 深い (rough speech); read as 深ける",
    "flag": "known_kept",
-   "new": "深ける",
-   "new_reading": "ふける",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "17:6",
@@ -38823,7 +38849,7 @@
    "why": "",
    "flag": "",
    "new": "戯言",
-   "new_reading": "ざれごと",
+   "new_reading": "たわごと",
    "unit_kind": "word"
   },
   {
@@ -38940,7 +38966,7 @@
    "why": "",
    "flag": "",
    "new": "タイム",
-   "new_reading": "たいむ",
+   "new_reading": "タイム",
    "unit_kind": "word"
   },
   {
@@ -39031,7 +39057,7 @@
    "why": "",
    "flag": "",
    "new": "ヴィン",
-   "new_reading": "ばん",
+   "new_reading": "バン",
    "unit_kind": "word"
   },
   {
@@ -39135,7 +39161,7 @@
    "why": "",
    "flag": "",
    "new": "ロス",
-   "new_reading": "ろす",
+   "new_reading": "ロス",
    "unit_kind": "word"
   },
   {
@@ -39226,7 +39252,7 @@
    "why": "",
    "flag": "",
    "new": "ナイス",
-   "new_reading": "ないす",
+   "new_reading": "ナイス",
    "unit_kind": "word"
   },
   {
@@ -39239,7 +39265,7 @@
    "why": "",
    "flag": "",
    "new": "ジャパニーズ",
-   "new_reading": "じゃぱにーず",
+   "new_reading": "ジャパニーズ",
    "unit_kind": "word"
   },
   {
@@ -39330,7 +39356,7 @@
    "why": "",
    "flag": "",
    "new": "とんでも",
-   "new_reading": "とんでも",
+   "new_reading": "トンデモ",
    "unit_kind": "word"
   },
   {
@@ -39356,7 +39382,7 @@
    "why": "",
    "flag": "",
    "new": "カチコミ",
-   "new_reading": "かちこみ",
+   "new_reading": "カチこみ",
    "unit_kind": "word"
   },
   {
@@ -39694,7 +39720,7 @@
    "why": "",
    "flag": "",
    "new": "青龍",
-   "new_reading": "せいりゅう",
+   "new_reading": "せいりょう",
    "unit_kind": "word"
   },
   {
@@ -39759,7 +39785,7 @@
    "why": "",
    "flag": "",
    "new": "かれこれ",
-   "new_reading": "かれこれ",
+   "new_reading": "あれこれ",
    "unit_kind": "word"
   },
   {
@@ -39811,7 +39837,7 @@
    "why": "",
    "flag": "",
    "new": "しわがれる",
-   "new_reading": "しわがれる",
+   "new_reading": "しゃがれる",
    "unit_kind": "word"
   },
   {
@@ -39876,7 +39902,7 @@
    "why": "",
    "flag": "",
    "new": "生業",
-   "new_reading": "せいぎょう",
+   "new_reading": "なりわい",
    "unit_kind": "word"
   },
   {
@@ -39967,7 +39993,7 @@
    "why": "",
    "flag": "",
    "new": "オーダーメイド",
-   "new_reading": "おーだーめいど",
+   "new_reading": "オーダーメイド",
    "unit_kind": "word"
   },
   {
@@ -40006,7 +40032,7 @@
    "why": "",
    "flag": "",
    "new": "レシピ",
-   "new_reading": "れしぴ",
+   "new_reading": "レシピ",
    "unit_kind": "word"
   },
   {
@@ -40019,7 +40045,7 @@
    "why": "",
    "flag": "",
    "new": "エージェント",
-   "new_reading": "えーじぇんと",
+   "new_reading": "エージェント",
    "unit_kind": "word"
   },
   {
@@ -40045,7 +40071,7 @@
    "why": "",
    "flag": "",
    "new": "ジャングル",
-   "new_reading": "じゃんぐる",
+   "new_reading": "ジャングル",
    "unit_kind": "word"
   },
   {
@@ -40253,7 +40279,7 @@
    "why": "",
    "flag": "",
    "new": "ウハウハ",
-   "new_reading": "うはうは",
+   "new_reading": "ウハウハ",
    "unit_kind": "word"
   },
   {
@@ -40373,7 +40399,7 @@
    "why": "",
    "flag": "",
    "new": "タコ",
-   "new_reading": "たこ",
+   "new_reading": "タコ",
    "unit_kind": "word"
   },
   {
@@ -40464,7 +40490,7 @@
    "why": "",
    "flag": "",
    "new": "ソープ",
-   "new_reading": "そーぷ",
+   "new_reading": "ソープ",
    "unit_kind": "word"
   },
   {
@@ -40503,7 +40529,7 @@
    "why": "",
    "flag": "",
    "new": "ギタギタ",
-   "new_reading": "ぎたぎた",
+   "new_reading": "ギタギタ",
    "unit_kind": "word"
   },
   {
@@ -40542,7 +40568,7 @@
    "why": "",
    "flag": "",
    "new": "ルック",
-   "new_reading": "るっく",
+   "new_reading": "ルック",
    "unit_kind": "word"
   },
   {
@@ -40555,7 +40581,7 @@
    "why": "",
    "flag": "",
    "new": "チャラチャラ",
-   "new_reading": "ちゃらちゃら",
+   "new_reading": "チャラチャラ",
    "unit_kind": "word"
   },
   {
@@ -40581,7 +40607,7 @@
    "why": "",
    "flag": "",
    "new": "Ａ",
-   "new_reading": "えー",
+   "new_reading": "エー",
    "unit_kind": "word"
   },
   {
@@ -40633,7 +40659,7 @@
    "why": "sense-divergent reteach",
    "flag": "",
    "new": "マスター",
-   "new_reading": "ますたー",
+   "new_reading": "マスター",
    "unit_kind": "word"
   },
   {
@@ -40669,10 +40695,10 @@
    "line": "ここは前からオレらのステージって決まっとるんや。",
    "kind": "i+1",
    "status": "keep",
-   "why": "known word (kept; your call)",
-   "flag": "known_kept",
+   "why": "override: sense check: a different sense from the Ch0 deck card — ステージ 'stage (platform)' (Ch0: game stage/level)",
+   "flag": "sense_check",
    "new": "ステージ",
-   "new_reading": "すてーじ",
+   "new_reading": "ステージ",
    "unit_kind": "word"
   },
   {
@@ -40737,7 +40763,7 @@
    "why": "",
    "flag": "",
    "new": "ダミー",
-   "new_reading": "だみー",
+   "new_reading": "ダミー",
    "unit_kind": "word"
   },
   {
@@ -40831,7 +40857,7 @@
    "why": "",
    "flag": "",
    "new": "主",
-   "new_reading": "ぬし",
+   "new_reading": "おも",
    "unit_kind": "word"
   },
   {
@@ -40905,12 +40931,12 @@
    "old_reading": "ふういん",
    "line": "その封印を、解いちまったんだよ。堂島組は……",
    "kind": "grp2",
-   "status": "keep",
-   "why": "Ch0 term; story sense to be checked",
+   "status": "retire",
+   "why": "override: sense check: same sense as the Ch0 deck card (封印 'seal' = the Ch0 sense)",
    "flag": "sense_check",
-   "new": "封印",
-   "new_reading": "ふういん",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "17:208",
@@ -41000,7 +41026,7 @@
    "why": "",
    "flag": "",
    "new": "ヅラ",
-   "new_reading": "づら",
+   "new_reading": "ヅラ",
    "unit_kind": "word"
   },
   {
@@ -41013,7 +41039,7 @@
    "why": "",
    "flag": "",
    "new": "漁る",
-   "new_reading": "すなどる",
+   "new_reading": "あさる",
    "unit_kind": "word"
   },
   {
@@ -41078,7 +41104,7 @@
    "why": "",
    "flag": "",
    "new": "札",
-   "new_reading": "ふだ",
+   "new_reading": "さつ",
    "unit_kind": "word"
   },
   {
@@ -41494,7 +41520,7 @@
    "why": "",
    "flag": "",
    "new": "パイプ",
-   "new_reading": "ぱいぷ",
+   "new_reading": "パイプ",
    "unit_kind": "word"
   },
   {
@@ -41559,7 +41585,7 @@
    "why": "",
    "flag": "",
    "new": "バッド",
-   "new_reading": "ばっど",
+   "new_reading": "バッド",
    "unit_kind": "word"
   },
   {
@@ -41572,7 +41598,7 @@
    "why": "",
    "flag": "",
    "new": "ガイ",
-   "new_reading": "がい",
+   "new_reading": "ガイ",
    "unit_kind": "word"
   },
   {
@@ -41585,7 +41611,7 @@
    "why": "",
    "flag": "",
    "new": "フレンド",
-   "new_reading": "ふれんど",
+   "new_reading": "フレンド",
    "unit_kind": "word"
   },
   {
@@ -41650,7 +41676,7 @@
    "why": "",
    "flag": "",
    "new": "ダンサブル",
-   "new_reading": "だんさぶる",
+   "new_reading": "ダンサブル",
    "unit_kind": "word"
   },
   {
@@ -41902,26 +41928,6 @@
    "after": 95
   },
   {
-   "id": "17:1293",
-   "status": "new",
-   "new": "棒",
-   "new_reading": "ぼう",
-   "line": "なんや、今の棒さばきは……！",
-   "unit_kind": "word",
-   "why": "",
-   "after": 98
-  },
-  {
-   "id": "17:1294",
-   "status": "new",
-   "new": "死",
-   "new_reading": "し",
-   "line": "死にさらせやぁ!!",
-   "unit_kind": "word",
-   "why": "",
-   "after": 119
-  },
-  {
    "id": "17:1295",
    "status": "new",
    "new": "振るう",
@@ -41945,7 +41951,7 @@
    "id": "17:1297",
    "status": "new",
    "new": "デビュー",
-   "new_reading": "でびゅー",
+   "new_reading": "デビュー",
    "line": "そしたら、テレビデビューも夢やない思うとる。",
    "unit_kind": "word",
    "why": "",

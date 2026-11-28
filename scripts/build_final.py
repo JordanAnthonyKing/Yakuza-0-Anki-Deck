@@ -1,8 +1,12 @@
-"""Rebuild the Chapter 1 story deck with polished glosses + gated English translations.
+"""Build a story chapter deck: cards + polished glosses + gated English translations + audio.
 
-Applies gloss_polish_ch1.json (meaning) and translate_ch1_part*.json (literal English +
-official localization when the gate passed) onto cards_ch1_1.json. Card back now shows a
-literal learner translation and, when it passed the gate, the official localized line.
+Cards come from data/final/cards_ch{N}.json (reconcile.py's output: the locked released cards
+re-derived under the current rules, plus re-taught words), falling back to the locked
+data/cards_ch{N}_{N}.json for a chapter not reconciled yet. Meanings: data/polish_v2/ch{N}.json
+(fresh glosses for changed/new cards, by card id) > the card's own meaning. Translations and
+sentence audio are keyed by card order; a new card on an already-translated line uses that
+line's. Retired cards keep their released content and get the tag yakuza::retired, so the
+learner can delete them all with one search (Anki import never deletes notes).
 
 Usage: python build_final.py <ch>          # full deck for chapter <ch> (untranslated cards keep blank fields)
        python build_final.py <ch> subset   # only cards that have a translation (pilot review)
@@ -10,25 +14,38 @@ Usage: python build_final.py <ch>          # full deck for chapter <ch> (untrans
 import os, re, json, glob, sys
 import genanki
 from build_deck import DATA, strip_orphan_brackets
-from cardkey import note_guid
+from cardkey import note_guid, line_key
 from furigana import furigana, sentence_ruby, widen_bold
 from audio_policy import word_clip
 
 lo = hi = next((int(a) for a in sys.argv[1:] if a.isdigit()), 1)
 subset = "subset" in sys.argv
 
-cards = json.load(open(os.path.join(DATA, f"cards_ch{lo}_{hi}.json"), encoding="utf-8"))
+final_p = os.path.join(DATA, "final", f"cards_ch{lo}.json")
+reconciled = os.path.exists(final_p)
+cards = json.load(open(final_p if reconciled else os.path.join(DATA, f"cards_ch{lo}_{hi}.json"),
+                       encoding="utf-8"))
 polish = json.load(open(os.path.join(DATA, f"gloss_polish_ch{lo}.json"), encoding="utf-8"))
+_pv = os.path.join(DATA, "polish_v2", f"ch{lo}.json")
+polish_v2 = json.load(open(_pv, encoding="utf-8")) if os.path.exists(_pv) else {}
 trans = {}                                   # canonical per-chapter range files
 for p in sorted(glob.glob(os.path.join(DATA, "translate", f"ch{lo}", "*.json"))):
     trans.update(json.load(open(p, encoding="utf-8")))
-print(f"cards {len(cards)}, polished {len(polish)}, translations {len(trans)}")
+print(f"cards {len(cards)}, polished {len(polish)}+{len(polish_v2)}, translations {len(trans)}")
 
 # audio layer (scripts/audio/): full text box + game voice clip per card, JPod101 word audio
 AUD = os.path.join(DATA, "audio")
 _sp = os.path.join(AUD, f"sentence_ch{lo}.json")
 sent_audio = json.load(open(_sp, encoding="utf-8")) if os.path.exists(_sp) else {}
 media = set()
+
+# a card added onto a line another card already covers reuses that line's translation/audio
+by_line_t, by_line_a = {}, {}
+for c in cards:
+    if str(c["order"]) in trans:
+        by_line_t.setdefault(line_key(c), trans[str(c["order"])])
+    if str(c["order"]) in sent_audio:
+        by_line_a.setdefault(line_key(c), sent_audio[str(c["order"])])
 
 MODEL = genanki.Model(
     1607392320, "Yakuza0 i+1 (translated)",
@@ -55,6 +72,7 @@ MODEL = genanki.Model(
         ".rb ruby:hover{background:#eef8f3;border-radius:3px}.nightMode .rb ruby:hover{background:#1f3a30}"
         ".spk{color:#888;font-size:14px}"
         ".word{font-size:34px;font-weight:700;margin-top:12px}.word rt{font-size:15px;font-weight:400;color:#0a7}.read{color:#0a7;font-size:20px}"
+        ".word .alt{font-size:20px;font-weight:400;color:#888}"
         ".mean{margin:8px;font-size:20px}.pos{color:#999;font-size:14px} b{color:#c00}"
         ".eng{margin-top:14px;font-size:19px;color:#234}"
         ".official{margin-top:8px;font-size:16px;color:#888;font-style:italic}"
@@ -73,9 +91,15 @@ deck = genanki.Deck(2059400110 + lo, chapter_deck(lo) + (" (pilot)" if subset el
 n_eng = n_off = added = 0
 for c in cards:
     key = str(c["order"])
-    g = polish.get(c["word"])
-    meaning = g.strip() if g and g.strip() else c["meaning"]
-    t = trans.get(key)
+    retired = c.get("status") == "retire"
+    if reconciled:
+        cid = c.get("id") or f"{lo}:{key}"
+        pv = polish_v2.get(cid) or {}
+        meaning = (pv["gloss"] if pv.get("word") == c["word"] else c["meaning"]).strip()
+    else:
+        g = polish.get(c["word"])
+        meaning = g.strip() if g and g.strip() else c["meaning"]
+    t = trans.get(key) or by_line_t.get(line_key(c))
     if subset and not t:
         continue
     english = official = ""
@@ -83,19 +107,25 @@ for c in cards:
         english = (t.get("literal") or "").strip(); n_eng += bool(english)
         if t.get("official_ok"):
             official = (t.get("official") or "").strip(); n_off += bool(official)
-    sa = sent_audio.get(key, {})
+    sa = sent_audio.get(key) or by_line_a.get(line_key(c)) or {}
     wa = word_clip(c["word"], c["reading"])
+    if not wa and c.get("status") in ("keep", "retire") and c.get("old_word"):
+        wa = word_clip(c["old_word"], c["old_reading"])   # same word, respelled: same clip
     for m in (sa.get("clip"), wa):
         if m:
             media.add(m)
-    sent = widen_bold(strip_orphan_brackets(c["sentence"]), c["pos"])
+    sent = strip_orphan_brackets(c["sentence"]) if retired else         widen_bold(strip_orphan_brackets(c["sentence"]), c["pos"])
+    word_html = furigana(c["word"], c["reading"])
+    if c.get("kanji"):                       # the usual spelling, when the game uses another
+        word_html += f'<span class="alt">（{c["kanji"]}）</span>'
     fields = [sent, c["word"], c["reading"], meaning, english, official,
               c["pos"], str(c["chapter"]), c.get("speaker", ""), c["uid"],
               sa.get("full", ""), f"[sound:{wa}]" if wa else "",
-              f'[sound:{sa["clip"]}]' if sa.get("clip") else "", furigana(c["word"], c["reading"]),
+              f'[sound:{sa["clip"]}]' if sa.get("clip") else "", word_html,
               sentence_ruby(sent, c["word"], c["reading"])]
     # data/guids.json pins every released card's note by its permanent chapter:order id
-    deck.add_note(genanki.Note(model=MODEL, fields=fields, guid=note_guid(lo, c)))
+    deck.add_note(genanki.Note(model=MODEL, fields=fields, guid=note_guid(lo, c),
+                               tags=["yakuza::retired"] if retired else []))
     added += 1
 
 genanki.Package(deck, media_files=sorted(
