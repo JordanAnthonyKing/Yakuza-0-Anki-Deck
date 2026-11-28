@@ -73,5 +73,15 @@
   "surface": "常",
   "reading": "",
   "note": "常に is lemmatized as 常 with the wrong reading ただ (ch5, ch10, ch14); never produces a correct card."
+ },
+ {
+  "surface": "いこう",
+  "reading": "",
+  "note": "といこう(か) = 行こう (行く volitional); the tokenizer reads 憩う 'to rest' (ch1)."
+ },
+ {
+  "surface": "ちる",
+  "reading": "",
+  "note": "ちったあ (= ちっとは 'a little') is cut as ちっ|た and read as 散る (ch1)."
  }
 ]

@@ -1,0 +1,5 @@
+{
+ "_doc": "Phrase decisions analyze.py can't make by rule. accept: spans to teach as one word even though they are a word + its own endings or particles (すまん = 済む's negative, but the apology is its own word). reject: JMdict matches to ignore (written as in the line or as the dictionary form).",
+ "accept": ["すまん", "すまねえ", "すまねぇ", "やけに", "とっくに"],
+ "reject": []
+}

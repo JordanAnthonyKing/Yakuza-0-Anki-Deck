@@ -130,20 +130,31 @@ def sentence_ruby(sentence, word="", reading=""):
 
 # ---------- highlight the whole conjugated word ----------
 # Cards bold only the dictionary token, which for an inflected verb is its bare stem
-# (<b>見かけ</b>たぜ). widen_bold() extends the bold over the word's own endings
-# (見かけた, 勧められたら, 知らされて, 改造して) but stops before helper verbs (ている,
-# しまう, いただく and unidic's contracted forms てる/とる/ちまう/とく/てく, which it tags as
-# auxiliaries), copulas, quotatives and particles -- those are separate, already-known words.
-# Rendering only: card files keep the original bold, and the GUID key ignores tags.
-# `pos` is the card's own part of speech: JMdict knows ドキドキ/交換 take する even where
-# unidic tags them as adverbs or plain nouns.
+# (<b>見かけ</b>たぜ). widen_bold() extends the bold over the word's own conjugation:
+# endings (見かけた, 勧められたら), and te-form constructions through their helper verb
+# and its endings (疑ってる, 見てしまった, 待っててくれ, やっちまえ; user's rule 2026-11-28,
+# reversing the Nov-12 "stop before the helper"). It stops at particles after a te-form
+# (疑って|もいい), copulas (知っとる|やろ), quotatives and final particles.
+# A noun or adverb card is the word alone: する/できる after it is known grammar, not the
+# word being taught (信用|できる, 期待|して, ドキドキ|して; user's rule 2026-11-28).
+# Katakana endings (払いマセン) are read in hiragana, as analyze.py does.
+# Rendering only: card files keep the original bold, and note GUIDs don't depend on it.
 CONJ_AUX = {"た", "れる", "られる", "せる", "させる", "ます", "ない", "ず", "ぬ", "たい",
             "う", "よう", "まい", "やがる",
             "へん",                            # Kansai negative: 持ち込めへん
             "り"}                              # unidic misreads 詫び入れ|る as classical り
+# unidic's single-token te + helper contractions (疑っ|てる, 知っ|とる, やっ|ちまえ, 置い|とい)
+CONTRACTED = {"てる", "とる", "ちまう", "ちゃう", "じまう", "じゃう", "とく", "どく", "てく", "でく"}
+# helper verbs a te-form runs into (unidic lemmas)
+HELPERS = {"居る", "有る", "置く", "仕舞う", "見る", "行く", "来る", "呉れる", "貰う", "上げる",
+           "遣る", "頂く", "下さる", "くれる", "もらう", "いる", "ある", "おく", "しまう", "みる",
+           "いく", "くる", "あげる", "やる", "いただく", "くださる"}
 TE = {"て", "で"}
 CONJ_PARTICLE = {"ば", "ちゃ", "じゃ"}
-SURU = {"為る", "出来る"}                       # 改造して, 交換できる
+_KATA = re.compile(r"[ァ-ヶ]")
+
+def _hira(s):
+    return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
 
 def widen_bold(sentence, pos=""):
     global _tagger
@@ -154,7 +165,8 @@ def widen_bold(sentence, pos=""):
     if not m or "<" in m.group(2) or "<" in m.group(3)[:1]:
         return sentence
     head, body, tail = m.groups()
-    toks = list(_tagger(body + re.sub(r"<[^>]+>", "", tail)))
+    plain_tail = re.sub(r"<[^>]+>", "", tail)
+    toks = list(_tagger(body + plain_tail))
     i, text = 0, ""
     while i < len(toks) and len(text) < len(body):
         text += toks[i].surface; i += 1
@@ -162,21 +174,28 @@ def widen_bold(sentence, pos=""):
         if pos == "verb" and tail[:1] in ("て", "で", "た", "だ"):
             return f"{head}<b>{body}{tail[0]}</b>{tail[1:]}"   # <b>つい</b>で = 継いで
         return sentence
+    if i < len(toks) and _KATA.match(toks[i].surface) and not _KATA.search(body):
+        htoks = list(_tagger(body + _hira(plain_tail)))        # 払い|マセン = 払い|ませ|ん
+        k, htext = 0, ""
+        while k < len(htoks) and len(htext) < len(body):
+            htext += htoks[k].surface; k += 1
+        if htext == body:
+            toks, i = htoks, k
     i0, f = i, toks[i - 1].feature
-    if i < len(toks) and toks[i].feature.lemma in SURU and (
-            f.pos1 == "名詞" and "サ変" in (f.pos3 or "") or pos in ("verb", "adverb") and f.pos1 not in ("動詞", "形容詞")):
-        i += 1
-    elif f.pos1 not in ("動詞", "形容詞"):
+    if f.pos1 not in ("動詞", "形容詞"):
         return sentence
     j = i
     while j < len(toks):
         t, tf = toks[j], toks[j].feature
         if (toks[j - 1].feature.cForm or "").startswith(("終止形", "連体形")):
             break                              # 駆け込む|だなんて: already a finished word
-        if t.surface in TE and (tf.pos2 == "接続助詞" or tf.lemma == "てる"):
-            j += 1; break                      # te-form: the next word is a helper
-        if tf.pos1 == "助動詞" and tf.lemma in CONJ_AUX:
+        if tf.pos1 == "助動詞" and (tf.lemma in CONJ_AUX or tf.lemma in CONTRACTED):
             j += 1; continue
+        if t.surface in TE and tf.pos2 == "接続助詞":
+            nx = toks[j + 1].feature if j + 1 < len(toks) else None
+            if nx and nx.lemma in HELPERS and nx.pos2 == "非自立可能":
+                j += 2; continue               # te-form + helper: 見て|しまっ|た
+            j += 1; break                      # te-form then something else: 疑って|も
         if tf.pos1 == "助詞" and tf.pos2 == "接続助詞" and t.surface in CONJ_PARTICLE:
             j += 1; break
         if tf.pos1 == "形容詞" and tf.lemma == "無い" and toks[j - 1].feature.pos1 == "形容詞":
@@ -184,7 +203,7 @@ def widen_bold(sentence, pos=""):
         if tf.lemma == "そう-様態" and j == i0:
             j += 1; break                      # 素早そう "looks quick"
         break
-    add = "".join(t.surface for t in toks[i0:j])
+    add = plain_tail[:sum(len(t.surface) for t in toks[i0:j])]
     if not add or not tail.startswith(add):    # nothing to add, or a tag sits in the way
         return sentence
     return f"{head}<b>{body}{add}</b>{tail[len(add):]}"

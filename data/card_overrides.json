@@ -1,0 +1,56 @@
+{
+ "_doc": "Per-card and per-word decisions reconcile.py applies on every run. Card keys are '<chapter>:<order>'. action keep|retire; or set word/reading/kanji/meaning/pos with 'bold' (the text to highlight) for a one-off the rules can't read; note says why. _by_word: retire/keep every card of a word.",
+ "_by_word": {
+  "男": "retire",
+  "女": "retire",
+  "客": "retire"
+ },
+ "1:511": {
+  "action": "retire",
+  "note": "といこうか = 行こう (known 行く); the tokenizer reads 憩う 'to rest'"
+ },
+ "1:432": {
+  "word": "ちったあ",
+  "reading": "ちったあ",
+  "meaning": "a little; at least a bit (slangy ちっとは = 少しは)",
+  "pos": "adverb",
+  "bold": "ちったあ",
+  "note": "tokenizer reads ちっ as grammar; old card said 散る"
+ },
+ "1:260": {
+  "word": "シメ",
+  "kanji": "締め",
+  "reading": "しめ",
+  "pos": "noun",
+  "bold": "シメ",
+  "meaning": "the last stop/dish to round off a night out (〆, often ramen)",
+  "note": "noun シメ; the tokenizer reads the verb 締める"
+ },
+ "4:235": {
+  "action": "retire",
+  "note": "ちごたかも = 違ったかも (Kansai); read as 高"
+ },
+ "4:281": {
+  "action": "retire",
+  "note": "美味しそ～ = 美味しそう; read as 紫蘇"
+ },
+ "7:17": {
+  "action": "retire",
+  "note": "しとうない = したくない (Kansai); read as 至当"
+ },
+ "8:51": {
+  "action": "retire",
+  "note": "いうたんは = 言うたのは (Kansai); read as 痰"
+ },
+ "10:58": {
+  "action": "retire",
+  "note": "どうにかなった; read as 適う"
+ },
+ "17:190": {
+  "action": "retire",
+  "note": "空けんかい = 空けないか (Kansai); read as 狷介"
+ },
+ "_insert": [
+  "但し"
+ ]
+}

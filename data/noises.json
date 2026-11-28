@@ -1,0 +1,31 @@
+{
+ "_doc": "Sounds the tokenizer files as words (adverbs/nouns) but that are noises: laughs, grunts, clicks, hey-hey. They stay as cards (user's choice 2026-11-28) with a sound gloss written by the polish stage; analyze.py marks them kind=noise. Short kana forms ending in っ/ッ/ー/～ are detected automatically; list the rest here (hiragana or as written). spans: multi-token noises matched as written (フ～ン is フ|～|ン to the tokenizer).",
+ "noises": [
+  "おうおう",
+  "へいへい",
+  "おいおい",
+  "くっくっく",
+  "クックック",
+  "がふっ",
+  "ふっ",
+  "ちっ",
+  "くっ",
+  "ふふふ",
+  "へへへ",
+  "ひひひ",
+  "はっはっは",
+  "うーん",
+  "ううん",
+  "ふーん",
+  "へえ",
+  "ほう",
+  "ちぇっ"
+ ],
+ "spans": [
+  "フ～ン",
+  "フーン",
+  "ふ～ん",
+  "へ～",
+  "ヘ～"
+ ]
+}

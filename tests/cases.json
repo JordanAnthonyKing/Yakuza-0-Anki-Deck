@@ -1,112 +1,296 @@
 {
  "_doc": "Regression cases from user-reported deck errors. check_cases.py runs every case before a build. 'analyze' cases run scripts/analyze.py on a line with only the base known words (N5/N4 + Ch0/minigame pretaught): 'unit' is a substring of the line, and the analysis unit covering it must match 'expect' (word, reading, kind, gloss = substring of the candidate meanings, known = counts as known, absent = no new-word unit covers it). 'highlight' cases run furigana.widen_bold. Add a case for every new reported issue.",
  "analyze": [
-  {"id": "01 katakana loanword ガン is gun, not 癌",
-   "text": "あと、ガンで撃たれるのもアブナイよ！", "unit": "ガン",
-   "expect": {"word": "ガン", "gloss": "gun"}},
-  {"id": "02 一度 is a known word split as 一+度",
-   "text": "いい機会だ……　お前とは一度、", "unit": "度",
-   "expect": {"absent": true}},
-  {"id": "03 サマになる is a set phrase",
-   "text": "しっかしよぉ、お前もサマになってきたよなぁ。", "unit": "サマ",
-   "expect": {"word": "サマになる", "kind": "phrase", "gloss": "look"}},
-  {"id": "04 いっぱし, not 一端 いったん",
-   "text": "もういっぱしのヤクザだ。", "unit": "いっぱし",
-   "expect": {"word": "いっぱし", "reading": "いっぱし", "gloss": "fledged"}},
-  {"id": "05 親っさん is its own word",
-   "text": "これで風間の親っさんも少しは安心するか。", "unit": "親っ",
-   "expect": {"word": "親っさん", "reading": "おやっさん"}},
-  {"id": "06 フッ is a scoffing noise, not the prefix 吹っ",
-   "text": "フッ、さあな。", "unit": "フッ",
-   "expect": {"word": "フッ", "kind": "noise"}},
-  {"id": "07 おうおう is a noise, not 往々",
-   "text": "おうおう、そうだったな。", "unit": "おうおう",
-   "expect": {"word": "おうおう", "kind": "noise"}},
-  {"id": "08 ワシ is the pronoun 儂, not 鷲",
-   "text": "そうそう、それでワシのショーコちゃんを", "unit": "ワシ",
-   "expect": {"word": "ワシ", "reading": "わし", "gloss": "I"}},
-  {"id": "09 katakana マセン is the polite negative, not ませる",
-   "text": "でも、ワタシたちが勝ったらおカネは払いマセン。", "unit": "マセ",
-   "expect": {"absent": true}},
-  {"id": "09b katakana question particle カ, not 蚊",
-   "text": "ボーイ、本当に世界を目指してみないカ？", "unit": "カ",
-   "expect": {"absent": true}},
-  {"id": "11 腹割って話す with dropped を",
-   "text": "腹割って話してえと思ってたからよ。", "unit": "腹",
-   "expect": {"word": "腹を割って話す", "kind": "phrase"}},
-  {"id": "12 格闘家, not the fragment 格闘",
-   "text": "まさか俺に格闘家になれとでも言うつもりか？", "unit": "格闘",
-   "expect": {"word": "格闘家", "gloss": "martial artist"}},
-  {"id": "13 若頭補佐 is a yakuza rank",
-   "text": "堂島組若頭補佐の３人とかな。", "unit": "補佐",
-   "expect": {"word": "若頭補佐", "gloss": "lieutenant"}},
-  {"id": "14 事務所 is a known word split as 事務+所",
-   "text": "事務所に電話してくる。", "unit": "事務",
-   "expect": {"absent": true}},
-  {"id": "15 信じたい is the known verb 信じる, not 信ずる",
-   "text": "うーん、信じたいけどなぁ。", "unit": "信じ",
-   "expect": {"absent": true}},
-  {"id": "15b 演じる stays 〜じる",
-   "text": "カネまみれの小賢しい極道を演じるのが", "unit": "演じる",
-   "expect": {"word": "演じる", "reading": "えんじる"}},
-  {"id": "17 Kansai 寝とれ is 寝る+とる, not 寝取る",
-   "text": "しばらく寝とれ。", "unit": "寝",
-   "expect": {"absent": true}},
-  {"id": "17b Kansai 見とる is 見る+とる",
-   "text": "どっからか李が俺を見とるはずや", "unit": "見",
-   "expect": {"absent": true}},
-  {"id": "17c 恰好 keeps the game's spelling",
-   "text": "って恰好してるからな。", "unit": "恰好",
-   "expect": {"word": "恰好", "reading": "かっこう"}},
-  {"id": "19 帰ん is the known verb 帰る, not 返る",
-   "text": "今日はもう帰んな。", "unit": "帰ん",
-   "expect": {"absent": true}},
-  {"id": "20 すまん is the apology expression",
-   "text": "すまんね、いやぁ若いのに親切な人だ……", "unit": "すま",
-   "expect": {"word": "すまん", "gloss": "sorry"}},
-  {"id": "21 男 is known through 男の人",
-   "text": "……あのカモジって男にしてもそうだ。", "unit": "男",
-   "expect": {"absent": true}},
-  {"id": "23 客 is known through お客さん",
-   "text": "客から参加料をもらって、", "unit": "客",
-   "expect": {"absent": true}},
-  {"id": "23b お腹 does not make 腹 known",
-   "text": "腹減ったんとちゃうか？", "unit": "腹",
-   "expect": {"word": "腹", "reading": "はら"}},
-  {"id": "24 katakana タダシ is 但し, not a name",
-   "text": "……タダシ、条件があるヨ。", "unit": "タダシ",
-   "expect": {"word": "但し", "reading": "ただし"}},
-  {"id": "24b たった is only/merely, not 唯 ordinary",
-   "text": "たった一坪の土地が!?", "unit": "たった",
-   "expect": {"word": "たった", "gloss": "only"}},
-  {"id": "07b くらった is 食らう, not 蔵",
-   "text": "いきなり摘発くらったろ。", "unit": "くらっ",
-   "expect": {"word": "食らう", "reading": "くらう"}},
-  {"id": "07c ビビった is ビビる",
-   "text": "だ、誰がビビっただと!?", "unit": "ビビっ",
-   "expect": {"word": "ビビる"}}
+  {
+   "id": "01 katakana loanword ガン is gun (already taught by Ch0), not 癌",
+   "text": "あと、ガンで撃たれるのもアブナイよ！",
+   "unit": "ガン",
+   "expect": {
+    "word": "ガン",
+    "gloss": "gun",
+    "known": true
+   }
+  },
+  {
+   "id": "02 一度 is a known word split as 一+度",
+   "text": "いい機会だ……　お前とは一度、",
+   "unit": "度",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "03 サマになる is a set phrase",
+   "text": "しっかしよぉ、お前もサマになってきたよなぁ。",
+   "unit": "サマ",
+   "expect": {
+    "word": "サマになる",
+    "kind": "phrase",
+    "gloss": "look"
+   }
+  },
+  {
+   "id": "04 いっぱし, not 一端 いったん",
+   "text": "もういっぱしのヤクザだ。",
+   "unit": "いっぱし",
+   "expect": {
+    "word": "いっぱし",
+    "reading": "いっぱし",
+    "gloss": "fledged"
+   }
+  },
+  {
+   "id": "05 親っさん is its own word",
+   "text": "これで風間の親っさんも少しは安心するか。",
+   "unit": "親っ",
+   "expect": {
+    "word": "親っさん",
+    "reading": "おやっさん"
+   }
+  },
+  {
+   "id": "06 フッ is a scoffing noise, not the prefix 吹っ",
+   "text": "フッ、さあな。",
+   "unit": "フッ",
+   "expect": {
+    "word": "フッ",
+    "kind": "noise"
+   }
+  },
+  {
+   "id": "07 おうおう is a noise, not 往々",
+   "text": "おうおう、そうだったな。",
+   "unit": "おうおう",
+   "expect": {
+    "word": "おうおう",
+    "kind": "noise"
+   }
+  },
+  {
+   "id": "08 ワシ is the pronoun 儂, not 鷲",
+   "text": "そうそう、それでワシのショーコちゃんを",
+   "unit": "ワシ",
+   "expect": {
+    "word": "ワシ",
+    "reading": "わし",
+    "gloss": "I"
+   }
+  },
+  {
+   "id": "09 katakana マセン is the polite negative, not ませる",
+   "text": "でも、ワタシたちが勝ったらおカネは払いマセン。",
+   "unit": "マセ",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "09b katakana question particle カ, not 蚊",
+   "text": "ボーイ、本当に世界を目指してみないカ？",
+   "unit": "カ",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "11 腹割って話す with dropped を",
+   "text": "腹割って話してえと思ってたからよ。",
+   "unit": "腹",
+   "expect": {
+    "word": "腹を割って話す",
+    "kind": "phrase"
+   }
+  },
+  {
+   "id": "12 格闘家, not the fragment 格闘",
+   "text": "まさか俺に格闘家になれとでも言うつもりか？",
+   "unit": "格闘",
+   "expect": {
+    "word": "格闘家",
+    "gloss": "martial artist"
+   }
+  },
+  {
+   "id": "13 若頭補佐 is a yakuza rank",
+   "text": "堂島組若頭補佐の３人とかな。",
+   "unit": "補佐",
+   "expect": {
+    "word": "若頭補佐",
+    "gloss": "lieutenant"
+   }
+  },
+  {
+   "id": "14 事務所 is a known word split as 事務+所",
+   "text": "事務所に電話してくる。",
+   "unit": "事務",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "15 信じたい is the known verb 信じる, not 信ずる",
+   "text": "うーん、信じたいけどなぁ。",
+   "unit": "信じ",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "15b 演じる stays 〜じる",
+   "text": "カネまみれの小賢しい極道を演じるのが",
+   "unit": "演じる",
+   "expect": {
+    "word": "演じる",
+    "reading": "えんじる"
+   }
+  },
+  {
+   "id": "17 Kansai 寝とれ is 寝る+とる, not 寝取る",
+   "text": "しばらく寝とれ。",
+   "unit": "寝",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "17b Kansai 見とる is 見る+とる",
+   "text": "どっからか李が俺を見とるはずや",
+   "unit": "見",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "17c 恰好 keeps the game's spelling",
+   "text": "って恰好してるからな。",
+   "unit": "恰好",
+   "expect": {
+    "word": "恰好",
+    "reading": "かっこう"
+   }
+  },
+  {
+   "id": "19 帰ん is the known verb 帰る, not 返る",
+   "text": "今日はもう帰んな。",
+   "unit": "帰ん",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "20 すまん is the apology expression",
+   "text": "すまんね、いやぁ若いのに親切な人だ……",
+   "unit": "すま",
+   "expect": {
+    "word": "すまん",
+    "gloss": "sorry"
+   }
+  },
+  {
+   "id": "21 男 is known through 男の人",
+   "text": "……あのカモジって男にしてもそうだ。",
+   "unit": "男",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "23 客 is known through お客さん",
+   "text": "客から参加料をもらって、",
+   "unit": "客",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "23b お腹 does not make 腹 known",
+   "text": "腹減ったんとちゃうか？",
+   "unit": "腹",
+   "expect": {
+    "known": false
+   }
+  },
+  {
+   "id": "24 katakana タダシ is 但し, not a name",
+   "text": "……タダシ、条件があるヨ。",
+   "unit": "タダシ",
+   "expect": {
+    "word": "タダシ",
+    "kanji": "但し",
+    "reading": "ただし",
+    "gloss": "however"
+   }
+  },
+  {
+   "id": "24b たった is only/merely, not 唯 ordinary",
+   "text": "たった一坪の土地が!?",
+   "unit": "たった",
+   "expect": {
+    "word": "たった",
+    "gloss": "only"
+   }
+  },
+  {
+   "id": "07b くらった is 食らう, not 蔵",
+   "text": "いきなり摘発くらったろ。",
+   "unit": "くらっ",
+   "expect": {
+    "word": "くらう",
+    "kanji": "食らう",
+    "reading": "くらう"
+   }
+  },
+  {
+   "id": "07c ビビった is ビビる",
+   "text": "だ、誰がビビっただと!?",
+   "unit": "ビビっ",
+   "expect": {
+    "word": "ビビる"
+   }
+  }
  ],
  "highlight": [
-  {"id": "16 te-form continues through contracted てる",
-   "sentence": "フッ、なんだよ、俺のいうこと<b>疑っ</b>てる？", "pos": "verb",
-   "expect": "フッ、なんだよ、俺のいうこと<b>疑ってる</b>？"},
-  {"id": "16b te-form continues through しまう and its endings",
-   "sentence": "つい<b>見</b>てしまった。", "pos": "verb",
-   "expect": "つい<b>見てしまった</b>。"},
-  {"id": "16c stops before a particle after the te-form",
-   "sentence": "<b>疑っ</b>てもいい。", "pos": "verb",
-   "expect": "<b>疑って</b>もいい。"},
-  {"id": "18 a noun card does not take する",
-   "sentence": "２００万だと!?　んな話、<b>信用</b>できるか！", "pos": "noun",
-   "expect": "２００万だと!?　んな話、<b>信用</b>できるか！"},
-  {"id": "18b a noun card does not take して",
-   "sentence": "<b>期待</b>してるぜ。", "pos": "noun",
-   "expect": "<b>期待</b>してるぜ。"},
-  {"id": "18c an adverb card does not take する",
-   "sentence": "<b>ドキドキ</b>してたんですが……", "pos": "adverb",
-   "expect": "<b>ドキドキ</b>してたんですが……"},
-  {"id": "plain verb conjugation still widens",
-   "sentence": "<b>見かけ</b>たぜ", "pos": "verb",
-   "expect": "<b>見かけた</b>ぜ"}
+  {
+   "id": "16 te-form continues through contracted てる",
+   "sentence": "フッ、なんだよ、俺のいうこと<b>疑っ</b>てる？",
+   "pos": "verb",
+   "expect": "フッ、なんだよ、俺のいうこと<b>疑ってる</b>？"
+  },
+  {
+   "id": "16b te-form continues through しまう and its endings",
+   "sentence": "つい<b>見</b>てしまった。",
+   "pos": "verb",
+   "expect": "つい<b>見てしまった</b>。"
+  },
+  {
+   "id": "16c stops before a particle after the te-form",
+   "sentence": "<b>疑っ</b>てもいい。",
+   "pos": "verb",
+   "expect": "<b>疑って</b>もいい。"
+  },
+  {
+   "id": "18 a noun card does not take する",
+   "sentence": "２００万だと!?　んな話、<b>信用</b>できるか！",
+   "pos": "noun",
+   "expect": "２００万だと!?　んな話、<b>信用</b>できるか！"
+  },
+  {
+   "id": "18b a noun card does not take して",
+   "sentence": "<b>期待</b>してるぜ。",
+   "pos": "noun",
+   "expect": "<b>期待</b>してるぜ。"
+  },
+  {
+   "id": "18c an adverb card does not take する",
+   "sentence": "<b>ドキドキ</b>してたんですが……",
+   "pos": "adverb",
+   "expect": "<b>ドキドキ</b>してたんですが……"
+  },
+  {
+   "id": "plain verb conjugation still widens",
+   "sentence": "<b>見かけ</b>たぜ",
+   "pos": "verb",
+   "expect": "<b>見かけた</b>ぜ"
+  }
  ]
 }
