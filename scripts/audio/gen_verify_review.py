@@ -1,5 +1,5 @@
 """Review page for word audio the speech-recognition check flagged (score < 0.75, or < 1.0
-to include close matches).
+to include close matches). Clips already judged in word_verdicts.json are left out.
 
 Embeds each flagged JPod101 clip as a data URI beside the word, its reading and meaning,
 and what Whisper heard. Verdicts are saved in the artifact's db (collection "verdicts",
@@ -32,10 +32,12 @@ def meanings():
 def main(path, thresh=THRESH):
     idx = json.load(open(os.path.join(D, "word_audio.json"), encoding="utf-8"))
     ver = json.load(open(os.path.join(D, "word_verify.json"), encoding="utf-8"))
+    vp = os.path.join(D, "word_verdicts.json")
+    judged = json.load(open(vp, encoding="utf-8")) if os.path.exists(vp) else {}
     mean = meanings()
     rows = []
     for k, v in sorted(ver.items(), key=lambda kv: kv[1]["score"]):
-        if v["score"] >= thresh or not idx.get(k) or k not in mean:
+        if v["score"] >= thresh or not idx.get(k) or k not in mean or k in judged:
             continue                      # k not in mean: word no longer in any deck
         f = idx[k]
         b64 = base64.b64encode(open(os.path.join(D, "words", f), "rb").read()).decode()

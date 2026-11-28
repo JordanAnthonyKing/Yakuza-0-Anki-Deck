@@ -5,7 +5,8 @@ available" clip, recognised by the md5 of a nonsense query. Single source by des
 JPod101 doesn't have gets no audio. Results are cached in data/audio/word_audio.json
 ({"word|reading": file or null}), so each word is requested once, ever.
 
-Usage: python scripts/audio/word_audio.py <deck>...   deck = a chapter number, a cards json
+Usage: python scripts/audio/word_audio.py <deck>...   deck = a chapter number (its reconciled
+       data/final/cards_ch{N}.json when there is one), a cards json
        stem such as cards_ch0_0, or an .apkg path (Word, Reading = its first two fields;
        used for the term decks) -> data/audio/words/y0w_<md5>.mp3
 """
@@ -47,6 +48,10 @@ def deck_words(d):
             rows = [f.split("")[:2] for (f,) in con.execute("select flds from notes")]
             con.close()
         return [tuple(r) for r in rows]
+    final = os.path.join(R, "data", "final", f"cards_ch{d}.json")
+    if d.isdigit() and os.path.exists(final):     # reconciled deck: what the cards teach now
+        return [(c["word"], c["reading"]) for c in json.load(open(final, encoding="utf-8"))
+                if c.get("status") != "retire"]
     stem = f"cards_ch{d}_{d}" if d.isdigit() else d
     return [(c["word"], c["reading"])
             for c in json.load(open(os.path.join(R, "data", stem + ".json"), encoding="utf-8"))]

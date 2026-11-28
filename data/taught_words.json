@@ -7706,21 +7706,6 @@
     "(noun) closing (for the day, esp. of a restaurant or bar); closing time"
    ]
   },
-  "他": {
-   "reading": "ほか",
-   "chapter": 1,
-   "multi_sense": true,
-   "glosses": [
-    "other; another"
-   ],
-   "candidates": [
-    "(noun) another place; some other place; somewhere else; outside",
-    "(noun) another (person or thing); other; different; something else",
-    "(noun) beyond (one's expectations, imagination, etc.); outside",
-    "(noun) except; but; other than; apart from",
-    "(adverb) besides; in addition to; as well as; on top of"
-   ]
-  },
   "同じ": {
    "reading": "おなじ",
    "chapter": 1,
@@ -10572,19 +10557,6 @@
    ],
    "candidates": [
     "(verb) to speak sharply (e.g. during a heated discussion or argument)"
-   ]
-  },
-  "自分": {
-   "reading": "じぶん",
-   "chapter": 1,
-   "multi_sense": true,
-   "glosses": [
-    "oneself; myself"
-   ],
-   "candidates": [
-    "(pronoun) myself; yourself; oneself; himself",
-    "(pronoun) I; me",
-    "(pronoun) you"
    ]
   },
   "認める": {
@@ -17141,24 +17113,6 @@
     "(adverb) simply; merely; only; solely"
    ]
   },
-  "張る": {
-   "reading": "はる",
-   "chapter": 3,
-   "multi_sense": true,
-   "glosses": [
-    "to stretch; to spread; to strain; to tighten",
-    "to stake out; to keep watch on",
-    "身体を張る: to put one's body on the line"
-   ],
-   "candidates": [
-    "(verb) to stick; to paste; to affix",
-    "(verb) to stretch; to spread; to strain; to tighten",
-    "(verb) to form (e.g. ice on a pond)",
-    "(verb) to fill; to swell",
-    "(verb) to stick out; to push out",
-    "(verb) to post (a link, etc. online)"
-   ]
-  },
   "ぎょうさん": {
    "reading": "ぎょうさん",
    "chapter": 3,
@@ -19954,6 +19908,23 @@
     "(adverb) well then; right"
    ]
   },
+  "張る": {
+   "reading": "はる",
+   "chapter": 4,
+   "multi_sense": true,
+   "glosses": [
+    "to stake out; to keep watch on",
+    "身体を張る: to put one's body on the line"
+   ],
+   "candidates": [
+    "(verb) to stick; to paste; to affix",
+    "(verb) to stretch; to spread; to strain; to tighten",
+    "(verb) to form (e.g. ice on a pond)",
+    "(verb) to fill; to swell",
+    "(verb) to stick out; to push out",
+    "(verb) to post (a link, etc. online)"
+   ]
+  },
   "ボコボコ": {
    "reading": "ボコボコ",
    "chapter": 4,
@@ -21283,17 +21254,6 @@
    ],
    "candidates": [
     "(noun) sleeping pill; sleep medication"
-   ]
-  },
-  "混ぜる": {
-   "reading": "まぜる",
-   "chapter": 4,
-   "multi_sense": false,
-   "glosses": [
-    "to mix; to stir; to blend"
-   ],
-   "candidates": [
-    "(verb) to mix; to stir; to blend"
    ]
   },
   "このアマ": {
@@ -25054,17 +25014,6 @@
    "candidates": [
     "(noun) handsome man; man's looks; good looks",
     "(noun) manliness"
-   ]
-  },
-  "医者": {
-   "reading": "いしゃ",
-   "chapter": 5,
-   "multi_sense": false,
-   "glosses": [
-    "doctor; physician"
-   ],
-   "candidates": [
-    "(noun) doctor; physician"
    ]
   },
   "華麗": {

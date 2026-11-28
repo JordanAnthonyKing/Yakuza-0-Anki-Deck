@@ -124,8 +124,11 @@ for c in cards:
               f'[sound:{sa["clip"]}]' if sa.get("clip") else "", word_html,
               sentence_ruby(sent, c["word"], c["reading"])]
     # data/guids.json pins every released card's note by its permanent chapter:order id
-    deck.add_note(genanki.Note(model=MODEL, fields=fields, guid=note_guid(lo, c),
-                               tags=["yakuza::retired"] if retired else []))
+    note = genanki.Note(model=MODEL, fields=fields, guid=note_guid(lo, c),
+                        tags=["yakuza::retired"] if retired else [])
+    for card in note.cards:                  # a fresh import never shows a retired card
+        card.suspend = retired               # (an existing note keeps its own scheduling)
+    deck.add_note(note)
     added += 1
 
 genanki.Package(deck, media_files=sorted(

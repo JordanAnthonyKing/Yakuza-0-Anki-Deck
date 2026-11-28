@@ -165,7 +165,7 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
                 elif {c["word"], u["word"]} & know.block:
                     status, why = "retire", "name fragment or known misparse (name_block.json)"
                 elif same_word(c, u):
-                    status, why, flag = "keep", "known word (kept; your call)", "known_kept"
+                    status, why, flag = "keep", "known word; kept if its line has no other card", "known_kept"
                 else:
                     status, why = "retire", f"misread: really {u['word']}, which is known"
             for w in (c["word"], u["word"] if u else None):
@@ -274,6 +274,17 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
                              "line": text, "unit_kind": u["kind"], "why": u["why"], "after": p})
             for p, card in sorted(inserts, key=lambda pc: (-pc[0], pc[1]["order"])):
                 out.insert(p, card)
+        # a card teaching an already-known word stays only when it is its line's sole card (a
+        # little extra sentence coverage); otherwise the line is covered and it retires
+        live = collections.Counter(line_key(c2["uid"], plain(c2["sentence"]))
+                                   for c2 in out if c2["status"] != "retire")
+        row_of = {r["id"]: r for r in rows}
+        for c2 in out:
+            lk = line_key(c2["uid"], plain(c2["sentence"]))
+            if row_of[c2["id"]].get("flag") == "known_kept" and live[lk] > 1:
+                c2["status"], c2["why"] = "retire", "known word; its line has another card"
+                row_of[c2["id"]].update(status="retire", why=c2["why"], new="", new_reading="")
+                live[lk] -= 1
         report[ch] = rows
         decks[ch] = out
     return decks, report, taught_keys, displaced - taught_words
