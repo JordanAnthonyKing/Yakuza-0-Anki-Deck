@@ -659,7 +659,7 @@
   ],
   "id": "1:21",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "先",
   "old_reading": "さっき",
   "kanji": "",
@@ -1612,9 +1612,9 @@
   "standalone": false,
   "sentence": "<b>チッ</b>……　わかった、もういい。",
   "word": "チッ",
-  "reading": "チェッ",
+  "reading": "チッ",
   "meaning": "tsk; tch; darn",
-  "pos": "int",
+  "pos": "noise",
   "chapter": 1,
   "speaker": "桐生",
   "uid": "01331121",
@@ -1640,7 +1640,7 @@
   "word": "おうおう",
   "reading": "おうおう",
   "meaning": "sometimes; often",
-  "pos": "adverb",
+  "pos": "noise",
   "chapter": 1,
   "speaker": "錦山",
   "uid": "01331121",
@@ -1654,7 +1654,7 @@
   "why": "",
   "old_word": "往々",
   "old_reading": "おうおう",
-  "kanji": "往々",
+  "kanji": "",
   "unit_kind": "noise",
   "needs_gloss": true,
   "extra_new": []
@@ -4595,7 +4595,7 @@
   ],
   "id": "1:176",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "確り",
   "old_reading": "しっかり",
   "kanji": "確り",
@@ -5199,7 +5199,7 @@
   ],
   "id": "1:199",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "旨い",
   "old_reading": "うまい",
   "kanji": "上手い",
@@ -5515,7 +5515,7 @@
   ],
   "id": "1:212",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "空ける",
   "old_reading": "あける",
   "kanji": "",
@@ -6545,7 +6545,7 @@
   ],
   "id": "1:249",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "守る",
   "old_reading": "まもる",
   "kanji": "",
@@ -7114,7 +7114,7 @@
   ],
   "id": "1:270",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "子",
   "old_reading": "こ",
   "kanji": "",
@@ -8646,7 +8646,7 @@
   ],
   "id": "1:326",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "実",
   "old_reading": "じつ",
   "kanji": "",
@@ -12940,7 +12940,6 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
-   "チッ",
    "なし"
   ]
  },
@@ -12969,9 +12968,7 @@
   "kanji": "無し",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": [
-   "チッ"
-  ]
+  "extra_new": []
  },
  {
   "order": 490,
@@ -14215,7 +14212,7 @@
   ],
   "id": "1:538",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "一緒",
   "old_reading": "いっしょ",
   "kanji": "",
@@ -16005,7 +16002,6 @@
   "unit_kind": "phrase",
   "needs_gloss": true,
   "extra_new": [
-   "チッ",
    "シラを切る"
   ]
  },
@@ -16032,9 +16028,7 @@
   "kanji": "",
   "unit_kind": "phrase",
   "needs_gloss": true,
-  "extra_new": [
-   "チッ"
-  ]
+  "extra_new": []
  },
  {
   "order": 607,

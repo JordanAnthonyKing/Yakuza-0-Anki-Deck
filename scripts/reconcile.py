@@ -183,7 +183,7 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
             if u is not None and status == "keep" and not (same_word(c, u) and (u["start"], u["end"]) == (a, b)):
                 status = "repoint"
             card = dict(c, id=cid, status=status, why=why, old_word=c["word"], old_reading=c["reading"])
-            if u is not None and status == "keep" and same_word(c, u):
+            if u is not None and status == "keep" and same_word(c, u) and u["kind"] != "noise":
                 # an unchanged word keeps its released reading when that is the dictionary's
                 # primary one (the tokenizer sometimes picks a rarer reading: 手札 しゅさつ);
                 # a secondary reading there was the misread (吐け つく -> はく, 先に さっき -> さき)

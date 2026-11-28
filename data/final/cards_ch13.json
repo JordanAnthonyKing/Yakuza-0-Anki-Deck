@@ -836,7 +836,7 @@
   ],
   "id": "13:32",
   "status": "keep",
-  "why": "known word (kept; your call)",
+  "why": "known word; kept if its line has no other card",
   "old_word": "苛める",
   "old_reading": "いじめる",
   "kanji": "苛める",

@@ -63,7 +63,9 @@
    "unit": "おうおう",
    "expect": {
     "word": "おうおう",
-    "kind": "noise"
+    "kind": "noise",
+    "kanji": "",
+    "reading": "おうおう"
    }
   },
   {
@@ -255,6 +257,17 @@
    "expect": {
     "word": "しょうがない",
     "kind": "phrase"
+   }
+  },
+  {
+   "id": "37 a noise card shows only the sound: チッ reads チッ, not the dictionary's チェッ",
+   "text": "チッ……　わかった、もういい。",
+   "unit": "チッ",
+   "expect": {
+    "word": "チッ",
+    "reading": "チッ",
+    "kanji": "",
+    "kind": "noise"
    }
   }
  ],

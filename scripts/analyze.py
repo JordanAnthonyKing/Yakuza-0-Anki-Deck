@@ -423,6 +423,8 @@ def _unit(t, entries, kind, why, know, start=None, end=None, surface=None, text=
     elif e0 and not e0["kanji"] and t["lemma"] != written and re.search(r"[一-龯]", t["lemma"]) \
             and t["lemma"] not in [k for x in entries for k in x["kanji"]]:
         kanji = ""
+    if kind == "noise":                        # a sound is just itself: no 往々 beside おうおう,
+        kanji, reading = "", written           # no チェッ reading on チッ
     forms = [written, t["orth"], t["lemma"]] if kind != "noise" else [written]
     known = know.knows(forms, reading, kana_written=bool(KANA_RE.match(written)),
                        entry_forms=(e0["kanji"] + e0["kana"]) if e0 else ())
