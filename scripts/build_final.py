@@ -17,6 +17,7 @@ from build_deck import DATA, strip_orphan_brackets
 from cardkey import note_guid, line_key
 from furigana import furigana, sentence_ruby, widen_bold
 from audio_policy import word_clip
+from analyze import norm_reading
 
 lo = hi = next((int(a) for a in sys.argv[1:] if a.isdigit()), 1)
 subset = "subset" in sys.argv
@@ -120,8 +121,10 @@ for c in cards:
             official = (t.get("official") or "").strip(); n_off += bool(official)
     sa = sent_audio.get(key) or by_line_a.get(line_key(c)) or {}
     wa = word_clip(c["word"], c["reading"])
-    if not wa and c.get("status") in ("keep", "retire") and c.get("old_word"):
+    if not wa and c.get("status") in ("keep", "retire") and c.get("old_word") \
+            and norm_reading(c["old_reading"]) == norm_reading(c["reading"]):
         wa = word_clip(c["old_word"], c["old_reading"])   # same word, respelled: same clip
+        # (a changed reading means the old clip voiced the misread: 一端 いったん for いっぱし)
     for m in (sa.get("clip"), wa):
         if m:
             media.add(m)
