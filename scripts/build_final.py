@@ -10,7 +10,7 @@ Usage: python build_final.py <ch>          # full deck for chapter <ch> (untrans
 import os, re, json, glob, sys
 import genanki
 from build_deck import DATA, strip_orphan_brackets
-from keep_guids import old_guids, guid
+from cardkey import note_guid
 from furigana import furigana, sentence_ruby, widen_bold
 from audio_policy import word_clip
 
@@ -67,7 +67,6 @@ MODEL = genanki.Model(
 
 out = os.path.join(DATA, "decks"); os.makedirs(out, exist_ok=True)
 path = os.path.join(out, f"yakuza0_ch{lo}" + ("_pilot" if subset else "") + ".apkg")
-old = old_guids(path)                        # key (Sentence, Word) -> guid already in Anki
 
 from deck_names import chapter as chapter_deck
 deck = genanki.Deck(2059400110 + lo, chapter_deck(lo) + (" (pilot)" if subset else ""))
@@ -95,8 +94,8 @@ for c in cards:
               sa.get("full", ""), f"[sound:{wa}]" if wa else "",
               f'[sound:{sa["clip"]}]' if sa.get("clip") else "", furigana(c["word"], c["reading"]),
               sentence_ruby(sent, c["word"], c["reading"])]
-    # a card whose Word was corrected after import carries its original guid
-    deck.add_note(genanki.Note(model=MODEL, fields=fields, guid=c.get("guid") or guid(old, fields)))
+    # data/guids.json pins every released card's note by its permanent chapter:order id
+    deck.add_note(genanki.Note(model=MODEL, fields=fields, guid=note_guid(lo, c)))
     added += 1
 
 genanki.Package(deck, media_files=sorted(
