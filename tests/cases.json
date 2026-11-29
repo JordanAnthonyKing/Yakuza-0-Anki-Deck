@@ -1,5 +1,5 @@
 {
- "_doc": "Regression cases from user-reported deck errors. check_cases.py runs every case before a build. 'analyze' cases run scripts/analyze.py on a line with only the base known words (N5/N4 + Ch0/minigame pretaught): 'unit' is a substring of the line, and the analysis unit covering it must match 'expect' (word, reading, kind, gloss = substring of the candidate meanings, known = counts as known, absent = no new-word unit covers it). 'highlight' cases run furigana.widen_bold. Add a case for every new reported issue.",
+ "_doc": "Regression cases from user-reported deck errors. check_cases.py runs every case before a build. 'analyze' cases run scripts/analyze.py on a line with only the base known words (N5/N4 + Ch0/minigame pretaught): 'unit' is a substring of the line, and the analysis unit covering it must match 'expect' (word, reading, kind, gloss = substring of the candidate meanings, known = counts as known, absent = no new-word unit covers it). 'highlight' cases run furigana.widen_bold. 'ruby' cases run furigana.sentence_ruby and check the output contains 'contains'. Add a case for every new reported issue.",
  "analyze": [
   {
    "id": "01 katakana loanword ガン is gun (already taught by Ch0), not 癌",
@@ -269,6 +269,16 @@
     "kanji": "",
     "kind": "noise"
    }
+  },
+  {
+   "id": "38 カラの一坪 (the Empty Lot) is one story term, not 坪",
+   "text": "「カラの一坪」の話はしたな？",
+   "unit": "坪",
+   "expect": {
+    "word": "カラの一坪",
+    "reading": "からのひとつぼ",
+    "kind": "term"
+   }
   }
  ],
  "highlight": [
@@ -313,6 +323,13 @@
    "sentence": "<b>見かけ</b>たぜ",
    "pos": "verb",
    "expect": "<b>見かけた</b>ぜ"
+  }
+ ],
+ "ruby": [
+  {
+   "id": "38b 一坪 reads ひとつぼ in sentence furigana, not いちつぼ",
+   "sentence": "<b>たった</b>一坪の土地が!?",
+   "contains": "<ruby>一坪<rt>ひとつぼ</rt></ruby>"
   }
  ]
 }

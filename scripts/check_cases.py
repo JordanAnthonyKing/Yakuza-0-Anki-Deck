@@ -38,7 +38,7 @@ def check_analyze(case, analyze):
 
 def main():
     sys.path.insert(0, HERE)
-    from furigana import widen_bold
+    from furigana import widen_bold, sentence_ruby
     try:
         import analyze
     except ImportError as e:
@@ -57,6 +57,13 @@ def main():
         total += 1
         got = widen_bold(case["sentence"], case.get("pos", ""))
         bad = got != case["expect"]
+        fails += bad
+        if bad or VERBOSE:
+            print(("FAIL " if bad else "ok   ") + case["id"] + (f": got {got}" if bad else ""))
+    for case in CASES.get("ruby", []):
+        total += 1
+        got = sentence_ruby(case["sentence"], case.get("word", ""), case.get("reading", ""))
+        bad = case["contains"] not in got
         fails += bad
         if bad or VERBOSE:
             print(("FAIL " if bad else "ok   ") + case["id"] + (f": got {got}" if bad else ""))

@@ -1,0 +1,4 @@
+{
+ "_doc": "Sentence-furigana readings the tokenizer gets wrong, applied wherever the text occurs (furigana._names). Curated names and yakuza_terms.json are applied the same way; add a reading here only for a plain word. 一坪: 一 before a native counter reads ひと, not いち.",
+ "一坪": "ひとつぼ"
+}

@@ -48,13 +48,18 @@ _tagger = None
 READING_FIX = {"１日": "いちにち", "1日": "いちにち"}
 
 def _names():
-    """Curated character/place readings, longest first: unidic misreads several
-    (錦山 -> きんざん, 立華 -> りっか)."""
+    """Fixed readings, longest first: curated character/place names (unidic misreads several:
+    錦山 -> きんざん, 立華 -> りっか), yakuza_terms.json (カラの一坪) and reading_fixes.json
+    (一坪 ひとつぼ, not いちつぼ)."""
     global _NAMES
     if _NAMES is None:
-        p = _os.path.join(_os.path.dirname(__file__), "..", "data", "names_curated.json")
-        _NAMES = sorted(((e["word"], _hira(e["reading"])) for e in _json.load(open(p, encoding="utf-8"))
-                         if re.search(KANJI, e["word"])), key=lambda x: -len(x[0]))
+        d = _os.path.join(_os.path.dirname(__file__), "..", "data")
+        load = lambda f: _json.load(open(_os.path.join(d, f), encoding="utf-8"))
+        pairs = [(e["word"], e["reading"]) for e in load("names_curated.json")]
+        for w, e in load("yakuza_terms.json").items():
+            pairs += [(m, e["reading"]) for m in e.get("match", [w]) if m == w]
+        pairs += [(w, r) for w, r in load("reading_fixes.json").items() if not w.startswith("_")]
+        _NAMES = sorted(((w, _hira(r)) for w, r in pairs if re.search(KANJI, w)), key=lambda x: -len(x[0]))
     return _NAMES
 
 def _ruby_units(word, reading, start):
