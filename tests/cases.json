@@ -371,6 +371,12 @@
    "sentence": "<b>見かけ</b>たぜ",
    "pos": "verb",
    "expect": "<b>見かけた</b>ぜ"
+  },
+  {
+   "id": "44 highlight reads the whole line: 取り立て|させる (alone it parses as noun 取り立て + さ|せる)",
+   "sentence": "あんたに、あの場所で<b>取り立て</b>させるようにって……",
+   "pos": "verb",
+   "expect": "あんたに、あの場所で<b>取り立てさせる</b>ようにって……"
   }
  ],
  "ruby": [

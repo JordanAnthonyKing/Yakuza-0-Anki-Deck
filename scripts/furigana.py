@@ -170,22 +170,35 @@ def widen_bold(sentence, pos=""):
     if not m or "<" in m.group(2) or "<" in m.group(3)[:1]:
         return sentence
     head, body, tail = m.groups()
-    plain_tail = re.sub(r"<[^>]+>", "", tail)
-    toks = list(_tagger(body + plain_tail))
-    i, text = 0, ""
-    while i < len(toks) and len(text) < len(body):
-        text += toks[i].surface; i += 1
-    if text != body:                           # bold doesn't end on a token boundary:
+    plain_head, plain_tail = re.sub(r"<[^>]+>", "", head), re.sub(r"<[^>]+>", "", tail)
+
+    def split(tail_text):
+        """(tokens, index just past the bold) when the bold falls on token boundaries. The
+        whole line is tokenized: alone, 取り立てさせる parses as noun 取り立て + さ|せる."""
+        for pre in (plain_head, ""):
+            toks = list(_tagger(pre + body + tail_text))
+            k, text = 0, ""
+            while k < len(toks) and len(text) < len(pre):
+                text += toks[k].surface; k += 1
+            if text != pre:
+                continue                       # a token straddles the bold's start
+            text = ""
+            while k < len(toks) and len(text) < len(body):
+                text += toks[k].surface; k += 1
+            if text == body:
+                return toks, k
+        return None
+
+    got = split(plain_tail)
+    if got is None:                            # bold doesn't end on a token boundary:
         if pos == "verb" and tail[:1] in ("て", "で", "た", "だ"):
             return f"{head}<b>{body}{tail[0]}</b>{tail[1:]}"   # <b>つい</b>で = 継いで
         return sentence
+    toks, i = got
     if i < len(toks) and _KATA.match(toks[i].surface) and not _KATA.search(body):
-        htoks = list(_tagger(body + _hira(plain_tail)))        # 払い|マセン = 払い|ませ|ん
-        k, htext = 0, ""
-        while k < len(htoks) and len(htext) < len(body):
-            htext += htoks[k].surface; k += 1
-        if htext == body:
-            toks, i = htoks, k
+        got = split(_hira(plain_tail))         # 払い|マセン = 払い|ませ|ん
+        if got:
+            toks, i = got
     i0, f = i, toks[i - 1].feature
     if f.pos1 not in ("動詞", "形容詞"):
         return sentence
