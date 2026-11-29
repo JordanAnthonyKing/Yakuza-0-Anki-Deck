@@ -860,7 +860,31 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "いわゆる"
+  ]
+ },
+ {
+  "order": 1036,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>いわゆる</b>ペーパードライバーっていうやつです。",
+  "word": "いわゆる",
+  "kanji": "所謂",
+  "reading": "いわゆる",
+  "meaning": "",
+  "pos": "adnominal",
+  "chapter": 9,
+  "speaker": "立華",
+  "uid": "01331378",
+  "candidates": [
+   "(adnominal) what is called; what you call; what they call; so-called"
+  ],
+  "id": "9:1036",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 34,

@@ -605,7 +605,8 @@
    "line": "しっかしよぉ、お前もサマになってきたよなぁ。",
    "kind": "i+1",
    "i+2": [
-    "しっかし"
+    "しっかし",
+    "お前"
    ],
    "status": "repoint",
    "why": "",
@@ -1634,6 +1635,9 @@
    "old_reading": "わざ",
    "line": "アイツの技見ちまったら気が変わったぜ……",
    "kind": "i+1",
+   "i+2": [
+    "アイツ"
+   ],
    "status": "retire",
    "why": "override: sense check: same sense as the Ch0 deck card (技 'move, technique' = the Ch0 sense)",
    "flag": "sense_check",
@@ -1660,6 +1664,9 @@
    "old_reading": "いっぽう",
    "line": "な……　ブル野がこんな一方的に……",
    "kind": "i+1",
+   "i+2": [
+    "こんな"
+   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -1894,6 +1901,9 @@
    "old_reading": "かくとう",
    "line": "まさか俺に格闘家になれとでも言うつもりか？",
    "kind": "i+1",
+   "i+2": [
+    "俺"
+   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -2375,6 +2385,9 @@
    "old_reading": "たび",
    "line": "いい機会だ……　お前とは一度、",
    "kind": "i+1",
+   "i+2": [
+    "お前"
+   ],
    "status": "retire",
    "why": "misread: really 一度, which is known",
    "flag": "",
@@ -2601,7 +2614,7 @@
    "flag": "",
    "new": "直系",
    "new_reading": "ちょっけい",
-   "unit_kind": "word"
+   "unit_kind": "term"
   },
   {
    "id": "1:203",
@@ -2856,6 +2869,9 @@
    "old_reading": "さわり",
    "line": "お前らが知っているのはほんのさわりだけだな？",
    "kind": "i+1",
+   "i+2": [
+    "ほんの"
+   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -4714,6 +4730,9 @@
    "old_reading": "しがん",
    "line": "とんだ自殺志願者もいたもんだ！",
    "kind": "i+1",
+   "i+2": [
+    "とんだ"
+   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -8154,6 +8173,66 @@
    "unit_kind": "word"
   },
   {
+   "id": "1:1652",
+   "status": "new",
+   "new": "あいつ",
+   "new_reading": "あいつ",
+   "line": "あいつ、もう来てもいい頃だが……",
+   "unit_kind": "word",
+   "why": "",
+   "after": 1
+  },
+  {
+   "id": "1:1653",
+   "status": "new",
+   "new": "お前",
+   "new_reading": "おまえ",
+   "line": "兄弟……　お前が組を抜けると言ったって、",
+   "unit_kind": "word",
+   "why": "",
+   "after": 4
+  },
+  {
+   "id": "1:1654",
+   "status": "new",
+   "new": "俺",
+   "new_reading": "おれ",
+   "line": "俺はここで待ってる。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 5
+  },
+  {
+   "id": "1:1655",
+   "status": "new",
+   "new": "てめえ",
+   "new_reading": "てめえ",
+   "line": "だったらてめえの足で情報かき集めてこいや！",
+   "unit_kind": "word",
+   "why": "",
+   "after": 9
+  },
+  {
+   "id": "1:1656",
+   "status": "new",
+   "new": "とある",
+   "new_reading": "とある",
+   "line": "とある組織の幹部組員",
+   "unit_kind": "word",
+   "why": "",
+   "after": 335
+  },
+  {
+   "id": "1:1657",
+   "status": "new",
+   "new": "我が",
+   "new_reading": "わが",
+   "line": "部長、このビルに我が社の神室町店が",
+   "unit_kind": "word",
+   "why": "",
+   "after": 14
+  },
+  {
    "id": "1:1648",
    "status": "new",
    "new": "立ち退く",
@@ -8162,6 +8241,46 @@
    "unit_kind": "word",
    "why": "",
    "after": 330
+  },
+  {
+   "id": "1:1666",
+   "status": "new",
+   "new": "そいつ",
+   "new_reading": "そいつ",
+   "line": "おい……　ヤクザじゃねえのか？　そいつ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 41
+  },
+  {
+   "id": "1:1667",
+   "status": "new",
+   "new": "おめえ",
+   "new_reading": "おめえ",
+   "line": "おめえこそガキってなんらぁ！",
+   "unit_kind": "word",
+   "why": "",
+   "after": 68
+  },
+  {
+   "id": "1:1658",
+   "status": "new",
+   "new": "大した",
+   "new_reading": "たいした",
+   "line": "いつの間にか大した顔じゃねえか、錦。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 87
+  },
+  {
+   "id": "1:1659",
+   "status": "new",
+   "new": "いろんな",
+   "new_reading": "いろんな",
+   "line": "いろんな女連れてくとそれだけで小遣いくれるし、",
+   "unit_kind": "word",
+   "why": "",
+   "after": 92
   },
   {
    "id": "1:1649",
@@ -8174,6 +8293,36 @@
    "after": 115
   },
   {
+   "id": "1:1660",
+   "status": "new",
+   "new": "オラ",
+   "new_reading": "おら",
+   "line": "まずはオラから行くよぉ！",
+   "unit_kind": "word",
+   "why": "",
+   "after": 119
+  },
+  {
+   "id": "1:1661",
+   "status": "new",
+   "new": "そっち",
+   "new_reading": "そっち",
+   "line": "それじゃ、そっちに行ってみるか。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 133
+  },
+  {
+   "id": "1:1663",
+   "status": "new",
+   "new": "こいつ",
+   "new_reading": "こいつ",
+   "line": "銃で殺されていた。もちろんこいつが",
+   "unit_kind": "word",
+   "why": "",
+   "after": 215
+  },
+  {
    "id": "1:1650",
    "status": "new",
    "new": "親父",
@@ -8182,6 +8331,26 @@
    "unit_kind": "word",
    "why": "",
    "after": 216
+  },
+  {
+   "id": "1:1664",
+   "status": "new",
+   "new": "ほんの",
+   "new_reading": "ほんの",
+   "line": "お前らが知っているのはほんのさわりだけだな？",
+   "unit_kind": "word",
+   "why": "",
+   "after": 220
+  },
+  {
+   "id": "1:1665",
+   "status": "new",
+   "new": "あっち",
+   "new_reading": "あっち",
+   "line": "このままじゃ“あっちの仕事”に支障がでちまう。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 283
   },
   {
    "id": "1:1651",
@@ -8916,6 +9085,9 @@
    "old_reading": "かけがえ",
    "line": "かけがえのない片腕です。だから我々の中にあなたを",
    "kind": "i+1",
+   "i+2": [
+    "我々"
+   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -11971,6 +12143,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 12
+  },
+  {
+   "id": "2:1301",
+   "status": "new",
+   "new": "我々",
+   "new_reading": "われわれ",
+   "line": "あなたが我々と手を結ぶことを、",
+   "unit_kind": "word",
+   "why": "",
+   "after": 36
   },
   {
    "id": "2:1297",
@@ -16358,6 +16540,9 @@
    "old_reading": "おなか",
    "line": "ん～？　まぁ……　お腹すいてる時とか？",
    "kind": "i+1",
+   "i+2": [
+    "まぁ"
+   ],
    "status": "retire",
    "why": "misread: really お腹すく, which is known",
    "flag": "",
@@ -19104,6 +19289,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 3
+  },
+  {
+   "id": "4:1323",
+   "status": "new",
+   "new": "ワレ",
+   "new_reading": "われ",
+   "line": "なんやワレ、邪魔すんなや！",
+   "unit_kind": "word",
+   "why": "",
+   "after": 15
   },
   {
    "id": "4:1321",
@@ -23769,6 +23964,16 @@
    "after": 34
   },
   {
+   "id": "5:1369",
+   "status": "new",
+   "new": "おかしな",
+   "new_reading": "おかしな",
+   "line": "……おかしな話だろ？　結局ビルの買い手は",
+   "unit_kind": "word",
+   "why": "",
+   "after": 63
+  },
+  {
    "id": "5:1365",
    "status": "new",
    "new": "始末",
@@ -26077,8 +26282,8 @@
    "line": "割れとる。どっから見られとるかわからんで。",
    "kind": "i+1",
    "status": "keep",
-   "why": "",
-   "flag": "",
+   "why": "known word; kept if its line has no other card",
+   "flag": "known_kept",
    "new": "割れ",
    "new_reading": "われ",
    "unit_kind": "word"
@@ -29427,6 +29632,16 @@
    "new": "才能",
    "new_reading": "さいのう",
    "unit_kind": "word"
+  },
+  {
+   "id": "9:1036",
+   "status": "new",
+   "new": "いわゆる",
+   "new_reading": "いわゆる",
+   "line": "いわゆるペーパードライバーっていうやつです。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 33
   }
  ],
  "10": [
@@ -33068,6 +33283,9 @@
    "old_reading": "もめ",
    "line": "何でやろなぁ。ま、東城会の内輪揉めなんか",
    "kind": "i+1",
+   "i+2": [
+    "ま"
+   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -38351,6 +38569,9 @@
    "old_reading": "ふける",
    "line": "てめぇは極道の……　一番深けえところに",
    "kind": "i+1",
+   "i+2": [
+    "てめぇ"
+   ],
    "status": "retire",
    "why": "override: 深けえ = 深い (rough speech); read as 深ける",
    "flag": "known_kept",
@@ -39820,6 +40041,9 @@
    "old_reading": "ぜんせい",
    "line": "ワシはお主と手合せし、全盛期を取り戻す。",
    "kind": "i+1",
+   "i+2": [
+    "お主"
+   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -41918,6 +42142,16 @@
    "after": 77
   },
   {
+   "id": "17:1298",
+   "status": "new",
+   "new": "お主",
+   "new_reading": "おぬし",
+   "line": "お主にひとつ、頼みがある。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 86
+  },
+  {
    "id": "17:1292",
    "status": "new",
    "new": "顧客",
@@ -41926,6 +42160,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 95
+  },
+  {
+   "id": "17:1299",
+   "status": "new",
+   "new": "あやつ",
+   "new_reading": "あやつ",
+   "line": "あやつの死んだ親父とは古い付き合いでな。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 109
   },
   {
    "id": "17:1295",

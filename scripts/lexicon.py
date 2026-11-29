@@ -95,6 +95,7 @@ def gloss_pos(tags):
     if "pn" in tags: return "pronoun"
     if "conj" in tags: return "conjunction"
     if "int" in tags: return "interjection"
+    if "adj-pn" in tags: return "adnominal"
     if "exp" in tags: return "expression"
     if any(t.startswith("n") for t in tags): return "noun"
     return tags[0] if tags else ""

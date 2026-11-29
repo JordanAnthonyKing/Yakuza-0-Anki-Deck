@@ -25,6 +25,29 @@
   "extra_new": []
  },
  {
+  "order": 1652,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>あいつ</b>、もう来てもいい頃だが……",
+  "word": "あいつ",
+  "kanji": "彼奴",
+  "reading": "あいつ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "",
+  "uid": "0033111a",
+  "candidates": [
+   "(pronoun) he; she; that guy",
+   "(pronoun) that; that one; that thing"
+  ],
+  "id": "1:1652",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 0,
   "kind": "i+1",
   "standalone": false,
@@ -78,6 +101,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "お前",
    "抜ける"
   ]
  },
@@ -109,7 +133,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
+ },
+ {
+  "order": 1653,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "兄弟……　<b>お前</b>が組を抜けると言ったって、",
+  "word": "お前",
+  "kanji": "",
+  "reading": "おまえ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "錦山",
+  "uid": "00331122",
+  "candidates": [
+   "(pronoun) you",
+   "(noun) before (a god, nobleman, etc.); in front of"
+  ],
+  "id": "1:1653",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 2,
@@ -137,6 +186,28 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1654,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>俺</b>はここで待ってる。",
+  "word": "俺",
+  "kanji": "",
+  "reading": "おれ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "錦山",
+  "uid": "00331122",
+  "candidates": [
+   "(pronoun) I; me"
+  ],
+  "id": "1:1654",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 3,
@@ -237,7 +308,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "てめえ"
+  ]
+ },
+ {
+  "order": 1655,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "だったら<b>てめえ</b>の足で情報かき集めてこいや！",
+  "word": "てめえ",
+  "kanji": "手前",
+  "reading": "てめえ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "とある組織の幹部組員",
+  "uid": "003311ce",
+  "candidates": [
+   "(pronoun) you",
+   "(pronoun) I; me; oneself; myself"
+  ],
+  "id": "1:1655",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 6,
@@ -369,7 +465,31 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "我が"
+  ]
+ },
+ {
+  "order": 1657,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "部長、このビルに<b>我が</b>社の神室町店が",
+  "word": "我が",
+  "kanji": "",
+  "reading": "わが",
+  "meaning": "",
+  "pos": "adnominal",
+  "chapter": 1,
+  "speaker": "",
+  "uid": "003311d1",
+  "candidates": [
+   "(adnominal) my; our; one's own"
+  ],
+  "id": "1:1657",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 11,
@@ -425,7 +545,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "こんな"
+  ]
  },
  {
   "order": 13,
@@ -690,7 +812,10 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そんな",
+   "俺"
+  ]
  },
  {
   "order": 23,
@@ -1083,7 +1208,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そいつ"
+  ]
+ },
+ {
+  "order": 1666,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "おい……　ヤクザじゃねえのか？　<b>そいつ</b>。",
+  "word": "そいつ",
+  "kanji": "其奴",
+  "reading": "そいつ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "ケンジくん",
+  "uid": "0133111b",
+  "candidates": [
+   "(pronoun) he; she; that person; that guy",
+   "(pronoun) that; that one; that thing"
+  ],
+  "id": "1:1666",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 39,
@@ -1241,7 +1391,8 @@
   "unit_kind": "phrase",
   "needs_gloss": true,
   "extra_new": [
-   "しっかし"
+   "しっかし",
+   "お前"
   ]
  },
  {
@@ -1373,7 +1524,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "こんな"
+  ]
  },
  {
   "order": 50,
@@ -1475,7 +1628,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 54,
@@ -1552,7 +1707,9 @@
   "kanji": "",
   "unit_kind": "term",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 57,
@@ -1604,7 +1761,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 59,
@@ -1789,6 +1948,28 @@
   "unit_kind": "compound",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1667,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>おめえ</b>こそガキってなんらぁ！",
+  "word": "おめえ",
+  "kanji": "",
+  "reading": "おめえ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "今時の青年",
+  "uid": "01331121",
+  "candidates": [
+   "(pronoun) you"
+  ],
+  "id": "1:1667",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 66,
@@ -2232,7 +2413,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 83,
@@ -2278,7 +2461,31 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そんな"
+  ]
+ },
+ {
+  "order": 1658,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "いつの間にか<b>大した</b>顔じゃねえか、錦。",
+  "word": "大した",
+  "kanji": "",
+  "reading": "たいした",
+  "meaning": "",
+  "pos": "adnominal",
+  "chapter": 1,
+  "speaker": "桐生",
+  "uid": "01331121",
+  "candidates": [
+   "(adnominal) considerable; great; important; significant"
+  ],
+  "id": "1:1658",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 86,
@@ -2423,7 +2630,31 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "いろんな"
+  ]
+ },
+ {
+  "order": 1659,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>いろんな</b>女連れてくとそれだけで小遣いくれるし、",
+  "word": "いろんな",
+  "kanji": "色んな",
+  "reading": "いろんな",
+  "meaning": "",
+  "pos": "adnominal",
+  "chapter": 1,
+  "speaker": "錦山",
+  "uid": "01331121",
+  "candidates": [
+   "(adnominal) various; a variety of; all sorts of; many (different)"
+  ],
+  "id": "1:1659",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 91,
@@ -2504,7 +2735,9 @@
   "kanji": "嵌める",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 648,
@@ -2854,7 +3087,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 106,
@@ -2880,7 +3115,10 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "テメェ",
+   "テメェ"
+  ]
  },
  {
   "order": 107,
@@ -2910,7 +3148,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "あんな"
+  ]
  },
  {
   "order": 108,
@@ -2989,7 +3229,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "んな"
+  ]
  },
  {
   "order": 111,
@@ -3164,7 +3406,31 @@
   "kanji": "積もり",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
+ },
+ {
+  "order": 1660,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "まずは<b>オラ</b>から行くよぉ！",
+  "word": "オラ",
+  "kanji": "己",
+  "reading": "おら",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "カモジ",
+  "uid": "01331121",
+  "candidates": [
+   "(pronoun) I; me"
+  ],
+  "id": "1:1660",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 119,
@@ -3399,7 +3665,9 @@
   "kanji": "",
   "unit_kind": "compound",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "こんな"
+  ]
  },
  {
   "order": 128,
@@ -3424,7 +3692,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "テメェ"
+  ]
  },
  {
   "order": 129,
@@ -3531,6 +3801,32 @@
   "extra_new": []
  },
  {
+  "order": 1661,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "それじゃ、<b>そっち</b>に行ってみるか。",
+  "word": "そっち",
+  "kanji": "其方",
+  "reading": "そっち",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "桐生",
+  "uid": "01331121",
+  "candidates": [
+   "(pronoun) that way; that direction",
+   "(pronoun) there",
+   "(pronoun) that (one)",
+   "(pronoun) you; your family; your company",
+   "(pronoun) that person"
+  ],
+  "id": "1:1661",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 133,
   "kind": "i+1",
   "standalone": false,
@@ -3607,7 +3903,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 137,
@@ -3866,7 +4164,9 @@
   "kanji": "",
   "unit_kind": "compound",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 148,
@@ -3892,7 +4192,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "まぁ"
+  ]
  },
  {
   "order": 149,
@@ -3919,7 +4221,9 @@
   "kanji": "兎に角",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 150,
@@ -4230,7 +4534,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 163,
@@ -4260,7 +4566,10 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前",
+   "俺"
+  ]
  },
  {
   "order": 164,
@@ -4495,7 +4804,9 @@
   "kanji": "取りあえず",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 173,
@@ -4676,7 +4987,9 @@
   "kanji": "何故",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 180,
@@ -4887,7 +5200,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 188,
@@ -5074,7 +5389,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 195,
@@ -5178,7 +5495,10 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前",
+   "そいつ"
+  ]
  },
  {
   "order": 199,
@@ -5205,7 +5525,9 @@
   "kanji": "上手い",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 200,
@@ -5231,7 +5553,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 201,
@@ -5264,7 +5588,7 @@
   "sentence": "その<b>直系</b>堂島組でのしあがったとなりゃ",
   "word": "直系",
   "reading": "ちょっけい",
-  "meaning": "direct descent; direct line",
+  "meaning": "directly affiliated (a family answering straight to the clan's head, e.g. 東城会直系 堂島組)",
   "pos": "noun",
   "chapter": 1,
   "speaker": "久瀬",
@@ -5278,7 +5602,7 @@
   "old_word": "直系",
   "old_reading": "ちょっけい",
   "kanji": "",
-  "unit_kind": "word",
+  "unit_kind": "term",
   "needs_gloss": false,
   "extra_new": []
  },
@@ -5305,7 +5629,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "たいした"
+  ]
  },
  {
   "order": 204,
@@ -5357,7 +5683,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 206,
@@ -5596,7 +5924,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 216,
@@ -5675,7 +6005,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "こいつ"
+  ]
+ },
+ {
+  "order": 1663,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "銃で殺されていた。もちろん<b>こいつ</b>が",
+  "word": "こいつ",
+  "kanji": "此奴",
+  "reading": "こいつ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "柏木",
+  "uid": "01331143",
+  "candidates": [
+   "(pronoun) he; she; this fellow; this guy",
+   "(pronoun) this; this one; this thing"
+  ],
+  "id": "1:1663",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 219,
@@ -5700,7 +6055,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 1650,
@@ -5832,7 +6189,31 @@
   "kanji": "障り",
   "unit_kind": "word",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "ほんの"
+  ]
+ },
+ {
+  "order": 1664,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "お前らが知っているのは<b>ほんの</b>さわりだけだな？",
+  "word": "ほんの",
+  "kanji": "本の",
+  "reading": "ほんの",
+  "meaning": "",
+  "pos": "adnominal",
+  "chapter": 1,
+  "speaker": "柏木",
+  "uid": "01331143",
+  "candidates": [
+   "(adnominal) mere; only; just; slight"
+  ],
+  "id": "1:1664",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 224,
@@ -6129,7 +6510,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 235,
@@ -6295,7 +6678,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 240,
@@ -6500,7 +6885,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 248,
@@ -6551,7 +6938,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 250,
@@ -6579,7 +6968,10 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺",
+   "俺"
+  ]
  },
  {
   "order": 251,
@@ -6604,7 +6996,9 @@
   "kanji": "安和",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 252,
@@ -6632,7 +7026,9 @@
   "kanji": "羽目",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 253,
@@ -6739,7 +7135,9 @@
   "kanji": "止す",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そんな"
+  ]
  },
  {
   "order": 257,
@@ -6765,7 +7163,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 258,
@@ -6907,6 +7307,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "俺",
    "腹が減る"
   ]
  },
@@ -7013,7 +7414,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 267,
@@ -7039,7 +7442,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 268,
@@ -7065,7 +7470,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "てめえ"
+  ]
  },
  {
   "order": 269,
@@ -7120,7 +7527,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 271,
@@ -7381,7 +7790,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 281,
@@ -7507,7 +7918,34 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "あっち"
+  ]
+ },
+ {
+  "order": 1665,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "このままじゃ“<b>あっち</b>の仕事”に支障がでちまう。",
+  "word": "あっち",
+  "kanji": "彼方",
+  "reading": "あっち",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 1,
+  "speaker": "阿波野",
+  "uid": "0133119a",
+  "candidates": [
+   "(pronoun) that way; that direction; over there; yonder",
+   "(pronoun) that (one)",
+   "(pronoun) that person",
+   "(pronoun) there; over there; foreign country (esp. a Western nation)"
+  ],
+  "id": "1:1665",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 286,
@@ -7768,6 +8206,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "テメェ",
    "詰める"
   ]
  },
@@ -7798,7 +8237,9 @@
   "kanji": "舐める",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "てめえ"
+  ]
  },
  {
   "order": 296,
@@ -7930,7 +8371,9 @@
   "kanji": "使い物",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "てめえ"
+  ]
  },
  {
   "order": 301,
@@ -8005,7 +8448,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "コイツ"
+  ]
  },
  {
   "order": 304,
@@ -8084,7 +8529,10 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺",
+   "お前"
+  ]
  },
  {
   "order": 307,
@@ -8214,6 +8662,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "俺",
    "身"
   ]
  },
@@ -8266,7 +8715,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 314,
@@ -8454,7 +8905,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 320,
@@ -8569,7 +9022,9 @@
   "kanji": "差し",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 324,
@@ -8599,7 +9054,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 325,
@@ -8652,7 +9109,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 327,
@@ -8939,7 +9398,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "とある"
+  ]
+ },
+ {
+  "order": 1656,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>とある</b>組織の幹部組員",
+  "word": "とある",
+  "kanji": "",
+  "reading": "とある",
+  "meaning": "",
+  "pos": "adnominal",
+  "chapter": 1,
+  "speaker": "",
+  "uid": "003311ce",
+  "candidates": [
+   "(adnominal, とある) a certain ...",
+   "(verb, とある) it says ...; it reads ...; ... is written"
+  ],
+  "id": "1:1656",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 337,
@@ -8965,7 +9449,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "とある"
+  ]
  },
  {
   "order": 338,
@@ -9664,7 +10150,9 @@
   "kanji": "",
   "unit_kind": "compound",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "とんだ"
+  ]
  },
  {
   "order": 364,
@@ -10982,6 +11470,7 @@
   "unit_kind": "phrase",
   "needs_gloss": true,
   "extra_new": [
+   "ま",
    "当たる"
   ]
  },
@@ -11013,7 +11502,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "ま"
+  ]
  },
  {
   "order": 416,
@@ -11354,6 +11845,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "俺",
    "取柄",
    "腕っぷし"
   ]
@@ -11382,6 +11874,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "俺",
    "腕っぷし"
   ]
  },
@@ -11408,7 +11901,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 431,
@@ -11569,7 +12064,8 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
-   "ライター"
+   "ライター",
+   "俺"
   ]
  },
  {
@@ -11596,7 +12092,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 439,
@@ -12834,6 +13332,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "俺",
    "めでたい"
   ]
  },
@@ -12861,7 +13360,9 @@
   "kanji": "目出度い",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 486,
@@ -13129,6 +13630,7 @@
   "unit_kind": "compound",
   "needs_gloss": true,
   "extra_new": [
+   "俺",
    "黙る"
   ]
  },
@@ -13155,7 +13657,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 497,
@@ -14986,7 +15490,9 @@
   "kanji": "",
   "unit_kind": "compound",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 567,
@@ -15277,6 +15783,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "そいつ",
    "転売",
    "腹"
   ]
@@ -15305,6 +15812,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "そいつ",
    "腹"
   ]
  },
@@ -15765,6 +16273,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "こいつ",
    "晴らす"
   ]
  },
@@ -15793,7 +16302,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "こいつ"
+  ]
  },
  {
   "order": 597,
@@ -15976,7 +16487,9 @@
   "kanji": "選りによって",
   "unit_kind": "phrase",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 604,
@@ -16053,7 +16566,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 608,
@@ -16079,7 +16594,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "てめえ"
+  ]
  },
  {
   "order": 609,
@@ -16212,7 +16729,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "俺"
+  ]
  },
  {
   "order": 614,
@@ -16238,6 +16757,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "オラ",
    "跨ぐ"
   ]
  },
@@ -16265,7 +16785,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "オラ"
+  ]
  },
  {
   "order": 616,
@@ -16291,7 +16813,10 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前",
+   "俺"
+  ]
  },
  {
   "order": 617,
@@ -16487,6 +17012,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "お前",
    "認める"
   ]
  },
@@ -16518,7 +17044,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お前"
+  ]
  },
  {
   "order": 625,
@@ -16656,7 +17184,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "なんせ"
+  ]
  },
  {
   "order": 632,

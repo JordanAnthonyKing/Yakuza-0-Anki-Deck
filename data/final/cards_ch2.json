@@ -998,7 +998,31 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "我々"
+  ]
+ },
+ {
+  "order": 1301,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "あなたが<b>我々</b>と手を結ぶことを、",
+  "word": "我々",
+  "kanji": "",
+  "reading": "われわれ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 2,
+  "speaker": "立華",
+  "uid": "013311b5",
+  "candidates": [
+   "(pronoun) we"
+  ],
+  "id": "2:1301",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 31,
@@ -1429,7 +1453,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "こんな"
+  ]
  },
  {
   "order": 45,
@@ -1532,7 +1558,9 @@
   "kanji": "かけがえの無い",
   "unit_kind": "phrase",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "我々"
+  ]
  },
  {
   "order": 49,
@@ -5870,6 +5898,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "我々",
    "争奪戦"
   ]
  },
@@ -5896,7 +5925,9 @@
   "kanji": "",
   "unit_kind": "compound",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "我々"
+  ]
  },
  {
   "order": 215,

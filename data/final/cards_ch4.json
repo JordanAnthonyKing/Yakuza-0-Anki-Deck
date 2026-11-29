@@ -411,6 +411,33 @@
   "extra_new": []
  },
  {
+  "order": 1323,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "なんや<b>ワレ</b>、邪魔すんなや！",
+  "word": "ワレ",
+  "kanji": "我",
+  "reading": "われ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 4,
+  "speaker": "巨漢のヤクザ",
+  "uid": "0102223b",
+  "candidates": [
+   "(pronoun, 我・われ) I; me",
+   "(pronoun, 我・われ) oneself",
+   "(pronoun, 我・われ) you",
+   "(noun, 割れ・われ) broken piece",
+   "(noun, 割れ・われ) below (a certain level, point, quantity, etc.); dropping below",
+   "(noun, 割れ・われ) illegal downloading and distribution of commercial software; warez"
+  ],
+  "id": "4:1323",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 12,
   "kind": "i+1",
   "standalone": false,
@@ -600,7 +627,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "とんだ"
+  ]
  },
  {
   "order": 19,
@@ -711,7 +740,9 @@
   "kanji": "捕まる",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "んな"
+  ]
  },
  {
   "order": 23,
@@ -1048,7 +1079,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "まぁ"
+  ]
  },
  {
   "order": 38,
@@ -1129,6 +1162,8 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "そ",
+   "ま",
    "甲斐がある"
   ]
  },
@@ -1939,7 +1974,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "まぁ"
+  ]
  },
  {
   "order": 75,
@@ -3189,7 +3226,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "ま"
+  ]
  },
  {
   "order": 124,
@@ -3345,7 +3384,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "まぁ"
+  ]
  },
  {
   "order": 130,
@@ -3820,7 +3861,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "まぁ"
+  ]
  },
  {
   "order": 151,
@@ -3981,7 +4024,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "まぁ"
+  ]
  },
  {
   "order": 157,

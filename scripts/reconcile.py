@@ -227,7 +227,7 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
             pos_of = {}
             for k, c2 in enumerate(out):
                 if c2["status"] in ("keep", "repoint"):
-                    pos_of.setdefault((c2["word"], norm_reading(c2["reading"])), k)
+                    pos_of.setdefault(ukey(c2), k)     # same key as the words on a line (ペーパー -> ぺーぱー)
                     if c2.get("kanji"):
                         pos_of.setdefault((c2["kanji"], norm_reading(c2["reading"])), k)
             line_idx = {}
@@ -236,7 +236,7 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
             card_line = [line_idx.get(line_key(c2["uid"], plain(c2["sentence"])), 10 ** 9) for c2 in out]
             carded = {plain(c2["sentence"]) for c2 in out}
             spine = story_spine(card_line)
-            best = {}
+            cands = []                              # (line, text, story slot, new words)
             for idx, r in enumerate(dia.get(str(ch), [])):
                 text = strip_orphan_brackets(r["line"])
                 if not text or re.search(r"[#~_]|置換", text):
@@ -244,35 +244,53 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
                 # story order too: not before the cards of earlier lines
                 p_script = next((k for k in spine if card_line[k] > idx), len(out))
                 news = [x for x in analyze(text, know_start) if not x["known_loose"] and x["counts"]]
-                for u in news:
-                    if ukey(u) in skip_keys or not (u["word"] in wanted or u.get("kanji") in insert_only):
+                if news:
+                    cands.append((r, text, p_script, news))
+            # in rounds: a word whose line also holds another word being (re)taught waits for
+            # that word's new card and goes after it (身 on a line with 俺, once 俺 has a card)
+            placed, inserts, rnd = {}, [], 0         # word key -> (slot, round) of its new card
+            while True:
+                best = {}
+                for r, text, p_script, news in cands:
+                    for u in news:
+                        if ukey(u) in skip_keys or not (u["word"] in wanted or u.get("kanji") in insert_only):
+                            continue
+                        if text in carded and u.get("kanji") not in insert_only and u["word"] not in insert_only:
+                            continue            # don't stack a re-teach onto a line that has a card
+                        # one card per word, whatever the spelling (大した / たいした)
+                        k = (u.get("kanji") or hira(u["word"]), norm_reading(u["reading"]))
+                        if k in placed:
+                            continue
+                        others = {ukey(x) for x in news} - {ukey(u)}
+                        if not all(o in pos_of or o in placed for o in others):
+                            continue
+                        p = max([pos_of[o] + 1 if o in pos_of else placed[o][0] for o in others] + [p_script])
+                        if k not in best or p < best[k][0]:
+                            best[k] = (p, r, text, u)
+                if not best:
+                    break
+                for key, (p, r, text, u) in best.items():
+                    r_ = norm_reading(u["reading"])
+                    for k in (key, ukey(u), (hira(u["reading"]), r_)):
+                        placed.setdefault(k, (p, rnd))
+                    lk = line_key(r["uid"], text)
+                    order = ids.get(ch, lk, u["word"], max(c["order"] for c in locked) + 1000)
+                    if f"{ch}:{order}" in overrides.get("_skip_insert", {}):
                         continue
-                    if text in carded and u.get("kanji") not in insert_only and u["word"] not in insert_only:
-                        continue                # don't stack a re-teach onto a line that has a card
-                    others = {ukey(x) for x in news} - {ukey(u)}
-                    if not all(k in pos_of for k in others):
-                        continue
-                    p = max([pos_of[k] + 1 for k in others] + [p_script])
-                    if ukey(u) not in best or p < best[ukey(u)][0]:
-                        best[ukey(u)] = (p, r, text, u)
-            inserts = []
-            for key, (p, r, text, u) in best.items():
-                lk = line_key(r["uid"], text)
-                order = ids.get(ch, lk, u["word"], max(c["order"] for c in locked) + 1000)
-                if f"{ch}:{order}" in overrides.get("_skip_insert", {}):
-                    continue
-                card = {"order": order, "kind": "i+1", "standalone": False,
-                        "sentence": with_bold(text, u["start"], u["end"]), "word": u["word"],
-                        "kanji": u.get("kanji", ""), "reading": u["reading"], "meaning": u.get("meaning", ""),
-                        "pos": u["pos"], "chapter": ch, "speaker": r.get("speaker") or "",
-                        "uid": r["uid"], "candidates": u["candidates"], "id": f"{ch}:{order}",
-                        "status": "new", "why": u["why"], "unit_kind": u["kind"],
-                        "needs_gloss": not u.get("meaning")}
-                inserts.append((p, card))
-                know.learn(u, card["id"]); taught_keys.add(ukey(u))
-                rows.append({"id": card["id"], "status": "new", "new": u["word"], "new_reading": u["reading"],
-                             "line": text, "unit_kind": u["kind"], "why": u["why"], "after": p})
-            for p, card in sorted(inserts, key=lambda pc: (-pc[0], pc[1]["order"])):
+                    card = {"order": order, "kind": "i+1", "standalone": False,
+                            "sentence": with_bold(text, u["start"], u["end"]), "word": u["word"],
+                            "kanji": u.get("kanji", ""), "reading": u["reading"], "meaning": u.get("meaning", ""),
+                            "pos": u["pos"], "chapter": ch, "speaker": r.get("speaker") or "",
+                            "uid": r["uid"], "candidates": u["candidates"], "id": f"{ch}:{order}",
+                            "status": "new", "why": u["why"], "unit_kind": u["kind"],
+                            "needs_gloss": not u.get("meaning")}
+                    inserts.append((p, rnd, card))
+                    know.learn(u, card["id"]); taught_keys.add(ukey(u))
+                    rows.append({"id": card["id"], "status": "new", "new": u["word"], "new_reading": u["reading"],
+                                 "line": text, "unit_kind": u["kind"], "why": u["why"], "after": p})
+                rnd += 1
+            # same slot: earlier rounds first (out.insert puts the later call in front)
+            for p, _, card in sorted(inserts, key=lambda x: (-x[0], -x[1], x[2]["order"])):
                 out.insert(p, card)
         # a card teaching an already-known word stays only when it is its line's sole card (a
         # little extra sentence coverage); otherwise the line is covered and it retires
@@ -307,6 +325,12 @@ def main():
               f"  | flagged known {f['known_kept']:3} sense {f['sense_check']:2}"
               f"  i+2 {sum(1 for r in rows if r.get('i+2')):3}")
     print("TOTAL", dict(total))
+    for ch, out in decks.items():            # a built card must never vanish: its note is in someone's Anki
+        prev = os.path.join(FINAL, f"cards_ch{ch}.json")
+        if os.path.exists(prev):
+            gone = {c["id"] for c in json.load(open(prev, encoding="utf-8"))} - {c["id"] for c in out}
+            if gone:
+                print(f"WARNING ch{ch}: cards from the previous build are gone: {sorted(gone)}")
     if not REPORT:
         os.makedirs(FINAL, exist_ok=True)
         for ch, out in decks.items():

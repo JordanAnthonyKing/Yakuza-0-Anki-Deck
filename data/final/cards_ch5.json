@@ -1647,6 +1647,31 @@
   "extra_new": []
  },
  {
+  "order": 1369,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "……<b>おかしな</b>話だろ？　結局ビルの買い手は",
+  "word": "おかしな",
+  "kanji": "可笑しな",
+  "reading": "おかしな",
+  "meaning": "",
+  "pos": "adnominal",
+  "chapter": 5,
+  "speaker": "尾田",
+  "uid": "01331210",
+  "candidates": [
+   "(adnominal) funny; amusing; comical; laughable",
+   "(adnominal) strange; odd; funny; peculiar",
+   "(adnominal) wrong; unsuitable; improper; inappropriate",
+   "(adnominal) suspicious"
+  ],
+  "id": "5:1369",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 61,
   "kind": "i+1",
   "standalone": false,
@@ -7049,7 +7074,8 @@
   "unit_kind": "word",
   "needs_gloss": true,
   "extra_new": [
-   "導く"
+   "導く",
+   "彼氏"
   ]
  },
  {
@@ -7076,7 +7102,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "彼氏"
+  ]
  },
  {
   "order": 269,

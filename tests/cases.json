@@ -279,6 +279,54 @@
     "reading": "からのひとつぼ",
     "kind": "term"
    }
+  },
+  {
+   "id": "39 pronouns are words that get taught (そいつ was never carded)",
+   "text": "おい……　ヤクザじゃねえのか？　そいつ。",
+   "unit": "そいつ",
+   "expect": {
+    "word": "そいつ",
+    "reading": "そいつ",
+    "gloss": "that guy"
+   }
+  },
+  {
+   "id": "40 adnominals (連体詞) are words: たいした = 大した",
+   "text": "たいした出世だ。",
+   "unit": "たいした",
+   "expect": {
+    "word": "たいした",
+    "kanji": "大した",
+    "reading": "たいした",
+    "gloss": "considerable"
+   }
+  },
+  {
+   "id": "41 basic adnominals (この) are known from the start",
+   "text": "この街に来んのは初めてか？",
+   "unit": "この",
+   "expect": {
+    "absent": true
+   }
+  },
+  {
+   "id": "42 a hiragana word reads as written: そっち, not 其方's first reading そちら",
+   "text": "それじゃ、そっちに行ってみるか。",
+   "unit": "そっち",
+   "expect": {
+    "word": "そっち",
+    "reading": "そっち"
+   }
+  },
+  {
+   "id": "43 直系 is the yakuza sense: directly affiliated family",
+   "text": "その直系堂島組でのしあがったとなりゃ",
+   "unit": "直系",
+   "expect": {
+    "word": "直系",
+    "kind": "term",
+    "gloss": "affiliated"
+   }
   }
  ],
  "highlight": [

@@ -2340,7 +2340,31 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
+ },
+ {
+  "order": 1298,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>お主</b>にひとつ、頼みがある。",
+  "word": "お主",
+  "kanji": "",
+  "reading": "おぬし",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 17,
+  "speaker": "米木",
+  "uid": "01331531",
+  "candidates": [
+   "(pronoun) you (when referring to one's equals or inferiors)"
+  ],
+  "id": "17:1298",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 85,
@@ -2417,7 +2441,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
  },
  {
   "order": 88,
@@ -2493,7 +2519,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
  },
  {
   "order": 91,
@@ -2904,7 +2932,8 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
-   "ちょうど今"
+   "ちょうど今",
+   "お主"
   ]
  },
  {
@@ -2952,6 +2981,28 @@
   "why": "no word here under the rules",
   "old_word": "楓",
   "old_reading": "かえで"
+ },
+ {
+  "order": 1299,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>あやつ</b>の死んだ親父とは古い付き合いでな。",
+  "word": "あやつ",
+  "kanji": "彼奴",
+  "reading": "あやつ",
+  "meaning": "",
+  "pos": "pronoun",
+  "chapter": 17,
+  "speaker": "米木",
+  "uid": "01331531",
+  "candidates": [
+   "(pronoun) he; she; that guy"
+  ],
+  "id": "17:1299",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 108,
@@ -3056,7 +3107,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
  },
  {
   "order": 112,
@@ -3112,7 +3165,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
  },
  {
   "order": 114,
@@ -3326,7 +3381,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
  },
  {
   "order": 122,
@@ -3351,7 +3408,9 @@
   "kanji": "",
   "unit_kind": "compound",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
  },
  {
   "order": 1295,
@@ -3558,7 +3617,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
  },
  {
   "order": 130,
@@ -4616,7 +4677,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "てめぇ"
+  ]
  },
  {
   "order": 171,
@@ -6216,6 +6279,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "お主",
    "逸材"
   ]
  },
@@ -6242,7 +6306,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "お主"
+  ]
  },
  {
   "order": 231,
@@ -7285,7 +7351,9 @@
   "kanji": "",
   "unit_kind": "compound",
   "needs_gloss": true,
-  "extra_new": []
+  "extra_new": [
+   "まぁ"
+  ]
  },
  {
   "order": 269,

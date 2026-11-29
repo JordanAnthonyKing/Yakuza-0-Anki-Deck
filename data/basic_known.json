@@ -1,0 +1,9 @@
+{
+ "_doc": "Words known from the start that known_words.json (built from the N5/N4 decks) misses because those decks never list them on their own. Loaded by analyze.Knowledge.",
+ "words": [
+  "この",
+  "その",
+  "あの",
+  "どの"
+ ]
+}

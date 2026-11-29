@@ -41,14 +41,14 @@ import fugashi
 from lexicon import lexicon, hira, norm_reading, has_reading, pos_fits, candidates, gloss_pos
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
-CONTENT = {"名詞", "動詞", "形容詞", "形状詞", "副詞", "代名詞", "接続詞"}
+CONTENT = {"名詞", "動詞", "形容詞", "形状詞", "副詞", "代名詞", "接続詞", "連体詞"}
 SKIP_POS2 = {"固有名詞", "数詞", "非自立可能"}
 STOPLEMMA = set("そう こう ああ どう よう もの こと の ん さん ちゃん くん さ ため 方 事 物 訳 為".split())
 FUNC = {"助詞", "助動詞", "接尾辞", "補助記号", "記号", "空白"}
 KATA_RE = re.compile(r"^[ァ-ヶー・ッ]+$")
 KANA_RE = re.compile(r"^[ぁ-んァ-ヶーッっ～〜]+$")
 PRIORITY = {"代名詞": "pn", "接続詞": "conj", "感動詞": "int", "副詞": "adv", "動詞": "v",
-            "形容詞": "adj-i", "形状詞": "adj-na"}
+            "形容詞": "adj-i", "形状詞": "adj-na", "連体詞": "adj-pn"}
 
 _tagger = None
 def tagger():
@@ -78,6 +78,8 @@ class Knowledge:
             self.pre_readings = {norm_reading(r) for r in pre["readings"]}
         else:
             self.pre_readings = set()
+        # basics the N5/N4 decks never list on their own (この, その): known from the start
+        self.words.update(w for w in _load("basic_known.json", {}).get("words", []))
         self.block = set()
         for e in _load("name_block.json", []):
             if e.get("surface"):
@@ -416,6 +418,9 @@ def _unit(t, entries, kind, why, know, start=None, end=None, surface=None, text=
         loan = _is_kata(e0["kana"][0]) if e0["kana"] else False
         reading = (written if written in e0["kana"] else reading) if loan and _is_kata(written) \
             else hira(reading)
+        if re.fullmatch(r"[ぁ-んー]+", written) and written in map(hira, e0["kana"]) \
+                and t["p1"] not in ("動詞", "形容詞"):
+            reading = written                  # a hiragana word reads as written: そっち, not 其方's そちら
     reading = reading or t["lform"] or t["kana"]
     kanji = ""
     if e0 and e0["kanji"] and written not in e0["kanji"]:
@@ -605,7 +610,7 @@ def analyze(text, know=None, keep_known=True):
                               "kind": kind, "candidates": candidates(es),
                               "meaning": "", "known": know.knows([word], reading),
                               "why": f"{kind} {form} covers {', '.join(u['word'] for u in new_parts) or 'curated'}",
-                              # pronoun + plural (あいつら, 俺ら) never counts, like the pronoun
+                              # pronoun + plural (あいつら, 俺ら) never counts: the pronoun itself is taught
                               "counts": not any(a["p1"] == "代名詞" for a in span)})
                 i = j; continue
         if is_content[i]:
@@ -632,8 +637,6 @@ def analyze(text, know=None, keep_known=True):
         u.setdefault("counts", True)
         u.setdefault("forms", [u["word"]] + ([u["kanji"]] if u.get("kanji") else []))
         u.setdefault("lemma", u["word"])
-        if u["pos"] == "pronoun" and u["kind"] == "word":
-            u["counts"] = False                 # pronouns never counted (ワシ keeps its card)
         # the old builder's looser test (any matching reading): used for COUNTING new words, so
         # basic words it treated as known (気, 時, 者) don't suddenly flood the decks
         u["known_loose"] = u["known"] or (u["kind"] in ("word", "noise") and (
