@@ -111,9 +111,16 @@ def full_line(full, sent):
 from deck_names import chapter as chapter_deck
 deck = genanki.Deck(2059400110 + lo, chapter_deck(lo) + (" (pilot)" if subset else ""))
 n_eng = n_off = added = 0
+# a retired card ships in ONE release (tag + banner, so people can delete it); after that it
+# is left out, or every later import would re-add the notes people deleted
+_rs = os.path.join(DATA, "retired_shipped.json")
+shipped = {i for k, v in (json.load(open(_rs, encoding="utf-8")) if os.path.exists(_rs) else {}).items()
+           if not k.startswith("_") for i in v}
 for c in cards:
     key = str(c["order"])
     retired = c.get("status") == "retire"
+    if retired and (c.get("id") or f"{lo}:{key}") in shipped:
+        continue
     if reconciled:
         cid = c.get("id") or f"{lo}:{key}"
         pv = polish_v2.get(cid) or {}
