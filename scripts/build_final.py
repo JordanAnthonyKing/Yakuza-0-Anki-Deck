@@ -60,15 +60,16 @@ MODEL = genanki.Model(
         # never an existing card's scheduling, so it can't suspend a card you already study
         "qfmt": '{{#Retired}}<div class="retired">{{Retired}}</div>{{/Retired}}'
                 '<div class="sent">{{Sentence}}</div><div class="spk">{{Speaker}} · Ch.{{Chapter}}</div>',
-        # back repeats the sentence with ruby that shows per word on hover (tap on mobile)
+        # back repeats the sentence with ruby that shows per word on hover (tap on mobile),
+        # its translations directly beneath it (user's layout, 2026-11-21), then the word
         "afmt": '{{#Retired}}<div class="retired">{{Retired}}</div>{{/Retired}}'
                 '<div class="sent rb">{{SentenceFurigana}}</div>'
+                '<div class="eng">{{English}}</div>'
+                '{{#Official}}<div class="official">official: {{Official}}</div>{{/Official}}'
                 '<div class="spk">{{Speaker}} · Ch.{{Chapter}}</div>'
                 '<hr id="answer"><div class="word">{{furigana:Furigana}}</div>'
                 '{{WordAudio}}<div class="mean">{{Meaning}}</div>'
                 '<div class="pos">{{POS}}</div>'
-                '<div class="eng">{{English}}</div>'
-                '{{#Official}}<div class="official">official: {{Official}}</div>{{/Official}}'
                 '{{#SentenceAudio}}<div class="full">{{FullLine}}</div>{{SentenceAudio}}{{/SentenceAudio}}',
     }],
     css=".card{font-family:'Meiryo','Yu Gothic',sans-serif;font-size:22px;text-align:center;color:#111;background:#fff}"
