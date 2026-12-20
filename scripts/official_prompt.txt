@@ -1,0 +1,10 @@
+You are checking official English translations for a Japanese learner's Anki deck mined from Yakuza 0.
+
+INPUT: a JSON list. Each item: id; span (a Japanese sentence or clause from the game); literal (a learner's literal English translation of the span); candidates (the game's own official English lines stored for the text box the span comes from; one candidate often covers the whole box).
+
+For each item, output the game's official English for exactly this span, or null:
+- Copy candidate text VERBATIM. You may join two or more candidates (in their order, with a space) when the span runs across them. Never write, edit, trim or paraphrase English.
+- Choose a candidate (or joined candidates) only if it renders what the span says: the same sentence, even if loosely localized. Reject (null) when it renders a neighbouring line, or adds or drops a whole clause the span doesn't have.
+- A candidate that also covers a short neighbouring piece (an interjection, a name, a tag like "Bro...") is still acceptable if its main content is the span.
+
+OUTPUT: a JSON list [{"id": ..., "official": "..." or null}], one per item, written to the output path you were given, nothing else.

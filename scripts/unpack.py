@@ -14,6 +14,8 @@ and word choice kept.
                          (data/unpack/in/ch<ch>_b<k>.json, ~size cards each; default 1, 40)
   merge <ch>             validate agent outputs (data/unpack/out/) into data/unpack/ch<ch>.json
   status                 per chapter: cards with a current output / cards
+  offprep / offmerge <ch> official-only pass for outputs that lost the game's English
+                         (data/unpack/off/; agent instructions scripts/official_prompt.txt)
 
 Each output carries a hash of what the agent saw (box texts, target, word): a card whose box
 or word changes is stale and goes back into prep. build_final.py uses an output only when its
@@ -302,6 +304,58 @@ def merge(ch):
     for b in bad:
         print("  REJECT", *b)
 
+# ---------------------------------------------------------------- official-only pass
+# For cards whose output has no official though the game's English for their lines exists
+# (outputs made before the prompt allowed one line's official to render a whole span).
+def offprep(ch):
+    done = load(os.path.join(U, f"ch{ch}.json"), {})
+    t = {}
+    for p in glob.glob(os.path.join(DATA, "translate", f"ch{ch}", "*.json")):
+        t.update(load(p, {}))
+    cards = {c["id"]: c for c in final(ch)}
+    ctx = {}
+    for p in glob.glob(os.path.join(U, "in", f"ch{ch}_b*.json")):
+        for it in load(p, []):
+            for c in it["cards"]:
+                ctx[c["id"]] = [l for b in it["context"] for l in b["lines"]]
+    out = []
+    for cid, o in done.items():
+        if o["official"] or cid not in cards:
+            continue
+        cand = [l["official"] for l in ctx.get(cid, []) if l.get("official")
+                and (l["line"].strip("（）　 ") in o["span"] or o["span"] in l["line"])]
+        e = t.get(str(cards[cid]["order"]), {})
+        if e.get("official_ok") and e.get("official"):
+            cand.append(e["official"].strip())
+        cand = list(dict.fromkeys(c.strip() for c in cand))
+        if cand:
+            out.append({"id": cid, "span": o["span"], "literal": o["literal"], "candidates": cand})
+    os.makedirs(os.path.join(U, "off"), exist_ok=True)
+    p = os.path.join(U, "off", f"in_ch{ch}.json")
+    json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{p} -> {p.replace('in_', 'out_')}  ({len(out)} cards)")
+
+def offmerge(ch):
+    p_out = os.path.join(U, f"ch{ch}.json")
+    done = load(p_out, {})
+    cand = {x["id"]: x["candidates"] for x in load(os.path.join(U, "off", f"in_ch{ch}.json"), [])}
+    n, bad = 0, []
+    for x in load(os.path.join(U, "off", f"out_ch{ch}.json"), []):
+        off = (x.get("official") or "").strip()
+        if not off or x["id"] not in done:
+            continue
+        pieces = cand.get(x["id"], [])
+        rest = off
+        for c in sorted(pieces, key=len, reverse=True):
+            rest = rest.replace(c, "")
+        if rest.strip(" ."):                    # not built only from the game's own lines
+            bad.append((x["id"], off)); continue
+        done[x["id"]]["official"] = off; n += 1
+    json.dump(done, open(p_out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"ch{ch}: {n} officials restored, {len(bad)} rejected (not verbatim game English)")
+    for b in bad:
+        print("  REJECT", *b)
+
 def status():
     for ch in chapters():
         done = load(os.path.join(U, f"ch{ch}.json"), {})
@@ -314,4 +368,4 @@ def status():
 
 if __name__ == "__main__":
     cmd, args = sys.argv[1], [int(a) for a in sys.argv[2:]]
-    {"prep": prep, "merge": merge, "status": status}[cmd](*args)
+    {"prep": prep, "merge": merge, "status": status, "offprep": offprep, "offmerge": offmerge}[cmd](*args)
