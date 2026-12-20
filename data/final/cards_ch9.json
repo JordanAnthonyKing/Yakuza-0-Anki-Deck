@@ -228,7 +228,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そんな"
+  ]
  },
  {
   "order": 10,
@@ -595,7 +597,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "どんなに"
+  ]
  },
  {
   "order": 24,
@@ -773,7 +777,7 @@
   ],
   "id": "9:30",
   "status": "keep",
-  "why": "sense-divergent reteach",
+  "why": "",
   "old_word": "羽目",
   "old_reading": "はめ",
   "kanji": "",

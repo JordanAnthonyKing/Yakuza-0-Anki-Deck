@@ -2211,7 +2211,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そんな"
+  ]
  },
  {
   "order": 84,
@@ -3729,6 +3731,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "そんな",
    "とらわれる"
   ]
  },
@@ -3863,6 +3866,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "そんな",
    "身体"
   ]
  },
@@ -5439,8 +5443,8 @@
   "order": 205,
   "kind": "grp2",
   "standalone": false,
-  "sentence": "ここに匿えば禍（<b>わざわい</b>）の種になる。",
-  "word": "わざわい",
+  "sentence": "ここに匿えば<b>禍（わざわい）</b>の種になる。",
+  "word": "禍",
   "reading": "わざわい",
   "meaning": "disaster; calamity; misfortune; trouble",
   "pos": "noun",
@@ -5451,15 +5455,14 @@
    "(noun) disaster; calamity; misfortune; trouble"
   ],
   "id": "10:205",
-  "status": "keep",
+  "status": "repoint",
   "why": "",
   "old_word": "災い",
   "old_reading": "わざわい",
-  "kanji": "災い",
+  "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
-   "禍",
    "種"
   ]
  },
@@ -5488,9 +5491,7 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": [
-   "禍"
-  ]
+  "extra_new": []
  },
  {
   "order": 207,

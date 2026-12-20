@@ -280,7 +280,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そんな"
+  ]
  },
  {
   "order": 13,
@@ -332,7 +334,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そんな"
+  ]
  },
  {
   "order": 15,
@@ -1687,7 +1691,7 @@
   "order": 65,
   "kind": "grp2",
   "standalone": false,
-  "sentence": "盗みもやったし強盗（<b>たたき</b>）もやった。",
+  "sentence": "盗みもやったし<b>強盗（たたき）</b>もやった。",
   "word": "たたき",
   "reading": "たたき",
   "meaning": "robbery; extortion",
@@ -1705,11 +1709,11 @@
    "(noun, 三和土・たたき) hard-packed dirt (clay, gravel, etc.) floor; concrete floor"
   ],
   "id": "13:65",
-  "status": "keep",
+  "status": "repoint",
   "why": "",
   "old_word": "叩き",
   "old_reading": "たたき",
-  "kanji": "叩き",
+  "kanji": "強盗",
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []

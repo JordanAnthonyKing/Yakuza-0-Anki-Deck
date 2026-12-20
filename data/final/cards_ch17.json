@@ -3833,7 +3833,7 @@
   "order": 138,
   "kind": "i+1",
   "standalone": false,
-  "sentence": "・「武具」作成方法（<b>レシピ</b>）の入手",
+  "sentence": "・「武具」<b>作成方法（レシピ）</b>の入手",
   "word": "レシピ",
   "reading": "レシピ",
   "meaning": "how-to guide (e.g. for crafts)",
@@ -3847,11 +3847,11 @@
    "(noun) how-to guide (e.g. for crafts)"
   ],
   "id": "17:138",
-  "status": "keep",
+  "status": "repoint",
   "why": "",
   "old_word": "レシピ",
   "old_reading": "レシピ",
-  "kanji": "",
+  "kanji": "作成方法",
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
@@ -5557,7 +5557,7 @@
   "kind": "i+1",
   "standalone": false,
   "sentence": "埠頭（<b>ふとう</b>）までおいで。",
-  "word": "ふとう",
+  "word": "不当",
   "reading": "ふとう",
   "meaning": "unfair; unjust; wrongful; improper",
   "pos": "na-adjective",
@@ -5565,25 +5565,13 @@
   "speaker": "タツ姐",
   "uid": "01331576",
   "candidates": [
-   "(na-adjective, 不当・ふとう) unfair; unjust; wrongful; improper",
-   "(na-adjective, 不等・ふとう) inequality; disparity",
-   "(na-adjective, 不撓・ふとう) unbending; inflexible; tenacity; indomitableness",
-   "(noun, 不党・ふとう) nonparticipation",
-   "(noun, 不凍・ふとう) ice-free; anti-freeze",
-   "(noun, 埠頭・ふとう) pier; wharf; quay; dock",
-   "(noun, 斧頭・ふとう) axe-head; ax-head",
-   "(adj-no, 不倒・ふとう) impossible to knock over; unbeatable; indestructible",
-   "(noun, 符頭・ふとう) notehead"
+   "(na-adjective) unfair; unjust; wrongful; improper"
   ],
   "id": "17:202",
-  "status": "keep",
-  "why": "",
+  "status": "retire",
+  "why": "already taught (17:164)",
   "old_word": "不当",
-  "old_reading": "ふとう",
-  "kanji": "不当",
-  "unit_kind": "word",
-  "needs_gloss": false,
-  "extra_new": []
+  "old_reading": "ふとう"
  },
  {
   "order": 203,

@@ -49,13 +49,13 @@ READING_FIX = {"１日": "いちにち", "1日": "いちにち"}
 
 def _names():
     """Fixed readings, longest first: curated character/place names (unidic misreads several:
-    錦山 -> きんざん, 立華 -> りっか), yakuza_terms.json (カラの一坪) and reading_fixes.json
-    (一坪 ひとつぼ, not いちつぼ)."""
+    錦山 -> きんざん, 立華 -> りっか, 七福 -> ななふく), minor names (天極軒 てんごくけん),
+    yakuza_terms.json (カラの一坪) and reading_fixes.json (一坪 ひとつぼ, not いちつぼ)."""
     global _NAMES
     if _NAMES is None:
         d = _os.path.join(_os.path.dirname(__file__), "..", "data")
         load = lambda f: _json.load(open(_os.path.join(d, f), encoding="utf-8"))
-        pairs = [(e["word"], e["reading"]) for e in load("names_curated.json")]
+        pairs = [(e["word"], e["reading"]) for e in load("names_curated.json") + load("minor_names.json")]
         for w, e in load("yakuza_terms.json").items():
             pairs += [(m, e["reading"]) for m in e.get("match", [w]) if m == w]
         pairs += [(w, r) for w, r in load("reading_fixes.json").items() if not w.startswith("_")]
@@ -97,10 +97,12 @@ def sentence_ruby(sentence, word="", reading=""):
         else:
             plain += _html.unescape(part)
     fixed = {}                                 # start -> (word, reading): names + target word
+    for m in re.finditer(r"([一-龯々]+)（[ぁ-んァ-ヶー]+）", plain):
+        fixed[m.start()] = (m.group(1), "")    # 拳銃（チャカ）: the bracket is its reading
     bold = re.search(r"<b>(.*?)</b>", sentence)
     if bold and word and reading and _html.unescape(bold.group(1)).startswith(word):
         s = len(re.sub(r"<[^>]+>", "", sentence[:bold.start()]))
-        fixed[s] = (word, reading)
+        fixed.setdefault(s, (word, reading))
     for name, r in _names():
         for m in re.finditer(re.escape(name), plain):
             if not any(a <= m.start() < a + len(w) or m.start() <= a < m.end() for a, (w, _) in fixed.items()):
@@ -155,6 +157,7 @@ HELPERS = {"居る", "有る", "置く", "仕舞う", "見る", "行く", "来�
            "遣る", "頂く", "下さる", "くれる", "もらう", "いる", "ある", "おく", "しまう", "みる",
            "いく", "くる", "あげる", "やる", "いただく", "くださる"}
 TE = {"て", "で"}
+TEE = {"てえ", "てぇ"}                          # rough たい when unidic tags it a particle
 CONJ_PARTICLE = {"ば", "ちゃ", "じゃ"}
 _KATA = re.compile(r"[ァ-ヶ]")
 
@@ -209,6 +212,10 @@ def widen_bold(sentence, pos=""):
             break                              # 駆け込む|だなんて: already a finished word
         if tf.pos1 == "助動詞" and (tf.lemma in CONJ_AUX or tf.lemma in CONTRACTED):
             j += 1; continue
+        tee = 1 if t.surface in TEE else 2 if t.surface in TE and j + 1 < len(toks) \
+            and toks[j + 1].surface in ("え", "ぇ") else 0
+        if tee and (toks[j - 1].feature.cForm or "").startswith("連用形-一般"):
+            j += tee; continue                 # 話して|え, 話してぇ = 話したい (not 待ってぇ, drawn out)
         if t.surface in TE and tf.pos2 == "接続助詞":
             nx = toks[j + 1].feature if j + 1 < len(toks) else None
             if nx and nx.lemma in HELPERS and nx.pos2 == "非自立可能":

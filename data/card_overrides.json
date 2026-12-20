@@ -154,9 +154,39 @@
   "note": "sense check: same sense as the Ch0 deck card (スウェイ 'sway' = Ch0 スウェー)"
  },
  "1:239": {
+  "word": "手を打つ",
+  "reading": "てをうつ",
+  "pos": "expression",
+  "bold": "手が打て",
+  "meaning": "to take measures; to make a move (手が打てねえ = there's nothing we can do)",
+  "note": "user 2026-12-20: teach the idiom 手を打つ, not bare 打つ (written here with が); the rules don't match a swapped particle"
+ },
+ "1:252": {
+  "word": "ハメを外す",
+  "kanji": "羽目を外す",
+  "reading": "はめをはずす",
+  "pos": "expression",
+  "bold": "ハメ外そう",
+  "meaning": "to cut loose; to go overboard; to let one's hair down",
+  "note": "user 2026-12-20: teach the idiom 羽目を外す, not bare ハメ; the katakana ハメ keeps the rules from matching it with the particle dropped"
+ },
+ "1:262": {
+  "word": "そんなに",
+  "reading": "そんなに",
+  "pos": "adverb",
+  "bold": "そんなに",
+  "meaning": "that much; so (much) (そんな 'like that' + に)",
+  "note": "user 2026-12-20: the word is そんなに, not そんな. It's base vocab, but this is the line's only card, so it stays (the known-word rule keeps a line's only card)"
+ },
+ "1:145": {
   "action": "keep",
-  "note": "sense check: a different sense from the Ch0 deck card — 打つ in 手を打つ 'take measures' (Ch0: to strike / play mahjong)",
-  "meaning": "to take (measures); 手を打つ = to take action; to make a move"
+  "meaning": "parking lot (in car-park names: 七福パーク = the Shichifuku parking lot); also 'park'",
+  "note": "user 2026-12-20: the line before calls 七福パーク a 駐車場; official EN 'Shichifuku Parking Lot'"
+ },
+ "1:255": {
+  "action": "keep",
+  "meaning": "usually; ordinarily; 普段から = all the time, as a habit",
+  "note": "user 2026-12-20: 普段から is 'always'; the translation's 'on the sly' is 隠れて"
  },
  "2:117": {
   "action": "keep",

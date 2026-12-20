@@ -20,6 +20,8 @@ analyze(text, know) -> [unit], unit = {
 Rules, in order (each one is a reported deck error, see tests/cases.json):
  1. Curated spans first: names (data/names_curated.json major, data/minor_names.json minor),
     yakuza terms (data/yakuza_terms.json), compounds (data/compounds.json); longest wins.
+    Before them, kanji with a bracketed reading are one unit: 埠頭（ふとう） is 埠頭, and
+    拳銃（チャカ） teaches チャカ, the word actually said.
  2. Katakana re-parse: accented speech writes grammar in katakana (払いマセン, ないカ,
     タダシ). Each katakana stretch is re-parsed in hiragana; where that reads as grammar, a
     known word, or turns a "name"/noun into a conjunction/pronoun, the hiragana reading wins.
@@ -157,6 +159,43 @@ def curated():
 
 def phrase_rules():
     return _load("phrase_rules.json", {"reject": [], "accept": []})
+
+# kanji with what's said written after them in brackets: furigana (禍（わざわい）, 埠頭（ふとう）)
+# or, when the bracket isn't a reading of the kanji, the spoken word itself, the kanji glossing
+# it (拳銃（チャカ）, 小指（エンコ）, 標的（マト）)
+BRACKET = re.compile(r"([一-龯々]+)（([ぁ-んァ-ヶー]+)）")
+
+def _bracketed(text, toks, know):
+    """Rule 1a: each kanji（reading） is one unit, the bracket included. The word is the
+    bracket's: a yakuza term, else JMdict's noun (names like 飛虎（フェイフウ） are left alone)."""
+    lex, out = lexicon(), []
+    for m in BRACKET.finditer(text):
+        k, r = m.groups()
+        if not any(t["s"] == m.start() for t in toks):
+            continue
+        span = dict(start=m.start(), end=m.end(), surface=m.group(0), counts=True, why="bracketed reading")
+        term = next((tmpl for s, tmpl in curated() if s == r and tmpl["kind"] == "term"), None)
+        if term:
+            out.append(dict(term, **span, kanji=k, candidates=[],
+                            known=know.knows([term["word"]], term["reading"])))
+            continue
+        es = [e for e in lex.forms(k) if any(norm_reading(x) == norm_reading(r) for x in e["kana"])]
+        word, kanji = k, ""
+        if not es:
+            es = [e for e in lex.forms(r) or lex.forms(hira(r))
+                  if any(p == "n" for s in e["senses"] for p in s["pos"])]
+            word, kanji = r, k
+        if not es:
+            continue
+        e0 = es[0]
+        reading = r if _is_kata(r) and _is_kata(e0["kana"][0]) else hira(r)
+        out.append(dict(span, word=word, kanji=kanji, reading=reading, kind="word",
+                        pos=gloss_pos([p for s in e0["senses"] for p in s["pos"]]),
+                        candidates=candidates(es), meaning="", forms=e0["kanji"] + e0["kana"] + [k],
+                        lemma=word, readings=list(e0["kana"]),
+                        known=know.knows([word, k], reading, kana_written=bool(KANA_RE.match(word)),
+                                         entry_forms=e0["kanji"] + e0["kana"])))
+    return out
 
 # ---------------------------------------------------------------- tokens
 def _tokens(text):
@@ -523,8 +562,9 @@ def analyze(text, know=None, keep_known=True):
     toks = _katakana_reparse(text, toks, know)
     toks = _repair(text, toks, know)
 
-    # rule 1: curated spans
-    fixed = []
+    # rule 1: bracketed readings, then curated spans
+    brk = _bracketed(text, toks, know)
+    fixed = [(u["start"], u["end"], None) for u in brk]
     for s, tmpl in curated():
         if any(x in text for x in tmpl.get("skip_lines", [])):
             continue
@@ -535,8 +575,10 @@ def analyze(text, know=None, keep_known=True):
             if not any(t["s"] == m.start() for t in toks) or not any(t["e"] == m.end() for t in toks):
                 continue
             fixed.append((m.start(), m.end(), tmpl))
-    units = []
+    units = list(brk)
     for a, b, tmpl in fixed:
+        if tmpl is None:
+            continue
         u = {k: v for k, v in tmpl.items() if k != "skip_lines"}
         known = tmpl["known"] or know.knows([u["word"]], u["reading"])
         units.append(dict(u, start=a, end=b, surface=text[a:b], kanji="", candidates=[],

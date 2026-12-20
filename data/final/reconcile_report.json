@@ -1876,7 +1876,7 @@
    "line": "七福パークだな？　時間が出来た時に行くぜ。",
    "kind": "i+1",
    "status": "keep",
-   "why": "",
+   "why": "override: user 2026-12-20: the line before calls 七福パーク a 駐車場; official EN 'Shichifuku Parking Lot'",
    "flag": "",
    "new": "パーク",
    "new_reading": "パーク",
@@ -3080,11 +3080,11 @@
    "old_reading": "うつ",
    "line": "今は何も手が打てねえ。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "override: sense check: a different sense from the Ch0 deck card — 打つ in 手を打つ 'take measures' (Ch0: to strike / play mahjong)",
+   "status": "repoint",
+   "why": "override: user 2026-12-20: teach the idiom 手を打つ, not bare 打つ (written here with が); the rules don't match a swapped particle",
    "flag": "sense_check",
-   "new": "打つ",
-   "new_reading": "うつ",
+   "new": "手を打つ",
+   "new_reading": "てをうつ",
    "unit_kind": "word"
   },
   {
@@ -3249,12 +3249,15 @@
    "old_reading": "あんな",
    "line": "お前があんなにカラオケ好きだったとはよ。",
    "kind": "i+1",
-   "status": "keep",
+   "i+2": [
+    "お前"
+   ],
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "あんな",
-   "new_reading": "あんな",
-   "unit_kind": "word"
+   "new": "あんなに",
+   "new_reading": "あんなに",
+   "unit_kind": "phrase"
   },
   {
    "id": "1:252",
@@ -3262,11 +3265,14 @@
    "old_reading": "はめ",
    "line": "馬鹿、そりゃお前がハメ外そうとか言うから、",
    "kind": "i+1",
-   "status": "keep",
-   "why": "",
+   "i+2": [
+    "お前"
+   ],
+   "status": "repoint",
+   "why": "override: user 2026-12-20: teach the idiom 羽目を外す, not bare ハメ; the katakana ハメ keeps the rules from matching it with the particle dropped",
    "flag": "",
-   "new": "ハメ",
-   "new_reading": "はめ",
+   "new": "ハメを外す",
+   "new_reading": "はめをはずす",
    "unit_kind": "word"
   },
   {
@@ -3302,7 +3308,7 @@
    "line": "普段から隠れて練習してるんだろ？　なぁ。",
    "kind": "i+1",
    "status": "keep",
-   "why": "",
+   "why": "override: user 2026-12-20: 普段から is 'always'; the translation's 'on the sly' is 隠れて",
    "flag": "",
    "new": "普段",
    "new_reading": "ふだん",
@@ -3395,11 +3401,15 @@
    "old_reading": "そんな",
    "line": "俺はそんなに腹減ってねぇよ。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "",
+   "i+2": [
+    "俺",
+    "腹が減る"
+   ],
+   "status": "repoint",
+   "why": "override: user 2026-12-20: the word is そんなに, not そんな. It's base vocab, but this is the line's only card, so it stays (the known-word rule keeps a line's only card)",
    "flag": "",
-   "new": "そんな",
-   "new_reading": "そんな",
+   "new": "そんなに",
+   "new_reading": "そんなに",
    "unit_kind": "word"
   },
   {
@@ -3408,12 +3418,12 @@
    "old_reading": "てんきょく",
    "line": "「天極軒」でどうだ？",
    "kind": "i+1",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "天極",
-   "new_reading": "てんきょく",
-   "unit_kind": "word"
+   "new": "天極軒",
+   "new_reading": "てんごくけん",
+   "unit_kind": "name"
   },
   {
    "id": "1:264",
@@ -3577,12 +3587,12 @@
    "old_reading": "けんじゅう",
    "line": "それに拳銃（チャカ）はどこで手に入れた？",
    "kind": "i+1",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "拳銃",
-   "new_reading": "けんじゅう",
-   "unit_kind": "word"
+   "new": "チャカ",
+   "new_reading": "ちゃか",
+   "unit_kind": "term"
   },
   {
    "id": "1:277",
@@ -3827,12 +3837,16 @@
    "old_reading": "えんこ",
    "line": "だ、テメェ……　エンコも詰めてねえじゃねえか。",
    "kind": "i+1",
-   "status": "keep",
+   "i+2": [
+    "テメェ",
+    "詰める"
+   ],
+   "status": "repoint",
    "why": "",
    "flag": "",
    "new": "エンコ",
    "new_reading": "えんこ",
-   "unit_kind": "word"
+   "unit_kind": "term"
   },
   {
    "id": "1:295",
@@ -8353,6 +8367,16 @@
    "after": 283
   },
   {
+   "id": "1:1668",
+   "status": "new",
+   "new": "こんな",
+   "new_reading": "こんな",
+   "line": "かけなければ、ひょっとしたらこんなことには……",
+   "unit_kind": "word",
+   "why": "",
+   "after": 315
+  },
+  {
    "id": "1:1651",
    "status": "new",
    "new": "身",
@@ -9327,7 +9351,7 @@
    "flag": "",
    "new": "頭状花序",
    "new_reading": "とうじょうかじょ",
-   "unit_kind": "compound"
+   "unit_kind": "word"
   },
   {
    "id": "2:67",
@@ -11883,12 +11907,12 @@
    "old_reading": "こゆび",
    "line": "……そうか、あの久瀬が小指（エンコ）詰める",
    "kind": "grp2",
-   "status": "keep",
-   "why": "",
+   "status": "retire",
+   "why": "already taught (1:294)",
    "flag": "",
-   "new": "小指",
-   "new_reading": "こゆび",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "2:268",
@@ -12193,6 +12217,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 163
+  },
+  {
+   "id": "2:1303",
+   "status": "new",
+   "new": "あんな",
+   "new_reading": "あんな",
+   "line": "私はもうあんな連中、関わりたくないんだよ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 122
   }
  ],
  "3": [
@@ -18558,11 +18592,11 @@
    "old_reading": "ひょうてき",
    "line": "それまでに標的（マト）を仕留めろ。",
    "kind": "grp2",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "標的",
-   "new_reading": "ひょうてき",
+   "new": "マト",
+   "new_reading": "まと",
    "unit_kind": "word"
   },
   {
@@ -19078,12 +19112,12 @@
    "old_reading": "こんな",
    "line": "こんなに体を酷使されてるなんて……",
    "kind": "grp2",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "こんな",
-   "new_reading": "こんな",
-   "unit_kind": "word"
+   "new": "こんなに",
+   "new_reading": "こんなに",
+   "unit_kind": "phrase"
   },
   {
    "id": "4:300",
@@ -29549,7 +29583,7 @@
    "line": "おかげで……　自分で慣れない運転をする羽目に。",
    "kind": "i+1",
    "status": "keep",
-   "why": "sense-divergent reteach",
+   "why": "",
    "flag": "",
    "new": "羽目",
    "new_reading": "はめ",
@@ -32315,10 +32349,10 @@
    "old_reading": "わざわい",
    "line": "ここに匿えば禍（わざわい）の種になる。",
    "kind": "grp2",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "わざわい",
+   "new": "禍",
    "new_reading": "わざわい",
    "unit_kind": "word"
   },
@@ -35445,7 +35479,7 @@
    "old_reading": "たたき",
    "line": "盗みもやったし強盗（たたき）もやった。",
    "kind": "grp2",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
    "new": "たたき",
@@ -36153,7 +36187,7 @@
    "line": "……兄が、堂島組にさらわれた？　そんな!?",
    "kind": "i+1",
    "status": "keep",
-   "why": "sense-divergent reteach",
+   "why": "",
    "flag": "",
    "new": "そんな",
    "new_reading": "そんな",
@@ -40252,7 +40286,7 @@
    "old_reading": "レシピ",
    "line": "・「武具」作成方法（レシピ）の入手",
    "kind": "i+1",
-   "status": "keep",
+   "status": "repoint",
    "why": "",
    "flag": "",
    "new": "レシピ",
@@ -41090,12 +41124,12 @@
    "old_reading": "ふとう",
    "line": "埠頭（ふとう）までおいで。",
    "kind": "i+1",
-   "status": "keep",
-   "why": "",
+   "status": "retire",
+   "why": "already taught (17:164)",
    "flag": "",
-   "new": "ふとう",
-   "new_reading": "ふとう",
-   "unit_kind": "word"
+   "new": "",
+   "new_reading": "",
+   "unit_kind": ""
   },
   {
    "id": "17:203",

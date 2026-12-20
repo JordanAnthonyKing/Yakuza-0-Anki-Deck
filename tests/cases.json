@@ -327,6 +327,67 @@
     "kind": "term",
     "gloss": "affiliated"
    }
+  },
+  {
+   "id": "45 天極軒 is one minor name read てんごくけん (official 'Tengokuken'), not 天極 'celestial poles'",
+   "text": "「天極軒」でどうだ？",
+   "unit": "天極",
+   "expect": {
+    "word": "天極軒",
+    "reading": "てんごくけん",
+    "kind": "name"
+   }
+  },
+  {
+   "id": "46 拳銃（チャカ）: the bracket is what's said, so the word is チャカ",
+   "text": "それに拳銃（チャカ）はどこで手に入れた？",
+   "unit": "拳銃",
+   "expect": {
+    "word": "チャカ",
+    "kanji": "拳銃",
+    "kind": "term",
+    "gloss": "gun"
+   }
+  },
+  {
+   "id": "46b 埠頭（ふとう）: a bracketed furigana reading, not 不当 'unfair'",
+   "text": "埠頭（ふとう）までおいで。",
+   "unit": "ふとう",
+   "expect": {
+    "word": "埠頭",
+    "reading": "ふとう",
+    "gloss": "wharf"
+   }
+  },
+  {
+   "id": "47 エンコ is yakuza slang for finger, not 円弧 'arc'",
+   "text": "だ、テメェ……　エンコも詰めてねえじゃねえか。",
+   "unit": "エンコ",
+   "expect": {
+    "word": "エンコ",
+    "kind": "term",
+    "gloss": "finger"
+   }
+  },
+  {
+   "id": "48 七福 is a Kamurochō place name (Shichifuku)",
+   "text": "七福パークだな？　時間が出来た時に行くぜ。",
+   "unit": "七福",
+   "expect": {
+    "word": "七福",
+    "reading": "しちふく",
+    "kind": "name",
+    "known": true
+   }
+  },
+  {
+   "id": "49 そんなに is the adverb (base vocab), not そんな + に",
+   "text": "俺はそんなに腹減ってねぇよ。",
+   "unit": "そんな",
+   "expect": {
+    "word": "そんなに",
+    "known": true
+   }
   }
  ],
  "highlight": [
@@ -377,6 +438,18 @@
    "sentence": "あんたに、あの場所で<b>取り立て</b>させるようにって……",
    "pos": "verb",
    "expect": "あんたに、あの場所で<b>取り立てさせる</b>ようにって……"
+  },
+  {
+   "id": "50 rough たい: 話して|え (unidic reads te-form + interjection え) is 話したい",
+   "sentence": "<b>腹割って話し</b>てえと思ってたからよ。",
+   "pos": "expression",
+   "expect": "<b>腹割って話してえ</b>と思ってたからよ。"
+  },
+  {
+   "id": "50b a drawn-out te-form (待ってぇ) is not たい",
+   "sentence": "<b>待っ</b>てぇ！",
+   "pos": "verb",
+   "expect": "<b>待っ</b>てぇ！"
   }
  ],
  "ruby": [
@@ -384,6 +457,16 @@
    "id": "38b 一坪 reads ひとつぼ in sentence furigana, not いちつぼ",
    "sentence": "<b>たった</b>一坪の土地が!?",
    "contains": "<ruby>一坪<rt>ひとつぼ</rt></ruby>"
+  },
+  {
+   "id": "48b 七福 reads しちふく in sentence furigana, not ななふく",
+   "sentence": "七福<b>パーク</b>だな？",
+   "contains": "<ruby>七福<rt>しちふく</rt></ruby>"
+  },
+  {
+   "id": "46c a kanji with a bracketed reading gets no ruby of its own",
+   "sentence": "それに<b>拳銃（チャカ）</b>はどこで手に入れた？",
+   "contains": "<b>拳銃（チャカ）</b>"
   }
  ]
 }

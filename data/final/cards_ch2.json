@@ -636,7 +636,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "そんな"
+  ]
  },
  {
   "order": 17,
@@ -1453,9 +1455,7 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": [
-   "こんな"
-  ]
+  "extra_new": []
  },
  {
   "order": 45,
@@ -2057,7 +2057,7 @@
   "order": 66,
   "kind": "i+1",
   "standalone": false,
-  "sentence": "桐生さんは……　<b>頭状花序</b>（とうじょうかじょ）",
+  "sentence": "桐生さんは……　<b>頭状花序（とうじょうかじょ）</b>",
   "word": "頭状花序",
   "reading": "とうじょうかじょ",
   "meaning": "inflorescence",
@@ -2074,7 +2074,7 @@
   "old_word": "花序",
   "old_reading": "かじょ",
   "kanji": "",
-  "unit_kind": "compound",
+  "unit_kind": "word",
   "needs_gloss": true,
   "extra_new": []
  },
@@ -3355,6 +3355,28 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1303,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "私はもう<b>あんな</b>連中、関わりたくないんだよ。",
+  "word": "あんな",
+  "kanji": "",
+  "reading": "あんな",
+  "meaning": "",
+  "pos": "adnominal",
+  "chapter": 2,
+  "speaker": "「ブレンド」のマスター",
+  "uid": "013311b9",
+  "candidates": [
+   "(adnominal) that sort of; that kind of; like that; such"
+  ],
+  "id": "2:1303",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 116,
@@ -4798,7 +4820,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "どんなに"
+  ]
  },
  {
   "order": 171,
@@ -7318,16 +7342,10 @@
    "(noun) little toe"
   ],
   "id": "2:267",
-  "status": "keep",
-  "why": "",
+  "status": "retire",
+  "why": "already taught (1:294)",
   "old_word": "小指",
-  "old_reading": "こゆび",
-  "kanji": "",
-  "unit_kind": "word",
-  "needs_gloss": false,
-  "extra_new": [
-   "詰める"
-  ]
+  "old_reading": "こゆび"
  },
  {
   "order": 268,
