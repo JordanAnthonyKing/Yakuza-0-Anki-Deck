@@ -213,26 +213,25 @@
   "order": 3,
   "kind": "i+1",
   "standalone": false,
-  "sentence": "<b>ひょっと</b>すると、その情報屋も",
-  "word": "ひょっと",
-  "reading": "ひょっと",
-  "meaning": "possibly; perhaps; by any chance",
-  "pos": "verb",
+  "sentence": "<b>ひょっとすると</b>、その情報屋も",
+  "word": "ひょっとすると",
+  "reading": "ひょっとすると",
+  "meaning": "possibly; perhaps; perchance",
+  "pos": "adverb",
   "chapter": 1,
   "speaker": "とある組織の幹部組員",
   "uid": "003311ce",
   "candidates": [
-   "(verb) possibly; perhaps; perchance",
-   "(verb) unintentionally; accidentally"
+   "(adverb) perhaps; maybe; possibly"
   ],
   "id": "1:3",
-  "status": "keep",
+  "status": "repoint",
   "why": "",
   "old_word": "ひょっと",
   "old_reading": "ひょっと",
   "kanji": "",
-  "unit_kind": "word",
-  "needs_gloss": false,
+  "unit_kind": "compound",
+  "needs_gloss": true,
   "extra_new": [
    "情報屋"
   ]

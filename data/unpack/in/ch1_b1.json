@@ -1,0 +1,1330 @@
+[
+ {
+  "box": "013311a9#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうか。その必要はない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうか。その必要はない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "え？　でも犯人を。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　でも犯人を。",
+      "literal": "Huh? But the culprit...",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "犯人？　そんなのはサツが勝手に探す。お前はもうカタギだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "犯人？　そんなのはサツが勝手に探す。",
+      "literal": "The culprit? The cops'll go looking for him on their own.",
+      "official": "The killer? Let the police sort that out."
+     },
+     {
+      "line": "お前はもうカタギだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:644",
+    "word": "犯人",
+    "reading": "はんにん",
+    "line": "え？　でも犯人を。",
+    "target": "犯人",
+    "untaught": [
+     "お前",
+     "そんな",
+     "カタギ",
+     "サツ",
+     "勝手"
+    ],
+    "key": "d4c4ff7f5a5f"
+   }
+  ]
+ },
+ {
+  "box": "0033111a#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "錦のことだ。そこらをブラついてるかもしれない。劇場前の方にでも行ってみるか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（錦のことだ。そこらをブラついてるかもしれない。",
+      "literal": "(Knowing Nishiki, he might be loafing around somewhere nearby.)",
+      "official": null
+     },
+     {
+      "line": "劇場前の方にでも行ってみるか……）",
+      "literal": "(Maybe I should head over toward the front of the theater...)",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:0",
+    "word": "劇場",
+    "reading": "げきじょう",
+    "line": "劇場前の方にでも行ってみるか……）",
+    "target": "劇場",
+    "untaught": [
+     "しれ",
+     "ブラつい"
+    ],
+    "key": "d4374384ecee"
+   },
+   {
+    "id": "1:386",
+    "word": "ブラつく",
+    "reading": "ぶらつく",
+    "line": "（錦のことだ。そこらをブラついてるかもしれない。",
+    "target": "ブラついてる",
+    "untaught": [],
+    "key": "6e45b73d2b42"
+   }
+  ]
+ },
+ {
+  "box": "00331122#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "兄弟……　お前が組を抜けると言ったって、久瀬の野郎がそれを許すとは限らねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "兄弟……　お前が組を抜けると言ったって、",
+      "literal": "Bro... even if you say you're going to leave the family,",
+      "official": "Bro... Just because you say you want out"
+     },
+     {
+      "line": "久瀬の野郎がそれを許すとは限らねぇ。",
+      "literal": "There's no guarantee that bastard Kuze will allow it.",
+      "official": "Just because you say you want out doesn't mean Kuze's gonna just let you go."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何が起きてもおかしくない。覚悟を決めておくんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何が起きてもおかしくない。"
+     },
+     {
+      "line": "覚悟を決めておくんだな。",
+      "literal": "you'd better be prepared for it.",
+      "official": "doesn't mean Kuze's gonna just let you go."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:1",
+    "word": "組",
+    "reading": "くみ",
+    "line": "兄弟……　お前が組を抜けると言ったって、",
+    "target": "組",
+    "untaught": [
+     "お前",
+     "抜ける",
+     "覚悟",
+     "許す",
+     "野郎",
+     "限ら"
+    ],
+    "key": "c349a6b1c104"
+   },
+   {
+    "id": "1:641",
+    "word": "抜ける",
+    "reading": "ぬける",
+    "line": "兄弟……　お前が組を抜けると言ったって、",
+    "target": "抜ける",
+    "untaught": [
+     "お前",
+     "覚悟",
+     "許す",
+     "野郎",
+     "限ら"
+    ],
+    "key": "7e46c94f83a0"
+   },
+   {
+    "id": "1:1653",
+    "word": "お前",
+    "reading": "おまえ",
+    "line": "兄弟……　お前が組を抜けると言ったって、",
+    "target": "お前",
+    "untaught": [
+     "覚悟",
+     "許す",
+     "野郎",
+     "限ら"
+    ],
+    "key": "4c79811a862b"
+   },
+   {
+    "id": "1:388",
+    "word": "許す",
+    "reading": "ゆるす",
+    "line": "久瀬の野郎がそれを許すとは限らねぇ。",
+    "target": "許す",
+    "untaught": [
+     "限ら"
+    ],
+    "key": "5c0ebdbf5813"
+   },
+   {
+    "id": "1:389",
+    "word": "限る",
+    "reading": "かぎる",
+    "line": "久瀬の野郎がそれを許すとは限らねぇ。",
+    "target": "限らねぇ",
+    "untaught": [],
+    "key": "d432be2af737"
+   }
+  ]
+ },
+ {
+  "box": "00331122#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "兄弟……　お前が組を抜けると言ったって、久瀬の野郎がそれを許すとは限らねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "兄弟……　お前が組を抜けると言ったって、",
+      "literal": "Bro... even if you say you're going to leave the family,",
+      "official": "Bro... Just because you say you want out"
+     },
+     {
+      "line": "久瀬の野郎がそれを許すとは限らねぇ。",
+      "literal": "There's no guarantee that bastard Kuze will allow it.",
+      "official": "Just because you say you want out doesn't mean Kuze's gonna just let you go."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何が起きてもおかしくない。覚悟を決めておくんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何が起きてもおかしくない。"
+     },
+     {
+      "line": "覚悟を決めておくんだな。",
+      "literal": "you'd better be prepared for it.",
+      "official": "doesn't mean Kuze's gonna just let you go."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "大丈夫だ、行こう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大丈夫だ、行こう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:2",
+    "word": "覚悟",
+    "reading": "かくご",
+    "line": "覚悟を決めておくんだな。",
+    "target": "覚悟",
+    "untaught": [
+     "許す",
+     "野郎",
+     "限ら"
+    ],
+    "key": "9c96e9116a45"
+   }
+  ]
+ },
+ {
+  "box": "00331122#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "少し時間をくれ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "少し時間をくれ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺はここで待ってる。準備が出来たら戻ってこいよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はここで待ってる。",
+      "literal": "I'll wait here.",
+      "official": null
+     },
+     {
+      "line": "準備が出来たら戻ってこいよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "兄弟……　覚悟は決まったのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "兄弟……　覚悟は決まったのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:1654",
+    "word": "俺",
+    "reading": "おれ",
+    "line": "俺はここで待ってる。",
+    "target": "俺",
+    "untaught": [],
+    "key": "0d3a12e6e4ca"
+   }
+  ]
+ },
+ {
+  "box": "003311ce#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "すみません。まったく影みてえな連中で……全然尻尾つかませねんです。情報屋も立華不動産のネタだけは何もねえって話で。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すみません。まったく影みてえな連中で……",
+      "literal": "Sorry. They're a bunch just like shadows...",
+      "official": "I'm sorry, sir, but the guy's a shadow!"
+     },
+     {
+      "line": "全然尻尾つかませねんです。",
+      "literal": "We can't get a grip on his tail at all.",
+      "official": "the guy's a shadow! Doesn't leave a trace."
+     },
+     {
+      "line": "情報屋も立華不動産のネタだけは何もねえって話で。",
+      "literal": "The word is, even the informants have nothing at all when it comes to Tachibana Real Estate.",
+      "official": "The informants in this town can tell you anything, EXCEPT when it has to do with Tachibana Real Estate."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……おい。ひょっとすると、その情報屋も立華に抱き込まれてるかも知れねぇぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……おい。"
+     },
+     {
+      "line": "ひょっとすると、その情報屋も",
+      "literal": "Maybe that informant, too, has been bought off.",
+      "official": "he's paid them all enough to keep quiet. If he's really the kind of guy they say he is, it's possible."
+     },
+     {
+      "line": "立華に抱き込まれてるかも知れねぇぞ。",
+      "literal": "They might have been bought off by Tachibana.",
+      "official": "Then what, Tachibana's bought 'em all?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "え？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:3",
+    "word": "ひょっと",
+    "reading": "ひょっと",
+    "line": "ひょっとすると、その情報屋も",
+    "target": "ひょっと",
+    "untaught": [
+     "すみ",
+     "つかま",
+     "まったく",
+     "ネタ",
+     "不動産",
+     "尻尾",
+     "影",
+     "情報屋",
+     "抱き込ま",
+     "知れ",
+     "話",
+     "連中"
+    ],
+    "key": "200c98bb9cb9"
+   },
+   {
+    "id": "1:645",
+    "word": "情報屋",
+    "reading": "じょうほうや",
+    "line": "ひょっとすると、その情報屋も",
+    "target": "情報屋",
+    "untaught": [
+     "すみ",
+     "つかま",
+     "まったく",
+     "ネタ",
+     "不動産",
+     "尻尾",
+     "影",
+     "抱き込ま",
+     "知れ",
+     "話",
+     "連中"
+    ],
+    "key": "9d0846ccf581"
+   },
+   {
+    "id": "1:334",
+    "word": "抱き込む",
+    "reading": "だきこむ",
+    "line": "立華に抱き込まれてるかも知れねぇぞ。",
+    "target": "抱き込まれてる",
+    "untaught": [
+     "すみ",
+     "つかま",
+     "尻尾",
+     "影"
+    ],
+    "key": "276f5b9b58cc"
+   }
+  ]
+ },
+ {
+  "box": "003311ce#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "街中の情報屋の口を金でふさいでるってことだ。立華が噂通りの野郎ならやりかねねえ。くそ、こっちも金で対抗するか……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "街中の情報屋の口を金でふさいでるってことだ。",
+      "literal": "It means he's using money to shut the mouths of every informant in town.",
+      "official": "I'm saying he's paid them all enough to keep quiet."
+     },
+     {
+      "line": "立華が噂通りの野郎ならやりかねねえ。",
+      "literal": "If Tachibana's the kind of bastard the rumors say, he's capable of it.",
+      "official": "If he's really the kind of guy they say he is, it's possible."
+     },
+     {
+      "line": "くそ、こっちも金で対抗するか……？",
+      "literal": "Damn, should I fight back with money of my own...?",
+      "official": "Shit... Wonder if there's any way to outspend him."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "で、でも、俺らにはそんな金ありませんよ……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、でも、俺らにはそんな金ありませんよ……!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:4",
+    "word": "対抗",
+    "reading": "たいこう",
+    "line": "くそ、こっちも金で対抗するか……？",
+    "target": "対抗",
+    "untaught": [
+     "そんな",
+     "ふさい",
+     "噂通り",
+     "街中",
+     "野郎"
+    ],
+    "key": "f6637b8b7802"
+   },
+   {
+    "id": "1:335",
+    "word": "野郎",
+    "reading": "やろう",
+    "line": "立華が噂通りの野郎ならやりかねねえ。",
+    "target": "野郎",
+    "untaught": [
+     "そんな",
+     "ふさい",
+     "街中"
+    ],
+    "key": "c46aec7a02ad"
+   },
+   {
+    "id": "1:395",
+    "word": "街中",
+    "reading": "まちなか",
+    "line": "街中の情報屋の口を金でふさいでるってことだ。",
+    "target": "街中",
+    "untaught": [
+     "そんな",
+     "ふさい"
+    ],
+    "key": "624097d9b124"
+   },
+   {
+    "id": "1:396",
+    "word": "ふさぐ",
+    "reading": "ふさぐ",
+    "line": "街中の情報屋の口を金でふさいでるってことだ。",
+    "target": "ふさいでる",
+    "untaught": [
+     "そんな"
+    ],
+    "key": "80f2b79a3d6b"
+   }
+  ]
+ },
+ {
+  "box": "003311ce#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "で、でも、俺らにはそんな金ありませんよ……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、でも、俺らにはそんな金ありませんよ……!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だったらてめえの足で情報かき集めてこいや！立華が地上げした店とかいろいろあんだろが！もう情報屋には頼るな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だったらてめえの足で情報かき集めてこいや！",
+      "literal": "Then get out there and rake up the information on your own two feet!",
+      "official": "Then get the hell out there and find me some information!"
+     },
+     {
+      "line": "立華が地上げした店とかいろいろあんだろが！"
+     },
+     {
+      "line": "もう情報屋には頼るな！",
+      "literal": "Don't rely on the informants anymore!",
+      "official": "Forget the informants."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "は、はい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は、はい！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:5",
+    "word": "かき集める",
+    "reading": "かきあつめる",
+    "line": "だったらてめえの足で情報かき集めてこいや！",
+    "target": "かき集めてこい",
+    "untaught": [
+     "そんな",
+     "てめえ",
+     "地上げ",
+     "頼る"
+    ],
+    "key": "23f79d1be629"
+   },
+   {
+    "id": "1:1655",
+    "word": "てめえ",
+    "reading": "てめえ",
+    "line": "だったらてめえの足で情報かき集めてこいや！",
+    "target": "てめえ",
+    "untaught": [
+     "そんな",
+     "地上げ",
+     "頼る"
+    ],
+    "key": "bb2e9b638ddf"
+   },
+   {
+    "id": "1:6",
+    "word": "頼る",
+    "reading": "たよる",
+    "line": "もう情報屋には頼るな！",
+    "target": "頼る",
+    "untaught": [
+     "そんな",
+     "地上げ"
+    ],
+    "key": "d1769952f706"
+   }
+  ]
+ },
+ {
+  "box": "003311cf#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "夜逃げでもしたのかなぁ……なんか知ってる？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "夜逃げでもしたのかなぁ……",
+      "literal": "I wonder if they did a moonlight flit...",
+      "official": "Think the guy running the place just skipped town?"
+     },
+     {
+      "line": "なんか知ってる？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの店なら場所、移転したよ。劇場前広場裏の、マッハボウルの向かい。そこにまた新しく「ブレンド」って看板出してる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの店なら場所、移転したよ。",
+      "literal": "That shop, well, it relocated.",
+      "official": "Nah, they just moved shop."
+     },
+     {
+      "line": "劇場前広場裏の、マッハボウルの向かい。",
+      "literal": "Behind the plaza in front of the theater, across from Mach Bowl.",
+      "official": "They're across from Mach Bowl, behind Theater Square."
+     },
+     {
+      "line": "そこにまた新しく「ブレンド」って看板出してる。",
+      "literal": "And there they've put up a new Blend sign again.",
+      "official": "There's a new sign up."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:8",
+    "word": "夜逃げ",
+    "reading": "よにげ",
+    "line": "夜逃げでもしたのかなぁ……",
+    "target": "夜逃げ",
+    "untaught": [
+     "ブレンド",
+     "ボウル",
+     "マッハ",
+     "前広",
+     "向かい",
+     "場裏",
+     "看板",
+     "移転"
+    ],
+    "key": "73c8fe627e3c"
+   }
+  ]
+ },
+ {
+  "box": "003311cf#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "夜逃げでもしたのかなぁ……なんか知ってる？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "夜逃げでもしたのかなぁ……",
+      "literal": "I wonder if they did a moonlight flit...",
+      "official": "Think the guy running the place just skipped town?"
+     },
+     {
+      "line": "なんか知ってる？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの店なら場所、移転したよ。劇場前広場裏の、マッハボウルの向かい。そこにまた新しく「ブレンド」って看板出してる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの店なら場所、移転したよ。",
+      "literal": "That shop, well, it relocated.",
+      "official": "Nah, they just moved shop."
+     },
+     {
+      "line": "劇場前広場裏の、マッハボウルの向かい。",
+      "literal": "Behind the plaza in front of the theater, across from Mach Bowl.",
+      "official": "They're across from Mach Bowl, behind Theater Square."
+     },
+     {
+      "line": "そこにまた新しく「ブレンド」って看板出してる。",
+      "literal": "And there they've put up a new Blend sign again.",
+      "official": "There's a new sign up."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "え、ホント？　でも移転したってそんな近くに？なんで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え、ホント？　でも移転したってそんな近くに？"
+     },
+     {
+      "line": "なんで？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:9",
+    "word": "移転",
+    "reading": "いてん",
+    "line": "あの店なら場所、移転したよ。",
+    "target": "移転",
+    "untaught": [
+     "そんな",
+     "ブレンド",
+     "ボウル",
+     "マッハ",
+     "前広",
+     "向かい",
+     "場裏",
+     "看板"
+    ],
+    "key": "177c11a7cd48"
+   },
+   {
+    "id": "1:400",
+    "word": "前広",
+    "reading": "まえびろ",
+    "line": "劇場前広場裏の、マッハボウルの向かい。",
+    "target": "前広",
+    "untaught": [
+     "そんな",
+     "ボウル",
+     "マッハ",
+     "向かい",
+     "場裏",
+     "看板"
+    ],
+    "key": "a69b45390635"
+   },
+   {
+    "id": "1:401",
+    "word": "場裏",
+    "reading": "じょうり",
+    "line": "劇場前広場裏の、マッハボウルの向かい。",
+    "target": "場裏",
+    "untaught": [
+     "そんな",
+     "ボウル",
+     "マッハ",
+     "向かい",
+     "看板"
+    ],
+    "key": "a3519bd8cb10"
+   },
+   {
+    "id": "1:402",
+    "word": "マッハ",
+    "reading": "マッハ",
+    "line": "劇場前広場裏の、マッハボウルの向かい。",
+    "target": "マッハ",
+    "untaught": [
+     "そんな",
+     "ボウル",
+     "向かい",
+     "看板"
+    ],
+    "key": "8872f24f43c7"
+   },
+   {
+    "id": "1:403",
+    "word": "ボウル",
+    "reading": "ボウル",
+    "line": "劇場前広場裏の、マッハボウルの向かい。",
+    "target": "ボウル",
+    "untaught": [
+     "そんな",
+     "向かい",
+     "看板"
+    ],
+    "key": "8e27a1bc7e39"
+   },
+   {
+    "id": "1:404",
+    "word": "向かい",
+    "reading": "むかい",
+    "line": "劇場前広場裏の、マッハボウルの向かい。",
+    "target": "向かい",
+    "untaught": [
+     "そんな",
+     "看板"
+    ],
+    "key": "eb0f6e60ee7d"
+   },
+   {
+    "id": "1:405",
+    "word": "看板",
+    "reading": "かんばん",
+    "line": "そこにまた新しく「ブレンド」って看板出してる。",
+    "target": "看板",
+    "untaught": [
+     "そんな"
+    ],
+    "key": "932a0d91e69f"
+   }
+  ]
+ },
+ {
+  "box": "003311d1#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "ああ。なかなか良い立地条件の場所がなくてね、長いこと悩んでいたのだが、例の立華不動産に頼んだら、あっという間に解決したよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。なかなか良い立地条件の場所がなくてね、",
+      "literal": "Yeah. There just weren't any places with really good location conditions,",
+      "official": "No kidding. It was hell trying to find the right property. Took forever."
+     },
+     {
+      "line": "長いこと悩んでいたのだが、例の立華不動産に",
+      "literal": "I'd agonized over it for a long time, but that Tachibana Real Estate—",
+      "official": "Then we reached out to Tachibana Real Estate and it all came together in no time."
+     },
+     {
+      "line": "頼んだら、あっという間に解決したよ。",
+      "literal": "Once we asked them, it was settled in no time.",
+      "official": "Then we reached out to Tachibana Real Estate and it all came together in no time."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "これまで老舗の人気店が入っていたようだが、ひと月もしないうちに空きテナントさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これまで老舗の人気店が入っていたようだが、",
+      "literal": "It seems long-established popular shops used to be the tenants here, but",
+      "official": "All the tenants were established businesses, and popular still, but"
+     },
+     {
+      "line": "ひと月もしないうちに空きテナントさ。",
+      "literal": "in less than a month it was a vacant tenancy.",
+      "official": "within a month, the place was vacant."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:13",
+    "word": "解決",
+    "reading": "かいけつ",
+    "line": "頼んだら、あっという間に解決したよ。",
+    "target": "解決",
+    "untaught": [
+     "あっという間に",
+     "テナント",
+     "不動産",
+     "悩ん",
+     "立地条件",
+     "老舗"
+    ],
+    "key": "c2726788cf0a"
+   },
+   {
+    "id": "1:340",
+    "word": "立地条件",
+    "reading": "りっちじょうけん",
+    "line": "ああ。なかなか良い立地条件の場所がなくてね、",
+    "target": "立地条件",
+    "untaught": [
+     "あっという間に",
+     "悩ん"
+    ],
+    "key": "f1b4a7da0eb6"
+   },
+   {
+    "id": "1:341",
+    "word": "悩む",
+    "reading": "なやむ",
+    "line": "長いこと悩んでいたのだが、例の立華不動産に",
+    "target": "悩んでいた",
+    "untaught": [
+     "あっという間に"
+    ],
+    "key": "ead681ec74bc"
+   }
+  ]
+ },
+ {
+  "box": "003311d1#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。なかなか良い立地条件の場所がなくてね、長いこと悩んでいたのだが、例の立華不動産に頼んだら、あっという間に解決したよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。なかなか良い立地条件の場所がなくてね、",
+      "literal": "Yeah. There just weren't any places with really good location conditions,",
+      "official": "No kidding. It was hell trying to find the right property. Took forever."
+     },
+     {
+      "line": "長いこと悩んでいたのだが、例の立華不動産に",
+      "literal": "I'd agonized over it for a long time, but that Tachibana Real Estate—",
+      "official": "Then we reached out to Tachibana Real Estate and it all came together in no time."
+     },
+     {
+      "line": "頼んだら、あっという間に解決したよ。",
+      "literal": "Once we asked them, it was settled in no time.",
+      "official": "Then we reached out to Tachibana Real Estate and it all came together in no time."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これまで老舗の人気店が入っていたようだが、ひと月もしないうちに空きテナントさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これまで老舗の人気店が入っていたようだが、",
+      "literal": "It seems long-established popular shops used to be the tenants here, but",
+      "official": "All the tenants were established businesses, and popular still, but"
+     },
+     {
+      "line": "ひと月もしないうちに空きテナントさ。",
+      "literal": "in less than a month it was a vacant tenancy.",
+      "official": "within a month, the place was vacant."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でも、無理やり立ち退かされた人たちがちょっと可哀想な気もします……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、無理やり立ち退かされた人たちが",
+      "literal": "But the people who were forced out against their will,",
+      "official": "everybody who got forced out"
+     },
+     {
+      "line": "ちょっと可哀想な気もします……",
+      "literal": "I kind of feel sorry for them...",
+      "official": "I feel kind of bad for everybody who got forced out..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:14",
+    "word": "老舗",
+    "reading": "しにせ",
+    "line": "これまで老舗の人気店が入っていたようだが、",
+    "target": "老舗",
+    "untaught": [
+     "あっという間に",
+     "テナント",
+     "不動産",
+     "可哀想",
+     "悩ん",
+     "気",
+     "無理やり",
+     "立地条件"
+    ],
+    "key": "07e4015b9fd5"
+   },
+   {
+    "id": "1:15",
+    "word": "テナント",
+    "reading": "テナント",
+    "line": "ひと月もしないうちに空きテナントさ。",
+    "target": "テナント",
+    "untaught": [
+     "あっという間に",
+     "不動産",
+     "可哀想",
+     "悩ん",
+     "気",
+     "無理やり",
+     "立地条件"
+    ],
+    "key": "2dc4dd160d7d"
+   }
+  ]
+ },
+ {
+  "box": "003311d1#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "これまで老舗の人気店が入っていたようだが、ひと月もしないうちに空きテナントさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これまで老舗の人気店が入っていたようだが、",
+      "literal": "It seems long-established popular shops used to be the tenants here, but",
+      "official": "All the tenants were established businesses, and popular still, but"
+     },
+     {
+      "line": "ひと月もしないうちに空きテナントさ。",
+      "literal": "in less than a month it was a vacant tenancy.",
+      "official": "within a month, the place was vacant."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でも、無理やり立ち退かされた人たちがちょっと可哀想な気もします……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、無理やり立ち退かされた人たちが",
+      "literal": "But the people who were forced out against their will,",
+      "official": "everybody who got forced out"
+     },
+     {
+      "line": "ちょっと可哀想な気もします……",
+      "literal": "I kind of feel sorry for them...",
+      "official": "I feel kind of bad for everybody who got forced out..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何を言ってるのかね。立退き料がもらえる上に、代わりの場所まで用意されているんだよ？立ち退いた店にはむしろ感謝して欲しいくらいだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何を言ってるのかね。立退き料がもらえる上に、",
+      "literal": "What are you talking about? On top of getting a relocation fee,",
+      "official": "Why? They got paid a relocation fee, and"
+     },
+     {
+      "line": "代わりの場所まで用意されているんだよ？",
+      "literal": "they even had replacement locations arranged for them, you know?",
+      "official": "Tachibana Real Estate found them all new locations."
+     },
+     {
+      "line": "立ち退いた店にはむしろ感謝して欲しいくらいだよ。",
+      "literal": "If anything, the shops that moved out ought to be thanking us.",
+      "official": "They should be thanking us!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:16",
+    "word": "無理やり",
+    "reading": "むりやり",
+    "line": "でも、無理やり立ち退かされた人たちが",
+    "target": "無理やり",
+    "untaught": [
+     "むしろ",
+     "代わり",
+     "可哀想",
+     "気",
+     "立ち退い",
+     "立退き料"
+    ],
+    "key": "bac8684460d7"
+   },
+   {
+    "id": "1:17",
+    "word": "可哀想",
+    "reading": "かわいそう",
+    "line": "ちょっと可哀想な気もします……",
+    "target": "可哀想",
+    "untaught": [
+     "むしろ",
+     "代わり",
+     "気",
+     "立ち退い",
+     "立退き料"
+    ],
+    "key": "9f8f5e351d0c"
+   }
+  ]
+ },
+ {
+  "box": "003311d1#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "でも、無理やり立ち退かされた人たちがちょっと可哀想な気もします……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、無理やり立ち退かされた人たちが",
+      "literal": "But the people who were forced out against their will,",
+      "official": "everybody who got forced out"
+     },
+     {
+      "line": "ちょっと可哀想な気もします……",
+      "literal": "I kind of feel sorry for them...",
+      "official": "I feel kind of bad for everybody who got forced out..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何を言ってるのかね。立退き料がもらえる上に、代わりの場所まで用意されているんだよ？立ち退いた店にはむしろ感謝して欲しいくらいだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何を言ってるのかね。立退き料がもらえる上に、",
+      "literal": "What are you talking about? On top of getting a relocation fee,",
+      "official": "Why? They got paid a relocation fee, and"
+     },
+     {
+      "line": "代わりの場所まで用意されているんだよ？",
+      "literal": "they even had replacement locations arranged for them, you know?",
+      "official": "Tachibana Real Estate found them all new locations."
+     },
+     {
+      "line": "立ち退いた店にはむしろ感謝して欲しいくらいだよ。",
+      "literal": "If anything, the shops that moved out ought to be thanking us.",
+      "official": "They should be thanking us!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "この一帯も再開発が進んで、より活発になるだろう。地上げで立地がリッチになるんだ。ハハハハ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この一帯も再開発が進んで、より活発になるだろう。",
+      "literal": "This whole area will get redeveloped too and become livelier, I'd say.",
+      "official": "Besides, redevelopment raises property values for the whole area."
+     },
+     {
+      "line": "地上げで立地がリッチになるんだ。ハハハハ！",
+      "literal": "With the land-grabbing, the location turns rich. Hahaha!",
+      "official": "Besides, redevelopment raises property values for the whole area. Plus they'll have us as customers, ha ha!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:18",
+    "word": "立退き料",
+    "reading": "たちのきりょう",
+    "line": "何を言ってるのかね。立退き料がもらえる上に、",
+    "target": "立退き料",
+    "untaught": [
+     "むしろ",
+     "より",
+     "リッチ",
+     "一帯",
+     "代わり",
+     "再開発",
+     "地上げ",
+     "気",
+     "活発",
+     "立ち退い",
+     "立地"
+    ],
+    "key": "1fa986a53c0f"
+   },
+   {
+    "id": "1:19",
+    "word": "代わり",
+    "reading": "かわり",
+    "line": "代わりの場所まで用意されているんだよ？",
+    "target": "代わり",
+    "untaught": [
+     "むしろ",
+     "より",
+     "リッチ",
+     "一帯",
+     "再開発",
+     "地上げ",
+     "気",
+     "活発",
+     "立ち退い",
+     "立地"
+    ],
+    "key": "f181d908a31d"
+   },
+   {
+    "id": "1:20",
+    "word": "むしろ",
+    "reading": "むしろ",
+    "line": "立ち退いた店にはむしろ感謝して欲しいくらいだよ。",
+    "target": "むしろ",
+    "untaught": [
+     "より",
+     "リッチ",
+     "一帯",
+     "再開発",
+     "地上げ",
+     "気",
+     "活発",
+     "立ち退い",
+     "立地"
+    ],
+    "key": "eeeb78563b79"
+   }
+  ]
+ },
+ {
+  "box": "003311d1#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そういえば劇場前広場裏の物件はどうしたんですか？あそこもなかなか良い場所でしたけど……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういえば劇場前広場裏の物件はどうしたんですか？"
+     },
+     {
+      "line": "あそこもなかなか良い場所でしたけど……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ、あそこは先に別の店が入ってしまった。それも立華不動産の地上げで立ち退いた店らしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、あそこは先に別の店が入ってしまった。",
+      "literal": "Ah, another shop already moved in there ahead of us.",
+      "official": "Yeah, but another business beat us to it."
+     },
+     {
+      "line": "それも立華不動産の地上げで立ち退いた店らしい。",
+      "literal": "Apparently that's another shop that was forced out by Tachibana Real Estate's land-grabbing.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "同じ神室町の中に代わりの店を用意してもらえるなんて相当ラッキーだねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "同じ神室町の中に代わりの店を"
+     },
+     {
+      "line": "用意してもらえるなんて相当ラッキーだねぇ。",
+      "literal": "Having one set up for you—that's pretty lucky, huh.",
+      "official": "They're lucky Tachibana's office was able to find them a new location in Kamurocho."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:21",
+    "word": "先",
+    "reading": "さき",
+    "line": "ああ、あそこは先に別の店が入ってしまった。",
+    "target": "先",
+    "untaught": [
+     "ラッキー",
+     "不動産",
+     "別",
+     "前広",
+     "同じ",
+     "地上げ",
+     "場裏",
+     "相当",
+     "立ち退い"
+    ],
+    "key": "9bde4d545be6"
+   },
+   {
+    "id": "1:1648",
+    "word": "立ち退く",
+    "reading": "たちのく",
+    "line": "それも立華不動産の地上げで立ち退いた店らしい。",
+    "target": "立ち退いた",
+    "untaught": [
+     "ラッキー",
+     "別",
+     "前広",
+     "同じ",
+     "場裏",
+     "相当"
+    ],
+    "key": "1f1f493ad76a"
+   }
+  ]
+ }
+]

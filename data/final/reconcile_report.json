@@ -71,12 +71,15 @@
    "old_reading": "ひょっと",
    "line": "ひょっとすると、その情報屋も",
    "kind": "i+1",
-   "status": "keep",
+   "i+2": [
+    "情報屋"
+   ],
+   "status": "repoint",
    "why": "",
    "flag": "",
-   "new": "ひょっと",
-   "new_reading": "ひょっと",
-   "unit_kind": "word"
+   "new": "ひょっとすると",
+   "new_reading": "ひょっとすると",
+   "unit_kind": "compound"
   },
   {
    "id": "1:645",
@@ -12207,6 +12210,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 66
+  },
+  {
+   "id": "2:1305",
+   "status": "new",
+   "new": "ひょっとして",
+   "new_reading": "ひょっとして",
+   "line": "ひょっとして……　アンタもヤツに金を？",
+   "unit_kind": "phrase",
+   "why": "phrase ひょっとして covers ひょっと",
+   "after": 101
   },
   {
    "id": "2:1300",

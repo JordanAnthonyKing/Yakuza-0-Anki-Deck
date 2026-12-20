@@ -1,0 +1,573 @@
+{
+ "_doc": "Which rough-speech grammar the textbook ('unpacked') line spells out, decided by the user on the Yakuza Grammar Unpacking page (2026-12-20; https://claude.ai/artifact/B6WdGrmsPyStmNKuSmx3xN). unpack.py renders scripts/unpack_prompt.txt from this file; changing it makes every unpack output stale.",
+ "patterns": {
+  "n_no": {
+   "choice": "unpack",
+   "pattern": "ん for の",
+   "textbook": "の (んだ→のだ, んです→のです, あんの→あるの)",
+   "e.g.": "んだ, んです, あんの: the explanatory ん",
+   "forms": [
+    "ん"
+   ],
+   "decided": "user"
+  },
+  "teru": {
+   "choice": "unpack",
+   "pattern": "てる / でる",
+   "textbook": "ている",
+   "e.g.": "待ってる, 疑ってる, もってん",
+   "forms": [
+    "て",
+    "てる",
+    "てん",
+    "でる",
+    "で",
+    "でん",
+    "でろ",
+    "てろ"
+   ],
+   "decided": "user"
+  },
+  "teku": {
+   "choice": "unpack",
+   "pattern": "てく",
+   "textbook": "ていく",
+   "e.g.": "持ってく, 出てけ",
+   "forms": [
+    "てっ",
+    "てく",
+    "てけ",
+    "でっ"
+   ],
+   "decided": "user"
+  },
+  "toku": {
+   "choice": "unpack",
+   "pattern": "とく",
+   "textbook": "ておく",
+   "e.g.": "置いとけ, 覚えとく, 言っとこう",
+   "forms": [
+    "とけ",
+    "とく",
+    "とい",
+    "とこ",
+    "とき",
+    "とこう"
+   ],
+   "decided": "user"
+  },
+  "chimau": {
+   "choice": "unpack",
+   "pattern": "ちゃう / じゃう",
+   "textbook": "てしまう",
+   "e.g.": "困っちゃう, 行っちゃう",
+   "forms": [
+    "ちまっ",
+    "ちまう",
+    "ちゃう",
+    "ちゃい",
+    "じまう",
+    "ちゃっ",
+    "ちまえ",
+    "じまっ"
+   ],
+   "decided": "user"
+  },
+  "chimau_rough": {
+   "choice": "unpack",
+   "pattern": "ちまう / じまう",
+   "textbook": "てしまう",
+   "e.g.": "やっちまえ, 死んじまう (rough)",
+   "forms": [],
+   "decided": "default"
+  },
+  "cha": {
+   "choice": "unpack",
+   "pattern": "ちゃ / ちゃあ",
+   "textbook": "ては",
+   "e.g.": "居座られちゃあ困る, 寒くちゃ",
+   "forms": [
+    "ちゃ",
+    "ちゃあ"
+   ],
+   "decided": "user"
+  },
+  "ja": {
+   "choice": "leave",
+   "pattern": "じゃ / じゃあ",
+   "textbook": "では",
+   "e.g.": "ヤクザじゃねえ, それじゃ",
+   "forms": [
+    "じゃ",
+    "じゃあ"
+   ],
+   "decided": "default"
+  },
+  "nakya": {
+   "choice": "unpack",
+   "pattern": "なきゃ / なけりゃ / たきゃ",
+   "textbook": "なければ / たければ",
+   "e.g.": "楽しまなきゃ損, のしあがりたきゃ",
+   "forms": [],
+   "decided": "user"
+  },
+  "ryaa": {
+   "choice": "unpack",
+   "pattern": "verb + りゃ / や",
+   "textbook": "〜ば (すれば, なれば, 言えば)",
+   "e.g.": "手にすりゃ, 見りゃ, ひらたく言や",
+   "forms": [
+    "なきゃ",
+    "なりゃ",
+    "すりゃ",
+    "くりゃ",
+    "たきゃ",
+    "見りゃ",
+    "言や",
+    "なけりゃ"
+   ],
+   "decided": "default"
+  },
+  "ru_n": {
+   "choice": "unpack",
+   "pattern": "る → ん / dropped before ん",
+   "textbook": "る restored (あるのか, あるんだろ, するな, てるんじゃ)",
+   "e.g.": "関係あんのか, いろいろあんだろ (あるんだろ), すんな, たれてんじゃねえ (てるんじゃ), わかんねぇ",
+   "forms": [
+    "てん",
+    "すん",
+    "あん",
+    "なん",
+    "でん",
+    "分かん",
+    "ふざけん",
+    "わかん"
+   ],
+   "decided": "default"
+  },
+  "neg_n": {
+   "choice": "unpack",
+   "pattern": "ん as the negative",
+   "textbook": "ない",
+   "e.g.": "知らん, すまん, 殺せん奴, 構ってられん",
+   "forms": [
+    "ん",
+    "ひん",
+    "来ん",
+    "らん",
+    "殺せん",
+    "られん",
+    "広げん",
+    "あん"
+   ],
+   "decided": "default"
+  },
+  "tte": {
+   "choice": "leave",
+   "pattern": "って (quoting)",
+   "textbook": "と / という",
+   "e.g.": "ブレンドって看板, ふさいでるってことだ",
+   "forms": [
+    "って"
+   ],
+   "decided": "user"
+  },
+  "tteiu": {
+   "choice": "unpack",
+   "pattern": "っつう / っちゅう / っつー",
+   "textbook": "という / と言う",
+   "e.g.": "女っちゅうのは, 焼酎っつったら",
+   "forms": [
+    "っちゅう",
+    "ちゅう",
+    "って",
+    "っつー",
+    "っつっ",
+    "つっ",
+    "ちっ",
+    "っちゅー"
+   ],
+   "decided": "default"
+  },
+  "tatte": {
+   "choice": "leave",
+   "pattern": "たって",
+   "textbook": "ても",
+   "e.g.": "言ったって, 頑張ったって",
+   "forms": [
+    "たって"
+   ],
+   "decided": "user"
+  },
+  "mon": {
+   "choice": "unpack",
+   "pattern": "もん",
+   "textbook": "もの",
+   "e.g.": "そういうもんだ",
+   "forms": [
+    "もん"
+   ],
+   "decided": "user"
+  },
+  "bakka": {
+   "choice": "unpack",
+   "pattern": "ばっか / ばっかり / ばかし",
+   "textbook": "ばかり",
+   "e.g.": "文句ばっかり",
+   "forms": [
+    "ばっかり",
+    "ばっか",
+    "ばかし"
+   ],
+   "decided": "user"
+  },
+  "ssu": {
+   "choice": "unpack",
+   "pattern": "っす / す",
+   "textbook": "です",
+   "e.g.": "本気すか, そうっす",
+   "forms": [
+    "っす",
+    "す"
+   ],
+   "decided": "user"
+  },
+  "nee": {
+   "choice": "leave",
+   "pattern": "ねえ / ねぇ / ねー",
+   "textbook": "ない",
+   "e.g.": "限らねぇ, じゃねえか, 許されねえ",
+   "forms": [
+    "ねえ",
+    "ねぇ",
+    "ね",
+    "ねー",
+    "ねェ"
+   ],
+   "decided": "user"
+  },
+  "ai_ee": {
+   "choice": "leave",
+   "pattern": "adjective -ai → -ee",
+   "textbook": "-い (すごい, うるさい)",
+   "e.g.": "すげえ, うるせえ, でけえ, やべえ",
+   "forms": [
+    "うるせえ",
+    "少ねえ",
+    "でけえ",
+    "うるせぇ",
+    "すげぇ",
+    "ゴッツい",
+    "くせえ",
+    "やべえ"
+   ],
+   "decided": "user"
+  },
+  "tee": {
+   "choice": "unpack",
+   "pattern": "てえ / てぇ",
+   "textbook": "たい",
+   "e.g.": "呑みてぇ, 譲りてえ, 話してえ",
+   "forms": [
+    "てえ",
+    "てぇ"
+   ],
+   "decided": "user"
+  },
+  "yashinai": {
+   "choice": "unpack",
+   "pattern": "やしない",
+   "textbook": "はしない",
+   "e.g.": "勝てやしねぇ, 退けやしねえ",
+   "forms": [
+    "や",
+    "やし",
+    "やせ"
+   ],
+   "decided": "default"
+  },
+  "nanzo": {
+   "choice": "unpack",
+   "pattern": "なんざ / なんぞ",
+   "textbook": "など / なんて",
+   "e.g.": "コーヒーなんざすすって",
+   "forms": [
+    "なんざ",
+    "なんぞ"
+   ],
+   "decided": "default"
+  },
+  "misc_slur": {
+   "choice": "unpack",
+   "pattern": "other slurs",
+   "textbook": "には, から, さえ, ぞ, とは",
+   "e.g.": "行かにゃ, 昔っから, それせえ, てめえたあ",
+   "forms": [
+    "にゃ",
+    "っから",
+    "せえ",
+    "じょ",
+    "たあ"
+   ],
+   "decided": "default"
+  },
+  "stretch": {
+   "choice": "unpack",
+   "pattern": "stretched endings",
+   "textbook": "なぁ→な, だぁ→だ",
+   "e.g.": "そうだなぁ, 待ってくれよぉ",
+   "forms": [
+    "なぁ",
+    "だぁ",
+    "ねぇ",
+    "でぇ",
+    "よぉ",
+    "かぁ",
+    "たぁ",
+    "とぉ"
+   ],
+   "decided": "user"
+  },
+  "kansai_ya": {
+   "choice": "unpack",
+   "pattern": "や (copula)",
+   "textbook": "だ",
+   "e.g.": "何や？, 売り上げや, そうやろ, そうやった",
+   "forms": [
+    "や",
+    "やろ",
+    "やっ",
+    "やろう",
+    "ちゃ",
+    "やが",
+    "やあ"
+   ],
+   "decided": "default"
+  },
+  "kansai_seya": {
+   "choice": "unpack",
+   "pattern": "せや",
+   "textbook": "そうだ",
+   "e.g.": "せやけど, せやな",
+   "forms": [
+    "せや"
+   ],
+   "decided": "default"
+  },
+  "kansai_hen": {
+   "choice": "unpack",
+   "pattern": "へん / ひん",
+   "textbook": "ない",
+   "e.g.": "わからへん, 通じひん",
+   "forms": [
+    "へん",
+    "へんかっ"
+   ],
+   "decided": "default"
+  },
+  "kansai_toru": {
+   "choice": "unpack",
+   "pattern": "とる / とん / どる",
+   "textbook": "ている",
+   "e.g.": "分かっとる, ナメとんのか, 決まっとる",
+   "forms": [
+    "とる",
+    "とっ",
+    "とん",
+    "どる",
+    "とら",
+    "とれ",
+    "とり"
+   ],
+   "decided": "default"
+  },
+  "kansai_nen": {
+   "choice": "unpack",
+   "pattern": "ねん / ねや",
+   "textbook": "のだ",
+   "e.g.": "ハマってんねん, 言うかっちゅうねん",
+   "forms": [
+    "ねん"
+   ],
+   "decided": "default"
+  },
+  "kansai_taru": {
+   "choice": "unpack",
+   "pattern": "たる / だる",
+   "textbook": "てやる",
+   "e.g.": "やったるわ, 教えたる",
+   "forms": [
+    "たる",
+    "だる"
+   ],
+   "decided": "default"
+  },
+  "kansai_naakan": {
+   "choice": "unpack",
+   "pattern": "な + アカン / あかん",
+   "textbook": "なければならない",
+   "e.g.": "逃げなアカン, のし上がらなアカン",
+   "forms": [
+    "な"
+   ],
+   "decided": "default"
+  },
+  "kansai_uonbin": {
+   "choice": "unpack",
+   "pattern": "う-verbs before て / た",
+   "textbook": "って / った (言って, 買った)",
+   "e.g.": "言うて, もろた, 会うた",
+   "forms": [
+    "言う",
+    "いう",
+    "買う",
+    "しも",
+    "もろ",
+    "会う",
+    "思う",
+    "重なり合う"
+   ],
+   "decided": "default"
+  },
+  "kansai_temou": {
+   "choice": "unpack",
+   "pattern": "てもう",
+   "textbook": "てしまう",
+   "e.g.": "フケてもうた, 潰れてもうた",
+   "forms": [
+    "てもう"
+   ],
+   "decided": "default"
+  },
+  "kansai_kaina": {
+   "choice": "unpack",
+   "pattern": "かいな",
+   "textbook": "のか",
+   "e.g.": "またその話かいな",
+   "forms": [
+    "かいな"
+   ],
+   "decided": "default"
+  },
+  "kansai_yan": {
+   "choice": "unpack",
+   "pattern": "やん",
+   "textbook": "じゃないか",
+   "e.g.": "当たり前やん, そらそうやん",
+   "forms": [
+    "やん"
+   ],
+   "decided": "default"
+  },
+  "kansai_haru": {
+   "choice": "unpack",
+   "pattern": "はる",
+   "textbook": "(honorific, dropped)",
+   "e.g.": "言わはります",
+   "forms": [
+    "はる",
+    "はり"
+   ],
+   "decided": "default"
+  },
+  "kansai_sakai": {
+   "choice": "unpack",
+   "pattern": "さかい",
+   "textbook": "から",
+   "e.g.": "",
+   "forms": [
+    "さかい"
+   ],
+   "decided": "default"
+  },
+  "kansai_dekka": {
+   "choice": "unpack",
+   "pattern": "でっか",
+   "textbook": "ですか",
+   "e.g.": "どうでっか",
+   "forms": [
+    "でっ"
+   ],
+   "decided": "default"
+  },
+  "chau_chigau": {
+   "choice": "unpack",
+   "pattern": "ちゃう (= 違う)",
+   "textbook": "ちがう",
+   "e.g.": "タイプとちゃうんか",
+   "forms": [
+    "ちゃう",
+    "じゃっ"
+   ],
+   "decided": "default"
+  },
+  "eebai": {
+   "choice": "unpack",
+   "pattern": "ええ",
+   "textbook": "いい",
+   "e.g.": "なんでもええ, 誰でもええんや",
+   "forms": [
+    "ええ"
+   ],
+   "decided": "default"
+  },
+  "oldman": {
+   "choice": "unpack",
+   "pattern": "じゃ / のう (old-man speech)",
+   "textbook": "だ / ね",
+   "e.g.": "そういうことじゃ, 面倒くさいのう",
+   "forms": [
+    "じゃ",
+    "のう",
+    "のぅ",
+    "ちゃ",
+    "っちゃ",
+    "じゃろ",
+    "じゃろう"
+   ],
+   "decided": "default"
+  },
+  "katakana": {
+   "choice": "unpack",
+   "pattern": "grammar in katakana (an accent)",
+   "textbook": "normal kana",
+   "e.g.": "払いマセン, いいデス, どうかしたネ？",
+   "forms": [
+    "ネ",
+    "ヨ",
+    "サン",
+    "ン",
+    "デス",
+    "マス",
+    "タ",
+    "ナリ"
+   ],
+   "decided": "user"
+  },
+  "literary": {
+   "choice": "leave",
+   "pattern": "literary forms",
+   "textbook": "(formal written Japanese)",
+   "e.g.": "世間知らず, 華麗なる, 得ざる, べき, 起こり得る",
+   "forms": [
+    "ず",
+    "たる",
+    "る",
+    "ぬ",
+    "得る",
+    "なる",
+    "うる",
+    "べき"
+   ],
+   "decided": "default"
+  },
+  "dropped_particles": {
+   "choice": "unpack",
+   "pattern": "particles rough speech drops",
+   "textbook": "restored: を, が, は, に, へ",
+   "e.g.": "情報かき集めて → 情報をかき集めて",
+   "forms": [],
+   "decided": "default"
+  }
+ }
+}

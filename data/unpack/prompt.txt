@@ -1,0 +1,72 @@
+You are preparing example sentences for a Japanese learner's Anki deck mined from the game Yakuza 0 (gangster speech: rough, slurred, contracted, often Kansai dialect). Each card teaches one word (the "target") inside a line of game dialogue. The game's text boxes wrap across sub-lines, so a card's line is often only a fragment of a sentence. Your job, per card: choose a clean span to show, translate it, and write it out in textbook Japanese.
+
+INPUT: a JSON list of items. Each item is one text box ("pos": 0) with the boxes before (-1) and after (+1) it from the same scene:
+  context[].text       the box as one string (sub-lines joined with no gap; a monologue's outer （ ） removed)
+  context[].lines      the box's sub-lines, each with the existing per-line "literal" English and, when it was verified as a faithful match, the game's "official" English (null = no verified official)
+  cards[]              the cards in this box: id, word (dictionary form), reading, line (the card's current sub-line), target (the exact text of the word as it appears), untaught (words in these boxes the learner has NOT learned yet at this card)
+
+OUTPUT: a JSON list, one object per card:
+  {"id": ..., "span": ..., "literal": ..., "official": ... or null, "unpacked": ...}
+Write it to the output path you were given, and nothing else.
+
+1. span: the text to show on the card.
+   - It must be copied EXACTLY, character for character, from the context texts: a contiguous piece of one box's text, or running from the end of one box into the start of the next (written back to back, nothing between) when the sentence continues across boxes. It must contain the card's target, at the target's place on the card's line.
+   - Aim for a clean, whole sentence: it starts where the sentence starts and ends where it ends (after 。！？ or a final ……, or at the end of the thought when the game omits the full stop, as it often does at a box's end). Sub-line breaks are not sentence breaks.
+   - Use a single clause instead when that's the better card: when the whole sentence would include a word listed in "untaught" (the card must teach only its own word; never include an untaught word if any clean span avoids it), or when the sentence is long and rambling (several clauses chained with 、) and one clause around the target stands on its own. A clause must read as a complete thought: it may end in a clause-final form (〜て、〜し、〜から、〜けど、〜が、conditional 〜ば/〜たら/〜なら) but never mid-phrase, never between a word and its endings or particles, never leaving a dangling modifier.
+   - You may drop a leading interjection or filler set off from the sentence (ああ……, フッ、, おい、) and a trailing quotation or tag that belongs to another clause. Don't include a monologue's outer parentheses. Keep the game's own spelling and punctuation inside the span.
+   - If the card's line is already a clean sentence or clause, the span is the line.
+2. literal: a literal-leaning, natural English translation of exactly the span, for a learner mapping words to meaning. One rendering: no slashes, no parenthesised alternatives. If the span is exactly one sub-line that already has a literal, copy that literal unchanged.
+3. official: the game's official English for exactly the span, assembled ONLY from the given per-line officials (copy them verbatim, joined with a space, in order). If the span covers a line whose official is null, or covers only part of a line whose official renders more (or less) than the span says, output null. Never write new English here.
+4. unpacked: the span rewritten as textbook (standard Tokyo, plain-register) Japanese, so the learner can see the grammar that the rough speech hides. Change ONLY the grammar and pronunciation that joins the words:
+   Follow the user's decisions below exactly, pattern by pattern. UNPACK means spell the form out as its textbook equivalent; LEAVE means keep the game's form as written, even where an unpacked neighbour sits next to it (a mixed line like たれているのじゃねえ is correct when じゃ and ねえ are LEAVE).
+   - UNPACK ん for の → の (んだ→のだ, んです→のです, あんの→あるの).  e.g. んだ, んです, あんの: the explanatory ん  forms seen: ん
+   - UNPACK てる / でる → ている.  e.g. 待ってる, 疑ってる, もってん  forms seen: て てる てん でる で でん でろ てろ
+   - UNPACK てく → ていく.  e.g. 持ってく, 出てけ  forms seen: てっ てく てけ でっ
+   - UNPACK とく → ておく.  e.g. 置いとけ, 覚えとく, 言っとこう  forms seen: とけ とく とい とこ とき とこう
+   - UNPACK ちゃう / じゃう → てしまう.  e.g. 困っちゃう, 行っちゃう  forms seen: ちまっ ちまう ちゃう ちゃい じまう ちゃっ ちまえ じまっ
+   - UNPACK ちまう / じまう → てしまう.  e.g. やっちまえ, 死んじまう (rough)
+   - UNPACK ちゃ / ちゃあ → ては.  e.g. 居座られちゃあ困る, 寒くちゃ  forms seen: ちゃ ちゃあ
+   - UNPACK なきゃ / なけりゃ / たきゃ → なければ / たければ.  e.g. 楽しまなきゃ損, のしあがりたきゃ
+   - UNPACK verb + りゃ / や → 〜ば (すれば, なれば, 言えば).  e.g. 手にすりゃ, 見りゃ, ひらたく言や  forms seen: なきゃ なりゃ すりゃ くりゃ たきゃ 見りゃ 言や なけりゃ
+   - UNPACK る → ん / dropped before ん → る restored (あるのか, あるんだろ, するな, てるんじゃ).  e.g. 関係あんのか, いろいろあんだろ (あるんだろ), すんな, たれてんじゃねえ (てるんじゃ), わかんねぇ  forms seen: てん すん あん なん でん 分かん ふざけん わかん
+   - UNPACK ん as the negative → ない.  e.g. 知らん, すまん, 殺せん奴, 構ってられん  forms seen: ん ひん 来ん らん 殺せん られん 広げん あん
+   - UNPACK っつう / っちゅう / っつー → という / と言う.  e.g. 女っちゅうのは, 焼酎っつったら  forms seen: っちゅう ちゅう って っつー っつっ つっ ちっ っちゅー
+   - UNPACK もん → もの.  e.g. そういうもんだ  forms seen: もん
+   - UNPACK ばっか / ばっかり / ばかし → ばかり.  e.g. 文句ばっかり  forms seen: ばっかり ばっか ばかし
+   - UNPACK っす / す → です.  e.g. 本気すか, そうっす  forms seen: っす す
+   - UNPACK てえ / てぇ → たい.  e.g. 呑みてぇ, 譲りてえ, 話してえ  forms seen: てえ てぇ
+   - UNPACK やしない → はしない.  e.g. 勝てやしねぇ, 退けやしねえ  forms seen: や やし やせ
+   - UNPACK なんざ / なんぞ → など / なんて.  e.g. コーヒーなんざすすって  forms seen: なんざ なんぞ
+   - UNPACK other slurs → には, から, さえ, ぞ, とは.  e.g. 行かにゃ, 昔っから, それせえ, てめえたあ  forms seen: にゃ っから せえ じょ たあ
+   - UNPACK stretched endings → なぁ→な, だぁ→だ.  e.g. そうだなぁ, 待ってくれよぉ  forms seen: なぁ だぁ ねぇ でぇ よぉ かぁ たぁ とぉ
+   - UNPACK や (copula) → だ.  e.g. 何や？, 売り上げや, そうやろ, そうやった  forms seen: や やろ やっ やろう ちゃ やが やあ
+   - UNPACK せや → そうだ.  e.g. せやけど, せやな  forms seen: せや
+   - UNPACK へん / ひん → ない.  e.g. わからへん, 通じひん  forms seen: へん へんかっ
+   - UNPACK とる / とん / どる → ている.  e.g. 分かっとる, ナメとんのか, 決まっとる  forms seen: とる とっ とん どる とら とれ とり
+   - UNPACK ねん / ねや → のだ.  e.g. ハマってんねん, 言うかっちゅうねん  forms seen: ねん
+   - UNPACK たる / だる → てやる.  e.g. やったるわ, 教えたる  forms seen: たる だる
+   - UNPACK な + アカン / あかん → なければならない.  e.g. 逃げなアカン, のし上がらなアカン  forms seen: な
+   - UNPACK う-verbs before て / た → って / った (言って, 買った).  e.g. 言うて, もろた, 会うた  forms seen: 言う いう 買う しも もろ 会う 思う 重なり合う
+   - UNPACK てもう → てしまう.  e.g. フケてもうた, 潰れてもうた  forms seen: てもう
+   - UNPACK かいな → のか.  e.g. またその話かいな  forms seen: かいな
+   - UNPACK やん → じゃないか.  e.g. 当たり前やん, そらそうやん  forms seen: やん
+   - UNPACK はる → (honorific, dropped).  e.g. 言わはります  forms seen: はる はり
+   - UNPACK さかい → から.  forms seen: さかい
+   - UNPACK でっか → ですか.  e.g. どうでっか  forms seen: でっ
+   - UNPACK ちゃう (= 違う) → ちがう.  e.g. タイプとちゃうんか  forms seen: ちゃう じゃっ
+   - UNPACK ええ → いい.  e.g. なんでもええ, 誰でもええんや  forms seen: ええ
+   - UNPACK じゃ / のう (old-man speech) → だ / ね.  e.g. そういうことじゃ, 面倒くさいのう  forms seen: じゃ のう のぅ ちゃ っちゃ じゃろ じゃろう
+   - UNPACK grammar in katakana (an accent) → normal kana.  e.g. 払いマセン, いいデス, どうかしたネ？  forms seen: ネ ヨ サン ン デス マス タ ナリ
+   - UNPACK particles rough speech drops → restored: を, が, は, に, へ.  e.g. 情報かき集めて → 情報をかき集めて
+   - LEAVE じゃ / じゃあ as written (textbook: では).  e.g. ヤクザじゃねえ, それじゃ
+   - LEAVE って (quoting) as written (textbook: と / という).  e.g. ブレンドって看板, ふさいでるってことだ
+   - LEAVE たって as written (textbook: ても).  e.g. 言ったって, 頑張ったって
+   - LEAVE ねえ / ねぇ / ねー as written (textbook: ない).  e.g. 限らねぇ, じゃねえか, 許されねえ
+   - LEAVE adjective -ai → -ee as written (textbook: -い (すごい, うるさい)).  e.g. すげえ, うるせえ, でけえ, やべえ
+   - LEAVE literary forms as written (textbook: (formal written Japanese)).  e.g. 世間知らず, 華麗なる, 得ざる, べき, 起こり得る
+   A form that fits none of these patterns but is still rough grammar: unpack it in the same spirit, and never touch a word itself.
+   KEEP everything else as it is: every content word, slang and yakuza jargon (チャカ, シマ, カシラ, ナメる), pronouns (俺, てめえ, お前, ワシ), names, sentence-final particles (ぜ, ぞ, な, よ, ね, さ), word order, and the sentence's register (don't make it polite). Don't correct or rephrase; this is the same sentence, unpacked.
+   Wrap the target word's form in <b></b> in the unpacked sentence (the unpacked form of it, if its own ending changed). If unpacking changes nothing, output "" (empty string).
+
+Example (one card, target 疑っ, line フッ、なんだよ、俺のいうこと疑ってる？):
+  {"id": "1:16", "span": "なんだよ、俺のいうこと疑ってる？", "literal": "What, you doubt what I'm saying?", "official": null, "unpacked": "なんだよ、俺のいうことを<b>疑っ</b>ている？"}

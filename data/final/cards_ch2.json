@@ -2806,6 +2806,28 @@
   "extra_new": []
  },
  {
+  "order": 1305,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>ひょっとして</b>……　アンタもヤツに金を？",
+  "word": "ひょっとして",
+  "kanji": "",
+  "reading": "ひょっとして",
+  "meaning": "",
+  "pos": "expression",
+  "chapter": 2,
+  "speaker": "桐生",
+  "uid": "013311b9",
+  "candidates": [
+   "(expression) by any chance; (should) it happen (that); by some chance"
+  ],
+  "id": "2:1305",
+  "status": "new",
+  "why": "phrase ひょっとして covers ひょっと",
+  "unit_kind": "phrase",
+  "needs_gloss": true
+ },
+ {
   "order": 94,
   "kind": "i+1",
   "standalone": false,

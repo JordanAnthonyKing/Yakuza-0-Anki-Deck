@@ -388,6 +388,32 @@
     "word": "そんなに",
     "known": true
    }
+  },
+  {
+   "id": "51 ひょっとすると is a set phrase, not ひょっと + する",
+   "text": "ひょっとすると、その情報屋も",
+   "unit": "ひょっと",
+   "expect": {
+    "word": "ひょっとすると",
+    "gloss": "perhaps"
+   }
+  },
+  {
+   "id": "51b ひょっとしたら is the same word as ひょっとすると",
+   "text": "ひょっとしたら、裏の世界に",
+   "unit": "ひょっと",
+   "expect": {
+    "word": "ひょっとすると"
+   }
+  },
+  {
+   "id": "51c ひょっとして ('by any chance') is its own phrase",
+   "text": "ひょっとして……　アンタもヤツに金を？",
+   "unit": "ひょっと",
+   "expect": {
+    "word": "ひょっとして",
+    "gloss": "by any chance"
+   }
   }
  ],
  "highlight": [

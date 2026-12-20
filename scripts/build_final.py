@@ -18,6 +18,7 @@ from cardkey import note_guid, line_key
 from furigana import furigana, sentence_ruby, widen_bold
 from audio_policy import word_clip
 from analyze import norm_reading
+from unpack import current, span_view
 
 lo = hi = next((int(a) for a in sys.argv[1:] if a.isdigit()), 1)
 subset = "subset" in sys.argv
@@ -53,7 +54,7 @@ MODEL = genanki.Model(
     fields=[{"name": n} for n in ["Sentence", "Word", "Reading", "Meaning",
                                    "English", "Official", "POS", "Chapter", "Speaker", "UID",
                                    "FullLine", "WordAudio", "SentenceAudio", "Furigana",
-                                   "SentenceFurigana", "Retired"]],
+                                   "SentenceFurigana", "Retired", "Unpacked"]],
     templates=[{
         "name": "Recognition",
         # a retired note says so on the card itself: an import updates fields and tags but
@@ -61,9 +62,11 @@ MODEL = genanki.Model(
         "qfmt": '{{#Retired}}<div class="retired">{{Retired}}</div>{{/Retired}}'
                 '<div class="sent">{{Sentence}}</div><div class="spk">{{Speaker}} · Ch.{{Chapter}}</div>',
         # back repeats the sentence with ruby that shows per word on hover (tap on mobile),
-        # its translations directly beneath it (user's layout, 2026-11-21), then the word
+        # the same sentence in textbook Japanese when the rough speech differs, its
+        # translations directly beneath it (user's layout, 2026-11-21), then the word
         "afmt": '{{#Retired}}<div class="retired">{{Retired}}</div>{{/Retired}}'
                 '<div class="sent rb">{{SentenceFurigana}}</div>'
+                '{{#Unpacked}}<div class="unpacked rb"><span class="lbl">textbook</span>{{Unpacked}}</div>{{/Unpacked}}'
                 '<div class="eng">{{English}}</div>'
                 '{{#Official}}<div class="official">official: {{Official}}</div>{{/Official}}'
                 '<div class="spk">{{Speaker}} · Ch.{{Chapter}}</div>'
@@ -77,6 +80,9 @@ MODEL = genanki.Model(
         ".rb rt{font-size:13px;color:#0a7;visibility:hidden}.rb ruby:hover rt{visibility:visible}"
         ".rb ruby:hover{background:#eef8f3;border-radius:3px}.nightMode .rb ruby:hover{background:#1f3a30}"
         ".spk{color:#888;font-size:14px}"
+        ".unpacked{font-size:19px;margin:-6px 14px 10px;line-height:2;color:#567}"
+        ".unpacked .lbl{font-size:11px;color:#999;border:1px solid #ccc;border-radius:3px;padding:0 4px;"
+        "margin-right:8px;vertical-align:middle}.nightMode .unpacked{color:#9ab}"
         ".word{font-size:34px;font-weight:700;margin-top:12px}.word rt{font-size:15px;font-weight:400;color:#0a7}.read{color:#0a7;font-size:20px}"
         ".word .alt{font-size:20px;font-weight:400;color:#888}"
         ".mean{margin:8px;font-size:20px}.pos{color:#999;font-size:14px} b{color:#c00}"
@@ -111,7 +117,8 @@ def full_line(full, sent):
 
 from deck_names import chapter as chapter_deck
 deck = genanki.Deck(2059400110 + lo, chapter_deck(lo) + (" (pilot)" if subset else ""))
-n_eng = n_off = added = 0
+n_eng = n_off = added = n_span = 0
+spans = current(lo)                          # clean spans + unpacked Japanese (unpack.py)
 # a retired card ships in ONE release (tag + banner, so people can delete it); after that it
 # is left out, or every later import would re-add the notes people deleted
 _rs = os.path.join(DATA, "retired_shipped.json")
@@ -147,14 +154,22 @@ for c in cards:
         if m:
             media.add(m)
     sent = strip_orphan_brackets(c["sentence"]) if retired else         widen_bold(strip_orphan_brackets(c["sentence"]), c["pos"])
+    full, clips, unpacked = full_line(sa.get("full", ""), sent), [sa["clip"]] if sa.get("clip") else [], ""
+    o = None if retired else spans.get(c.get("id") or f"{lo}:{key}")
+    if o:                                    # a clean whole sentence/clause (unpack.py)
+        sent, full, clips = span_view(c, o)
+        english, official = o["literal"] or english, o["official"] or ""
+        unpacked = sentence_ruby(o["unpacked"]) if o["unpacked"] else ""
+        n_span += 1
+        media.update(clips)
     word_html = furigana(c["word"], c["reading"])
     if c.get("kanji"):                       # the usual spelling, when the game uses another
         word_html += f'<span class="alt">（{c["kanji"]}）</span>'
     fields = [sent, c["word"], c["reading"], meaning, english, official,
               c["pos"], str(c["chapter"]), c.get("speaker", ""), c["uid"],
-              full_line(sa.get("full", ""), sent), f"[sound:{wa}]" if wa else "",
-              f'[sound:{sa["clip"]}]' if sa.get("clip") else "", word_html,
-              sentence_ruby(sent, c["word"], c["reading"]), RETIRED if retired else ""]
+              full, f"[sound:{wa}]" if wa else "",
+              "".join(f"[sound:{m}]" for m in clips), word_html,
+              sentence_ruby(sent, c["word"], c["reading"]), RETIRED if retired else "", unpacked]
     # data/guids.json pins every released card's note by its permanent chapter:order id
     note = genanki.Note(model=MODEL, fields=fields, guid=note_guid(lo, c),
                         tags=["yakuza::retired"] if retired else [])
@@ -166,4 +181,4 @@ for c in cards:
 genanki.Package(deck, media_files=sorted(
     os.path.join(AUD, "clips" if m.startswith("y0v_") else "words", m) for m in media)).write_to_file(path)
 print(f"wrote {path}: {added} cards, {n_eng} with literal EN, {n_off} with official EN, "
-      f"{len(media)} audio files")
+      f"{n_span} with a clean span, {len(media)} audio files")

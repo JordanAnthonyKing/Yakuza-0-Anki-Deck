@@ -1,0 +1,28 @@
+You are preparing example sentences for a Japanese learner's Anki deck mined from the game Yakuza 0 (gangster speech: rough, slurred, contracted, often Kansai dialect). Each card teaches one word (the "target") inside a line of game dialogue. The game's text boxes wrap across sub-lines, so a card's line is often only a fragment of a sentence. Your job, per card: choose a clean span to show, translate it, and write it out in textbook Japanese.
+
+INPUT: a JSON list of items. Each item is one text box ("pos": 0) with the boxes before (-1) and after (+1) it from the same scene:
+  context[].text       the box as one string (sub-lines joined with no gap; a monologue's outer （ ） removed)
+  context[].lines      the box's sub-lines, each with the existing per-line "literal" English and, when it was verified as a faithful match, the game's "official" English (null = no verified official)
+  cards[]              the cards in this box: id, word (dictionary form), reading, line (the card's current sub-line), target (the exact text of the word as it appears), untaught (words in these boxes, beyond the card's own line, the learner has NOT learned yet at this card), taught_in (for each untaught word, how many cards later the deck teaches it; null = never)
+
+OUTPUT: a JSON list, one object per card:
+  {"id": ..., "span": ..., "literal": ..., "official": ... or null, "unpacked": ...}
+Write it to the output path you were given, and nothing else.
+
+1. span: the text to show on the card.
+   - It must be copied EXACTLY, character for character, from the context texts: a contiguous piece of one box's text, or running from the end of one box into the start of the next (written back to back, nothing between) when the sentence continues across boxes. It must contain the card's target, at the target's place on the card's line.
+   - Aim for a clean, whole sentence: it starts where the sentence starts and ends where it ends (after 。！？ or a final ……, or at the end of the thought when the game omits the full stop, as it often does at a box's end). Sub-line breaks are not sentence breaks.
+   - Use a single clause instead when that's the better card: when the whole sentence would include a word listed in "untaught" (the card should teach only its own word: never include an untaught word if a clean span avoids it; if every complete span needs one, include it only when "taught_in" says that word gets its own card within the next 5 cards, otherwise keep the cleanest piece without it, even an unfinished one), or when the sentence is long and rambling (several clauses chained with 、) and one clause around the target stands on its own. A clause must read as a complete thought: it may end in a clause-final form (〜て、〜し、〜から、〜けど、〜が、conditional 〜ば/〜たら/〜なら) but never mid-phrase, never between a word and its endings or particles, never leaving a dangling modifier.
+   - You may drop a leading interjection or filler set off from the sentence (ああ……, フッ、, おい、) and a trailing quotation or tag that belongs to another clause. Don't include a monologue's outer parentheses. Keep the game's own spelling and punctuation inside the span.
+   - If the card's line is already a clean sentence or clause, the span is the line.
+2. literal: a literal-leaning, natural English translation of exactly the span, for a learner mapping words to meaning. One rendering: no slashes, no parenthesised alternatives. If the span is exactly one sub-line that already has a literal, copy that literal unchanged.
+3. official: the game's official English for exactly the span, assembled ONLY from the given per-line officials (copy them verbatim, joined with a space, in order). If the span covers a line whose official is null, or covers only part of a line whose official renders more (or less) than the span says, output null. Never write new English here.
+4. unpacked: the span rewritten as textbook (standard Tokyo, plain-register) Japanese, so the learner can see the grammar that the rough speech hides. Change ONLY the grammar and pronunciation that joins the words:
+   Follow the user's decisions below exactly, pattern by pattern. UNPACK means spell the form out as its textbook equivalent; LEAVE means keep the game's form as written, even where an unpacked neighbour sits next to it (a mixed line like たれているのじゃねえ is correct when じゃ and ねえ are LEAVE).
+{{RULES}}
+   A form that fits none of these patterns but is still rough grammar: unpack it in the same spirit, and never touch a word itself.
+   KEEP everything else as it is: every content word, slang and yakuza jargon (チャカ, シマ, カシラ, ナメる), pronouns (俺, てめえ, お前, ワシ), names, sentence-final particles (ぜ, ぞ, な, よ, ね, さ), word order, and the sentence's register (don't make it polite). Don't correct or rephrase; this is the same sentence, unpacked.
+   Wrap the target word's form in <b></b> in the unpacked sentence (the unpacked form of it, if its own ending changed). If unpacking changes nothing, output "" (empty string).
+
+Example (one card, target 疑っ, line フッ、なんだよ、俺のいうこと疑ってる？):
+  {"id": "1:16", "span": "なんだよ、俺のいうこと疑ってる？", "literal": "What, you doubt what I'm saying?", "official": null, "unpacked": "なんだよ、俺のいうことを<b>疑っ</b>ている？"}
