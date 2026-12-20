@@ -1,0 +1,586 @@
+[
+ {
+  "box": "0133119a#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "とぼけんじゃねぇよ。お前が死体を捨ててった場所だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とぼけんじゃねぇよ。",
+      "literal": "Don't play dumb with me.",
+      "official": "Don't be a dumbshit."
+     },
+     {
+      "line": "お前が死体を捨ててった場所だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おい桐生。お前ぇ、よりによってなんであの場所で殺ったんだ、あぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい桐生。お前ぇ、よりによって",
+      "literal": "Hey, Kiryu. You, of all the places you could've picked—",
+      "official": "C'mon, Kiryu. Of all the places in town to kill a guy, why do it there, huh?"
+     },
+     {
+      "line": "なんであの場所で殺ったんだ、あぁ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まさか風間のカシラの指示ってワケじゃねえよな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさか風間のカシラの指示ってワケじゃねえよな？",
+      "literal": "Don't tell me this was on Captain Kazama's orders?",
+      "official": "This wouldn't happen to be a case of Captain Kazama pulling the strings, would it?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:603",
+    "word": "よりによって",
+    "reading": "よりによって",
+    "line": "おい桐生。お前ぇ、よりによって",
+    "target": "よりによって",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a31899ec037e"
+   }
+  ]
+ },
+ {
+  "box": "0133119a#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "チャカ？　一体何の話をしてるんスか。俺は銃なんか持ってません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チャカ？　一体何の話をしてるんスか。"
+     },
+     {
+      "line": "俺は銃なんか持ってません。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "チッ。この期に及んでシラを切るつもりってか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ。この期に及んでシラを切るつもりってか。",
+      "literal": "Tch. You mean to play dumb even now, this deep in?",
+      "official": "In this deep and still playing dumb?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "見つかった死体は痛めつけられた後、とどめに頭を撃たれていた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "見つかった死体は痛めつけられた後、",
+      "literal": "The body they found had been beaten up, and then—",
+      "official": "The body they found was beat to hell,"
+     },
+     {
+      "line": "とどめに頭を撃たれていた。",
+      "literal": "—it was finished off with a shot to the head.",
+      "official": "but it was a bullet to the face that ended him."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:604",
+    "word": "この期に及んで",
+    "reading": "このごにおよんで",
+    "line": "チッ。この期に及んでシラを切るつもりってか。",
+    "target": "この期に及んで",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0e279cb64255"
+   },
+   {
+    "id": "1:605",
+    "word": "シラを切る",
+    "reading": "しらをきる",
+    "line": "チッ。この期に及んでシラを切るつもりってか。",
+    "target": "シラを切る",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e1b21e61e1e8"
+   }
+  ]
+ },
+ {
+  "box": "0133119a#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ウソに決まってんだろ。ったく悪あがきしやがって。てめえみたいな下っ端ハメて誰が得するってんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウソに決まってんだろ。ったく悪あがきしやがって。",
+      "literal": "It's obviously a lie. Geez, putting up such a pathetic last-ditch struggle.",
+      "official": "I think it's a load of shit, and you're trying to worm your way out of this."
+     },
+     {
+      "line": "てめえみたいな下っ端ハメて誰が得するってんだ？",
+      "literal": "Who'd stand to gain from framing a small-timer like you?",
+      "official": "Who the fuck bothers to frame a nobody like you?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おい、桐生。もう一度聞くぞ。なんでわざわざ“あの場所”で騒ぎを起こしたんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、桐生。もう一度聞くぞ。"
+     },
+     {
+      "line": "なんでわざわざ“あの場所”で騒ぎを起こしたんだ？",
+      "literal": "Why go out of your way to cause a scene in “that place” of all places?",
+      "official": "Why stir up trouble there of all places?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "金貸しからの指示だったんス。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "金貸しからの指示だったんス。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:609",
+    "word": "わざわざ",
+    "reading": "わざわざ",
+    "line": "なんでわざわざ“あの場所”で騒ぎを起こしたんだ？",
+    "target": "わざわざ",
+    "untaught": [
+     "ったく"
+    ],
+    "taught_in": {
+     "ったく": 326
+    },
+    "key": "9395a547abe9"
+   },
+   {
+    "id": "1:610",
+    "word": "騒ぎ",
+    "reading": "さわぎ",
+    "line": "なんでわざわざ“あの場所”で騒ぎを起こしたんだ？",
+    "target": "騒ぎ",
+    "untaught": [
+     "ったく"
+    ],
+    "taught_in": {
+     "ったく": 325
+    },
+    "key": "69c0b26b565e"
+   }
+  ]
+ },
+ {
+  "box": "013311a9#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……あんたと話しにきたわけじゃねえ。組長はどこにいるんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……あんたと話しにきたわけじゃねえ。"
+     },
+     {
+      "line": "組長はどこにいるんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今、現場で組仕切っているのはこの俺だ。……クチのきき方には気をつけろよ、あぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、現場で組仕切っているのはこの俺だ。",
+      "literal": "Right now, I'm the one running this family on the ground.",
+      "official": "I'm the one handling things right now."
+     },
+     {
+      "line": "……クチのきき方には気をつけろよ、あぁ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ぅぐ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ぅぐ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:613",
+    "word": "現場",
+    "reading": "げんば",
+    "line": "今、現場で組仕切っているのはこの俺だ。",
+    "target": "現場",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9008bf7c1b37"
+   }
+  ]
+ },
+ {
+  "box": "013311a9#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "くっ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くっ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オラぁ！　学生気分で敷居またげるほど極道の世界は甘くねえぞ、こらあ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オラぁ！　学生気分で敷居またげるほど",
+      "literal": "Hey! You think you can waltz across this threshold like some naive student—",
+      "official": "You seriously think you can come in here and just ASK to be let go?"
+     },
+     {
+      "line": "極道の世界は甘くねえぞ、こらあ!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よぉ、考え直せや、桐生。今なら全部水に流してやる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よぉ、考え直せや、桐生。",
+      "literal": "Hey, think it over again, Kiryu.",
+      "official": "C'mon, use your head here, Kiryu."
+     },
+     {
+      "line": "今なら全部水に流してやる。",
+      "literal": "Do it now and I'll wipe the whole slate clean.",
+      "official": "It's not too late to put this all behind us."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:614",
+    "word": "敷居",
+    "reading": "しきい",
+    "line": "オラぁ！　学生気分で敷居またげるほど",
+    "target": "敷居",
+    "untaught": [],
+    "taught_in": {},
+    "key": "80b7f90e4627"
+   },
+   {
+    "id": "1:615",
+    "word": "跨ぐ",
+    "reading": "またぐ",
+    "line": "オラぁ！　学生気分で敷居またげるほど",
+    "target": "またげる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "36323f29c5c9"
+   }
+  ]
+ },
+ {
+  "box": "013311a9#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はぁ、はぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁ、はぁ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "派手な啖呵切るだけあって、なかなかやるな。お前ぇさんも。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "派手な啖呵切るだけあって、なかなかやるな。",
+      "literal": "You talk a flashy big game, and sure enough, you can back it up. Not bad.",
+      "official": "Looks like you can actually back up that big mouth of yours. Not bad."
+     },
+     {
+      "line": "お前ぇさんも。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "風間のカシラも良いガキをスカウトしたもんだ。俺がまだボクシングやってた頃にお前ぇと会ってたら、プロモーターになりたいくらいだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間のカシラも良いガキをスカウトしたもんだ。",
+      "literal": "Captain Kazama sure scouted himself a fine kid.",
+      "official": "Kazama scouted himself a solid kid."
+     },
+     {
+      "line": "俺がまだボクシングやってた頃にお前ぇと会ってたら、",
+      "literal": "If I'd met you back when I was still boxing,",
+      "official": "If I'd met you back when I was boxing,"
+     },
+     {
+      "line": "プロモーターになりたいくらいだ。",
+      "literal": "I'd practically want to be your promoter.",
+      "official": "I'd have offered to be your promoter."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:621",
+    "word": "派手",
+    "reading": "はで",
+    "line": "派手な啖呵切るだけあって、なかなかやるな。",
+    "target": "派手",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8e929cdfb2a1"
+   },
+   {
+    "id": "1:622",
+    "word": "啖呵を切る",
+    "reading": "たんかをきる",
+    "line": "派手な啖呵切るだけあって、なかなかやるな。",
+    "target": "啖呵切る",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1456dd0dd36b"
+   }
+  ]
+ },
+ {
+  "box": "013311a9#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ケジメ？　だからてめえはカタギだろうが。今さらごちゃごちゃうるせんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ケジメ？　だからてめえはカタギだろうが。"
+     },
+     {
+      "line": "今さらごちゃごちゃうるせんだよ。",
+      "literal": "It's way too late to be yapping on and on about it now.",
+      "official": "Get it through your head and stop whining."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前は、自分の不手際があると認めるところはあるんだろう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は、自分の不手際があると認めるところは",
+      "literal": "The way you're willing to admit there was a slip-up on your own part—",
+      "official": "You admit you screwed up this time, right?"
+     },
+     {
+      "line": "あるんだろう？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はい。少なくとも自分があの場所で追い込みかけなければ、ひょっとしたらこんなことには……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい。少なくとも自分があの場所で追い込み",
+      "literal": "Yes. At the very least, if I hadn't put the squeeze on him at that spot—",
+      "official": "Yes, sir. At the very least, if I hadn't done it at that spot,"
+     },
+     {
+      "line": "かけなければ、ひょっとしたらこんなことには……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:624",
+    "word": "認める",
+    "reading": "みとめる",
+    "line": "お前は、自分の不手際があると認めるところは",
+    "target": "認める",
+    "untaught": [
+     "追い込み"
+    ],
+    "taught_in": {
+     "追い込み": 943
+    },
+    "key": "9606813be0d5"
+   }
+  ]
+ },
+ {
+  "box": "033317d8#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前、今どこにいる？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前、今どこにいる？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "風間組の事務所だ。天下一通りの……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間組の事務所だ。天下一通りの……",
+      "literal": "It's the Kazama Family office. On Tenkaichi Street...",
+      "official": "The Kazama Family office. On Tenkaichi Street."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "風間組？　なんでお前そんなとこに……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間組？　なんでお前そんなとこに……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:628",
+    "word": "天下",
+    "reading": "てんか",
+    "line": "風間組の事務所だ。天下一通りの……",
+    "target": "天下",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2093
+    },
+    "key": "ef03c0ecfccc"
+   }
+  ]
+ },
+ {
+  "box": "033317d8#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今、柏木さんと会って話してる。なんかいい知恵貸してもらおうと思ってよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、柏木さんと会って話してる。"
+     },
+     {
+      "line": "なんかいい知恵貸してもらおうと思ってよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんせ柏木さんは、あの風間の親っさんの片腕だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんせ柏木さんは、あの風間の親っさんの片腕だ。",
+      "literal": "After all, Kashiwagi-san is the right-hand man of Kazama himself, the boss.",
+      "official": "He's Kazama-san's right hand, after all."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:630",
+    "word": "なんせ",
+    "reading": "なにせ",
+    "line": "なんせ柏木さんは、あの風間の親っさんの片腕だ。",
+    "target": "なんせ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7af74f322466"
+   },
+   {
+    "id": "1:631",
+    "word": "片腕",
+    "reading": "かたうで",
+    "line": "なんせ柏木さんは、あの風間の親っさんの片腕だ。",
+    "target": "片腕",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8dd5f2e3338b"
+   }
+  ]
+ }
+]

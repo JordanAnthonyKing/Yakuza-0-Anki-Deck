@@ -1,0 +1,1540 @@
+[
+ {
+  "box": "01331121#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まわりが見えてねえってんなら……目ぇ覚まさせてやるさ。少し手荒になるがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まわりが見えてねえってんなら……"
+     },
+     {
+      "line": "目ぇ覚まさせてやるさ。少し手荒になるがな。",
+      "literal": "I'll snap 'em awake. It'll get a little rough, though.",
+      "official": "Yeah. I just need to sober them up a bit... with my fists."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ったく、相変わらず面倒見がいいっつーか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ったく、相変わらず面倒見がいいっつーか……",
+      "literal": "Geez, you look after people as much as ever, huh...",
+      "official": "Again? I can't tell if you're a sadist or a charity worker."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:452",
+    "word": "覚ます",
+    "reading": "さます",
+    "line": "目ぇ覚まさせてやるさ。少し手荒になるがな。",
+    "target": "覚まさせてやる",
+    "untaught": [
+     "ったく"
+    ],
+    "taught_in": {
+     "ったく": 469
+    },
+    "key": "271d8075e3f0"
+   },
+   {
+    "id": "1:453",
+    "word": "手荒",
+    "reading": "てあら",
+    "line": "目ぇ覚まさせてやるさ。少し手荒になるがな。",
+    "target": "手荒",
+    "untaught": [
+     "ったく"
+    ],
+    "taught_in": {
+     "ったく": 468
+    },
+    "key": "a80c3b8d9780"
+   }
+  ]
+ },
+ {
+  "box": "01331121#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺、ここで何してたんだ……？あんた誰……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺、ここで何してたんだ……？"
+     },
+     {
+      "line": "あんた誰……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうやら酔いが覚めたみたいだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうやら酔いが覚めたみたいだな。",
+      "literal": "Looks like the booze has worn off.",
+      "official": "Sounds like that sobered them up."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なかなかやるじゃん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なかなかやるじゃん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:454",
+    "word": "酔い",
+    "reading": "よい",
+    "line": "どうやら酔いが覚めたみたいだな。",
+    "target": "酔い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d2ee61133fd9"
+   },
+   {
+    "id": "1:455",
+    "word": "覚める",
+    "reading": "さめる",
+    "line": "どうやら酔いが覚めたみたいだな。",
+    "target": "覚めた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "092c771cd5be"
+   }
+  ]
+ },
+ {
+  "box": "01331121#54",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「達成目録」に書かれたお題を達成することで、ＣＰ（コンプリート・ポイント）を得ることができます。お題はポーズメニューの「達成目録」項目から確認できます。なんとなくプレイしているだけで自然に達成できるものから、意識的にプレイしないと達成が難しいものまで様々です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「達成目録」に書かれたお題を達成することで、",
+      "literal": "By completing the tasks written in the \"Completion List,\"",
+      "official": "Completing certain challenges"
+     },
+     {
+      "line": "ＣＰ（コンプリート・ポイント）を得ることができます。",
+      "literal": "you can earn CP (Complete Points).",
+      "official": "will earn you CP (Completion Points)"
+     },
+     {
+      "line": "お題はポーズメニューの「達成目録」項目から確認できます。",
+      "literal": "You can check the tasks from the \"Completion List\" item in the Pause menu.",
+      "official": "You can view them from the Pause menu, under Completion List."
+     },
+     {
+      "line": "なんとなくプレイしているだけで自然に達成できるものから、",
+      "literal": "From ones you'll clear naturally just by casually playing,",
+      "official": "Some are things that will probably happen on their own as you play the game,"
+     },
+     {
+      "line": "意識的にプレイしないと達成が難しいものまで様々です。",
+      "literal": "to ones that are hard to achieve unless you play deliberately—there's a whole range.",
+      "official": "but others will require more deliberate effort."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "街にある「神社・お寺」では、貯めたＣＰをご利益に交換できる、「ＣＰ交換所」メニューを開くことができます。ダッシュの持続時間が延びたり、バトルで入手できるお金が増えるなど、役立つご利益が多く用意されていますので、積極的に活用しましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "街にある「神社・お寺」では、貯めたＣＰをご利益に交換できる、",
+      "literal": "At the town's \"shrines and temples,\" you can exchange the CP you've saved up for blessings,",
+      "official": "Visit temples or shrines to access the CP Exchange menu, where you can spend CP to earn special blessings"
+     },
+     {
+      "line": "「ＣＰ交換所」メニューを開くことができます。"
+     },
+     {
+      "line": "ダッシュの持続時間が延びたり、バトルで入手できるお金が増えるなど、",
+      "literal": "such as extending how long your dash lasts, or increasing the money you get in battle, and so on,",
+      "official": "ranging from being able to sprint for longer distances to earning more cash from fights."
+     },
+     {
+      "line": "役立つご利益が多く用意されていますので、積極的に活用しましょう。",
+      "literal": "Plenty of useful blessings are on offer, so make active use of them.",
+      "official": "They're a big help, so take a look!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:456",
+    "word": "達成",
+    "reading": "たっせい",
+    "line": "「達成目録」に書かれたお題を達成することで、",
+    "target": "達成",
+    "untaught": [
+     "ご利益",
+     "コンプリート",
+     "ダッシュ",
+     "プレイ",
+     "ポイント",
+     "交換",
+     "交換所",
+     "延び",
+     "得る",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "自然",
+     "貯め",
+     "項目"
+    ],
+    "taught_in": {
+     "ご利益": 14,
+     "コンプリート": 4,
+     "ダッシュ": 15,
+     "プレイ": 8,
+     "ポイント": 5,
+     "交換": 13,
+     "交換所": null,
+     "延び": 17,
+     "得る": 6,
+     "意識的": 10,
+     "持続時間": 16,
+     "様々": 11,
+     "活用": 19,
+     "積極的": 18,
+     "自然": 9,
+     "貯め": 12,
+     "項目": 7
+    },
+    "key": "c7c32463db60"
+   },
+   {
+    "id": "1:457",
+    "word": "目録",
+    "reading": "もくろく",
+    "line": "「達成目録」に書かれたお題を達成することで、",
+    "target": "目録",
+    "untaught": [
+     "ご利益",
+     "コンプリート",
+     "ダッシュ",
+     "プレイ",
+     "ポイント",
+     "交換",
+     "交換所",
+     "延び",
+     "得る",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "自然",
+     "貯め",
+     "項目"
+    ],
+    "taught_in": {
+     "ご利益": 13,
+     "コンプリート": 3,
+     "ダッシュ": 14,
+     "プレイ": 7,
+     "ポイント": 4,
+     "交換": 12,
+     "交換所": null,
+     "延び": 16,
+     "得る": 5,
+     "意識的": 9,
+     "持続時間": 15,
+     "様々": 10,
+     "活用": 18,
+     "積極的": 17,
+     "自然": 8,
+     "貯め": 11,
+     "項目": 6
+    },
+    "key": "312e53cae61e"
+   },
+   {
+    "id": "1:458",
+    "word": "お題",
+    "reading": "おだい",
+    "line": "「達成目録」に書かれたお題を達成することで、",
+    "target": "お題",
+    "untaught": [
+     "ご利益",
+     "コンプリート",
+     "ダッシュ",
+     "プレイ",
+     "ポイント",
+     "交換",
+     "交換所",
+     "延び",
+     "得る",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "自然",
+     "貯め",
+     "項目"
+    ],
+    "taught_in": {
+     "ご利益": 12,
+     "コンプリート": 2,
+     "ダッシュ": 13,
+     "プレイ": 6,
+     "ポイント": 3,
+     "交換": 11,
+     "交換所": null,
+     "延び": 15,
+     "得る": 4,
+     "意識的": 8,
+     "持続時間": 14,
+     "様々": 9,
+     "活用": 17,
+     "積極的": 16,
+     "自然": 7,
+     "貯め": 10,
+     "項目": 5
+    },
+    "key": "36cd9f6a1d90"
+   },
+   {
+    "id": "1:459",
+    "word": "ＣＰ",
+    "reading": "シー・ピー",
+    "line": "ＣＰ（コンプリート・ポイント）を得ることができます。",
+    "target": "ＣＰ",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "プレイ",
+     "交換",
+     "交換所",
+     "延び",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "自然",
+     "貯め",
+     "項目"
+    ],
+    "taught_in": {
+     "ご利益": 11,
+     "ダッシュ": 12,
+     "プレイ": 5,
+     "交換": 10,
+     "交換所": null,
+     "延び": 14,
+     "意識的": 7,
+     "持続時間": 13,
+     "様々": 8,
+     "活用": 16,
+     "積極的": 15,
+     "自然": 6,
+     "貯め": 9,
+     "項目": 4
+    },
+    "key": "413788029093"
+   },
+   {
+    "id": "1:460",
+    "word": "コンプリート",
+    "reading": "コンプリート",
+    "line": "ＣＰ（コンプリート・ポイント）を得ることができます。",
+    "target": "コンプリート",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "プレイ",
+     "交換",
+     "交換所",
+     "延び",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "自然",
+     "貯め",
+     "項目"
+    ],
+    "taught_in": {
+     "ご利益": 10,
+     "ダッシュ": 11,
+     "プレイ": 4,
+     "交換": 9,
+     "交換所": null,
+     "延び": 13,
+     "意識的": 6,
+     "持続時間": 12,
+     "様々": 7,
+     "活用": 15,
+     "積極的": 14,
+     "自然": 5,
+     "貯め": 8,
+     "項目": 3
+    },
+    "key": "e521d6668568"
+   },
+   {
+    "id": "1:461",
+    "word": "ポイント",
+    "reading": "ポイント",
+    "line": "ＣＰ（コンプリート・ポイント）を得ることができます。",
+    "target": "ポイント",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "プレイ",
+     "交換",
+     "交換所",
+     "延び",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "自然",
+     "貯め",
+     "項目"
+    ],
+    "taught_in": {
+     "ご利益": 9,
+     "ダッシュ": 10,
+     "プレイ": 3,
+     "交換": 8,
+     "交換所": null,
+     "延び": 12,
+     "意識的": 5,
+     "持続時間": 11,
+     "様々": 6,
+     "活用": 14,
+     "積極的": 13,
+     "自然": 4,
+     "貯め": 7,
+     "項目": 2
+    },
+    "key": "fdc2c214ed26"
+   },
+   {
+    "id": "1:643",
+    "word": "得る",
+    "reading": "える",
+    "line": "ＣＰ（コンプリート・ポイント）を得ることができます。",
+    "target": "得る",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "プレイ",
+     "交換",
+     "交換所",
+     "延び",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "自然",
+     "貯め",
+     "項目"
+    ],
+    "taught_in": {
+     "ご利益": 8,
+     "ダッシュ": 9,
+     "プレイ": 2,
+     "交換": 7,
+     "交換所": null,
+     "延び": 11,
+     "意識的": 4,
+     "持続時間": 10,
+     "様々": 5,
+     "活用": 13,
+     "積極的": 12,
+     "自然": 3,
+     "貯め": 6,
+     "項目": 1
+    },
+    "key": "01b0adf912b9"
+   },
+   {
+    "id": "1:463",
+    "word": "項目",
+    "reading": "こうもく",
+    "line": "お題はポーズメニューの「達成目録」項目から確認できます。",
+    "target": "項目",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "プレイ",
+     "交換",
+     "交換所",
+     "延び",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "自然",
+     "貯め"
+    ],
+    "taught_in": {
+     "ご利益": 7,
+     "ダッシュ": 8,
+     "プレイ": 1,
+     "交換": 6,
+     "交換所": null,
+     "延び": 10,
+     "意識的": 3,
+     "持続時間": 9,
+     "様々": 4,
+     "活用": 12,
+     "積極的": 11,
+     "自然": 2,
+     "貯め": 5
+    },
+    "key": "3c39bb45bd84"
+   },
+   {
+    "id": "1:464",
+    "word": "プレイ",
+    "reading": "プレイ",
+    "line": "なんとなくプレイしているだけで自然に達成できるものから、",
+    "target": "プレイ",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "交換",
+     "交換所",
+     "延び",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "貯め"
+    ],
+    "taught_in": {
+     "ご利益": 6,
+     "ダッシュ": 7,
+     "交換": 5,
+     "交換所": null,
+     "延び": 9,
+     "意識的": 2,
+     "持続時間": 8,
+     "様々": 3,
+     "活用": 11,
+     "積極的": 10,
+     "貯め": 4
+    },
+    "key": "55b6ce4a3290"
+   },
+   {
+    "id": "1:465",
+    "word": "自然",
+    "reading": "しぜん",
+    "line": "なんとなくプレイしているだけで自然に達成できるものから、",
+    "target": "自然",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "交換",
+     "交換所",
+     "延び",
+     "意識的",
+     "持続時間",
+     "様々",
+     "活用",
+     "積極的",
+     "貯め"
+    ],
+    "taught_in": {
+     "ご利益": 5,
+     "ダッシュ": 6,
+     "交換": 4,
+     "交換所": null,
+     "延び": 8,
+     "意識的": 1,
+     "持続時間": 7,
+     "様々": 2,
+     "活用": 10,
+     "積極的": 9,
+     "貯め": 3
+    },
+    "key": "b347507a25cb"
+   },
+   {
+    "id": "1:466",
+    "word": "意識的",
+    "reading": "いしきてき",
+    "line": "意識的にプレイしないと達成が難しいものまで様々です。",
+    "target": "意識的",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "交換",
+     "交換所",
+     "延び",
+     "持続時間",
+     "活用",
+     "積極的",
+     "貯め"
+    ],
+    "taught_in": {
+     "ご利益": 4,
+     "ダッシュ": 5,
+     "交換": 3,
+     "交換所": null,
+     "延び": 7,
+     "持続時間": 6,
+     "活用": 9,
+     "積極的": 8,
+     "貯め": 2
+    },
+    "key": "8548023ecbf8"
+   },
+   {
+    "id": "1:467",
+    "word": "様々",
+    "reading": "さまざま",
+    "line": "意識的にプレイしないと達成が難しいものまで様々です。",
+    "target": "様々",
+    "untaught": [
+     "ご利益",
+     "ダッシュ",
+     "交換",
+     "交換所",
+     "延び",
+     "持続時間",
+     "活用",
+     "積極的",
+     "貯め"
+    ],
+    "taught_in": {
+     "ご利益": 3,
+     "ダッシュ": 4,
+     "交換": 2,
+     "交換所": null,
+     "延び": 6,
+     "持続時間": 5,
+     "活用": 8,
+     "積極的": 7,
+     "貯め": 1
+    },
+    "key": "13eeccc1c898"
+   }
+  ]
+ },
+ {
+  "box": "01331121#55",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「達成目録」に書かれたお題を達成することで、ＣＰ（コンプリート・ポイント）を得ることができます。お題はポーズメニューの「達成目録」項目から確認できます。なんとなくプレイしているだけで自然に達成できるものから、意識的にプレイしないと達成が難しいものまで様々です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「達成目録」に書かれたお題を達成することで、",
+      "literal": "By completing the tasks written in the \"Completion List,\"",
+      "official": "Completing certain challenges"
+     },
+     {
+      "line": "ＣＰ（コンプリート・ポイント）を得ることができます。",
+      "literal": "you can earn CP (Complete Points).",
+      "official": "will earn you CP (Completion Points)"
+     },
+     {
+      "line": "お題はポーズメニューの「達成目録」項目から確認できます。",
+      "literal": "You can check the tasks from the \"Completion List\" item in the Pause menu.",
+      "official": "You can view them from the Pause menu, under Completion List."
+     },
+     {
+      "line": "なんとなくプレイしているだけで自然に達成できるものから、",
+      "literal": "From ones you'll clear naturally just by casually playing,",
+      "official": "Some are things that will probably happen on their own as you play the game,"
+     },
+     {
+      "line": "意識的にプレイしないと達成が難しいものまで様々です。",
+      "literal": "to ones that are hard to achieve unless you play deliberately—there's a whole range.",
+      "official": "but others will require more deliberate effort."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "街にある「神社・お寺」では、貯めたＣＰをご利益に交換できる、「ＣＰ交換所」メニューを開くことができます。ダッシュの持続時間が延びたり、バトルで入手できるお金が増えるなど、役立つご利益が多く用意されていますので、積極的に活用しましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "街にある「神社・お寺」では、貯めたＣＰをご利益に交換できる、",
+      "literal": "At the town's \"shrines and temples,\" you can exchange the CP you've saved up for blessings,",
+      "official": "Visit temples or shrines to access the CP Exchange menu, where you can spend CP to earn special blessings"
+     },
+     {
+      "line": "「ＣＰ交換所」メニューを開くことができます。"
+     },
+     {
+      "line": "ダッシュの持続時間が延びたり、バトルで入手できるお金が増えるなど、",
+      "literal": "such as extending how long your dash lasts, or increasing the money you get in battle, and so on,",
+      "official": "ranging from being able to sprint for longer distances to earning more cash from fights."
+     },
+     {
+      "line": "役立つご利益が多く用意されていますので、積極的に活用しましょう。",
+      "literal": "Plenty of useful blessings are on offer, so make active use of them.",
+      "official": "They're a big help, so take a look!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ったく、相変わらず品のねえ街だよなあ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ったく、相変わらず品のねえ街だよなあ。",
+      "literal": "...Geez, as classless a town as ever, huh.",
+      "official": "Stay classy, Kamurocho..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:468",
+    "word": "貯める",
+    "reading": "ためる",
+    "line": "街にある「神社・お寺」では、貯めたＣＰをご利益に交換できる、",
+    "target": "貯めた",
+    "untaught": [
+     "ったく",
+     "ダッシュ",
+     "交換所",
+     "延び",
+     "持続時間",
+     "活用",
+     "積極的"
+    ],
+    "taught_in": {
+     "ったく": 453,
+     "ダッシュ": 3,
+     "交換所": null,
+     "延び": 5,
+     "持続時間": 4,
+     "活用": 7,
+     "積極的": 6
+    },
+    "key": "c0be8d16a291"
+   },
+   {
+    "id": "1:470",
+    "word": "交換",
+    "reading": "こうかん",
+    "line": "街にある「神社・お寺」では、貯めたＣＰをご利益に交換できる、",
+    "target": "交換",
+    "untaught": [
+     "ったく",
+     "ダッシュ",
+     "交換所",
+     "延び",
+     "持続時間",
+     "活用",
+     "積極的"
+    ],
+    "taught_in": {
+     "ったく": 452,
+     "ダッシュ": 2,
+     "交換所": null,
+     "延び": 4,
+     "持続時間": 3,
+     "活用": 6,
+     "積極的": 5
+    },
+    "key": "ed18faaee05e"
+   },
+   {
+    "id": "1:647",
+    "word": "ご利益",
+    "reading": "ごりやく",
+    "line": "街にある「神社・お寺」では、貯めたＣＰをご利益に交換できる、",
+    "target": "ご利益",
+    "untaught": [
+     "ったく",
+     "ダッシュ",
+     "延び",
+     "持続時間",
+     "活用",
+     "積極的"
+    ],
+    "taught_in": {
+     "ったく": 451,
+     "ダッシュ": 1,
+     "延び": 3,
+     "持続時間": 2,
+     "活用": 5,
+     "積極的": 4
+    },
+    "key": "da1b39157f7b"
+   },
+   {
+    "id": "1:471",
+    "word": "ダッシュ",
+    "reading": "ダッシュ",
+    "line": "ダッシュの持続時間が延びたり、バトルで入手できるお金が増えるなど、",
+    "target": "ダッシュ",
+    "untaught": [
+     "ったく",
+     "活用",
+     "積極的"
+    ],
+    "taught_in": {
+     "ったく": 450,
+     "活用": 4,
+     "積極的": 3
+    },
+    "key": "f9b8209cb3f8"
+   },
+   {
+    "id": "1:472",
+    "word": "持続時間",
+    "reading": "じぞくじかん",
+    "line": "ダッシュの持続時間が延びたり、バトルで入手できるお金が増えるなど、",
+    "target": "持続時間",
+    "untaught": [
+     "ったく",
+     "活用",
+     "積極的"
+    ],
+    "taught_in": {
+     "ったく": 449,
+     "活用": 3,
+     "積極的": 2
+    },
+    "key": "a48152559e07"
+   },
+   {
+    "id": "1:473",
+    "word": "延びる",
+    "reading": "のびる",
+    "line": "ダッシュの持続時間が延びたり、バトルで入手できるお金が増えるなど、",
+    "target": "延び",
+    "untaught": [
+     "ったく",
+     "活用",
+     "積極的"
+    ],
+    "taught_in": {
+     "ったく": 448,
+     "活用": 2,
+     "積極的": 1
+    },
+    "key": "854e118100c5"
+   },
+   {
+    "id": "1:476",
+    "word": "積極的",
+    "reading": "せっきょくてき",
+    "line": "役立つご利益が多く用意されていますので、積極的に活用しましょう。",
+    "target": "積極的",
+    "untaught": [
+     "ったく"
+    ],
+    "taught_in": {
+     "ったく": 447
+    },
+    "key": "c488cbbc582a"
+   },
+   {
+    "id": "1:477",
+    "word": "活用",
+    "reading": "かつよう",
+    "line": "役立つご利益が多く用意されていますので、積極的に活用しましょう。",
+    "target": "活用",
+    "untaught": [
+     "ったく"
+    ],
+    "taught_in": {
+     "ったく": 446
+    },
+    "key": "afa7195449a4"
+   }
+  ]
+ },
+ {
+  "box": "01331121#64",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだ、あいつら？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ、あいつら？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "へへ、“現役女子大生ホステス”のマドカちゃんとユイちゃんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へへ、“現役女子大生ホステス”の",
+      "literal": "Heheh, of the \"active current college-girl hostesses\"—",
+      "official": "Heh, \"college-girl-slash-hostesses,\" Madoka-chan and Yui-chan."
+     },
+     {
+      "line": "マドカちゃんとユイちゃんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:478",
+    "word": "現役",
+    "reading": "げんえき",
+    "line": "へへ、“現役女子大生ホステス”の",
+    "target": "現役",
+    "untaught": [],
+    "taught_in": {},
+    "key": "15620a75db28"
+   },
+   {
+    "id": "1:479",
+    "word": "女子大生",
+    "reading": "じょしだいせい",
+    "line": "へへ、“現役女子大生ホステス”の",
+    "target": "女子大生",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d3454a012022"
+   }
+  ]
+ },
+ {
+  "box": "01331121#77",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いつの間にか大した顔じゃねえか、錦。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いつの間にか大した顔じゃねえか、錦。",
+      "literal": "Look at you, quite the big shot all of a sudden, Nishiki.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……お前さ、俺があの女たちにまんまと小遣いせびられたと思ったろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お前さ、俺があの女たちに"
+     },
+     {
+      "line": "まんまと小遣いせびられたと思ったろ？",
+      "literal": "You figured they slickly wheedled some pocket money out of me, right?",
+      "official": "Wait, don't tell me you think I just let those two play me for 40 grand."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けど、そうじゃねえ。女とつながっとくことが大事なんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、そうじゃねえ。"
+     },
+     {
+      "line": "女とつながっとくことが大事なんだ。",
+      "literal": "Staying connected with women is what matters.",
+      "official": "Building connections with girls is important."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:480",
+    "word": "まんまと",
+    "reading": "まんまと",
+    "line": "まんまと小遣いせびられたと思ったろ？",
+    "target": "まんまと",
+    "untaught": [],
+    "taught_in": {},
+    "key": "69643c4de06e"
+   },
+   {
+    "id": "1:481",
+    "word": "せびる",
+    "reading": "せびる",
+    "line": "まんまと小遣いせびられたと思ったろ？",
+    "target": "せびられた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bb1d3544a3e5"
+   }
+  ]
+ },
+ {
+  "box": "01331121#101",
+  "context": [
+   {
+    "pos": -1,
+    "text": "実はネ、向こうから来るコワーい顔したメンズと話を付けて欲しいのヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "実はネ、向こうから来るコワーい顔したメンズと",
+      "literal": "Actually, y'know, with those scary-faced men coming over there—",
+      "official": "I just need you to talk to a couple guys. They'll be here real soon. They'll also be real angry."
+     },
+     {
+      "line": "話を付けて欲しいのヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "チッ、こっちの事情はおかまいなしかよ……どうして俺がそんなことしなきゃならねぇんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、こっちの事情はおかまいなしかよ……",
+      "literal": "Tch, no regard for my situation at all, huh...",
+      "official": "Ugh, you're not even listening..."
+     },
+     {
+      "line": "どうして俺がそんなことしなきゃならねぇんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それは彼らに聞いてヨ！ボーイと話をつけるって言ってるヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それは彼らに聞いてヨ！"
+     },
+     {
+      "line": "ボーイと話をつけるって言ってるヨ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:488",
+    "word": "かまう",
+    "reading": "かまう",
+    "line": "チッ、こっちの事情はおかまいなしかよ……",
+    "target": "かまい",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2219
+    },
+    "key": "6d55d8693027"
+   },
+   {
+    "id": "1:489",
+    "word": "なし",
+    "reading": "なし",
+    "line": "チッ、こっちの事情はおかまいなしかよ……",
+    "target": "なし",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2218
+    },
+    "key": "858fa830ef43"
+   }
+  ]
+ },
+ {
+  "box": "01331121#107",
+  "context": [
+   {
+    "pos": -1,
+    "text": "は？　弟子だと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は？　弟子だと……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺達がそこの２人に貸した１００万円、もうとっくに返済期限が過ぎてんだよねぇ……すぐにでも早く払ってもらわないと困るわけよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺達がそこの２人に貸した１００万円、"
+     },
+     {
+      "line": "もうとっくに返済期限が過ぎてんだよねぇ……",
+      "literal": "The repayment deadline's long since passed, y'know...",
+      "official": "The million-yen loan I gave these two deadbeats is way past due."
+     },
+     {
+      "line": "すぐにでも早く払ってもらわないと困るわけよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その話が俺になんか関係あんのか？……まさか、その１００万、俺に払えって言うんじゃねぇだろうな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その話が俺になんか関係あんのか？"
+     },
+     {
+      "line": "……まさか、その１００万、",
+      "literal": "...Don't tell me, that one million yen—",
+      "official": "...Wait, you don't expect ME to pay, do you?"
+     },
+     {
+      "line": "俺に払えって言うんじゃねぇだろうな？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:490",
+    "word": "返済",
+    "reading": "へんさい",
+    "line": "もうとっくに返済期限が過ぎてんだよねぇ……",
+    "target": "返済",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4d69a0c8050b"
+   },
+   {
+    "id": "1:491",
+    "word": "期限",
+    "reading": "きげん",
+    "line": "もうとっくに返済期限が過ぎてんだよねぇ……",
+    "target": "期限",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1f532e21dd6f"
+   }
+  ]
+ },
+ {
+  "box": "01331121#111",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ふざけんな。俺がいつからアンタの弟子になったっていうんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふざけんな。",
+      "literal": "Don't screw with me.",
+      "official": "Like hell they are!"
+     },
+     {
+      "line": "俺がいつからアンタの弟子になったっていうんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんでもいいからさっさとカネ出してもらおうか？さもないと、俺の後ろにいるこの男が黙ってないぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでもいいからさっさとカネ出してもらおうか？"
+     },
+     {
+      "line": "さもないと、俺の後ろにいるこの男が黙ってないぜ。",
+      "literal": "Otherwise, this man standing behind me won't let it slide.",
+      "official": "Just gimme my money, before the big gentleman behind me gets impatient."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "このブル野を相手に強情張り通せたヤツはいねぇ。怪我する前にカネ出しておいた方が身のためだぜ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このブル野を相手に強情張り通せたヤツはいねぇ。",
+      "literal": "There's nobody who's managed to keep holding out stubborn against this Bruno.",
+      "official": "Bruno here, he's got a short fuse. Especially for stubborn types."
+     },
+     {
+      "line": "怪我する前にカネ出しておいた方が身のためだぜ？",
+      "literal": "You'd best cough up the cash before you get hurt—for your own good, y'know?",
+      "official": "For your own sake, I'd pay up before I got hurt."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:495",
+    "word": "さもないと",
+    "reading": "さもないと",
+    "line": "さもないと、俺の後ろにいるこの男が黙ってないぜ。",
+    "target": "さもないと",
+    "untaught": [
+     "通せ"
+    ],
+    "taught_in": {
+     "通せ": 221
+    },
+    "key": "bcf280f97579"
+   },
+   {
+    "id": "1:496",
+    "word": "黙る",
+    "reading": "だまる",
+    "line": "さもないと、俺の後ろにいるこの男が黙ってないぜ。",
+    "target": "黙ってない",
+    "untaught": [
+     "通せ"
+    ],
+    "taught_in": {
+     "通せ": 220
+    },
+    "key": "4d9ad7e524c3"
+   }
+  ]
+ },
+ {
+  "box": "01331121#121",
+  "context": [
+   {
+    "pos": -1,
+    "text": "は？　世界？さっきから一体何を言って……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は？　世界？"
+     },
+     {
+      "line": "さっきから一体何を言って……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なにコソコソしゃべってやがる？カネを出すのか、出さないのか、はっきりしやがれ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なにコソコソしゃべってやがる？",
+      "literal": "What are you two whispering about over there?",
+      "official": "Hey, what's with all the whispering, boys?"
+     },
+     {
+      "line": "カネを出すのか、出さないのか、"
+     },
+     {
+      "line": "はっきりしやがれ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だから俺には関係ねぇって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だから俺には関係ねぇって……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:499",
+    "word": "コソコソ",
+    "reading": "こそこそ",
+    "line": "なにコソコソしゃべってやがる？",
+    "target": "コソコソ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e82bbb866261"
+   },
+   {
+    "id": "1:500",
+    "word": "しゃべる",
+    "reading": "しゃべる",
+    "line": "なにコソコソしゃべってやがる？",
+    "target": "しゃべって",
+    "untaught": [],
+    "taught_in": {},
+    "key": "32c730b198ad"
+   }
+  ]
+ },
+ {
+  "box": "01331121#133",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ハハハ！　ブル野を相手にタイマンだと!?とんだ自殺志願者もいたもんだ！いいぜ、その条件、呑んでやるよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハハハ！　ブル野を相手にタイマンだと!?",
+      "literal": "Hahaha! A one-on-one against Bruno?!",
+      "official": "Ha! You want to take him on SOLO!?"
+     },
+     {
+      "line": "とんだ自殺志願者もいたもんだ！",
+      "literal": "What an outrageous death-wish volunteer we've got here!",
+      "official": null
+     },
+     {
+      "line": "いいぜ、その条件、呑んでやるよ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "グッド！　交渉成立ネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "グッド！　交渉成立ネ！",
+      "literal": "Good! We've got a deal!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "言っとくが俺は手伝うつもりはねえからな。オッサン達も痛い目に遭わないうちに、早いとこワビ入れた方が……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "言っとくが俺は手伝うつもりはねえからな。",
+      "literal": "I'm telling you up front, I've got no intention of helping.",
+      "official": "I'll tell you right now I'm not bailing you out."
+     },
+     {
+      "line": "オッサン達も痛い目に遭わないうちに、"
+     },
+     {
+      "line": "早いとこワビ入れた方が……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:501",
+    "word": "グッド",
+    "reading": "グッド",
+    "line": "グッド！　交渉成立ネ！",
+    "target": "グッド",
+    "untaught": [
+     "とんだ",
+     "ワビ"
+    ],
+    "taught_in": {
+     "とんだ": null,
+     "ワビ": null
+    },
+    "key": "a303fad00b78"
+   },
+   {
+    "id": "1:502",
+    "word": "交渉",
+    "reading": "こうしょう",
+    "line": "グッド！　交渉成立ネ！",
+    "target": "交渉",
+    "untaught": [
+     "とんだ",
+     "ワビ"
+    ],
+    "taught_in": {
+     "とんだ": null,
+     "ワビ": null
+    },
+    "key": "9f419a9f3fec"
+   },
+   {
+    "id": "1:503",
+    "word": "成立",
+    "reading": "せいりつ",
+    "line": "グッド！　交渉成立ネ！",
+    "target": "成立",
+    "untaught": [
+     "とんだ",
+     "ワビ"
+    ],
+    "taught_in": {
+     "とんだ": null,
+     "ワビ": null
+    },
+    "key": "d40ea794ec42"
+   }
+  ]
+ },
+ {
+  "box": "01331121#144",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい、そこのホームレス！ブル野はまだピンピンしてるぞ？そのヘナチョコパンチでまだやるのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、そこのホームレス！",
+      "literal": "Hey, you—the homeless guy over there!",
+      "official": "Hey, you in the coat. Homeless dude!"
+     },
+     {
+      "line": "ブル野はまだピンピンしてるぞ？",
+      "literal": "Bruno's still full of energy, you know?",
+      "official": "Bruno's barely got a scratch on him."
+     },
+     {
+      "line": "そのヘナチョコパンチでまだやるのか？",
+      "literal": "You're gonna keep going with those wimpy little punches?",
+      "official": "You gonna try to finish the job with those weak-ass punches?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あー、もうカモジ君はギブアップ！ドクター……　じゃなくてバッカスストップだヨ！あとはこのボーイがやります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あー、もうカモジ君はギブアップ！",
+      "literal": "Ahh, Kamoji's already tapping out!",
+      "official": "Ah, no. Kamoji-kun, you sit this one out."
+     },
+     {
+      "line": "ドクター……　じゃなくてバッカスストップだヨ！",
+      "literal": "Doctor... er, I mean, Bacchus Stop!",
+      "official": "I'm calling the round as your manager!"
+     },
+     {
+      "line": "あとはこのボーイがやります。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ボーイ？　どうしたらイイか、分かったネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ボーイ？　どうしたらイイか、分かったネ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:504",
+    "word": "ギブアップ",
+    "reading": "ギブアップ",
+    "line": "あー、もうカモジ君はギブアップ！",
+    "target": "ギブアップ",
+    "untaught": [
+     "ストップ",
+     "ドクター"
+    ],
+    "taught_in": {
+     "ストップ": 2,
+     "ドクター": 1
+    },
+    "key": "53f86a04e053"
+   },
+   {
+    "id": "1:506",
+    "word": "ドクター",
+    "reading": "ドクター",
+    "line": "ドクター……　じゃなくてバッカスストップだヨ！",
+    "target": "ドクター",
+    "untaught": [],
+    "taught_in": {},
+    "key": "345067517d73"
+   },
+   {
+    "id": "1:507",
+    "word": "ストップ",
+    "reading": "ストップ",
+    "line": "ドクター……　じゃなくてバッカスストップだヨ！",
+    "target": "ストップ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "829327c44b06"
+   }
+  ]
+ }
+]
