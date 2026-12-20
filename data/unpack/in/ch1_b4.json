@@ -1,0 +1,1882 @@
+[
+ {
+  "box": "01331121#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "極道商売にゃある程度“見栄”が必要なんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "極道商売にゃある程度“見栄”が必要なんだよ。",
+      "literal": "In the yakuza trade, you need a certain amount of putting on a front.",
+      "official": "But for the rest of us, \"flashy\" is part of the business."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前が最近車買ったのもその“見栄”のためか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が最近車買ったのもその“見栄”のためか。",
+      "literal": "So that car you bought recently was for that \"image\" too, huh.",
+      "official": "So that fancy new car you bought was just \"business\"?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "この小洒落たライターも俺んだ。そろそろ返せよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この小洒落たライターも俺んだ。",
+      "literal": "This snazzy lighter is mine too.",
+      "official": "Yeah, and that fancy lighter of mine, too."
+     },
+     {
+      "line": "そろそろ返せよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:58",
+    "word": "見栄",
+    "reading": "みえ",
+    "line": "お前が最近車買ったのもその“見栄”のためか。",
+    "target": "見栄",
+    "untaught": [
+     "ある程度",
+     "ライター",
+     "商売",
+     "極道",
+     "洒落"
+    ],
+    "taught_in": {
+     "ある程度": 367,
+     "ライター": 369,
+     "商売": 366,
+     "極道": 140,
+     "洒落": 368
+    },
+    "key": "1049dda09a8b"
+   }
+  ]
+ },
+ {
+  "box": "01331121#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "この街の連中に人の内面なんて見抜けやしねえ。ヤツらにとっちゃ外見が全て。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この街の連中に人の内面なんて見抜けやしねえ。",
+      "literal": "The guys in this town can't see through to what's inside a person.",
+      "official": "Nobody in this town gives a crap about substance."
+     },
+     {
+      "line": "ヤツらにとっちゃ外見が全て。",
+      "literal": "To them, outward appearance is everything.",
+      "official": "What you see is what you get."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "チッ……　わかった、もういい。それより飲みに行くんじゃなかったのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ……　わかった、もういい。",
+      "literal": "Tch... Fine, that's enough.",
+      "official": "Fine, I get it already."
+     },
+     {
+      "line": "それより飲みに行くんじゃなかったのか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おうおう、そうだったな。……よし、たまにはピンク通りにでも行くか。あのあたりにいい店があるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おうおう、そうだったな。",
+      "literal": "Oh yeah, that's right.",
+      "official": "Hell yeah, we're drinking."
+     },
+     {
+      "line": "……よし、たまにはピンク通りにでも行くか。",
+      "literal": "...All right, let's hit Pink Street for once.",
+      "official": "What say we mix things up, hit Pink Street tonight? I know a nice little spot over there."
+     },
+     {
+      "line": "あのあたりにいい店があるんだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:59",
+    "word": "チッ",
+    "reading": "チッ",
+    "line": "チッ……　わかった、もういい。",
+    "target": "チッ",
+    "untaught": [
+     "ピンク",
+     "ヤツ",
+     "全て",
+     "内面",
+     "外見",
+     "見抜け"
+    ],
+    "taught_in": {
+     "ピンク": 2,
+     "ヤツ": 288,
+     "全て": 381,
+     "内面": 378,
+     "外見": 380,
+     "見抜け": 379
+    },
+    "key": "d56af4deeaf7"
+   }
+  ]
+ },
+ {
+  "box": "01331121#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "チッ……　わかった、もういい。それより飲みに行くんじゃなかったのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ……　わかった、もういい。",
+      "literal": "Tch... Fine, that's enough.",
+      "official": "Fine, I get it already."
+     },
+     {
+      "line": "それより飲みに行くんじゃなかったのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おうおう、そうだったな。……よし、たまにはピンク通りにでも行くか。あのあたりにいい店があるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おうおう、そうだったな。",
+      "literal": "Oh yeah, that's right.",
+      "official": "Hell yeah, we're drinking."
+     },
+     {
+      "line": "……よし、たまにはピンク通りにでも行くか。",
+      "literal": "...All right, let's hit Pink Street for once.",
+      "official": "What say we mix things up, hit Pink Street tonight? I know a nice little spot over there."
+     },
+     {
+      "line": "あのあたりにいい店があるんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんだ？　喧嘩か？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ？　喧嘩か？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:60",
+    "word": "おうおう",
+    "reading": "おうおう",
+    "line": "おうおう、そうだったな。",
+    "target": "おうおう",
+    "untaught": [
+     "ピンク"
+    ],
+    "taught_in": {
+     "ピンク": 1
+    },
+    "key": "afa7f35063ea"
+   },
+   {
+    "id": "1:61",
+    "word": "ピンク",
+    "reading": "ピンク",
+    "line": "……よし、たまにはピンク通りにでも行くか。",
+    "target": "ピンク",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fef3ecbd283c"
+   }
+  ]
+ },
+ {
+  "box": "01331121#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい邪魔だ、道開けろ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい邪魔だ、道開けろ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんらぁ兄ちゃん……　ヒック！なんか文句あるんか？こっちは今大事な話してんら！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんらぁ兄ちゃん……　ヒック！"
+     },
+     {
+      "line": "なんか文句あるんか？",
+      "literal": "You got some kind of complaint?",
+      "official": "What's yer problem, bro? You got a... a problem?"
+     },
+     {
+      "line": "こっちは今大事な話してんら！",
+      "literal": "We're having an important talk here right now!",
+      "official": "We're in the middle of some... 'portant business!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おいオッサン！　関係ねえやつと話してんじゃれえ！……ヒック！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おいオッサン！　関係ねえやつと話してんじゃれえ！",
+      "literal": "Hey, old man! Don't go talking to some guy who's got nothing to do with this!",
+      "official": "Hey, old man! Quit talking to those... them!"
+     },
+     {
+      "line": "……ヒック！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:62",
+    "word": "文句",
+    "reading": "もんく",
+    "line": "なんか文句あるんか？",
+    "target": "文句",
+    "untaught": [
+     "やつ",
+     "オッサン",
+     "大事"
+    ],
+    "taught_in": {
+     "やつ": 285,
+     "オッサン": 3,
+     "大事": 1
+    },
+    "key": "05250b3f601b"
+   },
+   {
+    "id": "1:63",
+    "word": "大事",
+    "reading": "だいじ",
+    "line": "こっちは今大事な話してんら！",
+    "target": "大事",
+    "untaught": [
+     "やつ",
+     "オッサン"
+    ],
+    "taught_in": {
+     "やつ": 284,
+     "オッサン": 2
+    },
+    "key": "fe72676c7b33"
+   }
+  ]
+ },
+ {
+  "box": "01331121#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おいオッサン！　関係ねえやつと話してんじゃれえ！……ヒック！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おいオッサン！　関係ねえやつと話してんじゃれえ！",
+      "literal": "Hey, old man! Don't go talking to some guy who's got nothing to do with this!",
+      "official": "Hey, old man! Quit talking to those... them!"
+     },
+     {
+      "line": "……ヒック！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "このガキ……オッサンってな何だ、このやろう！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このガキ……",
+      "literal": "Why you little brat...",
+      "official": "You snot-nose little... punk!"
+     },
+     {
+      "line": "オッサンってな何だ、このやろう！",
+      "literal": "Who're you callin' 'old man,' you son of a bitch!",
+      "official": "Who's an old man!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おめえこそガキってなんらぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おめえこそガキってなんらぁ！",
+      "literal": "What d'ya mean, 'brat'? You're the brat!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:64",
+    "word": "ガキ",
+    "reading": "がき",
+    "line": "このガキ……",
+    "target": "ガキ",
+    "untaught": [
+     "おめえ",
+     "やつ",
+     "オッサン"
+    ],
+    "taught_in": {
+     "おめえ": 2,
+     "やつ": 283,
+     "オッサン": 1
+    },
+    "key": "e196a29c1ba4"
+   },
+   {
+    "id": "1:65",
+    "word": "オッサン",
+    "reading": "おっさん",
+    "line": "オッサンってな何だ、このやろう！",
+    "target": "オッサン",
+    "untaught": [
+     "おめえ",
+     "やつ"
+    ],
+    "taught_in": {
+     "おめえ": 1,
+     "やつ": 282
+    },
+    "key": "a7ab6c9c32d1"
+   }
+  ]
+ },
+ {
+  "box": "01331121#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "このガキ……オッサンってな何だ、このやろう！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このガキ……",
+      "literal": "Why you little brat...",
+      "official": "You snot-nose little... punk!"
+     },
+     {
+      "line": "オッサンってな何だ、このやろう！",
+      "literal": "Who're you callin' 'old man,' you son of a bitch!",
+      "official": "Who's an old man!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おめえこそガキってなんらぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おめえこそガキってなんらぁ！",
+      "literal": "What d'ya mean, 'brat'? You're the brat!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "うぉっ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うぉっ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:1667",
+    "word": "おめえ",
+    "reading": "おめえ",
+    "line": "おめえこそガキってなんらぁ！",
+    "target": "おめえ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f76f89037604"
+   }
+  ]
+ },
+ {
+  "box": "01331121#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おら、どーした？　かかってこいよ、オッサン！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おら、どーした？　かかってこいよ、オッサン！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "駄目だ、全然まわりが見えてねーな……面倒くせえ。別の道いくか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "駄目だ、全然まわりが見えてねーな……"
+     },
+     {
+      "line": "面倒くせえ。別の道いくか。",
+      "literal": "What a pain. Let's just take another road.",
+      "official": "It's not worth the trouble. Let's take a different road."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや……　もっと手っ取り早い方法がある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや……　もっと手っ取り早い方法がある。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:66",
+    "word": "面倒",
+    "reading": "めんどう",
+    "line": "面倒くせえ。別の道いくか。",
+    "target": "面倒",
+    "untaught": [],
+    "taught_in": {},
+    "key": "736595c42d7e"
+   }
+  ]
+ },
+ {
+  "box": "01331121#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんら、てめえ……　邪魔すんな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんら、てめえ……　邪魔すんな！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "関係ねえのはひっこんでろや!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "関係ねえのはひっこんでろや!!",
+      "literal": "If you've got nothin' to do with this, butt out!!",
+      "official": "Stay outta this!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、あれ……？　私は一体……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、あれ……？　私は一体……？",
+      "literal": "Huh, wha...? What on earth is happening to me...?",
+      "official": "Huh, wha...? Where am I?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:67",
+    "word": "ひっこむ",
+    "reading": "ひっこむ",
+    "line": "関係ねえのはひっこんでろや!!",
+    "target": "ひっこんでろ",
+    "untaught": [
+     "一体"
+    ],
+    "taught_in": {
+     "一体": 1
+    },
+    "key": "b0eb38d352d4"
+   }
+  ]
+ },
+ {
+  "box": "01331121#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "関係ねえのはひっこんでろや!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "関係ねえのはひっこんでろや!!",
+      "literal": "If you've got nothin' to do with this, butt out!!",
+      "official": "Stay outta this!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ、あれ……？　私は一体……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、あれ……？　私は一体……？",
+      "literal": "Huh, wha...? What on earth is happening to me...?",
+      "official": "Huh, wha...? Where am I?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺、ここで何してたんだ……？あんた誰……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺、ここで何してたんだ……？"
+     },
+     {
+      "line": "あんた誰……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:68",
+    "word": "一体",
+    "reading": "いったい",
+    "line": "あ、あれ……？　私は一体……？",
+    "target": "一体",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1dbc28001371"
+   }
+  ]
+ },
+ {
+  "box": "01331121#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なかなかやるじゃん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なかなかやるじゃん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "確か、飲み屋で歌番組を観てて……それでどのアイドルが好きかとかいう話題になって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "確か、飲み屋で歌番組を観てて……",
+      "literal": "Let's see... I was at a bar watching a music show, and...",
+      "official": "I remember watching music videos at that bar..."
+     },
+     {
+      "line": "それでどのアイドルが好きかとかいう",
+      "literal": "and then we got on the topic of which idols we liked—",
+      "official": "Then we got to talking about which idols we liked..."
+     },
+     {
+      "line": "話題になって……",
+      "literal": "the conversation turned to that, and...",
+      "official": "Then we got to talking about which idols we liked..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうそう、それでワシのショーコちゃんを誰かが馬鹿にして……うっ、頭がズキズキして思い出せないぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうそう、それでワシのショーコちゃんを",
+      "literal": "Right, right, and then, my Shoko-chan—",
+      "official": "Yeah, then some smartass started making fun of poor, sweet Shoko-chan, and then..."
+     },
+     {
+      "line": "誰かが馬鹿にして……"
+     },
+     {
+      "line": "うっ、頭がズキズキして思い出せないぞ。",
+      "literal": "Ugh, my head's throbbing and I just can't remember.",
+      "official": "Rgh, my head's throbbing. I can't remember past that."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:69",
+    "word": "飲み屋",
+    "reading": "のみや",
+    "line": "確か、飲み屋で歌番組を観てて……",
+    "target": "飲み屋",
+    "untaught": [
+     "アイドル",
+     "ズキズキ",
+     "ワシ",
+     "話題"
+    ],
+    "taught_in": {
+     "アイドル": 1,
+     "ズキズキ": 4,
+     "ワシ": 3,
+     "話題": 2
+    },
+    "key": "fcbb97f570f5"
+   },
+   {
+    "id": "1:70",
+    "word": "アイドル",
+    "reading": "アイドル",
+    "line": "それでどのアイドルが好きかとかいう",
+    "target": "アイドル",
+    "untaught": [
+     "ズキズキ",
+     "ワシ",
+     "話題"
+    ],
+    "taught_in": {
+     "ズキズキ": 3,
+     "ワシ": 2,
+     "話題": 1
+    },
+    "key": "7ced2fb25a84"
+   },
+   {
+    "id": "1:71",
+    "word": "話題",
+    "reading": "わだい",
+    "line": "話題になって……",
+    "target": "話題",
+    "untaught": [
+     "ズキズキ",
+     "ワシ"
+    ],
+    "taught_in": {
+     "ズキズキ": 2,
+     "ワシ": 1
+    },
+    "key": "c0d1565145e5"
+   }
+  ]
+ },
+ {
+  "box": "01331121#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "確か、飲み屋で歌番組を観てて……それでどのアイドルが好きかとかいう話題になって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "確か、飲み屋で歌番組を観てて……",
+      "literal": "Let's see... I was at a bar watching a music show, and...",
+      "official": "I remember watching music videos at that bar..."
+     },
+     {
+      "line": "それでどのアイドルが好きかとかいう",
+      "literal": "and then we got on the topic of which idols we liked—",
+      "official": "Then we got to talking about which idols we liked..."
+     },
+     {
+      "line": "話題になって……",
+      "literal": "the conversation turned to that, and...",
+      "official": "Then we got to talking about which idols we liked..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうそう、それでワシのショーコちゃんを誰かが馬鹿にして……うっ、頭がズキズキして思い出せないぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうそう、それでワシのショーコちゃんを",
+      "literal": "Right, right, and then, my Shoko-chan—",
+      "official": "Yeah, then some smartass started making fun of poor, sweet Shoko-chan, and then..."
+     },
+     {
+      "line": "誰かが馬鹿にして……"
+     },
+     {
+      "line": "うっ、頭がズキズキして思い出せないぞ。",
+      "literal": "Ugh, my head's throbbing and I just can't remember.",
+      "official": "Rgh, my head's throbbing. I can't remember past that."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おら、２人とも飲み過ぎなんだよ。今日はもう帰んな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おら、２人とも飲み過ぎなんだよ。"
+     },
+     {
+      "line": "今日はもう帰んな。",
+      "literal": "That's enough for today—go on home.",
+      "official": "I think you two have had enough for tonight. Go home."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:72",
+    "word": "ワシ",
+    "reading": "わし",
+    "line": "そうそう、それでワシのショーコちゃんを",
+    "target": "ワシ",
+    "untaught": [
+     "ズキズキ"
+    ],
+    "taught_in": {
+     "ズキズキ": 1
+    },
+    "key": "a039e4553e8a"
+   },
+   {
+    "id": "1:73",
+    "word": "ズキズキ",
+    "reading": "ズキズキ",
+    "line": "うっ、頭がズキズキして思い出せないぞ。",
+    "target": "ズキズキ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "832f014d6fb8"
+   }
+  ]
+ },
+ {
+  "box": "01331121#51",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい、あんた、大丈夫か？肩貸すから、ちゃんと歩きなって。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、あんた、大丈夫か？"
+     },
+     {
+      "line": "肩貸すから、ちゃんと歩きなって。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "すまんね、いやぁ若いのに親切な人だ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すまんね、いやぁ若いのに親切な人だ……",
+      "literal": "Sorry about that. My, you're such a kind young fellow...",
+      "official": "Oof, thanks. You're awful considerate for a kid your age."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おっし。俺たちも早く飲みに行こーぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おっし。"
+     },
+     {
+      "line": "俺たちも早く飲みに行こーぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:75",
+    "word": "すまん",
+    "reading": "すまん",
+    "line": "すまんね、いやぁ若いのに親切な人だ……",
+    "target": "すまん",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8477d6818a03"
+   }
+  ]
+ },
+ {
+  "box": "01331121#57",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ったく、相変わらず品のねえ街だよなあ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ったく、相変わらず品のねえ街だよなあ。",
+      "literal": "...Geez, as classless a town as ever, huh.",
+      "official": "Stay classy, Kamurocho..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、だから人が集まってくるんじゃねえのか。最近の景気で金持った、欲のかたまりみてえな連中がな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、だから人が集まってくるんじゃねえのか。",
+      "literal": "Heh, isn't that exactly why people come flocking here?",
+      "official": "They come thirsty for booze and women, and Kamurocho's got both in spades."
+     },
+     {
+      "line": "最近の景気で金持った、",
+      "literal": "Guys who struck it rich in this recent boom—",
+      "official": "the newly-minted rich playboys this economy's churned out."
+     },
+     {
+      "line": "欲のかたまりみてえな連中がな。",
+      "literal": "a bunch who're nothing but walking greed.",
+      "official": "They come thirsty for booze and women, and Kamurocho's got both in spades."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そいつらが酒やら女やら欲しがって集まる場所なんだ、この神室町って街は。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そいつらが酒やら女やら欲しがって",
+      "literal": "Those guys crave booze and women and all that, and—",
+      "official": "They come thirsty for booze and women"
+     },
+     {
+      "line": "集まる場所なんだ、この神室町って街は。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:76",
+    "word": "集まる",
+    "reading": "あつまる",
+    "line": "フッ、だから人が集まってくるんじゃねえのか。",
+    "target": "集まってくる",
+    "untaught": [
+     "かたまり",
+     "ったく",
+     "品"
+    ],
+    "taught_in": {
+     "かたまり": 2,
+     "ったく": 834,
+     "品": 273
+    },
+    "key": "a3d11a6be06b"
+   },
+   {
+    "id": "1:77",
+    "word": "景気",
+    "reading": "けいき",
+    "line": "最近の景気で金持った、",
+    "target": "景気",
+    "untaught": [
+     "かたまり",
+     "ったく",
+     "品"
+    ],
+    "taught_in": {
+     "かたまり": 1,
+     "ったく": 833,
+     "品": 272
+    },
+    "key": "55b0a670c990"
+   },
+   {
+    "id": "1:78",
+    "word": "かたまり",
+    "reading": "かたまり",
+    "line": "欲のかたまりみてえな連中がな。",
+    "target": "かたまり",
+    "untaught": [
+     "ったく",
+     "品"
+    ],
+    "taught_in": {
+     "ったく": 832,
+     "品": 271
+    },
+    "key": "dac001548126"
+   }
+  ]
+ },
+ {
+  "box": "01331121#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そいつらが酒やら女やら欲しがって集まる場所なんだ、この神室町って街は。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そいつらが酒やら女やら欲しがって",
+      "literal": "Those guys crave booze and women and all that, and—",
+      "official": "They come thirsty for booze and women"
+     },
+     {
+      "line": "集まる場所なんだ、この神室町って街は。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんだよ、不器用なりに一応わかってんじゃねえか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだよ、不器用なりに一応わかってんじゃねえか。",
+      "literal": "What, so in your clumsy way you actually get it after all, huh.",
+      "official": "When did you start waxing poetic? Not that you're wrong."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "見直したか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "見直したか？",
+      "literal": "So, changed your opinion of me now?",
+      "official": "You impressed?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:80",
+    "word": "一応",
+    "reading": "いちおう",
+    "line": "なんだよ、不器用なりに一応わかってんじゃねえか。",
+    "target": "一応",
+    "untaught": [
+     "見直し"
+    ],
+    "taught_in": {
+     "見直し": 1
+    },
+    "key": "0874c720eed7"
+   }
+  ]
+ },
+ {
+  "box": "01331121#60",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだよ、不器用なりに一応わかってんじゃねえか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだよ、不器用なりに一応わかってんじゃねえか。",
+      "literal": "What, so in your clumsy way you actually get it after all, huh.",
+      "official": "When did you start waxing poetic? Not that you're wrong."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "見直したか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "見直したか？",
+      "literal": "So, changed your opinion of me now?",
+      "official": "You impressed?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "錦山くぅん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦山くぅん！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:81",
+    "word": "見直す",
+    "reading": "みなおす",
+    "line": "見直したか？",
+    "target": "見直した",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f33d55910f73"
+   }
+  ]
+ },
+ {
+  "box": "01331121#69",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほんとにぃ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんとにぃ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、なんだよ、俺のいうこと疑ってる？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、なんだよ、俺のいうこと疑ってる？",
+      "literal": "Heh, what's this, you doubting what I'm telling you?",
+      "official": "What, you don't trust me?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "うーん、信じたいけどなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うーん、信じたいけどなぁ。",
+      "literal": "Hmm, I'd like to believe you, but...",
+      "official": "Well, I WANT to..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:82",
+    "word": "疑う",
+    "reading": "うたがう",
+    "line": "フッ、なんだよ、俺のいうこと疑ってる？",
+    "target": "疑ってる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "27b6b3dfb0b5"
+   }
+  ]
+ },
+ {
+  "box": "01331121#71",
+  "context": [
+   {
+    "pos": -1,
+    "text": "うーん、信じたいけどなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うーん、信じたいけどなぁ。",
+      "literal": "Hmm, I'd like to believe you, but...",
+      "official": "Well, I WANT to..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そんなこと言うなよぉ。……ほら、お小遣いだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなこと言うなよぉ。……ほら、お小遣いだ。",
+      "literal": "Aw, don't say that. ...Here, a little pocket money for you.",
+      "official": "Aw, don't be like that. Here, buy yourselves something nice."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "やったー！　信じてるよぉ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やったー！　信じてるよぉ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:84",
+    "word": "小遣い",
+    "reading": "こづかい",
+    "line": "そんなこと言うなよぉ。……ほら、お小遣いだ。",
+    "target": "小遣い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d1f15ea337d5"
+   }
+  ]
+ },
+ {
+  "box": "01331121#76",
+  "context": [
+   {
+    "pos": -1,
+    "text": "待ってるよぉ、錦山くぅん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "待ってるよぉ、錦山くぅん！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いつの間にか大した顔じゃねえか、錦。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いつの間にか大した顔じゃねえか、錦。",
+      "literal": "Look at you, quite the big shot all of a sudden, Nishiki.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……お前さ、俺があの女たちにまんまと小遣いせびられたと思ったろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お前さ、俺があの女たちに"
+     },
+     {
+      "line": "まんまと小遣いせびられたと思ったろ？",
+      "literal": "You figured they slickly wheedled some pocket money out of me, right?",
+      "official": "Wait, don't tell me you think I just let those two play me for 40 grand."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:1658",
+    "word": "大した",
+    "reading": "たいした",
+    "line": "いつの間にか大した顔じゃねえか、錦。",
+    "target": "大した",
+    "untaught": [
+     "せびら",
+     "まんまと"
+    ],
+    "taught_in": {
+     "せびら": 385,
+     "まんまと": 384
+    },
+    "key": "7454b86747af"
+   }
+  ]
+ },
+ {
+  "box": "01331121#78",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……お前さ、俺があの女たちにまんまと小遣いせびられたと思ったろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お前さ、俺があの女たちに"
+     },
+     {
+      "line": "まんまと小遣いせびられたと思ったろ？",
+      "literal": "You figured they slickly wheedled some pocket money out of me, right?",
+      "official": "Wait, don't tell me you think I just let those two play me for 40 grand."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けど、そうじゃねえ。女とつながっとくことが大事なんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、そうじゃねえ。"
+     },
+     {
+      "line": "女とつながっとくことが大事なんだ。",
+      "literal": "Staying connected with women is what matters.",
+      "official": "Building connections with girls is important."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:86",
+    "word": "つながる",
+    "reading": "つながる",
+    "line": "女とつながっとくことが大事なんだ。",
+    "target": "つながっとく",
+    "untaught": [
+     "せびら",
+     "まんまと"
+    ],
+    "taught_in": {
+     "せびら": 384,
+     "まんまと": 383
+    },
+    "key": "2d4784f62bdb"
+   }
+  ]
+ },
+ {
+  "box": "01331121#80",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いいか？　組の上にいる兄貴たちは……基本的に女にモテない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいか？　組の上にいる兄貴たちは……",
+      "literal": "Look, the big brothers above us in the family...",
+      "official": "The guys higher up the chain than us in the family?"
+     },
+     {
+      "line": "基本的に女にモテない。",
+      "literal": "Basically, they get no play with women.",
+      "official": "Not very popular with the ladies."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの人たちは、見るからに「ヤクザでございます」って恰好してるからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの人たちは、見るからに"
+     },
+     {
+      "line": "「ヤクザでございます」"
+     },
+     {
+      "line": "って恰好してるからな。",
+      "literal": "...they've got that look about 'em, see.",
+      "official": "One look and anybody with eyes can tell they're yakuza, and not the fun kind."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:87",
+    "word": "兄貴",
+    "reading": "あにき",
+    "line": "いいか？　組の上にいる兄貴たちは……",
+    "target": "兄貴",
+    "untaught": [
+     "モテ",
+     "基本",
+     "恰好"
+    ],
+    "taught_in": {
+     "モテ": 385,
+     "基本": 384,
+     "恰好": 1
+    },
+    "key": "d3f2fbfdc849"
+   },
+   {
+    "id": "1:482",
+    "word": "基本",
+    "reading": "きほん",
+    "line": "基本的に女にモテない。",
+    "target": "基本",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3c25fb18b81c"
+   },
+   {
+    "id": "1:483",
+    "word": "モテる",
+    "reading": "もてる",
+    "line": "基本的に女にモテない。",
+    "target": "モテない",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e44b1cb8fde0"
+   }
+  ]
+ },
+ {
+  "box": "01331121#81",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いいか？　組の上にいる兄貴たちは……基本的に女にモテない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいか？　組の上にいる兄貴たちは……",
+      "literal": "Look, the big brothers above us in the family...",
+      "official": "The guys higher up the chain than us in the family?"
+     },
+     {
+      "line": "基本的に女にモテない。",
+      "literal": "Basically, they get no play with women.",
+      "official": "Not very popular with the ladies."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの人たちは、見るからに「ヤクザでございます」って恰好してるからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの人たちは、見るからに"
+     },
+     {
+      "line": "「ヤクザでございます」"
+     },
+     {
+      "line": "って恰好してるからな。",
+      "literal": "...they've got that look about 'em, see.",
+      "official": "One look and anybody with eyes can tell they're yakuza, and not the fun kind."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それがなんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それがなんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:88",
+    "word": "恰好",
+    "reading": "かっこう",
+    "line": "って恰好してるからな。",
+    "target": "恰好",
+    "untaught": [
+     "モテ",
+     "基本"
+    ],
+    "taught_in": {
+     "モテ": 384,
+     "基本": 383
+    },
+    "key": "9743a6fbdf96"
+   }
+  ]
+ },
+ {
+  "box": "01331121#83",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それがなんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それがなんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だから兄貴たちと飲むときいろんな女連れてくとそれだけで小遣いくれるし、俺の組での覚えもめでたくなる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だから兄貴たちと飲むとき",
+      "literal": "So, when I go drinking with the big brothers,",
+      "official": "So, if you show up with a pack of girls every time the bosses invite you drinking, they remember you."
+     },
+     {
+      "line": "いろんな女連れてくとそれだけで小遣いくれるし、",
+      "literal": "just bringing along a bunch of women gets me some spending money,",
+      "official": "Half the time they give me cash on the spot."
+     },
+     {
+      "line": "俺の組での覚えもめでたくなる。",
+      "literal": "My standing in my family goes up, too.",
+      "official": "they remember you"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうせ極道やるなら、どんな手使ってものしあがらなきゃ意味がねえ。……違うか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうせ極道やるなら、どんな手使っても",
+      "literal": "If you're gonna live the yakuza life anyway, then whatever means it takes—",
+      "official": "If you're in this business, you've gotta claw your way up that ladder using any means possible."
+     },
+     {
+      "line": "のしあがらなきゃ意味がねえ。",
+      "literal": "There's no point unless you claw your way to the top.",
+      "official": "you've gotta claw your way up that ladder using any means possible."
+     },
+     {
+      "line": "……違うか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:89",
+    "word": "とき",
+    "reading": "とき",
+    "line": "だから兄貴たちと飲むとき",
+    "target": "とき",
+    "untaught": [
+     "いろんな",
+     "どうせ",
+     "のしあがら",
+     "めでたく",
+     "極道",
+     "覚え",
+     "連れ"
+    ],
+    "taught_in": {
+     "いろんな": 2,
+     "どうせ": 263,
+     "のしあがら": 3,
+     "めでたく": 385,
+     "極道": 111,
+     "覚え": 384,
+     "連れ": 1
+    },
+    "key": "7ba2807602d5"
+   },
+   {
+    "id": "1:90",
+    "word": "連れる",
+    "reading": "つれる",
+    "line": "いろんな女連れてくとそれだけで小遣いくれるし、",
+    "target": "連れてく",
+    "untaught": [
+     "どうせ",
+     "のしあがら",
+     "めでたく",
+     "極道",
+     "覚え"
+    ],
+    "taught_in": {
+     "どうせ": 262,
+     "のしあがら": 2,
+     "めでたく": 384,
+     "極道": 110,
+     "覚え": 383
+    },
+    "key": "7746d4437dcd"
+   },
+   {
+    "id": "1:1659",
+    "word": "いろんな",
+    "reading": "いろんな",
+    "line": "いろんな女連れてくとそれだけで小遣いくれるし、",
+    "target": "いろんな",
+    "untaught": [
+     "どうせ",
+     "のしあがら",
+     "めでたく",
+     "極道",
+     "覚え"
+    ],
+    "taught_in": {
+     "どうせ": 261,
+     "のしあがら": 1,
+     "めでたく": 383,
+     "極道": 109,
+     "覚え": 382
+    },
+    "key": "efb069d6bde7"
+   },
+   {
+    "id": "1:484",
+    "word": "覚え",
+    "reading": "おぼえ",
+    "line": "俺の組での覚えもめでたくなる。",
+    "target": "覚え",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3761495d2b8a"
+   },
+   {
+    "id": "1:485",
+    "word": "めでたい",
+    "reading": "めでたい",
+    "line": "俺の組での覚えもめでたくなる。",
+    "target": "めでたく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "56fdf0698a66"
+   }
+  ]
+ },
+ {
+  "box": "01331121#84",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だから兄貴たちと飲むときいろんな女連れてくとそれだけで小遣いくれるし、俺の組での覚えもめでたくなる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だから兄貴たちと飲むとき",
+      "literal": "So, when I go drinking with the big brothers,",
+      "official": "So, if you show up with a pack of girls every time the bosses invite you drinking, they remember you."
+     },
+     {
+      "line": "いろんな女連れてくとそれだけで小遣いくれるし、",
+      "literal": "just bringing along a bunch of women gets me some spending money,",
+      "official": "Half the time they give me cash on the spot."
+     },
+     {
+      "line": "俺の組での覚えもめでたくなる。",
+      "literal": "My standing in my family goes up, too.",
+      "official": "they remember you"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうせ極道やるなら、どんな手使ってものしあがらなきゃ意味がねえ。……違うか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうせ極道やるなら、どんな手使っても",
+      "literal": "If you're gonna live the yakuza life anyway, then whatever means it takes—",
+      "official": "If you're in this business, you've gotta claw your way up that ladder using any means possible."
+     },
+     {
+      "line": "のしあがらなきゃ意味がねえ。",
+      "literal": "There's no point unless you claw your way to the top.",
+      "official": "you've gotta claw your way up that ladder using any means possible."
+     },
+     {
+      "line": "……違うか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほど。……そうかもしれねえな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど。"
+     },
+     {
+      "line": "……そうかもしれねえな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:91",
+    "word": "のしあがる",
+    "reading": "のしあがる",
+    "line": "のしあがらなきゃ意味がねえ。",
+    "target": "のしあがらなきゃ",
+    "untaught": [
+     "どうせ",
+     "めでたく",
+     "極道",
+     "覚え"
+    ],
+    "taught_in": {
+     "どうせ": 260,
+     "めでたく": 382,
+     "極道": 108,
+     "覚え": 381
+    },
+    "key": "740f14aee0be"
+   },
+   {
+    "id": "1:353",
+    "word": "どうせ",
+    "reading": "どうせ",
+    "line": "どうせ極道やるなら、どんな手使っても",
+    "target": "どうせ",
+    "untaught": [
+     "めでたく",
+     "覚え"
+    ],
+    "taught_in": {
+     "めでたく": 122,
+     "覚え": 121
+    },
+    "key": "e4782555671e"
+   }
+  ]
+ },
+ {
+  "box": "01331121#86",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なるほど。……そうかもしれねえな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど。"
+     },
+     {
+      "line": "……そうかもしれねえな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……さ。店はここだ。今夜はとことん付き合ってもらうからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……さ。店はここだ。"
+     },
+     {
+      "line": "今夜はとことん付き合ってもらうからな。",
+      "literal": "You're keeping me company all the way tonight, got it.",
+      "official": "Hope you're ready, because I'm not stopping till morning."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうやら俺はハメられたらしい……ハメたのは、あの金貸しだ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どうやら俺はハメられたらしい……",
+      "literal": "(Seems like I've been set up...)",
+      "official": "(It looks like that loan shark set me up.)"
+     },
+     {
+      "line": "ハメたのは、あの金貸しだ）",
+      "literal": "The one who set me up was that moneylender.",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:92",
+    "word": "とことん",
+    "reading": "とことん",
+    "line": "今夜はとことん付き合ってもらうからな。",
+    "target": "とことん",
+    "untaught": [
+     "ハメ",
+     "金貸し"
+    ],
+    "taught_in": {
+     "ハメ": 1,
+     "金貸し": 2
+    },
+    "key": "a0d9ec5fdd79"
+   }
+  ]
+ },
+ {
+  "box": "01331121#87",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……さ。店はここだ。今夜はとことん付き合ってもらうからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……さ。店はここだ。"
+     },
+     {
+      "line": "今夜はとことん付き合ってもらうからな。",
+      "literal": "You're keeping me company all the way tonight, got it.",
+      "official": "Hope you're ready, because I'm not stopping till morning."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうやら俺はハメられたらしい……ハメたのは、あの金貸しだ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どうやら俺はハメられたらしい……",
+      "literal": "(Seems like I've been set up...)",
+      "official": "(It looks like that loan shark set me up.)"
+     },
+     {
+      "line": "ハメたのは、あの金貸しだ）",
+      "literal": "The one who set me up was that moneylender.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どういうカラクリになっているのか……やつから話を聞く必要があるな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どういうカラクリになっているのか……",
+      "literal": "(Just what kind of scheme is going on here...)",
+      "official": "(I don't know what his game is...)"
+     },
+     {
+      "line": "やつから話を聞く必要があるな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:93",
+    "word": "ハメる",
+    "reading": "はめる",
+    "line": "（どうやら俺はハメられたらしい……",
+    "target": "ハメられた",
+    "untaught": [
+     "やつ",
+     "カラクリ",
+     "話",
+     "金貸し"
+    ],
+    "taught_in": {
+     "やつ": 255,
+     "カラクリ": 2,
+     "話": 4,
+     "金貸し": 1
+    },
+    "key": "94071bd2e715"
+   },
+   {
+    "id": "1:648",
+    "word": "金貸し",
+    "reading": "かねかし",
+    "line": "ハメたのは、あの金貸しだ",
+    "target": "金貸し",
+    "untaught": [
+     "やつ",
+     "カラクリ",
+     "話"
+    ],
+    "taught_in": {
+     "やつ": 254,
+     "カラクリ": 1,
+     "話": 3
+    },
+    "key": "31acebfc0776"
+   }
+  ]
+ }
+]

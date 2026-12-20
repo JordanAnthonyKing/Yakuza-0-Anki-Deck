@@ -74,6 +74,13 @@ def locate(card):
             return bi, k + a, plain(m.group(1))
     return None
 
+_RULES = None
+def _rules():
+    global _RULES
+    if _RULES is None:
+        _RULES = load(os.path.join(DATA, "unpack_rules.json"), {"patterns": {}})["patterns"]
+    return _RULES
+
 _PROMPT = None
 def prompt():
     """scripts/unpack_prompt.txt with the user's pattern decisions (data/unpack_rules.json)
@@ -94,12 +101,12 @@ def prompt():
     return _PROMPT
 
 def card_key(card, loc):
-    """What the agent sees for this card: the three boxes, the target, the word, and the rules
-    (a changed rule makes every output stale)."""
+    """What the agent sees for this card: the three boxes, the target, the word, and the user's
+    pattern decisions (a changed decision makes every output stale; prompt wording doesn't)."""
     bi, at, target = loc
     bx = boxes(card["uid"])
     ctx = [box_view(bx[i])[0] for i in (bi - 1, bi, bi + 1) if 0 <= i < len(bx)]
-    return hashlib.sha1(json.dumps([ctx, at, target, card["word"], prompt()], ensure_ascii=False).encode()).hexdigest()[:12]
+    return hashlib.sha1(json.dumps([ctx, at, target, card["word"], _rules()], ensure_ascii=False).encode()).hexdigest()[:12]
 
 def chapters():
     return sorted(int(re.search(r"cards_ch(\d+)\.json", p).group(1))

@@ -1,0 +1,2200 @@
+[
+ {
+  "box": "01331121#88",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうやら俺はハメられたらしい……ハメたのは、あの金貸しだ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どうやら俺はハメられたらしい……",
+      "literal": "(Seems like I've been set up...)",
+      "official": "(It looks like that loan shark set me up.)"
+     },
+     {
+      "line": "ハメたのは、あの金貸しだ）",
+      "literal": "The one who set me up was that moneylender.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どういうカラクリになっているのか……やつから話を聞く必要があるな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どういうカラクリになっているのか……",
+      "literal": "(Just what kind of scheme is going on here...)",
+      "official": "(I don't know what his game is...)"
+     },
+     {
+      "line": "やつから話を聞く必要があるな）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "オー！　ボーイ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オー！　ボーイ！",
+      "literal": "Oh! Boy!",
+      "official": "Hey, boy!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:94",
+    "word": "カラクリ",
+    "reading": "からくり",
+    "line": "（どういうカラクリになっているのか……",
+    "target": "カラクリ",
+    "untaught": [
+     "やつ",
+     "ボーイ",
+     "話"
+    ],
+    "taught_in": {
+     "やつ": 253,
+     "ボーイ": 1,
+     "話": 2
+    },
+    "key": "e327e9f1d8f5"
+   }
+  ]
+ },
+ {
+  "box": "01331121#89",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どういうカラクリになっているのか……やつから話を聞く必要があるな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どういうカラクリになっているのか……",
+      "literal": "(Just what kind of scheme is going on here...)",
+      "official": "(I don't know what his game is...)"
+     },
+     {
+      "line": "やつから話を聞く必要があるな）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オー！　ボーイ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オー！　ボーイ！",
+      "literal": "Oh! Boy!",
+      "official": "Hey, boy!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何だ、昨日会ったオッサンじゃないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何だ、昨日会ったオッサンじゃないか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:95",
+    "word": "ボーイ",
+    "reading": "ボーイ",
+    "line": "オー！　ボーイ！",
+    "target": "ボーイ",
+    "untaught": [
+     "やつ",
+     "話"
+    ],
+    "taught_in": {
+     "やつ": 252,
+     "話": 1
+    },
+    "key": "f69be67f82e4"
+   }
+  ]
+ },
+ {
+  "box": "01331121#95",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうかい。仲が良さそうで、結構なことだな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうかい。"
+     },
+     {
+      "line": "仲が良さそうで、結構なことだな……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ボーイ、ずいぶんコワい顔して、どうかしたネ？ワタシでよければ、ハナシ聞くヨ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ボーイ、ずいぶんコワい顔して、どうかしたネ？"
+     },
+     {
+      "line": "ワタシでよければ、ハナシ聞くヨ？",
+      "literal": "If you don't mind me, I'll hear you out, okay?",
+      "official": "I can't promise much, but I'm happy to lend you an ear."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まぁ……　色々あってな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ……　色々あってな……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:96",
+    "word": "ハナシ",
+    "reading": "はなし",
+    "line": "ワタシでよければ、ハナシ聞くヨ？",
+    "target": "ハナシ",
+    "untaught": [
+     "まぁ",
+     "仲が良さ"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "仲が良さ": null
+    },
+    "key": "62825c51b2d2"
+   }
+  ]
+ },
+ {
+  "box": "01331121#97",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まぁ……　色々あってな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ……　色々あってな……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フ～ン……　マァ、いいデス。ワタシ、ボーイにお願いがアルのヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フ～ン……　マァ、いいデス。",
+      "literal": "Hmm... Well, fine, I guess.",
+      "official": "Uh huh... Well, all right."
+     },
+     {
+      "line": "ワタシ、ボーイにお願いがアルのヨ！",
+      "literal": "I've got a favor to ask you, boy!",
+      "official": "Anyway, I had a favor I wanted to ask you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お願い？　そういえば、さっき俺を捜していたとか言ってたな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お願い？　そういえば、さっき俺を捜していたとか"
+     },
+     {
+      "line": "言ってたな……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:97",
+    "word": "願い",
+    "reading": "ねがい",
+    "line": "ワタシ、ボーイにお願いがアルのヨ！",
+    "target": "願い",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "474dd17ac93a"
+   },
+   {
+    "id": "1:486",
+    "word": "フ～ン",
+    "reading": "ふ～ん",
+    "line": "フ～ン……　マァ、いいデス。",
+    "target": "フ～ン",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "cfbda78db849"
+   }
+  ]
+ },
+ {
+  "box": "01331121#104",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、ホラホラ！もう来ちゃったヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ホラホラ！"
+     },
+     {
+      "line": "もう来ちゃったヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おうジジイ……　この兄ちゃんがそうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おうジジイ……　この兄ちゃんがそうか？",
+      "literal": "Hey, geezer... this the young guy you meant?",
+      "official": "Alright, gramps... Is this the kid?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "イエス！　ワタシの弟子ネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "イエス！　ワタシの弟子ネ！",
+      "literal": "Yes! He's my pupil!",
+      "official": "Yessir! My prize pupil!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:98",
+    "word": "ジジイ",
+    "reading": "じじ",
+    "line": "おうジジイ……　この兄ちゃんがそうか？",
+    "target": "ジジイ",
+    "untaught": [
+     "ホラホラ",
+     "弟子"
+    ],
+    "taught_in": {
+     "ホラホラ": null,
+     "弟子": 1
+    },
+    "key": "98f926d1496c"
+   }
+  ]
+ },
+ {
+  "box": "01331121#105",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おうジジイ……　この兄ちゃんがそうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おうジジイ……　この兄ちゃんがそうか？",
+      "literal": "Hey, geezer... this the young guy you meant?",
+      "official": "Alright, gramps... Is this the kid?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "イエス！　ワタシの弟子ネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "イエス！　ワタシの弟子ネ！",
+      "literal": "Yes! He's my pupil!",
+      "official": "Yessir! My prize pupil!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "は？　弟子だと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は？　弟子だと……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:99",
+    "word": "弟子",
+    "reading": "でし",
+    "line": "イエス！　ワタシの弟子ネ！",
+    "target": "弟子",
+    "untaught": [
+     "ジジイ"
+    ],
+    "taught_in": {
+     "ジジイ": null
+    },
+    "key": "9d513ad2133f"
+   }
+  ]
+ },
+ {
+  "box": "01331121#108",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺達がそこの２人に貸した１００万円、もうとっくに返済期限が過ぎてんだよねぇ……すぐにでも早く払ってもらわないと困るわけよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺達がそこの２人に貸した１００万円、"
+     },
+     {
+      "line": "もうとっくに返済期限が過ぎてんだよねぇ……",
+      "literal": "The repayment deadline's long since passed, y'know...",
+      "official": "The million-yen loan I gave these two deadbeats is way past due."
+     },
+     {
+      "line": "すぐにでも早く払ってもらわないと困るわけよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その話が俺になんか関係あんのか？……まさか、その１００万、俺に払えって言うんじゃねぇだろうな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その話が俺になんか関係あんのか？"
+     },
+     {
+      "line": "……まさか、その１００万、",
+      "literal": "...Don't tell me, that one million yen—",
+      "official": "...Wait, you don't expect ME to pay, do you?"
+     },
+     {
+      "line": "俺に払えって言うんじゃねぇだろうな？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フィッシュハートあればウォーターハート。師匠の借金は弟子が払うものネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フィッシュハートあればウォーターハート。",
+      "literal": "If there's a fish heart, there's a water heart.",
+      "official": null
+     },
+     {
+      "line": "師匠の借金は弟子が払うものネ。",
+      "literal": "It's the pupil who pays the master's debts.",
+      "official": "Besides, the debts of the master are the debts of... y'know, you."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:100",
+    "word": "まさか",
+    "reading": "まさか",
+    "line": "……まさか、その１００万、",
+    "target": "まさか",
+    "untaught": [
+     "とっくに",
+     "ウォーター",
+     "ハート",
+     "フィッシュ",
+     "借金",
+     "師匠",
+     "期限",
+     "返済"
+    ],
+    "taught_in": {
+     "とっくに": 220,
+     "ウォーター": 380,
+     "ハート": 379,
+     "フィッシュ": 378,
+     "借金": 6,
+     "師匠": 254,
+     "期限": 377,
+     "返済": 376
+    },
+    "key": "857ebe96541e"
+   }
+  ]
+ },
+ {
+  "box": "01331121#110",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フィッシュハートあればウォーターハート。師匠の借金は弟子が払うものネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フィッシュハートあればウォーターハート。",
+      "literal": "If there's a fish heart, there's a water heart.",
+      "official": null
+     },
+     {
+      "line": "師匠の借金は弟子が払うものネ。",
+      "literal": "It's the pupil who pays the master's debts.",
+      "official": "Besides, the debts of the master are the debts of... y'know, you."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ふざけんな。俺がいつからアンタの弟子になったっていうんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふざけんな。",
+      "literal": "Don't screw with me.",
+      "official": "Like hell they are!"
+     },
+     {
+      "line": "俺がいつからアンタの弟子になったっていうんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんでもいいからさっさとカネ出してもらおうか？さもないと、俺の後ろにいるこの男が黙ってないぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでもいいからさっさとカネ出してもらおうか？"
+     },
+     {
+      "line": "さもないと、俺の後ろにいるこの男が黙ってないぜ。",
+      "literal": "Otherwise, this man standing behind me won't let it slide.",
+      "official": "Just gimme my money, before the big gentleman behind me gets impatient."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:101",
+    "word": "ふざける",
+    "reading": "ふざける",
+    "line": "ふざけんな。",
+    "target": "ふざけん",
+    "untaught": [
+     "さもないと",
+     "ウォーター",
+     "ハート",
+     "フィッシュ",
+     "借金",
+     "師匠",
+     "黙っ"
+    ],
+    "taught_in": {
+     "さもないと": 380,
+     "ウォーター": 379,
+     "ハート": 378,
+     "フィッシュ": 377,
+     "借金": 5,
+     "師匠": 253,
+     "黙っ": 381
+    },
+    "key": "712128d79010"
+   }
+  ]
+ },
+ {
+  "box": "01331121#112",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんでもいいからさっさとカネ出してもらおうか？さもないと、俺の後ろにいるこの男が黙ってないぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでもいいからさっさとカネ出してもらおうか？"
+     },
+     {
+      "line": "さもないと、俺の後ろにいるこの男が黙ってないぜ。",
+      "literal": "Otherwise, this man standing behind me won't let it slide.",
+      "official": "Just gimme my money, before the big gentleman behind me gets impatient."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "このブル野を相手に強情張り通せたヤツはいねぇ。怪我する前にカネ出しておいた方が身のためだぜ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このブル野を相手に強情張り通せたヤツはいねぇ。",
+      "literal": "There's nobody who's managed to keep holding out stubborn against this Bruno.",
+      "official": "Bruno here, he's got a short fuse. Especially for stubborn types."
+     },
+     {
+      "line": "怪我する前にカネ出しておいた方が身のためだぜ？",
+      "literal": "You'd best cough up the cash before you get hurt—for your own good, y'know?",
+      "official": "For your own sake, I'd pay up before I got hurt."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ネェ、ボーイ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ネェ、ボーイ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:102",
+    "word": "身のため",
+    "reading": "みのため",
+    "line": "怪我する前にカネ出しておいた方が身のためだぜ？",
+    "target": "身のため",
+    "untaught": [
+     "さもないと",
+     "ブル野",
+     "ヤツ",
+     "強情",
+     "通せ",
+     "黙っ"
+    ],
+    "taught_in": {
+     "さもないと": 379,
+     "ブル野": 22,
+     "ヤツ": 245,
+     "強情": 253,
+     "通せ": 600,
+     "黙っ": 380
+    },
+    "key": "a9d9c6f53b6f"
+   },
+   {
+    "id": "1:358",
+    "word": "強情",
+    "reading": "ごうじょう",
+    "line": "このブル野を相手に強情張り通せたヤツはいねぇ。",
+    "target": "強情",
+    "untaught": [
+     "さもないと",
+     "黙っ"
+    ],
+    "taught_in": {
+     "さもないと": 126,
+     "黙っ": 127
+    },
+    "key": "f3d6bef183dd"
+   }
+  ]
+ },
+ {
+  "box": "01331121#116",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あの後ろにいる大きな男、ブルノとファイトしてボーイは勝てるかい？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの後ろにいる大きな男、ブルノとファイトして",
+      "literal": "Fight that big man standing behind him, Bruno, and—",
+      "official": "You think you could take big Bruno there in a fight?"
+     },
+     {
+      "line": "ボーイは勝てるかい？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……さぁ、どうだろうな。どちらにせよ、俺には関係ねぇ話だ。面倒な話に巻き込むんじゃねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……さぁ、どうだろうな。"
+     },
+     {
+      "line": "どちらにせよ、俺には関係ねぇ話だ。"
+     },
+     {
+      "line": "面倒な話に巻き込むんじゃねぇ。",
+      "literal": "Don't drag me into your troublesome mess.",
+      "official": "You're not going to drag me into your problems."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "つまり、自信は無いんだネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり、自信は無いんだネ？",
+      "literal": "In other words, you're not confident, are you?",
+      "official": "Oh, so you think he'd beat you."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:103",
+    "word": "巻き込む",
+    "reading": "まきこむ",
+    "line": "面倒な話に巻き込むんじゃねぇ。",
+    "target": "巻き込む",
+    "untaught": [
+     "つまり",
+     "ファイト",
+     "ブルノ"
+    ],
+    "taught_in": {
+     "つまり": 1,
+     "ファイト": 253,
+     "ブルノ": 21
+    },
+    "key": "b504a56fff99"
+   }
+  ]
+ },
+ {
+  "box": "01331121#117",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……さぁ、どうだろうな。どちらにせよ、俺には関係ねぇ話だ。面倒な話に巻き込むんじゃねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……さぁ、どうだろうな。"
+     },
+     {
+      "line": "どちらにせよ、俺には関係ねぇ話だ。"
+     },
+     {
+      "line": "面倒な話に巻き込むんじゃねぇ。",
+      "literal": "Don't drag me into your troublesome mess.",
+      "official": "You're not going to drag me into your problems."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "つまり、自信は無いんだネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり、自信は無いんだネ？",
+      "literal": "In other words, you're not confident, are you?",
+      "official": "Oh, so you think he'd beat you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうは言ってねぇ！……そうやって俺を焚きつけようとしても無駄だぜ。テメェの借金はテメェで払え。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうは言ってねぇ！"
+     },
+     {
+      "line": "……そうやって俺を焚きつけようとしても無駄だぜ。",
+      "literal": "...Trying to goad me on like that won't get you anywhere.",
+      "official": "...Look, if you're trying to bait me, it's not going to work."
+     },
+     {
+      "line": "テメェの借金はテメェで払え。",
+      "literal": "Pay your own damn debt yourself.",
+      "official": "It's your debt, you handle it."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:104",
+    "word": "つまり",
+    "reading": "つまり",
+    "line": "つまり、自信は無いんだネ？",
+    "target": "つまり",
+    "untaught": [
+     "テメェ",
+     "借金",
+     "焚きつけよう"
+    ],
+    "taught_in": {
+     "テメェ": null,
+     "借金": 2,
+     "焚きつけよう": 1
+    },
+    "key": "d365e4ee8359"
+   }
+  ]
+ },
+ {
+  "box": "01331121#118",
+  "context": [
+   {
+    "pos": -1,
+    "text": "つまり、自信は無いんだネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり、自信は無いんだネ？",
+      "literal": "In other words, you're not confident, are you?",
+      "official": "Oh, so you think he'd beat you."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうは言ってねぇ！……そうやって俺を焚きつけようとしても無駄だぜ。テメェの借金はテメェで払え。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうは言ってねぇ！"
+     },
+     {
+      "line": "……そうやって俺を焚きつけようとしても無駄だぜ。",
+      "literal": "...Trying to goad me on like that won't get you anywhere.",
+      "official": "...Look, if you're trying to bait me, it's not going to work."
+     },
+     {
+      "line": "テメェの借金はテメェで払え。",
+      "literal": "Pay your own damn debt yourself.",
+      "official": "It's your debt, you handle it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フゥ……　これくらいの相手でビビってちゃおハナシにならないネ……セカイにはあんなのがゴロゴロいるんデスヨ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フゥ……　これくらいの相手でビビってちゃ",
+      "literal": "Whew... If you get spooked by an opponent like this,",
+      "official": "Can't have you getting spooked over a chump like him."
+     },
+     {
+      "line": "おハナシにならないネ……"
+     },
+     {
+      "line": "セカイにはあんなのがゴロゴロいるんデスヨ？",
+      "literal": "There are tons of guys like that all over the world, you know?",
+      "official": "He's bargain-bin muscle. Dime a dozen."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:105",
+    "word": "焚きつける",
+    "reading": "たきつける",
+    "line": "……そうやって俺を焚きつけようとしても無駄だぜ。",
+    "target": "焚きつけよう",
+    "untaught": [
+     "あんな",
+     "ゴロゴロ",
+     "テメェ",
+     "ビビっ",
+     "フゥ",
+     "借金"
+    ],
+    "taught_in": {
+     "あんな": 629,
+     "ゴロゴロ": 2,
+     "テメェ": null,
+     "ビビっ": 379,
+     "フゥ": null,
+     "借金": 1
+    },
+    "key": "6e1a9f99d29d"
+   },
+   {
+    "id": "1:106",
+    "word": "借金",
+    "reading": "しゃっきん",
+    "line": "テメェの借金はテメェで払え。",
+    "target": "借金",
+    "untaught": [
+     "あんな",
+     "ゴロゴロ",
+     "ビビっ",
+     "フゥ"
+    ],
+    "taught_in": {
+     "あんな": 628,
+     "ゴロゴロ": 1,
+     "ビビっ": 378,
+     "フゥ": null
+    },
+    "key": "1557d8b2e7b8"
+   }
+  ]
+ },
+ {
+  "box": "01331121#119",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうは言ってねぇ！……そうやって俺を焚きつけようとしても無駄だぜ。テメェの借金はテメェで払え。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうは言ってねぇ！"
+     },
+     {
+      "line": "……そうやって俺を焚きつけようとしても無駄だぜ。",
+      "literal": "...Trying to goad me on like that won't get you anywhere.",
+      "official": "...Look, if you're trying to bait me, it's not going to work."
+     },
+     {
+      "line": "テメェの借金はテメェで払え。",
+      "literal": "Pay your own damn debt yourself.",
+      "official": "It's your debt, you handle it."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フゥ……　これくらいの相手でビビってちゃおハナシにならないネ……セカイにはあんなのがゴロゴロいるんデスヨ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フゥ……　これくらいの相手でビビってちゃ",
+      "literal": "Whew... If you get spooked by an opponent like this,",
+      "official": "Can't have you getting spooked over a chump like him."
+     },
+     {
+      "line": "おハナシにならないネ……"
+     },
+     {
+      "line": "セカイにはあんなのがゴロゴロいるんデスヨ？",
+      "literal": "There are tons of guys like that all over the world, you know?",
+      "official": "He's bargain-bin muscle. Dime a dozen."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "は？　世界？さっきから一体何を言って……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は？　世界？"
+     },
+     {
+      "line": "さっきから一体何を言って……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:107",
+    "word": "ゴロゴロ",
+    "reading": "ゴロゴロ",
+    "line": "セカイにはあんなのがゴロゴロいるんデスヨ？",
+    "target": "ゴロゴロ",
+    "untaught": [
+     "テメェ",
+     "ビビっ",
+     "フゥ"
+    ],
+    "taught_in": {
+     "テメェ": null,
+     "ビビっ": 377,
+     "フゥ": null
+    },
+    "key": "1468277d308f"
+   },
+   {
+    "id": "1:497",
+    "word": "フゥ",
+    "reading": "に",
+    "line": "フゥ……　これくらいの相手でビビってちゃ",
+    "target": "フゥ",
+    "untaught": [
+     "あんな",
+     "テメェ"
+    ],
+    "taught_in": {
+     "あんな": 251,
+     "テメェ": null
+    },
+    "key": "9cb5bd396051"
+   },
+   {
+    "id": "1:498",
+    "word": "ビビる",
+    "reading": "ビビる",
+    "line": "フゥ……　これくらいの相手でビビってちゃ",
+    "target": "ビビってちゃ",
+    "untaught": [
+     "あんな",
+     "テメェ"
+    ],
+    "taught_in": {
+     "あんな": 250,
+     "テメェ": null
+    },
+    "key": "8c881fd2f174"
+   }
+  ]
+ },
+ {
+  "box": "01331121#123",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だから俺には関係ねぇって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だから俺には関係ねぇって……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オーケイ、ワカリマシタ！カネは払いマス！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オーケイ、ワカリマシタ！",
+      "literal": "Okay, understood!",
+      "official": "Okay, all right!"
+     },
+     {
+      "line": "カネは払いマス！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:108",
+    "word": "オーケイ",
+    "reading": "オッケー",
+    "line": "オーケイ、ワカリマシタ！",
+    "target": "オーケイ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c7d79e59883c"
+   }
+  ]
+ },
+ {
+  "box": "01331121#125",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ワタシ、アナタに迷惑かけた。だから、迷惑料入れて２００万円払ってもイイヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワタシ、アナタに迷惑かけた。",
+      "literal": "I've caused you trouble.",
+      "official": "I feel terrible, just terrible for all the hassle I caused."
+     },
+     {
+      "line": "だから、迷惑料入れて２００万円払ってもイイヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "２００万だと!?　んな話、信用できるか！この酔っぱらいが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "２００万だと!?　んな話、信用できるか！",
+      "literal": "Two million?! Like I'd ever believe a story like that!",
+      "official": "You wanna pay me double!? Like I'm gonna buy that!"
+     },
+     {
+      "line": "この酔っぱらいが！",
+      "literal": "Why you damn drunk!",
+      "official": "You're drunk off your ass, old man!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:109",
+    "word": "迷惑",
+    "reading": "めいわく",
+    "line": "ワタシ、アナタに迷惑かけた。",
+    "target": "迷惑",
+    "untaught": [
+     "んな",
+     "信用",
+     "迷惑料",
+     "酔っぱらい"
+    ],
+    "taught_in": {
+     "んな": null,
+     "信用": 1,
+     "迷惑料": null,
+     "酔っぱらい": 2
+    },
+    "key": "d9e8f17e8e1e"
+   }
+  ]
+ },
+ {
+  "box": "01331121#126",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ワタシ、アナタに迷惑かけた。だから、迷惑料入れて２００万円払ってもイイヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワタシ、アナタに迷惑かけた。",
+      "literal": "I've caused you trouble.",
+      "official": "I feel terrible, just terrible for all the hassle I caused."
+     },
+     {
+      "line": "だから、迷惑料入れて２００万円払ってもイイヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "２００万だと!?　んな話、信用できるか！この酔っぱらいが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "２００万だと!?　んな話、信用できるか！",
+      "literal": "Two million?! Like I'd ever believe a story like that!",
+      "official": "You wanna pay me double!? Like I'm gonna buy that!"
+     },
+     {
+      "line": "この酔っぱらいが！",
+      "literal": "Why you damn drunk!",
+      "official": "You're drunk off your ass, old man!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "２００万円、本当に持ってマス。アナタにあげてもいいデス。……タダシ、条件があるヨ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "２００万円、本当に持ってマス。"
+     },
+     {
+      "line": "アナタにあげてもいいデス。"
+     },
+     {
+      "line": "……タダシ、条件があるヨ。",
+      "literal": "...However, there's a condition.",
+      "official": "...On one condition."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:110",
+    "word": "信用",
+    "reading": "しんよう",
+    "line": "２００万だと!?　んな話、信用できるか！",
+    "target": "信用",
+    "untaught": [
+     "タダシ",
+     "条件",
+     "酔っぱらい"
+    ],
+    "taught_in": {
+     "タダシ": 3,
+     "条件": 2,
+     "酔っぱらい": 1
+    },
+    "key": "0e742b7f4b80"
+   },
+   {
+    "id": "1:111",
+    "word": "酔っぱらい",
+    "reading": "よっぱらい",
+    "line": "この酔っぱらいが！",
+    "target": "酔っぱらい",
+    "untaught": [
+     "んな",
+     "タダシ",
+     "条件"
+    ],
+    "taught_in": {
+     "んな": null,
+     "タダシ": 2,
+     "条件": 1
+    },
+    "key": "f7dba2599f3e"
+   }
+  ]
+ },
+ {
+  "box": "01331121#127",
+  "context": [
+   {
+    "pos": -1,
+    "text": "２００万だと!?　んな話、信用できるか！この酔っぱらいが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "２００万だと!?　んな話、信用できるか！",
+      "literal": "Two million?! Like I'd ever believe a story like that!",
+      "official": "You wanna pay me double!? Like I'm gonna buy that!"
+     },
+     {
+      "line": "この酔っぱらいが！",
+      "literal": "Why you damn drunk!",
+      "official": "You're drunk off your ass, old man!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "２００万円、本当に持ってマス。アナタにあげてもいいデス。……タダシ、条件があるヨ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "２００万円、本当に持ってマス。"
+     },
+     {
+      "line": "アナタにあげてもいいデス。"
+     },
+     {
+      "line": "……タダシ、条件があるヨ。",
+      "literal": "...However, there's a condition.",
+      "official": "...On one condition."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "条件？　何だよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "条件？　何だよ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:112",
+    "word": "条件",
+    "reading": "じょうけん",
+    "line": "……タダシ、条件があるヨ。",
+    "target": "条件",
+    "untaught": [
+     "んな"
+    ],
+    "taught_in": {
+     "んな": null
+    },
+    "key": "e4011bf841cb"
+   },
+   {
+    "id": "1:1649",
+    "word": "タダシ",
+    "reading": "ただし",
+    "line": "……タダシ、条件があるヨ。",
+    "target": "タダシ",
+    "untaught": [
+     "んな"
+    ],
+    "taught_in": {
+     "んな": null
+    },
+    "key": "fb8d0aad7c50"
+   }
+  ]
+ },
+ {
+  "box": "01331121#129",
+  "context": [
+   {
+    "pos": -1,
+    "text": "条件？　何だよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "条件？　何だよ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そこの後ろの人がファイティングして、ワタシたち３人に勝ったら２００万円払うヨ！でも、ワタシたちが勝ったらおカネは払いマセン。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そこの後ろの人がファイティングして、",
+      "literal": "That fellow behind you does the fighting,",
+      "official": "You have your tank back there fight us for it."
+     },
+     {
+      "line": "ワタシたち３人に勝ったら２００万円払うヨ！"
+     },
+     {
+      "line": "でも、ワタシたちが勝ったらおカネは払いマセン。",
+      "literal": "but if we win, we won't pay the money.",
+      "official": "We win, and we don't owe you a thing."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ハッ、酔っぱらい過ぎて頭おかしくなったのか？ブル野はこの辺りじゃ有名なケンカ野郎だぜ？お前ら３人が束になっても勝てやしねぇぞ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッ、酔っぱらい過ぎて頭おかしくなったのか？"
+     },
+     {
+      "line": "ブル野はこの辺りじゃ有名なケンカ野郎だぜ？"
+     },
+     {
+      "line": "お前ら３人が束になっても勝てやしねぇぞ？",
+      "literal": "Even if the three of you gang up, you haven't got a chance, you know?",
+      "official": "All three of you could rush him at the same time and he'd snap you like twigs."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:113",
+    "word": "ファイティング",
+    "reading": "ファイティング",
+    "line": "そこの後ろの人がファイティングして、",
+    "target": "ファイティング",
+    "untaught": [
+     "ブル野",
+     "束",
+     "野郎"
+    ],
+    "taught_in": {
+     "ブル野": 10,
+     "束": 1,
+     "野郎": 217
+    },
+    "key": "7d8e76d721bf"
+   }
+  ]
+ },
+ {
+  "box": "01331121#130",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そこの後ろの人がファイティングして、ワタシたち３人に勝ったら２００万円払うヨ！でも、ワタシたちが勝ったらおカネは払いマセン。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そこの後ろの人がファイティングして、",
+      "literal": "That fellow behind you does the fighting,",
+      "official": "You have your tank back there fight us for it."
+     },
+     {
+      "line": "ワタシたち３人に勝ったら２００万円払うヨ！"
+     },
+     {
+      "line": "でも、ワタシたちが勝ったらおカネは払いマセン。",
+      "literal": "but if we win, we won't pay the money.",
+      "official": "We win, and we don't owe you a thing."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ハッ、酔っぱらい過ぎて頭おかしくなったのか？ブル野はこの辺りじゃ有名なケンカ野郎だぜ？お前ら３人が束になっても勝てやしねぇぞ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッ、酔っぱらい過ぎて頭おかしくなったのか？"
+     },
+     {
+      "line": "ブル野はこの辺りじゃ有名なケンカ野郎だぜ？"
+     },
+     {
+      "line": "お前ら３人が束になっても勝てやしねぇぞ？",
+      "literal": "Even if the three of you gang up, you haven't got a chance, you know?",
+      "official": "All three of you could rush him at the same time and he'd snap you like twigs."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ノーノー、闘うのは１人ずつヨ。３人がかりで闘うのはフェアじゃナイネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノーノー、闘うのは１人ずつヨ。",
+      "literal": "No, no, you fight them one at a time.",
+      "official": "Nah, nah! Fight's gotta be one-on-one. Rules and all."
+     },
+     {
+      "line": "３人がかりで闘うのはフェアじゃナイネ。",
+      "literal": "Taking him on three-on-one wouldn't be fair.",
+      "official": "Three against one wouldn't be fair."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:115",
+    "word": "束",
+    "reading": "たば",
+    "line": "お前ら３人が束になっても勝てやしねぇぞ？",
+    "target": "束",
+    "untaught": [
+     "ノーノー",
+     "フェア",
+     "ブル野",
+     "野郎",
+     "闘う"
+    ],
+    "taught_in": {
+     "ノーノー": null,
+     "フェア": 243,
+     "ブル野": 9,
+     "野郎": 216,
+     "闘う": 242
+    },
+    "key": "ee89aff30e16"
+   }
+  ]
+ },
+ {
+  "box": "01331121#134",
+  "context": [
+   {
+    "pos": -1,
+    "text": "グッド！　交渉成立ネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "グッド！　交渉成立ネ！",
+      "literal": "Good! We've got a deal!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "言っとくが俺は手伝うつもりはねえからな。オッサン達も痛い目に遭わないうちに、早いとこワビ入れた方が……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "言っとくが俺は手伝うつもりはねえからな。",
+      "literal": "I'm telling you up front, I've got no intention of helping.",
+      "official": "I'll tell you right now I'm not bailing you out."
+     },
+     {
+      "line": "オッサン達も痛い目に遭わないうちに、"
+     },
+     {
+      "line": "早いとこワビ入れた方が……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それじゃ……まずはオラから行くよぉ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ……"
+     },
+     {
+      "line": "まずはオラから行くよぉ！",
+      "literal": "I'll go first!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:116",
+    "word": "つもり",
+    "reading": "つもり",
+    "line": "言っとくが俺は手伝うつもりはねえからな。",
+    "target": "つもり",
+    "untaught": [
+     "オラ",
+     "グッド",
+     "ワビ",
+     "交渉",
+     "成立"
+    ],
+    "taught_in": {
+     "オラ": 1,
+     "グッド": 371,
+     "ワビ": null,
+     "交渉": 372,
+     "成立": 373
+    },
+    "key": "df1a19e8cfcc"
+   }
+  ]
+ },
+ {
+  "box": "01331121#135",
+  "context": [
+   {
+    "pos": -1,
+    "text": "言っとくが俺は手伝うつもりはねえからな。オッサン達も痛い目に遭わないうちに、早いとこワビ入れた方が……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "言っとくが俺は手伝うつもりはねえからな。",
+      "literal": "I'm telling you up front, I've got no intention of helping.",
+      "official": "I'll tell you right now I'm not bailing you out."
+     },
+     {
+      "line": "オッサン達も痛い目に遭わないうちに、"
+     },
+     {
+      "line": "早いとこワビ入れた方が……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それじゃ……まずはオラから行くよぉ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ……"
+     },
+     {
+      "line": "まずはオラから行くよぉ！",
+      "literal": "I'll go first!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい！　お前も人の話を聞け！オッサン、良いのか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい！　お前も人の話を聞け！"
+     },
+     {
+      "line": "オッサン、良いのか!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:1660",
+    "word": "オラ",
+    "reading": "おら",
+    "line": "まずはオラから行くよぉ！",
+    "target": "オラ",
+    "untaught": [
+     "ワビ"
+    ],
+    "taught_in": {
+     "ワビ": null
+    },
+    "key": "75a34e6c76aa"
+   }
+  ]
+ },
+ {
+  "box": "01331121#141",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ハァ、ハァ……　少し疲れたなぁ。やっぱメシ食わねぇとダメだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハァ、ハァ……　少し疲れたなぁ。"
+     },
+     {
+      "line": "やっぱメシ食わねぇとダメだな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……カモジとか言ったな？　今の動きは、一体……？いや、それよりも大丈夫か？シロウトが無理するもんじゃねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……カモジとか言ったな？　今の動きは、一体……？"
+     },
+     {
+      "line": "いや、それよりも大丈夫か？"
+     },
+     {
+      "line": "シロウトが無理するもんじゃねぇ。",
+      "literal": "An amateur shouldn't push his luck.",
+      "official": "You shouldn't push yourself like that."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ハッハッハッハッ、大丈夫ヨ。向こうのパンチ、全然ヒットしてないネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッハッハッハッ、大丈夫ヨ。"
+     },
+     {
+      "line": "向こうのパンチ、全然ヒットしてないネ。",
+      "literal": "The other guy's punches aren't landing at all, huh.",
+      "official": "Big guy didn't land a single punch on him."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:119",
+    "word": "シロウト",
+    "reading": "しろうと",
+    "line": "シロウトが無理するもんじゃねぇ。",
+    "target": "シロウト",
+    "untaught": [
+     "やっぱ",
+     "メシ",
+     "食わ"
+    ],
+    "taught_in": {
+     "やっぱ": null,
+     "メシ": 190,
+     "食わ": 135
+    },
+    "key": "8d0412ff9204"
+   }
+  ]
+ },
+ {
+  "box": "01331121#142",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……カモジとか言ったな？　今の動きは、一体……？いや、それよりも大丈夫か？シロウトが無理するもんじゃねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……カモジとか言ったな？　今の動きは、一体……？"
+     },
+     {
+      "line": "いや、それよりも大丈夫か？"
+     },
+     {
+      "line": "シロウトが無理するもんじゃねぇ。",
+      "literal": "An amateur shouldn't push his luck.",
+      "official": "You shouldn't push yourself like that."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ハッハッハッハッ、大丈夫ヨ。向こうのパンチ、全然ヒットしてないネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッハッハッハッ、大丈夫ヨ。"
+     },
+     {
+      "line": "向こうのパンチ、全然ヒットしてないネ。",
+      "literal": "The other guy's punches aren't landing at all, huh.",
+      "official": "Big guy didn't land a single punch on him."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい、そこのホームレス！ブル野はまだピンピンしてるぞ？そのヘナチョコパンチでまだやるのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、そこのホームレス！",
+      "literal": "Hey, you—the homeless guy over there!",
+      "official": "Hey, you in the coat. Homeless dude!"
+     },
+     {
+      "line": "ブル野はまだピンピンしてるぞ？",
+      "literal": "Bruno's still full of energy, you know?",
+      "official": "Bruno's barely got a scratch on him."
+     },
+     {
+      "line": "そのヘナチョコパンチでまだやるのか？",
+      "literal": "You're gonna keep going with those wimpy little punches?",
+      "official": "You gonna try to finish the job with those weak-ass punches?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:120",
+    "word": "ヒット",
+    "reading": "ヒット",
+    "line": "向こうのパンチ、全然ヒットしてないネ。",
+    "target": "ヒット",
+    "untaught": [
+     "ピンピン",
+     "ブル野",
+     "ヘナチョコ",
+     "ホームレス"
+    ],
+    "taught_in": {
+     "ピンピン": 243,
+     "ブル野": 5,
+     "ヘナチョコ": 2,
+     "ホームレス": 1
+    },
+    "key": "a0a50f372585"
+   }
+  ]
+ },
+ {
+  "box": "01331121#143",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ハッハッハッハッ、大丈夫ヨ。向こうのパンチ、全然ヒットしてないネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッハッハッハッ、大丈夫ヨ。"
+     },
+     {
+      "line": "向こうのパンチ、全然ヒットしてないネ。",
+      "literal": "The other guy's punches aren't landing at all, huh.",
+      "official": "Big guy didn't land a single punch on him."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おい、そこのホームレス！ブル野はまだピンピンしてるぞ？そのヘナチョコパンチでまだやるのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、そこのホームレス！",
+      "literal": "Hey, you—the homeless guy over there!",
+      "official": "Hey, you in the coat. Homeless dude!"
+     },
+     {
+      "line": "ブル野はまだピンピンしてるぞ？",
+      "literal": "Bruno's still full of energy, you know?",
+      "official": "Bruno's barely got a scratch on him."
+     },
+     {
+      "line": "そのヘナチョコパンチでまだやるのか？",
+      "literal": "You're gonna keep going with those wimpy little punches?",
+      "official": "You gonna try to finish the job with those weak-ass punches?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あー、もうカモジ君はギブアップ！ドクター……　じゃなくてバッカスストップだヨ！あとはこのボーイがやります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あー、もうカモジ君はギブアップ！",
+      "literal": "Ahh, Kamoji's already tapping out!",
+      "official": "Ah, no. Kamoji-kun, you sit this one out."
+     },
+     {
+      "line": "ドクター……　じゃなくてバッカスストップだヨ！",
+      "literal": "Doctor... er, I mean, Bacchus Stop!",
+      "official": "I'm calling the round as your manager!"
+     },
+     {
+      "line": "あとはこのボーイがやります。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:121",
+    "word": "ホームレス",
+    "reading": "ホームレス",
+    "line": "おい、そこのホームレス！",
+    "target": "ホームレス",
+    "untaught": [
+     "ギブアップ",
+     "ストップ",
+     "ドクター",
+     "ピンピン",
+     "ブル野",
+     "ヘナチョコ"
+    ],
+    "taught_in": {
+     "ギブアップ": 370,
+     "ストップ": 372,
+     "ドクター": 371,
+     "ピンピン": 242,
+     "ブル野": 4,
+     "ヘナチョコ": 1
+    },
+    "key": "2b443b98cbe0"
+   },
+   {
+    "id": "1:122",
+    "word": "ヘナチョコ",
+    "reading": "へなちょこ",
+    "line": "そのヘナチョコパンチでまだやるのか？",
+    "target": "ヘナチョコ",
+    "untaught": [
+     "ギブアップ",
+     "ストップ",
+     "ドクター",
+     "ピンピン",
+     "ブル野"
+    ],
+    "taught_in": {
+     "ギブアップ": 369,
+     "ストップ": 371,
+     "ドクター": 370,
+     "ピンピン": 241,
+     "ブル野": 3
+    },
+    "key": "83207206508a"
+   },
+   {
+    "id": "1:365",
+    "word": "ピンピン",
+    "reading": "ぴんぴん",
+    "line": "ブル野はまだピンピンしてるぞ？",
+    "target": "ピンピン",
+    "untaught": [
+     "ギブアップ",
+     "ストップ",
+     "ドクター"
+    ],
+    "taught_in": {
+     "ギブアップ": 128,
+     "ストップ": 130,
+     "ドクター": 129
+    },
+    "key": "f86b706c3f93"
+   }
+  ]
+ },
+ {
+  "box": "01331121#146",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ボーイ？　どうしたらイイか、分かったネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ボーイ？　どうしたらイイか、分かったネ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ……　しょうがねえな。これっぽっちもやる気なんてなかったが、アイツの技見ちまったら気が変わったぜ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ……　しょうがねえな。",
+      "literal": "Heh... Well, guess there's no helping it.",
+      "official": "Heh... Yeah, all right."
+     },
+     {
+      "line": "これっぽっちもやる気なんてなかったが、",
+      "literal": "I didn't have the slightest bit of motivation for this, but...",
+      "official": "I meant it when I said I wouldn't bail you out,"
+     },
+     {
+      "line": "アイツの技見ちまったら気が変わったぜ……",
+      "literal": "After seeing that guy's moves, though, I changed my mind...",
+      "official": "but watching him just put me in the mood for a quick round."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほんじゃあ、２００万円の虐殺ショー、第２ラウンドといこうか!?ブル野、やっちまえ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんじゃあ、２００万円の虐殺ショー、",
+      "literal": "All right then, the two-million-yen massacre show—",
+      "official": "Right, then. On to round two of the two-million yen murder parade!"
+     },
+     {
+      "line": "第２ラウンドといこうか!?",
+      "literal": "shall we head into round two?!",
+      "official": "Right, then. On to round two of the two-million yen murder parade!"
+     },
+     {
+      "line": "ブル野、やっちまえ！",
+      "literal": "Bruno, let 'em have it!",
+      "official": "Bruno? Take him!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:123",
+    "word": "しょうがない",
+    "reading": "しょうがない",
+    "line": "フッ……　しょうがねえな。",
+    "target": "しょうがねえ",
+    "untaught": [
+     "やる気",
+     "ショー",
+     "ブル野",
+     "虐殺"
+    ],
+    "taught_in": {
+     "やる気": 1,
+     "ショー": 372,
+     "ブル野": 2,
+     "虐殺": 371
+    },
+    "key": "64afa10b1d6f"
+   },
+   {
+    "id": "1:124",
+    "word": "やる気",
+    "reading": "やるき",
+    "line": "これっぽっちもやる気なんてなかったが、",
+    "target": "やる気",
+    "untaught": [
+     "ショー",
+     "ブル野",
+     "虐殺"
+    ],
+    "taught_in": {
+     "ショー": 371,
+     "ブル野": 1,
+     "虐殺": 370
+    },
+    "key": "2752dd3325a4"
+   }
+  ]
+ },
+ {
+  "box": "01331121#147",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ……　しょうがねえな。これっぽっちもやる気なんてなかったが、アイツの技見ちまったら気が変わったぜ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ……　しょうがねえな。",
+      "literal": "Heh... Well, guess there's no helping it.",
+      "official": "Heh... Yeah, all right."
+     },
+     {
+      "line": "これっぽっちもやる気なんてなかったが、",
+      "literal": "I didn't have the slightest bit of motivation for this, but...",
+      "official": "I meant it when I said I wouldn't bail you out,"
+     },
+     {
+      "line": "アイツの技見ちまったら気が変わったぜ……",
+      "literal": "After seeing that guy's moves, though, I changed my mind...",
+      "official": "but watching him just put me in the mood for a quick round."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ほんじゃあ、２００万円の虐殺ショー、第２ラウンドといこうか!?ブル野、やっちまえ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんじゃあ、２００万円の虐殺ショー、",
+      "literal": "All right then, the two-million-yen massacre show—",
+      "official": "Right, then. On to round two of the two-million yen murder parade!"
+     },
+     {
+      "line": "第２ラウンドといこうか!?",
+      "literal": "shall we head into round two?!",
+      "official": "Right, then. On to round two of the two-million yen murder parade!"
+     },
+     {
+      "line": "ブル野、やっちまえ！",
+      "literal": "Bruno, let 'em have it!",
+      "official": "Bruno? Take him!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "な……　ブル野がこんな一方的に……テメェ、一体何者なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "な……　ブル野がこんな一方的に……",
+      "literal": "Wh... Bruno's getting beaten this one-sidedly...",
+      "official": "What just happened? Bruno barely got a punch in!"
+     },
+     {
+      "line": "テメェ、一体何者なんだ？",
+      "literal": "The hell—just who are you, anyway?",
+      "official": "Just who the hell ARE you?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:126",
+    "word": "ブル野",
+    "reading": "ぶるの",
+    "line": "ブル野、やっちまえ！",
+    "target": "ブル野",
+    "untaught": [
+     "こんな",
+     "ショー",
+     "テメェ",
+     "一方的",
+     "何者",
+     "虐殺"
+    ],
+    "taught_in": {
+     "こんな": 188,
+     "ショー": 370,
+     "テメェ": null,
+     "一方的": 1,
+     "何者": 2,
+     "虐殺": 369
+    },
+    "key": "931f2b809587"
+   },
+   {
+    "id": "1:508",
+    "word": "虐殺",
+    "reading": "ぎゃくさつ",
+    "line": "ほんじゃあ、２００万円の虐殺ショー、",
+    "target": "虐殺",
+    "untaught": [
+     "テメェ"
+    ],
+    "taught_in": {
+     "テメェ": null
+    },
+    "key": "36ab051b2cb7"
+   },
+   {
+    "id": "1:509",
+    "word": "ショー",
+    "reading": "ショー",
+    "line": "ほんじゃあ、２００万円の虐殺ショー、",
+    "target": "ショー",
+    "untaught": [
+     "テメェ"
+    ],
+    "taught_in": {
+     "テメェ": null
+    },
+    "key": "d65b66b176ce"
+   },
+   {
+    "id": "1:510",
+    "word": "ラウンド",
+    "reading": "ラウンド",
+    "line": "第２ラウンドといこうか!?",
+    "target": "ラウンド",
+    "untaught": [
+     "テメェ"
+    ],
+    "taught_in": {
+     "テメェ": null
+    },
+    "key": "0aa5bcc6cf7b"
+   }
+  ]
+ },
+ {
+  "box": "01331121#148",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほんじゃあ、２００万円の虐殺ショー、第２ラウンドといこうか!?ブル野、やっちまえ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんじゃあ、２００万円の虐殺ショー、",
+      "literal": "All right then, the two-million-yen massacre show—",
+      "official": "Right, then. On to round two of the two-million yen murder parade!"
+     },
+     {
+      "line": "第２ラウンドといこうか!?",
+      "literal": "shall we head into round two?!",
+      "official": "Right, then. On to round two of the two-million yen murder parade!"
+     },
+     {
+      "line": "ブル野、やっちまえ！",
+      "literal": "Bruno, let 'em have it!",
+      "official": "Bruno? Take him!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "な……　ブル野がこんな一方的に……テメェ、一体何者なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "な……　ブル野がこんな一方的に……",
+      "literal": "Wh... Bruno's getting beaten this one-sidedly...",
+      "official": "What just happened? Bruno barely got a punch in!"
+     },
+     {
+      "line": "テメェ、一体何者なんだ？",
+      "literal": "The hell—just who are you, anyway?",
+      "official": "Just who the hell ARE you?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……俺は堂島組の桐生だ。お前らはどこの組の者だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺は堂島組の桐生だ。"
+     },
+     {
+      "line": "お前らはどこの組の者だ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:127",
+    "word": "一方的",
+    "reading": "いっぽうてき",
+    "line": "な……　ブル野がこんな一方的に……",
+    "target": "一方的",
+    "untaught": [
+     "ショー",
+     "テメェ",
+     "何者",
+     "虐殺"
+    ],
+    "taught_in": {
+     "ショー": 369,
+     "テメェ": null,
+     "何者": 1,
+     "虐殺": 368
+    },
+    "key": "d69f694ede09"
+   },
+   {
+    "id": "1:128",
+    "word": "何者",
+    "reading": "なにもの",
+    "line": "テメェ、一体何者なんだ？",
+    "target": "何者",
+    "untaught": [
+     "こんな",
+     "ショー",
+     "虐殺"
+    ],
+    "taught_in": {
+     "こんな": 186,
+     "ショー": 368,
+     "虐殺": 367
+    },
+    "key": "2c1aec44dee0"
+   }
+  ]
+ }
+]
