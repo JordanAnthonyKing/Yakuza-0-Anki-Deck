@@ -1,0 +1,2032 @@
+[
+ {
+  "box": "01331121#150",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……俺は堂島組の桐生だ。お前らはどこの組の者だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺は堂島組の桐生だ。"
+     },
+     {
+      "line": "お前らはどこの組の者だ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "え、あ、本職の方だったんですか……!?す、すすす、すみません！俺らは、いや、僕達は東興クレジットの者です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え、あ、本職の方だったんですか……!?",
+      "literal": "H-huh... So you were one of the real deal (an actual yakuza)...?!",
+      "official": "Whoa, wait, you're a proper yakuza!?"
+     },
+     {
+      "line": "す、すすす、すみません！"
+     },
+     {
+      "line": "俺らは、いや、僕達は東興クレジットの者です。",
+      "literal": "We're—no, I mean, we're with Toko Credit.",
+      "official": "We just work for Toko Credit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "東興クレジットか……　丁度いい。俺は東興クレジットの社長に用があるんだ。急いで会いたいんだが、社長は今、どこにいる？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東興クレジットか……　丁度いい。",
+      "literal": "Toko Credit, huh... That works out nicely.",
+      "official": "Well there's a coincidence."
+     },
+     {
+      "line": "俺は東興クレジットの社長に用があるんだ。"
+     },
+     {
+      "line": "急いで会いたいんだが、社長は今、どこにいる？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:129",
+    "word": "本職",
+    "reading": "ほんしょく",
+    "line": "え、あ、本職の方だったんですか……!?",
+    "target": "本職",
+    "untaught": [
+     "クレジット"
+    ],
+    "taught_in": {
+     "クレジット": 1
+    },
+    "key": "66075609463c"
+   },
+   {
+    "id": "1:130",
+    "word": "クレジット",
+    "reading": "クレジット",
+    "line": "俺らは、いや、僕達は東興クレジットの者です。",
+    "target": "クレジット",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8838a7b80ab2"
+   }
+  ]
+ },
+ {
+  "box": "01331121#152",
+  "context": [
+   {
+    "pos": -1,
+    "text": "東興クレジットか……　丁度いい。俺は東興クレジットの社長に用があるんだ。急いで会いたいんだが、社長は今、どこにいる？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東興クレジットか……　丁度いい。",
+      "literal": "Toko Credit, huh... That works out nicely.",
+      "official": "Well there's a coincidence."
+     },
+     {
+      "line": "俺は東興クレジットの社長に用があるんだ。"
+     },
+     {
+      "line": "急いで会いたいんだが、社長は今、どこにいる？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "社長ですか？それなら、今はオフィスにいるかと思います。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "社長ですか？"
+     },
+     {
+      "line": "それなら、今はオフィスにいるかと思います。",
+      "literal": "In that case, I'd think he's at the office right now.",
+      "official": "The president? I figure he'd be at the office at this hour."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "オフィスか……確か泰平通り東の雑居ビルだったな。それじゃ、そっちに行ってみるか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オフィスか……"
+     },
+     {
+      "line": "確か泰平通り東の雑居ビルだったな。",
+      "literal": "If I recall right, it was in a mixed-tenant building east of Taihei Boulevard.",
+      "official": "That's in a building on Taihei Boulevard East, right?"
+     },
+     {
+      "line": "それじゃ、そっちに行ってみるか。",
+      "literal": "Well then, guess I'll try heading over there.",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:132",
+    "word": "オフィス",
+    "reading": "オフィス",
+    "line": "それなら、今はオフィスにいるかと思います。",
+    "target": "オフィス",
+    "untaught": [
+     "そっち",
+     "泰平",
+     "雑居ビル"
+    ],
+    "taught_in": {
+     "そっち": 1,
+     "泰平": 367,
+     "雑居ビル": 368
+    },
+    "key": "32cb69055425"
+   }
+  ]
+ },
+ {
+  "box": "01331121#153",
+  "context": [
+   {
+    "pos": -1,
+    "text": "社長ですか？それなら、今はオフィスにいるかと思います。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "社長ですか？"
+     },
+     {
+      "line": "それなら、今はオフィスにいるかと思います。",
+      "literal": "In that case, I'd think he's at the office right now.",
+      "official": "The president? I figure he'd be at the office at this hour."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オフィスか……確か泰平通り東の雑居ビルだったな。それじゃ、そっちに行ってみるか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オフィスか……"
+     },
+     {
+      "line": "確か泰平通り東の雑居ビルだったな。",
+      "literal": "If I recall right, it was in a mixed-tenant building east of Taihei Boulevard.",
+      "official": "That's in a building on Taihei Boulevard East, right?"
+     },
+     {
+      "line": "それじゃ、そっちに行ってみるか。",
+      "literal": "Well then, guess I'll try heading over there.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ワタシの借金、これでチャラ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ワタシの借金、これでチャラ？",
+      "literal": "...My debt—it's cleared with this, right?",
+      "official": "And that takes care of that little debt of ours, right?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:1661",
+    "word": "そっち",
+    "reading": "そっち",
+    "line": "それじゃ、そっちに行ってみるか。",
+    "target": "そっち",
+    "untaught": [
+     "チャラ",
+     "泰平",
+     "雑居ビル"
+    ],
+    "taught_in": {
+     "チャラ": 1,
+     "泰平": 366,
+     "雑居ビル": 367
+    },
+    "key": "55f9ac3a39aa"
+   },
+   {
+    "id": "1:512",
+    "word": "泰平",
+    "reading": "たいへい",
+    "line": "確か泰平通り東の雑居ビルだったな。",
+    "target": "泰平",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0f5553586fde"
+   },
+   {
+    "id": "1:513",
+    "word": "雑居ビル",
+    "reading": "ざっきょびる",
+    "line": "確か泰平通り東の雑居ビルだったな。",
+    "target": "雑居ビル",
+    "untaught": [],
+    "taught_in": {},
+    "key": "26e3d970e08b"
+   }
+  ]
+ },
+ {
+  "box": "01331121#154",
+  "context": [
+   {
+    "pos": -1,
+    "text": "オフィスか……確か泰平通り東の雑居ビルだったな。それじゃ、そっちに行ってみるか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オフィスか……"
+     },
+     {
+      "line": "確か泰平通り東の雑居ビルだったな。",
+      "literal": "If I recall right, it was in a mixed-tenant building east of Taihei Boulevard.",
+      "official": "That's in a building on Taihei Boulevard East, right?"
+     },
+     {
+      "line": "それじゃ、そっちに行ってみるか。",
+      "literal": "Well then, guess I'll try heading over there.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……ワタシの借金、これでチャラ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ワタシの借金、これでチャラ？",
+      "literal": "...My debt—it's cleared with this, right?",
+      "official": "And that takes care of that little debt of ours, right?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……仕方ねぇっす。約束は約束ですから。回収できなかったツケはブル野に払わせます。それがキリトリのルールです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……仕方ねぇっす。約束は約束ですから。"
+     },
+     {
+      "line": "回収できなかったツケはブル野に払わせます。",
+      "literal": "I'll make Bruno pay off the tab I couldn't collect.",
+      "official": "Bruno here will have to cover the difference."
+     },
+     {
+      "line": "それがキリトリのルールです。",
+      "literal": "That's the rule of debt collection (kiritori).",
+      "official": "That's how our kinda debt collection works."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:133",
+    "word": "チャラ",
+    "reading": "チャラ",
+    "line": "……ワタシの借金、これでチャラ？",
+    "target": "チャラ",
+    "untaught": [
+     "キリトリ",
+     "ツケ",
+     "泰平",
+     "雑居ビル"
+    ],
+    "taught_in": {
+     "キリトリ": 1,
+     "ツケ": 367,
+     "泰平": 365,
+     "雑居ビル": 366
+    },
+    "key": "7792ae2f4b47"
+   }
+  ]
+ },
+ {
+  "box": "01331121#155",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ワタシの借金、これでチャラ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ワタシの借金、これでチャラ？",
+      "literal": "...My debt—it's cleared with this, right?",
+      "official": "And that takes care of that little debt of ours, right?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……仕方ねぇっす。約束は約束ですから。回収できなかったツケはブル野に払わせます。それがキリトリのルールです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……仕方ねぇっす。約束は約束ですから。"
+     },
+     {
+      "line": "回収できなかったツケはブル野に払わせます。",
+      "literal": "I'll make Bruno pay off the tab I couldn't collect.",
+      "official": "Bruno here will have to cover the difference."
+     },
+     {
+      "line": "それがキリトリのルールです。",
+      "literal": "That's the rule of debt collection (kiritori).",
+      "official": "That's how our kinda debt collection works."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ホッホッホ、勝負の世界は厳しいネ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホッホッホ、勝負の世界は厳しいネ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:134",
+    "word": "キリトリ",
+    "reading": "きりとり",
+    "line": "それがキリトリのルールです。",
+    "target": "キリトリ",
+    "untaught": [
+     "ツケ"
+    ],
+    "taught_in": {
+     "ツケ": 366
+    },
+    "key": "286268b04666"
+   },
+   {
+    "id": "1:515",
+    "word": "ツケ",
+    "reading": "つけ",
+    "line": "回収できなかったツケはブル野に払わせます。",
+    "target": "ツケ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "eddebc03c910"
+   }
+  ]
+ },
+ {
+  "box": "01331121#160",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ん……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんた……　何者だ？何の目的があって俺に近づいて来てるんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんた……　何者だ？"
+     },
+     {
+      "line": "何の目的があって俺に近づいて来てるんだ？",
+      "literal": "What's your aim in getting close to me?",
+      "official": "Why approach me? What are you after?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ワタシは……　そうネ。このマチでは「バッカス」って言われてます。さっきは本当に困ってボーイを探してたのヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワタシは……　そうネ。"
+     },
+     {
+      "line": "このマチでは「バッカス」って言われてます。"
+     },
+     {
+      "line": "さっきは本当に困ってボーイを探してたのヨ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:136",
+    "word": "近づく",
+    "reading": "ちかづく",
+    "line": "何の目的があって俺に近づいて来てるんだ？",
+    "target": "近づいて来てる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1b79fcbd1a79"
+   }
+  ]
+ },
+ {
+  "box": "01331121#162",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ワタシは……　そうネ。このマチでは「バッカス」って言われてます。さっきは本当に困ってボーイを探してたのヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワタシは……　そうネ。"
+     },
+     {
+      "line": "このマチでは「バッカス」って言われてます。"
+     },
+     {
+      "line": "さっきは本当に困ってボーイを探してたのヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よく言うぜ。困ったのはこっちの方だ……何か事情があるなら全部話してくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よく言うぜ。困ったのはこっちの方だ……"
+     },
+     {
+      "line": "何か事情があるなら全部話してくれ。",
+      "literal": "If there's some reason behind it, tell me the whole story.",
+      "official": "Look, if you're in some trouble, tell me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……あのカモジって男にしてもそうだ。ただのホームレスにしちゃ、動きが素人じゃない。一体何者なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……あのカモジって男にしてもそうだ。",
+      "literal": "...The same goes for that guy called Kamoji.",
+      "official": "And that goes for him, too."
+     },
+     {
+      "line": "ただのホームレスにしちゃ、動きが素人じゃない。",
+      "literal": "For just a homeless guy, his movements aren't those of an amateur.",
+      "official": "Those weren't the moves of an amateur."
+     },
+     {
+      "line": "一体何者なんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:137",
+    "word": "事情",
+    "reading": "じじょう",
+    "line": "何か事情があるなら全部話してくれ。",
+    "target": "事情",
+    "untaught": [
+     "ただ"
+    ],
+    "taught_in": {
+     "ただ": 1
+    },
+    "key": "d9f0a5ec15e3"
+   }
+  ]
+ },
+ {
+  "box": "01331121#163",
+  "context": [
+   {
+    "pos": -1,
+    "text": "よく言うぜ。困ったのはこっちの方だ……何か事情があるなら全部話してくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よく言うぜ。困ったのはこっちの方だ……"
+     },
+     {
+      "line": "何か事情があるなら全部話してくれ。",
+      "literal": "If there's some reason behind it, tell me the whole story.",
+      "official": "Look, if you're in some trouble, tell me."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……あのカモジって男にしてもそうだ。ただのホームレスにしちゃ、動きが素人じゃない。一体何者なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……あのカモジって男にしてもそうだ。",
+      "literal": "...The same goes for that guy called Kamoji.",
+      "official": "And that goes for him, too."
+     },
+     {
+      "line": "ただのホームレスにしちゃ、動きが素人じゃない。",
+      "literal": "For just a homeless guy, his movements aren't those of an amateur.",
+      "official": "Those weren't the moves of an amateur."
+     },
+     {
+      "line": "一体何者なんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ソウソウ、ソレネ！カモジ君のお仕事、トテモ面白いノヨ！ボーイにも見て欲しいネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ソウソウ、ソレネ！"
+     },
+     {
+      "line": "カモジ君のお仕事、トテモ面白いノヨ！"
+     },
+     {
+      "line": "ボーイにも見て欲しいネ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:139",
+    "word": "ただ",
+    "reading": "ただ",
+    "line": "ただのホームレスにしちゃ、動きが素人じゃない。",
+    "target": "ただ",
+    "untaught": [
+     "ソウソウ"
+    ],
+    "taught_in": {
+     "ソウソウ": null
+    },
+    "key": "33254a268ccd"
+   }
+  ]
+ },
+ {
+  "box": "01331121#167",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ズバリ、“押しタオシテ見て屋”だネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ズバリ、“押しタオシテ見て屋”だネ！",
+      "literal": "To put it bluntly, it's the 'Knock-'Em-Down-and-Watch' outfit!",
+      "official": "He's a... whatchacallit. A fisting artist!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……いかがわしい仕事みたいだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……いかがわしい仕事みたいだな。",
+      "literal": "...Sounds like some shady line of work.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "違えよ！　倒してみろ屋……　だよぉ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "違えよ！　倒してみろ屋……　だよぉ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:140",
+    "word": "いかがわしい",
+    "reading": "いかがわしい",
+    "line": "……いかがわしい仕事みたいだな。",
+    "target": "いかがわしい",
+    "untaught": [
+     "ズバリ"
+    ],
+    "taught_in": {
+     "ズバリ": 364
+    },
+    "key": "4a1a126c39cc"
+   }
+  ]
+ },
+ {
+  "box": "01331121#174",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんなんじゃねぇって！詳しくは仕事場に来てくんろ。七福パークっていう駐車場だぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなんじゃねぇって！"
+     },
+     {
+      "line": "詳しくは仕事場に来てくんろ。",
+      "literal": "Come on down to my workplace and I'll give you the details.",
+      "official": "Come on by and watch, if you got questions."
+     },
+     {
+      "line": "七福パークっていう駐車場だぁ。",
+      "literal": "It's a parking lot called Shichifuku Park.",
+      "official": "I work in the Shichifuku Parking Lot."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "カモジ君はボーイのファイトに役立つたくさんのエッセンス持ってるヨ！ボーイは見なきゃ損するネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カモジ君はボーイのファイトに役立つ",
+      "literal": "Kamoji-kun comes in handy for the boy's fights—",
+      "official": "Kamoji-kun here's got plenty to teach you about fighting, my boy."
+     },
+     {
+      "line": "たくさんのエッセンス持ってるヨ！",
+      "literal": "He's got loads of essence (raw talent)!",
+      "official": "Kamoji-kun here's got plenty to teach you about fighting, my boy."
+     },
+     {
+      "line": "ボーイは見なきゃ損するネ！",
+      "literal": "You'd be missing out if you don't watch, boy!",
+      "official": "You'll kick yourself if you don't check it out."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……言いたいことは分かった。七福パークだな？　時間が出来た時に行くぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……言いたいことは分かった。"
+     },
+     {
+      "line": "七福パークだな？　時間が出来た時に行くぜ。",
+      "literal": "Shichifuku Park, right? I'll head over when I get the time.",
+      "official": "Shichifuku Parking Lot, right? I'll swing by if I can find the time."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:143",
+    "word": "エッセンス",
+    "reading": "エッセンス",
+    "line": "たくさんのエッセンス持ってるヨ！",
+    "target": "エッセンス",
+    "untaught": [
+     "くんろ",
+     "そんな",
+     "パーク",
+     "ファイト",
+     "仕事場",
+     "役立つ",
+     "損する"
+    ],
+    "taught_in": {
+     "くんろ": 369,
+     "そんな": 2556,
+     "パーク": 2,
+     "ファイト": 219,
+     "仕事場": 368,
+     "役立つ": 226,
+     "損する": 1
+    },
+    "key": "47b9d7d2c629"
+   },
+   {
+    "id": "1:144",
+    "word": "損する",
+    "reading": "そんする",
+    "line": "ボーイは見なきゃ損するネ！",
+    "target": "損する",
+    "untaught": [
+     "くんろ",
+     "そんな",
+     "パーク",
+     "ファイト",
+     "仕事場",
+     "役立つ"
+    ],
+    "taught_in": {
+     "くんろ": 368,
+     "そんな": 2555,
+     "パーク": 1,
+     "ファイト": 218,
+     "仕事場": 367,
+     "役立つ": 225
+    },
+    "key": "0684c502f075"
+   },
+   {
+    "id": "1:367",
+    "word": "役立つ",
+    "reading": "やくだつ",
+    "line": "カモジ君はボーイのファイトに役立つ",
+    "target": "役立つ",
+    "untaught": [
+     "くんろ",
+     "そんな",
+     "仕事場"
+    ],
+    "taught_in": {
+     "くんろ": 143,
+     "そんな": 2330,
+     "仕事場": 142
+    },
+    "key": "3ece9ec54ac9"
+   }
+  ]
+ },
+ {
+  "box": "01331121#175",
+  "context": [
+   {
+    "pos": -1,
+    "text": "カモジ君はボーイのファイトに役立つたくさんのエッセンス持ってるヨ！ボーイは見なきゃ損するネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カモジ君はボーイのファイトに役立つ",
+      "literal": "Kamoji-kun comes in handy for the boy's fights—",
+      "official": "Kamoji-kun here's got plenty to teach you about fighting, my boy."
+     },
+     {
+      "line": "たくさんのエッセンス持ってるヨ！",
+      "literal": "He's got loads of essence (raw talent)!",
+      "official": "Kamoji-kun here's got plenty to teach you about fighting, my boy."
+     },
+     {
+      "line": "ボーイは見なきゃ損するネ！",
+      "literal": "You'd be missing out if you don't watch, boy!",
+      "official": "You'll kick yourself if you don't check it out."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……言いたいことは分かった。七福パークだな？　時間が出来た時に行くぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……言いたいことは分かった。"
+     },
+     {
+      "line": "七福パークだな？　時間が出来た時に行くぜ。",
+      "literal": "Shichifuku Park, right? I'll head over when I get the time.",
+      "official": "Shichifuku Parking Lot, right? I'll swing by if I can find the time."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島組の桐生さんでしたね？待ってるでよ！　ほんじゃぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組の桐生さんでしたね？"
+     },
+     {
+      "line": "待ってるでよ！　ほんじゃぁ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:145",
+    "word": "パーク",
+    "reading": "パーク",
+    "line": "七福パークだな？　時間が出来た時に行くぜ。",
+    "target": "パーク",
+    "untaught": [
+     "ファイト",
+     "役立つ"
+    ],
+    "taught_in": {
+     "ファイト": 217,
+     "役立つ": 224
+    },
+    "key": "ef10595fd08e"
+   }
+  ]
+ },
+ {
+  "box": "01331121#177",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組の桐生さんでしたね？待ってるでよ！　ほんじゃぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組の桐生さんでしたね？"
+     },
+     {
+      "line": "待ってるでよ！　ほんじゃぁ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さて、一件落着したけどネ……ボーイ、本当に世界を目指してみないカ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さて、一件落着したけどネ……",
+      "literal": "Well now, one matter's been settled, but...",
+      "official": "Well, that takes care of my troubles for today..."
+     },
+     {
+      "line": "ボーイ、本当に世界を目指してみないカ？",
+      "literal": "Boy, won't you really try to aim for the world?",
+      "official": "I suppose I still can't convince you to take on the world?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "は!?　世界!?おいおい、さっきも何か言ってたが、まさか俺に格闘家になれとでも言うつもりか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は!?　世界!?"
+     },
+     {
+      "line": "おいおい、さっきも何か言ってたが、"
+     },
+     {
+      "line": "まさか俺に格闘家になれとでも言うつもりか？",
+      "literal": "Don't tell me you're trying to say I should become a martial artist?",
+      "official": "Are you still trying to recruit me into pro fighting or whatever it was?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:146",
+    "word": "落着",
+    "reading": "らくちゃく",
+    "line": "さて、一件落着したけどネ……",
+    "target": "落着",
+    "untaught": [
+     "格闘家",
+     "目指し"
+    ],
+    "taught_in": {
+     "格闘家": 1,
+     "目指し": 367
+    },
+    "key": "93d794070523"
+   },
+   {
+    "id": "1:526",
+    "word": "目指す",
+    "reading": "めざす",
+    "line": "ボーイ、本当に世界を目指してみないカ？",
+    "target": "目指してみない",
+    "untaught": [
+     "さて"
+    ],
+    "taught_in": {
+     "さて": null
+    },
+    "key": "4ccc534c1d77"
+   }
+  ]
+ },
+ {
+  "box": "01331121#178",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さて、一件落着したけどネ……ボーイ、本当に世界を目指してみないカ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さて、一件落着したけどネ……",
+      "literal": "Well now, one matter's been settled, but...",
+      "official": "Well, that takes care of my troubles for today..."
+     },
+     {
+      "line": "ボーイ、本当に世界を目指してみないカ？",
+      "literal": "Boy, won't you really try to aim for the world?",
+      "official": "I suppose I still can't convince you to take on the world?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "は!?　世界!?おいおい、さっきも何か言ってたが、まさか俺に格闘家になれとでも言うつもりか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は!?　世界!?"
+     },
+     {
+      "line": "おいおい、さっきも何か言ってたが、"
+     },
+     {
+      "line": "まさか俺に格闘家になれとでも言うつもりか？",
+      "literal": "Don't tell me you're trying to say I should become a martial artist?",
+      "official": "Are you still trying to recruit me into pro fighting or whatever it was?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "イエス！　ボーイ、アナタ、素質が最高にあるヨ？ワールドチャンピオンも夢じゃナイネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "イエス！　ボーイ、アナタ、素質が最高にあるヨ？",
+      "literal": "Yes! Boy, you've got the greatest talent there is, you know?",
+      "official": "You got potential most men can't even dream about!"
+     },
+     {
+      "line": "ワールドチャンピオンも夢じゃナイネ。",
+      "literal": "Becoming world champion wouldn't even be a pipe dream.",
+      "official": "That world champ title could be yours."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:147",
+    "word": "格闘家",
+    "reading": "かくとうか",
+    "line": "まさか俺に格闘家になれとでも言うつもりか？",
+    "target": "格闘家",
+    "untaught": [
+     "さて",
+     "チャンピオン",
+     "ワールド",
+     "最高",
+     "目指し",
+     "素質"
+    ],
+    "taught_in": {
+     "さて": null,
+     "チャンピオン": 370,
+     "ワールド": 369,
+     "最高": 368,
+     "目指し": 366,
+     "素質": 367
+    },
+    "key": "8a71b9f7f9b5"
+   }
+  ]
+ },
+ {
+  "box": "01331121#183",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それよりも、スポットライトが当たる場所、ワタシ、たくさん知っているヨ。ワタシと一緒に世界を目指さないカ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それよりも、スポットライトが当たる場所、",
+      "literal": "Rather than that, a place where the spotlight shines on you—",
+      "official": "You belong in the light. The spotlight! And I can get you under all the brightest ones."
+     },
+     {
+      "line": "ワタシ、たくさん知っているヨ。"
+     },
+     {
+      "line": "ワタシと一緒に世界を目指さないカ？",
+      "literal": "Won't you aim for the world together with me?",
+      "official": "What do you say? You and me versus the world!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……まぁ、会ったばかりの人間から、何を言われてもワケ分からないよネ？ＯＫ！　ＯＫ！　今は諦めマス。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まぁ、会ったばかりの人間から、",
+      "literal": "...Well, coming from someone I've only just met,",
+      "official": "...Yeah, okay. We just met."
+     },
+     {
+      "line": "何を言われてもワケ分からないよネ？"
+     },
+     {
+      "line": "ＯＫ！　ＯＫ！　今は諦めマス。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でも、ワタシ、諦めないヨ！ボーイ、まだ強くなるから、イロイロ教えるよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、ワタシ、諦めないヨ！"
+     },
+     {
+      "line": "ボーイ、まだ強くなるから、イロイロ教えるよ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:148",
+    "word": "人間",
+    "reading": "にんげん",
+    "line": "……まぁ、会ったばかりの人間から、",
+    "target": "人間",
+    "untaught": [
+     "スポットライト",
+     "当たる",
+     "目指さ",
+     "ＯＫ"
+    ],
+    "taught_in": {
+     "スポットライト": 374,
+     "当たる": 264,
+     "目指さ": 365,
+     "ＯＫ": null
+    },
+    "key": "ceb784e7a6b4"
+   }
+  ]
+ },
+ {
+  "box": "01331121#186",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アンタのトレーナーとしての腕前は、本物らしい。それは信用しても良さそうだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタのトレーナーとしての腕前は、本物らしい。",
+      "literal": "Your skill as a trainer really does seem to be the real deal.",
+      "official": "You've got skills as a trainer, that much I believe."
+     },
+     {
+      "line": "それは信用しても良さそうだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だが、今の俺にはとにかく余計なことを考えている余裕がない。……ま、縁があったらな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが、今の俺にはとにかく",
+      "literal": "But for me right now, above all else,",
+      "official": "But I'm really not in a position to be worrying about anybody but myself right now."
+     },
+     {
+      "line": "余計なことを考えている余裕がない。",
+      "literal": "I don't have the luxury of worrying about anything unnecessary.",
+      "official": "But I'm really not in a position to be worrying about anybody but myself right now."
+     },
+     {
+      "line": "……ま、縁があったらな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "じゃあ、ボーイ、また会う時まで、ナイフに刺されて死なないようにネ！あと、ガンで撃たれるのもアブナイよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃあ、ボーイ、また会う時まで、"
+     },
+     {
+      "line": "ナイフに刺されて死なないようにネ！",
+      "literal": "Try not to get stabbed to death by a knife, eh!",
+      "official": "No knives in those ribs!"
+     },
+     {
+      "line": "あと、ガンで撃たれるのもアブナイよ！",
+      "literal": "Also, getting shot with a gun is dangerous too, y'know!",
+      "official": "Or bullets, for that matter!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:149",
+    "word": "とにかく",
+    "reading": "とにかく",
+    "line": "だが、今の俺にはとにかく",
+    "target": "とにかく",
+    "untaught": [
+     "トレーナー",
+     "余裕",
+     "余計",
+     "死な",
+     "腕前"
+    ],
+    "taught_in": {
+     "トレーナー": 375,
+     "余裕": 378,
+     "余計": 377,
+     "死な": 1,
+     "腕前": 376
+    },
+    "key": "0df4d303f7d6"
+   },
+   {
+    "id": "1:541",
+    "word": "余計",
+    "reading": "よけい",
+    "line": "余計なことを考えている余裕がない。",
+    "target": "余計",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2c5bed68faa0"
+   },
+   {
+    "id": "1:542",
+    "word": "余裕",
+    "reading": "よゆう",
+    "line": "余計なことを考えている余裕がない。",
+    "target": "余裕",
+    "untaught": [],
+    "taught_in": {},
+    "key": "eb51ab8f4cd2"
+   }
+  ]
+ },
+ {
+  "box": "01331121#187",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だが、今の俺にはとにかく余計なことを考えている余裕がない。……ま、縁があったらな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが、今の俺にはとにかく",
+      "literal": "But for me right now, above all else,",
+      "official": "But I'm really not in a position to be worrying about anybody but myself right now."
+     },
+     {
+      "line": "余計なことを考えている余裕がない。",
+      "literal": "I don't have the luxury of worrying about anything unnecessary.",
+      "official": "But I'm really not in a position to be worrying about anybody but myself right now."
+     },
+     {
+      "line": "……ま、縁があったらな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "じゃあ、ボーイ、また会う時まで、ナイフに刺されて死なないようにネ！あと、ガンで撃たれるのもアブナイよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃあ、ボーイ、また会う時まで、"
+     },
+     {
+      "line": "ナイフに刺されて死なないようにネ！",
+      "literal": "Try not to get stabbed to death by a knife, eh!",
+      "official": "No knives in those ribs!"
+     },
+     {
+      "line": "あと、ガンで撃たれるのもアブナイよ！",
+      "literal": "Also, getting shot with a gun is dangerous too, y'know!",
+      "official": "Or bullets, for that matter!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "縁起でもねぇこと言うんじゃねぇよ。……またな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "縁起でもねぇこと言うんじゃねぇよ。",
+      "literal": "Don't go saying such ominous things.",
+      "official": "Are you TRYING to jinx me?"
+     },
+     {
+      "line": "……またな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:150",
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "line": "ナイフに刺されて死なないようにネ！",
+    "target": "死なない",
+    "untaught": [
+     "余裕",
+     "余計",
+     "縁起でもねぇ"
+    ],
+    "taught_in": {
+     "余裕": 377,
+     "余計": 376,
+     "縁起でもねぇ": 1
+    },
+    "key": "fb1c4929c61b"
+   }
+  ]
+ },
+ {
+  "box": "01331121#188",
+  "context": [
+   {
+    "pos": -1,
+    "text": "じゃあ、ボーイ、また会う時まで、ナイフに刺されて死なないようにネ！あと、ガンで撃たれるのもアブナイよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃあ、ボーイ、また会う時まで、"
+     },
+     {
+      "line": "ナイフに刺されて死なないようにネ！",
+      "literal": "Try not to get stabbed to death by a knife, eh!",
+      "official": "No knives in those ribs!"
+     },
+     {
+      "line": "あと、ガンで撃たれるのもアブナイよ！",
+      "literal": "Also, getting shot with a gun is dangerous too, y'know!",
+      "official": "Or bullets, for that matter!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "縁起でもねぇこと言うんじゃねぇよ。……またな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "縁起でもねぇこと言うんじゃねぇよ。",
+      "literal": "Don't go saying such ominous things.",
+      "official": "Are you TRYING to jinx me?"
+     },
+     {
+      "line": "……またな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "東興クレジットの社長はオフィスにいるらしい。泰平通り東の雑居ビルと言っていたな……そこに行ってみよう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（東興クレジットの社長はオフィスにいるらしい。"
+     },
+     {
+      "line": "泰平通り東の雑居ビルと言っていたな……"
+     },
+     {
+      "line": "そこに行ってみよう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:152",
+    "word": "縁起でもない",
+    "reading": "えんぎでもない",
+    "line": "縁起でもねぇこと言うんじゃねぇよ。",
+    "target": "縁起でもねぇ",
+    "untaught": [
+     "泰平",
+     "雑居ビル"
+    ],
+    "taught_in": {
+     "泰平": 351,
+     "雑居ビル": 352
+    },
+    "key": "ff5e41503be4"
+   }
+  ]
+ },
+ {
+  "box": "01331121#191",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ん？　ポケベルの呼び出しか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ん？　ポケベルの呼び出しか）",
+      "literal": "(Hm? A page from my pager?)",
+      "official": "(Hm? That's my beeper.)"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "この番号……　どこからだ？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（この番号……　どこからだ？）",
+      "literal": "(This number... where's it from?)",
+      "official": "(...Don't recognize the number.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "見覚えのねえ番号だが……　どうせ錦からだろう。公衆電話を探してかけてみるか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（見覚えのねえ番号だが……　どうせ錦からだろう。",
+      "literal": "(It's a number I don't recognize... but it's probably from Nishiki anyway.",
+      "official": "(It's not his number, but that's got to be Nishiki calling."
+     },
+     {
+      "line": "公衆電話を探してかけてみるか）",
+      "literal": "(Guess I'll go find a payphone and try calling back.)",
+      "official": "I'll find a phone and call him back.)"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:153",
+    "word": "番号",
+    "reading": "ばんごう",
+    "line": "（この番号……　どこからだ？）",
+    "target": "番号",
+    "untaught": [
+     "どうせ",
+     "ポケベル",
+     "公衆電話",
+     "呼び出し",
+     "見覚え"
+    ],
+    "taught_in": {
+     "どうせ": 204,
+     "ポケベル": 219,
+     "公衆電話": 1,
+     "呼び出し": 173,
+     "見覚え": 220
+    },
+    "key": "558387cb8dc2"
+   }
+  ]
+ },
+ {
+  "box": "01331121#192",
+  "context": [
+   {
+    "pos": -1,
+    "text": "この番号……　どこからだ？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（この番号……　どこからだ？）",
+      "literal": "(This number... where's it from?)",
+      "official": "(...Don't recognize the number.)"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "見覚えのねえ番号だが……　どうせ錦からだろう。公衆電話を探してかけてみるか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（見覚えのねえ番号だが……　どうせ錦からだろう。",
+      "literal": "(It's a number I don't recognize... but it's probably from Nishiki anyway.",
+      "official": "(It's not his number, but that's got to be Nishiki calling."
+     },
+     {
+      "line": "公衆電話を探してかけてみるか）",
+      "literal": "(Guess I'll go find a payphone and try calling back.)",
+      "official": "I'll find a phone and call him back.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "錦が車を回してくれているはずだ。昭和通りの方に出よう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（錦が車を回してくれているはずだ。",
+      "literal": "(Nishiki should be bringing the car around.)",
+      "official": "(Nishiki should be waiting with the car."
+     },
+     {
+      "line": "昭和通りの方に出よう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:154",
+    "word": "公衆電話",
+    "reading": "こうしゅうでんわ",
+    "line": "公衆電話を探してかけてみるか）",
+    "target": "公衆電話",
+    "untaught": [
+     "どうせ",
+     "はず",
+     "見覚え"
+    ],
+    "taught_in": {
+     "どうせ": 203,
+     "はず": 1,
+     "見覚え": 219
+    },
+    "key": "8101d3635581"
+   },
+   {
+    "id": "1:370",
+    "word": "見覚え",
+    "reading": "みおぼえ",
+    "line": "（見覚えのねえ番号だが……　どうせ錦からだろう。",
+    "target": "見覚え",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5912e6ecb329"
+   }
+  ]
+ },
+ {
+  "box": "01331121#193",
+  "context": [
+   {
+    "pos": -1,
+    "text": "見覚えのねえ番号だが……　どうせ錦からだろう。公衆電話を探してかけてみるか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（見覚えのねえ番号だが……　どうせ錦からだろう。",
+      "literal": "(It's a number I don't recognize... but it's probably from Nishiki anyway.",
+      "official": "(It's not his number, but that's got to be Nishiki calling."
+     },
+     {
+      "line": "公衆電話を探してかけてみるか）",
+      "literal": "(Guess I'll go find a payphone and try calling back.)",
+      "official": "I'll find a phone and call him back.)"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "錦が車を回してくれているはずだ。昭和通りの方に出よう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（錦が車を回してくれているはずだ。",
+      "literal": "(Nishiki should be bringing the car around.)",
+      "official": "(Nishiki should be waiting with the car."
+     },
+     {
+      "line": "昭和通りの方に出よう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:155",
+    "word": "はず",
+    "reading": "はず",
+    "line": "（錦が車を回してくれているはずだ。",
+    "target": "はず",
+    "untaught": [
+     "どうせ",
+     "見覚え"
+    ],
+    "taught_in": {
+     "どうせ": 202,
+     "見覚え": 218
+    },
+    "key": "038784dd6fc3"
+   }
+  ]
+ },
+ {
+  "box": "01331132#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "事務所に電話してくる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "事務所に電話してくる。",
+      "literal": "I'm gonna go call the office.",
+      "official": "I'm gonna go call in."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やっぱり……今のニュースの件で呼び出されてんだよな？お前。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっぱり……",
+      "literal": "Just as I thought...",
+      "official": null
+     },
+     {
+      "line": "今のニュースの件で呼び出されてんだよな？",
+      "literal": "You're being called in over that news just now, right?",
+      "official": "It's gotta be about what they were saying on the news, right?"
+     },
+     {
+      "line": "お前。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "マズイことになったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マズイことになったな。",
+      "literal": "This has turned into a real mess.",
+      "official": "This is bad."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:159",
+    "word": "やっぱり",
+    "reading": "やっぱり",
+    "line": "やっぱり……",
+    "target": "やっぱり",
+    "untaught": [
+     "マズイ",
+     "呼び出さ"
+    ],
+    "taught_in": {
+     "マズイ": 2,
+     "呼び出さ": 1
+    },
+    "key": "3c2cb53cd816"
+   },
+   {
+    "id": "1:160",
+    "word": "呼び出す",
+    "reading": "よびだす",
+    "line": "今のニュースの件で呼び出されてんだよな？",
+    "target": "呼び出されて",
+    "untaught": [
+     "マズイ"
+    ],
+    "taught_in": {
+     "マズイ": 1
+    },
+    "key": "7cb2cbb31aff"
+   }
+  ]
+ },
+ {
+  "box": "01331132#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やっぱり……今のニュースの件で呼び出されてんだよな？お前。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっぱり……",
+      "literal": "Just as I thought...",
+      "official": null
+     },
+     {
+      "line": "今のニュースの件で呼び出されてんだよな？",
+      "literal": "You're being called in over that news just now, right?",
+      "official": "It's gotta be about what they were saying on the news, right?"
+     },
+     {
+      "line": "お前。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マズイことになったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マズイことになったな。",
+      "literal": "This has turned into a real mess.",
+      "official": "This is bad."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや、お前ももちろんやべえけど、これで風間の親っさんの立場も危うくなる……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、お前ももちろんやべえけど、",
+      "literal": "No, you're obviously in deep trouble too, of course, but...",
+      "official": "You're obviously screwed, but this also paints a giant target on Kazama-san's back."
+     },
+     {
+      "line": "これで風間の親っさんの立場も危うくなる……",
+      "literal": "With this, Kazama-san's position becomes precarious too...",
+      "official": "This also paints a giant target on Kazama-san's back."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:161",
+    "word": "マズイ",
+    "reading": "まずい",
+    "line": "マズイことになったな。",
+    "target": "マズイ",
+    "untaught": [
+     "やべえ",
+     "危うく",
+     "立場"
+    ],
+    "taught_in": {
+     "やべえ": 1,
+     "危うく": 371,
+     "立場": 370
+    },
+    "key": "be8c2910027b"
+   }
+  ]
+ },
+ {
+  "box": "01331132#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "マズイことになったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マズイことになったな。",
+      "literal": "This has turned into a real mess.",
+      "official": "This is bad."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや、お前ももちろんやべえけど、これで風間の親っさんの立場も危うくなる……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、お前ももちろんやべえけど、",
+      "literal": "No, you're obviously in deep trouble too, of course, but...",
+      "official": "You're obviously screwed, but this also paints a giant target on Kazama-san's back."
+     },
+     {
+      "line": "これで風間の親っさんの立場も危うくなる……",
+      "literal": "With this, Kazama-san's position becomes precarious too...",
+      "official": "This also paints a giant target on Kazama-san's back."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なに……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:162",
+    "word": "やばい",
+    "reading": "やばい",
+    "line": "いや、お前ももちろんやべえけど、",
+    "target": "やべえ",
+    "untaught": [
+     "危うく",
+     "立場"
+    ],
+    "taught_in": {
+     "危うく": 370,
+     "立場": 369
+    },
+    "key": "5c6875db5421"
+   },
+   {
+    "id": "1:543",
+    "word": "立場",
+    "reading": "たちば",
+    "line": "これで風間の親っさんの立場も危うくなる……",
+    "target": "立場",
+    "untaught": [],
+    "taught_in": {},
+    "key": "565bc9b6ad9a"
+   },
+   {
+    "id": "1:544",
+    "word": "危うい",
+    "reading": "あやうい",
+    "line": "これで風間の親っさんの立場も危うくなる……",
+    "target": "危うく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bed1a7cdc21f"
+   }
+  ]
+ },
+ {
+  "box": "01331132#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どういう意味だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういう意味だ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前や俺が親っさんに拾われたってことは、堂島組の人間なら誰でも知っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前や俺が親っさんに拾われたってことは、",
+      "literal": "The fact that you and I were taken in by the boss means...",
+      "official": "Everybody in the Dojima Family knows it was Kazama-san who brought us in."
+     },
+     {
+      "line": "堂島組の人間なら誰でも知っている。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だからよ、俺らの不始末は親っさんの責任にもなっちまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だからよ、俺らの不始末は",
+      "literal": "So, our screw-ups...",
+      "official": "That means our screw-ups..."
+     },
+     {
+      "line": "親っさんの責任にもなっちまう。",
+      "literal": "...end up being the boss's responsibility too.",
+      "official": "...become his responsibility, too."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:163",
+    "word": "拾う",
+    "reading": "ひろう",
+    "line": "お前や俺が親っさんに拾われたってことは、",
+    "target": "拾われた",
+    "untaught": [
+     "不始末",
+     "責任"
+    ],
+    "taught_in": {
+     "不始末": 1,
+     "責任": 2
+    },
+    "key": "d5c7f8b569d0"
+   }
+  ]
+ },
+ {
+  "box": "01331132#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前や俺が親っさんに拾われたってことは、堂島組の人間なら誰でも知っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前や俺が親っさんに拾われたってことは、",
+      "literal": "The fact that you and I were taken in by the boss means...",
+      "official": "Everybody in the Dojima Family knows it was Kazama-san who brought us in."
+     },
+     {
+      "line": "堂島組の人間なら誰でも知っている。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だからよ、俺らの不始末は親っさんの責任にもなっちまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だからよ、俺らの不始末は",
+      "literal": "So, our screw-ups...",
+      "official": "That means our screw-ups..."
+     },
+     {
+      "line": "親っさんの責任にもなっちまう。",
+      "literal": "...end up being the boss's responsibility too.",
+      "official": "...become his responsibility, too."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だが……　俺がやっちまったことだ。親っさんは関係ねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが……　俺がやっちまったことだ。"
+     },
+     {
+      "line": "親っさんは関係ねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:164",
+    "word": "不始末",
+    "reading": "ふしまつ",
+    "line": "だからよ、俺らの不始末は",
+    "target": "不始末",
+    "untaught": [
+     "責任"
+    ],
+    "taught_in": {
+     "責任": 1
+    },
+    "key": "88bd7240fa45"
+   },
+   {
+    "id": "1:165",
+    "word": "責任",
+    "reading": "せきにん",
+    "line": "親っさんの責任にもなっちまう。",
+    "target": "責任",
+    "untaught": [],
+    "taught_in": {},
+    "key": "de37edecb2be"
+   }
+  ]
+ },
+ {
+  "box": "01331132#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうはいかねえよ。殺しとなるとコトがでかい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうはいかねえよ。殺しとなるとコトがでかい。",
+      "literal": "It's not that simple. Once it's a killing, the matter's huge.",
+      "official": "That's not how it works. Murder is a big deal."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "たぶん、親っさんの後釜に座ろうって連中は間違いなくそこを突いてくる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たぶん、親っさんの後釜に座ろうって連中は",
+      "literal": "Probably, the guys angling to take the boss's place...",
+      "official": "Everybody with an eye on his position is going to come at this with everything they've got."
+     },
+     {
+      "line": "間違いなくそこを突いてくる。",
+      "literal": "They'll strike at that weak point without fail.",
+      "official": "Everybody with an eye on his position is going to come at this with everything they've got."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島組若頭補佐の３人とかな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組若頭補佐の３人とかな。",
+      "literal": "Like the three Dojima Family lieutenants, for instance.",
+      "official": "The three Dojima lieutenants, for starters."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:166",
+    "word": "後釜",
+    "reading": "あとがま",
+    "line": "たぶん、親っさんの後釜に座ろうって連中は",
+    "target": "後釜",
+    "untaught": [
+     "でかい",
+     "殺し",
+     "若頭補佐",
+     "間違いなく"
+    ],
+    "taught_in": {
+     "でかい": 211,
+     "殺し": 118,
+     "若頭補佐": 1,
+     "間違いなく": null
+    },
+    "key": "89550f99c2b5"
+   },
+   {
+    "id": "1:373",
+    "word": "突く",
+    "reading": "つく",
+    "line": "間違いなくそこを突いてくる。",
+    "target": "突いてくる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3416397e5c1a"
+   }
+  ]
+ }
+]
