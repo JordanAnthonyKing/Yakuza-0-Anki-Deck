@@ -510,5 +510,1613 @@
   "official": null,
   "unpacked": "",
   "untaught_in_span": []
+ },
+ "1:3": {
+  "key": "6df90cae2c71",
+  "span": "ひょっとすると、その情報屋も",
+  "start": 5,
+  "bold": [
+   0,
+   7
+  ],
+  "literal": "Maybe that informant, too, has been bought off.",
+  "official": "he's paid them all enough to keep quiet. If he's really the kind of guy they say he is, it's possible.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:22": {
+  "key": "66c5e64ee61e",
+  "span": "そんなの知ってたら、真っ先に俺がやってるよ……",
+  "start": 0,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "If I knew of jobs like that, I'd be doing them myself first...",
+  "official": "If I did, I'd be doin' em myself.",
+  "unpacked": "そんなの知っていたら、<b>真っ先</b>に俺がやっているよ……",
+  "untaught_in_span": []
+ },
+ "1:23": {
+  "key": "2b1056933248",
+  "span": "え、本当に？　羨ましいなぁ……",
+  "start": 0,
+  "bold": [
+   7,
+   11
+  ],
+  "literal": "Huh, really? Man, I'm jealous...",
+  "official": "You serious? Lucky bastard...",
+  "unpacked": "え、本当に？　<b>羨ましい</b>な……",
+  "untaught_in_span": []
+ },
+ "1:24": {
+  "key": "7f9ad46c9072",
+  "span": "詳しいことを聞けるかも知れない。",
+  "start": 18,
+  "bold": [
+   11,
+   15
+  ],
+  "literal": "Maybe I can get the details out of him.",
+  "official": "A homeless guy who worked with Tachibana Real Estate might have some info.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:25": {
+  "key": "51bb5754da40",
+  "span": "万券もってんの見かけたぜ。",
+  "start": 19,
+  "bold": [
+   7,
+   11
+  ],
+  "literal": "I saw him carrying a 10,000-yen note.",
+  "official": "I saw this filthy bum with a 10G note a bit ago.",
+  "unpacked": "万券もっているのを<b>見かけた</b>ぜ。",
+  "untaught_in_span": []
+ },
+ "1:344": {
+  "key": "b60069e2adf0",
+  "span": "そういやさっき、きったねぇホームレスが万券もってんの見かけたぜ。",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Speaking of which, I saw a filthy homeless guy carrying a 10,000-yen note earlier.",
+  "official": "Funny you say that, I saw this filthy bum with a 10G note a bit ago. I saw this filthy bum with a 10G note a bit ago.",
+  "unpacked": "<b>そういえば</b>さっき、きったねぇホームレスが万券もっているのを見かけたぜ。",
+  "untaught_in_span": []
+ },
+ "1:345": {
+  "key": "b7ccbaf291cd",
+  "span": "なんか割のいいバイトで稼いだみたいでさ。",
+  "start": 32,
+  "bold": [
+   11,
+   14
+  ],
+  "literal": "Looks like he earned it with some well-paying part-time gig.",
+  "official": "Must have found a pretty sweet gig.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:26": {
+  "key": "f78baf77ffae",
+  "span": "狩る？　狩る？",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Hunt him? Hunt him?",
+  "official": "Time for some hobo huntin'?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:27": {
+  "key": "d67ee255f1c8",
+  "span": "あーでも駄目だ、そこまで行くのめんどくせー……",
+  "start": 0,
+  "bold": [
+   15,
+   19
+  ],
+  "literal": "Ah, but no good, going all the way there is such a pain...",
+  "official": "Ehh, fuck it. The park's too far. I'm tired...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:33": {
+  "key": "52a3f7814eb2",
+  "span": "勘弁してください……",
+  "start": 8,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Please, give me a break...",
+  "official": "Please, just leave me alone.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:34": {
+  "key": "0c1854a5dfa3",
+  "span": "ゴチャゴチャうるせえんだよ！",
+  "start": 0,
+  "bold": [
+   0,
+   6
+  ],
+  "literal": "Quit your yammering, you're annoying!",
+  "official": "Quit your whining, nerd!",
+  "unpacked": "<b>ゴチャゴチャ</b>うるせえのだよ！",
+  "untaught_in_span": []
+ },
+ "1:35": {
+  "key": "bd23df4484b3",
+  "span": "いいからさっさと出せや！",
+  "start": 14,
+  "bold": [
+   4,
+   8
+  ],
+  "literal": "Just shut up and hand it over already!",
+  "official": "Just fork over your wallet!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:36": {
+  "key": "c07a38d774a0",
+  "span": "だ、誰か助けて……！",
+  "start": 4,
+  "bold": [
+   4,
+   7
+  ],
+  "literal": "S-Someone, help me...!",
+  "official": "Please... Somebody help me!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:37": {
+  "key": "1847f9303c71",
+  "span": "ちょっと懲らしめてやるか……",
+  "start": 34,
+  "bold": [
+   4,
+   11
+  ],
+  "literal": "Guess I'll teach them a little lesson...",
+  "official": "Somebody needs to set them straight before they try anything really stupid.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:347": {
+  "key": "ee465af66fcf",
+  "span": "ウチのシマで勝手な真似しやがって。",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "Pulling whatever they please on our turf.",
+  "official": "Running shakedowns on our turf?",
+  "unpacked": "ウチのシマで勝手な<b>真似</b>をしやがって。",
+  "untaught_in_span": []
+ },
+ "1:348": {
+  "key": "9580d822a7e3",
+  "span": "調子に乗って馬鹿しでかさねぇよう、",
+  "start": 17,
+  "bold": [
+   8,
+   14
+  ],
+  "literal": "so they don't get carried away and do something stupid,",
+  "official": "Somebody needs to set them straight before they try anything really stupid.",
+  "unpacked": "調子に乗って馬鹿を<b>しでかさねぇ</b>よう、",
+  "untaught_in_span": []
+ },
+ "1:38": {
+  "key": "d35d2ae17403",
+  "span": "おい……　ヤクザじゃねえのか？　そいつ。",
+  "start": 0,
+  "bold": [
+   5,
+   8
+  ],
+  "literal": "Hey... isn't that guy a yakuza?",
+  "official": "Wait, are you sure he's not yakuza?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:1666": {
+  "key": "8315dea405fa",
+  "span": "おい……　ヤクザじゃねえのか？　そいつ。",
+  "start": 0,
+  "bold": [
+   16,
+   19
+  ],
+  "literal": "Hey... isn't that guy a yakuza?",
+  "official": "Wait, are you sure he's not yakuza?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:39": {
+  "key": "24c7d33ee278",
+  "span": "神室町を歩き慣れている連中なら",
+  "start": 17,
+  "bold": [
+   11,
+   13
+  ],
+  "literal": "Guys who are used to walking around Kamurocho",
+  "official": "If you were regulars,",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:40": {
+  "key": "25edec62341a",
+  "span": "神室町を歩き慣れている連中ならこのあたりで馬鹿はしねえ。",
+  "start": 17,
+  "bold": [
+   21,
+   23
+  ],
+  "literal": "Guys who are used to walking around Kamurocho wouldn't do anything stupid around here.",
+  "official": "If you were regulars, you'd know better than to do anything stupid here.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:41": {
+  "key": "f14ad2f69ba0",
+  "span": "ヤクザがえらそうに説教たれてんじゃねえぞ！",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "Don't go preaching at us all high and mighty, yakuza!",
+  "official": "Where's a piece of yakuza trash get off lecturing us!?",
+  "unpacked": "ヤクザがえらそうに<b>説教</b>をたれているんじゃねえぞ！",
+  "untaught_in_span": []
+ },
+ "1:42": {
+  "key": "4c7f1349f495",
+  "span": "「７２４１０６〔何してる？〕」が聞いて呆れるな……",
+  "start": 0,
+  "bold": [
+   19,
+   22
+  ],
+  "literal": "Hearing '724106 [What are you doing?]' just makes me laugh...",
+  "official": null,
+  "unpacked": "「７２４１０６〔何している？〕」が聞いて<b>呆れる</b>な……",
+  "untaught_in_span": []
+ },
+ "1:44": {
+  "key": "f6e4e56070f9",
+  "span": "しっかしよぉ、お前もサマになってきたよなぁ。",
+  "start": 0,
+  "bold": [
+   10,
+   18
+  ],
+  "literal": "Still, man, you've really started to look the part.",
+  "official": "I'll admit, though, you're finally starting to look the part.",
+  "unpacked": "しっかしよ、お前も<b>サマになってきた</b>よな。",
+  "untaught_in_span": []
+ },
+ "1:45": {
+  "key": "5d0f55880837",
+  "span": "もういっぱしのヤクザだ。",
+  "start": 22,
+  "bold": [
+   2,
+   6
+  ],
+  "literal": "You're a full-fledged yakuza now.",
+  "official": "You make a pretty convincing yakuza.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:349": {
+  "key": "494cf9228b55",
+  "span": "今日の取り立てももう済ませたんだろ？",
+  "start": 34,
+  "bold": [
+   3,
+   7
+  ],
+  "literal": "You've already finished today's collections too, right?",
+  "official": "You're done with collections today, right?",
+  "unpacked": "今日の<b>取り立て</b>ももう済ませたのだろ？",
+  "untaught_in_span": []
+ },
+ "1:46": {
+  "key": "65dee3219069",
+  "span": "まあな……",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Well, yeah...",
+  "official": "Yeah.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:47": {
+  "key": "ed0923f92c67",
+  "span": "これで風間の親っさんも少しは安心するか。",
+  "start": 0,
+  "bold": [
+   6,
+   10
+  ],
+  "literal": "This ought to put Kazama-san's mind at ease a bit.",
+  "official": "That should put Kazama-san's mind at ease a bit.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:48": {
+  "key": "28afc957dbd3",
+  "span": "フッ、さあな。",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Heh, who knows.",
+  "official": "Heh, dunno about that.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:428": {
+  "key": "65466389b90e",
+  "span": "あいにく俺の取柄は喧嘩の腕っぷしだけだ。",
+  "start": 7,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Unfortunately, my only strong suit is my fists in a fight.",
+  "official": "all I could do is fight",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:429": {
+  "key": "544014450428",
+  "span": "あいにく俺の取柄は喧嘩の腕っぷしだけだ。",
+  "start": 7,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "Unfortunately, my only strong suit is my fists in a fight.",
+  "official": "all I could do is fight",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:430": {
+  "key": "16e9ef4309b5",
+  "span": "あいにく俺の取柄は喧嘩の腕っぷしだけだ。",
+  "start": 7,
+  "bold": [
+   12,
+   16
+  ],
+  "literal": "Unfortunately, my only strong suit is my fists in a fight.",
+  "official": "all I could do is fight",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:49": {
+  "key": "2f887fb4d98b",
+  "span": "何言ってんだ。こんな馬鹿みてえな時代だぜ？",
+  "start": 0,
+  "bold": [
+   12,
+   15
+  ],
+  "literal": "What are you saying? It's such a ridiculous era, isn't it?",
+  "official": "Please. You see the times we're living in?",
+  "unpacked": "何を言っているのだ。こんな馬鹿<b>みたい</b>な時代だぜ？",
+  "untaught_in_span": []
+ },
+ "1:50": {
+  "key": "ec0aa020ce5c",
+  "span": "楽しまなきゃ損だろ。",
+  "start": 21,
+  "bold": [
+   6,
+   7
+  ],
+  "literal": "You'd be a fool not to enjoy it.",
+  "official": null,
+  "unpacked": "楽しまなければ<b>損</b>だろ。",
+  "untaught_in_span": []
+ },
+ "1:51": {
+  "key": "867555226d8e",
+  "span": "風間の親っさんがムショから出てくるのは、年明けてからだ。",
+  "start": 0,
+  "bold": [
+   8,
+   11
+  ],
+  "literal": "Kazama-san getting out of the slammer won't be until after the new year.",
+  "official": "Kazama-san gets out of prison. Once the new year rolls around,",
+  "unpacked": "",
+  "untaught_in_span": [
+   "年明け"
+  ]
+ },
+ "1:52": {
+  "key": "04818e448a7c",
+  "span": "風間の親っさんがムショから出てくるのは、年明けてからだ。",
+  "start": 0,
+  "bold": [
+   20,
+   23
+  ],
+  "literal": "Kazama-san getting out of the slammer won't be until after the new year.",
+  "official": "Kazama-san gets out of prison. Once the new year rolls around,",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:53": {
+  "key": "057f12c31ff1",
+  "span": "それまでに俺も少しは器用になっておくさ。",
+  "start": 28,
+  "bold": [
+   10,
+   12
+  ],
+  "literal": "By then I'll have become a bit more skilled myself.",
+  "official": "I'll try to learn a few new tricks by then.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:54": {
+  "key": "8eecd7ed68d5",
+  "span": "なら、まずそのみすぼらしいナリから変えてみな。",
+  "start": 4,
+  "bold": [
+   7,
+   13
+  ],
+  "literal": "Then start by changing that shabby getup of yours.",
+  "official": "Yeah? How about we start with those rags you're wearing?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:55": {
+  "key": "4eb079051f5f",
+  "span": "風間の親っさんだっていつも地味な服着てんだろ。",
+  "start": 13,
+  "bold": [
+   13,
+   15
+  ],
+  "literal": "Even Kazama-san always wears plain clothes, doesn't he.",
+  "official": "Besides, Kazama-san never wore flashy clothes.",
+  "unpacked": "風間の親っさんだっていつも<b>地味</b>な服を着ているのだろ。",
+  "untaught_in_span": []
+ },
+ "1:56": {
+  "key": "cb3ef49236fb",
+  "span": "お前なぁ、あの人は組の若頭……",
+  "start": 0,
+  "bold": [
+   11,
+   13
+  ],
+  "literal": "Come on, that man is the family's captain...",
+  "official": "You do realize he's the family captain, right?",
+  "unpacked": "お前な、あの人は組の<b>若頭</b>……",
+  "untaught_in_span": []
+ },
+ "1:57": {
+  "key": "d1761abc89b1",
+  "span": "堂島組のナンバー２だぞ？",
+  "start": 0,
+  "bold": [
+   4,
+   8
+  ],
+  "literal": "The number two of the Dojima Family, you know?",
+  "official": "Number two in the whole Dojima operation?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:434": {
+  "key": "4b63cbb7fec5",
+  "span": "あのレベルまで行きゃ、それでも通用するがな。",
+  "start": 12,
+  "bold": [
+   15,
+   17
+  ],
+  "literal": "Once you reach that level, it still passes muster even so.",
+  "official": "You get to that level, you can wear whatever you damn well please.",
+  "unpacked": "あのレベルまで行けば、それでも<b>通用</b>するがな。",
+  "untaught_in_span": []
+ },
+ "1:58": {
+  "key": "1049dda09a8b",
+  "span": "お前が最近車買ったのもその“見栄”のためか。",
+  "start": 0,
+  "bold": [
+   14,
+   16
+  ],
+  "literal": "So that car you bought recently was for that \"image\" too, huh.",
+  "official": "So that fancy new car you bought was just \"business\"?",
+  "unpacked": "お前が最近車を買ったのもその“<b>見栄</b>”のためか。",
+  "untaught_in_span": []
+ },
+ "1:59": {
+  "key": "d56af4deeaf7",
+  "span": "チッ……　わかった、もういい。",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Tch... Fine, that's enough.",
+  "official": "Fine, I get it already.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:60": {
+  "key": "afa7f35063ea",
+  "span": "おうおう、そうだったな。",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Oh yeah, that's right.",
+  "official": "Hell yeah, we're drinking.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:61": {
+  "key": "fef3ecbd283c",
+  "span": "よし、たまにはピンク通りにでも行くか。",
+  "start": 14,
+  "bold": [
+   7,
+   10
+  ],
+  "literal": "All right, let's hit Pink Street for once.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:62": {
+  "key": "05250b3f601b",
+  "span": "なんか文句あるんか？",
+  "start": 15,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "You got some kind of complaint?",
+  "official": "What's yer problem, bro? You got a... a problem?",
+  "unpacked": "なんか<b>文句</b>があるのか？",
+  "untaught_in_span": []
+ },
+ "1:63": {
+  "key": "fe72676c7b33",
+  "span": "こっちは今大事な話してんら！",
+  "start": 25,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "We're having an important talk here right now!",
+  "official": "We're in the middle of some... 'portant business!",
+  "unpacked": "こっちは今<b>大事</b>な話をしているのだ！",
+  "untaught_in_span": []
+ },
+ "1:64": {
+  "key": "e196a29c1ba4",
+  "span": "このガキ……",
+  "start": 0,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "Why you little brat...",
+  "official": "You snot-nose little... punk!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:65": {
+  "key": "a7ab6c9c32d1",
+  "span": "オッサンってな何だ、このやろう！",
+  "start": 6,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Who're you callin' 'old man,' you son of a bitch!",
+  "official": "Who's an old man!?",
+  "unpacked": "<b>オッサン</b>というのは何だ、このやろう！",
+  "untaught_in_span": []
+ },
+ "1:1667": {
+  "key": "f76f89037604",
+  "span": "おめえこそガキってなんらぁ！",
+  "start": 0,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "What d'ya mean, 'brat'? You're the brat!",
+  "official": null,
+  "unpacked": "<b>おめえ</b>こそガキってなんだ！",
+  "untaught_in_span": []
+ },
+ "1:66": {
+  "key": "736595c42d7e",
+  "span": "面倒くせえ。別の道いくか。",
+  "start": 18,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "What a pain. Let's just take another road.",
+  "official": "It's not worth the trouble. Let's take a different road.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:67": {
+  "key": "b0eb38d352d4",
+  "span": "関係ねえのはひっこんでろや!!",
+  "start": 0,
+  "bold": [
+   6,
+   12
+  ],
+  "literal": "If you've got nothin' to do with this, butt out!!",
+  "official": "Stay outta this!",
+  "unpacked": "関係ねえのは<b>ひっこんでいろ</b>や!!",
+  "untaught_in_span": []
+ },
+ "1:68": {
+  "key": "1dbc28001371",
+  "span": "あ、あれ……？　私は一体……？",
+  "start": 0,
+  "bold": [
+   10,
+   12
+  ],
+  "literal": "Huh, wha...? What on earth is happening to me...?",
+  "official": "Huh, wha...? Where am I?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:69": {
+  "key": "fcbb97f570f5",
+  "span": "確か、飲み屋で歌番組を観てて……",
+  "start": 0,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "Let's see... I was at a bar watching a music show, and...",
+  "official": "I remember watching music videos at that bar...",
+  "unpacked": "確か、<b>飲み屋</b>で歌番組を観ていて……",
+  "untaught_in_span": []
+ },
+ "1:70": {
+  "key": "7ced2fb25a84",
+  "span": "それでどのアイドルが好きかとかいう話題になって……",
+  "start": 16,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "and then the conversation turned to which idols we liked, and...",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": [
+   "話題"
+  ]
+ },
+ "1:71": {
+  "key": "c0d1565145e5",
+  "span": "それでどのアイドルが好きかとかいう話題になって……",
+  "start": 16,
+  "bold": [
+   17,
+   19
+  ],
+  "literal": "and then the conversation turned to which idols we liked, and...",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:72": {
+  "key": "a039e4553e8a",
+  "span": "そうそう、それでワシのショーコちゃんを誰かが馬鹿にして……",
+  "start": 0,
+  "bold": [
+   8,
+   10
+  ],
+  "literal": "Right, right, and then somebody made fun of my Shoko-chan...",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:73": {
+  "key": "832f014d6fb8",
+  "span": "うっ、頭がズキズキして思い出せないぞ。",
+  "start": 29,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "Ugh, my head's throbbing and I just can't remember.",
+  "official": "Rgh, my head's throbbing. I can't remember past that.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:75": {
+  "key": "8477d6818a03",
+  "span": "すまんね、いやぁ若いのに親切な人だ……",
+  "start": 0,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "Sorry about that. My, you're such a kind young fellow...",
+  "official": "Oof, thanks. You're awful considerate for a kid your age.",
+  "unpacked": "<b>すまない</b>ね、いやぁ若いのに親切な人だ……",
+  "untaught_in_span": []
+ },
+ "1:76": {
+  "key": "a3d11a6be06b",
+  "span": "だから人が集まってくるんじゃねえのか。",
+  "start": 3,
+  "bold": [
+   5,
+   11
+  ],
+  "literal": "Isn't that exactly why people come flocking here?",
+  "official": null,
+  "unpacked": "だから人が<b>集まってくる</b>のじゃねえのか。",
+  "untaught_in_span": []
+ },
+ "1:77": {
+  "key": "55b0a670c990",
+  "span": "最近の景気で金持った、欲のかたまりみてえな連中がな。",
+  "start": 22,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Guys who struck it rich in this recent boom, a bunch who're nothing but walking greed.",
+  "official": null,
+  "unpacked": "最近の<b>景気</b>で金を持った、欲のかたまりみたいな連中がな。",
+  "untaught_in_span": [
+   "かたまり"
+  ]
+ },
+ "1:78": {
+  "key": "dac001548126",
+  "span": "欲のかたまりみてえな連中がな。",
+  "start": 33,
+  "bold": [
+   2,
+   6
+  ],
+  "literal": "a bunch who're nothing but walking greed.",
+  "official": null,
+  "unpacked": "欲の<b>かたまり</b>みたいな連中がな。",
+  "untaught_in_span": []
+ },
+ "1:80": {
+  "key": "0874c720eed7",
+  "span": "なんだよ、不器用なりに一応わかってんじゃねえか。",
+  "start": 0,
+  "bold": [
+   11,
+   13
+  ],
+  "literal": "What, so in your clumsy way you actually get it after all, huh.",
+  "official": "When did you start waxing poetic? Not that you're wrong.",
+  "unpacked": "なんだよ、不器用なりに<b>一応</b>わかっているのじゃねえか。",
+  "untaught_in_span": []
+ },
+ "1:81": {
+  "key": "f33d55910f73",
+  "span": "見直したか？",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "So, changed your opinion of me now?",
+  "official": "You impressed?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:82": {
+  "key": "27b6b3dfb0b5",
+  "span": "なんだよ、俺のいうこと疑ってる？",
+  "start": 3,
+  "bold": [
+   11,
+   15
+  ],
+  "literal": "What, you doubt what I'm saying?",
+  "official": null,
+  "unpacked": "なんだよ、俺のいうことを<b>疑っ</b>ている？",
+  "untaught_in_span": []
+ },
+ "1:84": {
+  "key": "d1f15ea337d5",
+  "span": "ほら、お小遣いだ。",
+  "start": 13,
+  "bold": [
+   4,
+   7
+  ],
+  "literal": "Here, a little pocket money for you.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:1658": {
+  "key": "7454b86747af",
+  "span": "いつの間にか大した顔じゃねえか、錦。",
+  "start": 0,
+  "bold": [
+   6,
+   9
+  ],
+  "literal": "Look at you, quite the big shot all of a sudden, Nishiki.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:86": {
+  "key": "2d4784f62bdb",
+  "span": "女とつながっとくことが大事なんだ。",
+  "start": 10,
+  "bold": [
+   2,
+   8
+  ],
+  "literal": "Staying connected with women is what matters.",
+  "official": "Building connections with girls is important.",
+  "unpacked": "女と<b>つながっておく</b>ことが大事なのだ。",
+  "untaught_in_span": []
+ },
+ "1:87": {
+  "key": "d3f2fbfdc849",
+  "span": "いいか？　組の上にいる兄貴たちは……",
+  "start": 0,
+  "bold": [
+   11,
+   13
+  ],
+  "literal": "Look, the big brothers above us in the family...",
+  "official": "The guys higher up the chain than us in the family?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:482": {
+  "key": "3c25fb18b81c",
+  "span": "基本的に女にモテない。",
+  "start": 18,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Basically, they get no play with women.",
+  "official": "Not very popular with the ladies.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:483": {
+  "key": "e44b1cb8fde0",
+  "span": "基本的に女にモテない。",
+  "start": 18,
+  "bold": [
+   6,
+   10
+  ],
+  "literal": "Basically, they get no play with women.",
+  "official": "Not very popular with the ladies.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:88": {
+  "key": "9743a6fbdf96",
+  "span": "あの人たちは、見るからに「ヤクザでございます」って恰好してるからな。",
+  "start": 0,
+  "bold": [
+   25,
+   27
+  ],
+  "literal": "Those people, one look and they're dressed like 'we're yakuza, sir,' you see.",
+  "official": null,
+  "unpacked": "あの人たちは、見るからに「ヤクザでございます」って<b>恰好</b>をしているからな。",
+  "untaught_in_span": []
+ },
+ "1:89": {
+  "key": "7ba2807602d5",
+  "span": "だから兄貴たちと飲むときいろんな女連れてくとそれだけで小遣いくれるし、",
+  "start": 0,
+  "bold": [
+   10,
+   12
+  ],
+  "literal": "So when I drink with the big brothers, just bringing along all sorts of women gets me spending money, and",
+  "official": null,
+  "unpacked": "だから兄貴たちと飲む<b>とき</b>いろんな女を連れていくとそれだけで小遣いをくれるし、",
+  "untaught_in_span": [
+   "いろんな",
+   "連れ"
+  ]
+ },
+ "1:90": {
+  "key": "7746d4437dcd",
+  "span": "いろんな女連れてくとそれだけで小遣いくれるし、",
+  "start": 12,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "just bringing along a bunch of women gets me some spending money,",
+  "official": "Half the time they give me cash on the spot.",
+  "unpacked": "いろんな女を<b>連れていく</b>とそれだけで小遣いをくれるし、",
+  "untaught_in_span": []
+ },
+ "1:1659": {
+  "key": "efb069d6bde7",
+  "span": "いろんな女連れてくとそれだけで小遣いくれるし、",
+  "start": 12,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "just bringing along a bunch of women gets me some spending money,",
+  "official": "Half the time they give me cash on the spot.",
+  "unpacked": "<b>いろんな</b>女を連れていくとそれだけで小遣いをくれるし、",
+  "untaught_in_span": []
+ },
+ "1:484": {
+  "key": "3761495d2b8a",
+  "span": "俺の組での覚えもめでたくなる。",
+  "start": 35,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "My standing in my family goes up, too.",
+  "official": "they remember you",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:485": {
+  "key": "56fdf0698a66",
+  "span": "俺の組での覚えもめでたくなる。",
+  "start": 35,
+  "bold": [
+   8,
+   12
+  ],
+  "literal": "My standing in my family goes up, too.",
+  "official": "they remember you",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:91": {
+  "key": "740f14aee0be",
+  "span": "どんな手使ってものしあがらなきゃ意味がねえ。",
+  "start": 10,
+  "bold": [
+   8,
+   16
+  ],
+  "literal": "There's no point unless you claw your way to the top, whatever means you use.",
+  "official": null,
+  "unpacked": "どんな手を使っても<b>のしあがらなければ</b>意味がねえ。",
+  "untaught_in_span": []
+ },
+ "1:353": {
+  "key": "e4782555671e",
+  "span": "どうせ極道やるなら、どんな手使ってものしあがらなきゃ意味がねえ。",
+  "start": 0,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "If you're gonna live the yakuza life anyway, there's no point unless you claw your way to the top by whatever means.",
+  "official": null,
+  "unpacked": "<b>どうせ</b>極道をやるなら、どんな手を使ってものしあがらなければ意味がねえ。",
+  "untaught_in_span": []
+ },
+ "1:92": {
+  "key": "a0d9ec5fdd79",
+  "span": "今夜はとことん付き合ってもらうからな。",
+  "start": 10,
+  "bold": [
+   3,
+   7
+  ],
+  "literal": "You're keeping me company all the way tonight, got it.",
+  "official": "Hope you're ready, because I'm not stopping till morning.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:93": {
+  "key": "94071bd2e715",
+  "span": "どうやら俺はハメられたらしい……",
+  "start": 0,
+  "bold": [
+   6,
+   11
+  ],
+  "literal": "Seems like I've been set up...",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:648": {
+  "key": "31acebfc0776",
+  "span": "ハメたのは、あの金貸しだ",
+  "start": 16,
+  "bold": [
+   8,
+   11
+  ],
+  "literal": "The one who set me up was that moneylender.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:94": {
+  "key": "e327e9f1d8f5",
+  "span": "どういうカラクリになっているのか……",
+  "start": 0,
+  "bold": [
+   4,
+   8
+  ],
+  "literal": "Just what kind of scheme is going on here...",
+  "official": "(I don't know what his game is...)",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:95": {
+  "key": "f69be67f82e4",
+  "span": "オー！　ボーイ！",
+  "start": 0,
+  "bold": [
+   4,
+   7
+  ],
+  "literal": "Oh! Boy!",
+  "official": "Hey, boy!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:96": {
+  "key": "62825c51b2d2",
+  "span": "ワタシでよければ、ハナシ聞くヨ？",
+  "start": 22,
+  "bold": [
+   9,
+   12
+  ],
+  "literal": "If you don't mind me, I'll hear you out, okay?",
+  "official": "I can't promise much, but I'm happy to lend you an ear.",
+  "unpacked": "ワタシでよければ、<b>ハナシ</b>を聞くよ？",
+  "untaught_in_span": []
+ },
+ "1:97": {
+  "key": "474dd17ac93a",
+  "span": "ワタシ、ボーイにお願いがアルのヨ！",
+  "start": 14,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "I've got a favor to ask you, boy!",
+  "official": "Anyway, I had a favor I wanted to ask you.",
+  "unpacked": "ワタシ、ボーイにお<b>願い</b>がアルのよ！",
+  "untaught_in_span": []
+ },
+ "1:486": {
+  "key": "cfbda78db849",
+  "span": "フ～ン……　マァ、いいデス。",
+  "start": 0,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "Hmm... Well, fine, I guess.",
+  "official": "Uh huh... Well, all right.",
+  "unpacked": "<b>フ～ン</b>……　マァ、いいです。",
+  "untaught_in_span": []
+ },
+ "1:98": {
+  "key": "98f926d1496c",
+  "span": "おうジジイ……　この兄ちゃんがそうか？",
+  "start": 0,
+  "bold": [
+   2,
+   5
+  ],
+  "literal": "Hey, geezer... this the young guy you meant?",
+  "official": "Alright, gramps... Is this the kid?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:99": {
+  "key": "9d513ad2133f",
+  "span": "イエス！　ワタシの弟子ネ！",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "Yes! He's my pupil!",
+  "official": "Yessir! My prize pupil!",
+  "unpacked": "イエス！　ワタシの<b>弟子</b>ね！",
+  "untaught_in_span": []
+ },
+ "1:100": {
+  "key": "857ebe96541e",
+  "span": "まさか、その１００万、俺に払えって言うんじゃねぇだろうな？",
+  "start": 18,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "Don't tell me you're saying I should pay that million yen, are you?",
+  "official": null,
+  "unpacked": "<b>まさか</b>、その１００万、俺に払えって言うのじゃねぇだろうな？",
+  "untaught_in_span": []
+ },
+ "1:101": {
+  "key": "712128d79010",
+  "span": "ふざけんな。",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Don't screw with me.",
+  "official": "Like hell they are!",
+  "unpacked": "<b>ふざける</b>な。",
+  "untaught_in_span": []
+ },
+ "1:102": {
+  "key": "a9d9c6f53b6f",
+  "span": "怪我する前にカネ出しておいた方が身のためだぜ？",
+  "start": 23,
+  "bold": [
+   16,
+   20
+  ],
+  "literal": "You'd best cough up the cash before you get hurt—for your own good, y'know?",
+  "official": "For your own sake, I'd pay up before I got hurt.",
+  "unpacked": "怪我する前にカネを出しておいた方が<b>身のため</b>だぜ？",
+  "untaught_in_span": []
+ },
+ "1:358": {
+  "key": "f3d6bef183dd",
+  "span": "このブル野を相手に強情張り通せたヤツはいねぇ。",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "There's nobody who's managed to keep holding out stubborn against this Bruno.",
+  "official": "Bruno here, he's got a short fuse. Especially for stubborn types.",
+  "unpacked": "このブル野を相手に<b>強情</b>を張り通せたヤツはいねぇ。",
+  "untaught_in_span": []
+ },
+ "1:103": {
+  "key": "b504a56fff99",
+  "span": "面倒な話に巻き込むんじゃねぇ。",
+  "start": 29,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "Don't drag me into your troublesome mess.",
+  "official": "You're not going to drag me into your problems.",
+  "unpacked": "面倒な話に<b>巻き込む</b>のじゃねぇ。",
+  "untaught_in_span": []
+ },
+ "1:104": {
+  "key": "d365e4ee8359",
+  "span": "つまり、自信は無いんだネ？",
+  "start": 0,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "In other words, you're not confident, are you?",
+  "official": "Oh, so you think he'd beat you.",
+  "unpacked": "<b>つまり</b>、自信は無いのだね？",
+  "untaught_in_span": []
+ },
+ "1:105": {
+  "key": "6e1a9f99d29d",
+  "span": "……そうやって俺を焚きつけようとしても無駄だぜ。",
+  "start": 9,
+  "bold": [
+   9,
+   15
+  ],
+  "literal": "...Trying to goad me on like that won't get you anywhere.",
+  "official": "...Look, if you're trying to bait me, it's not going to work.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:106": {
+  "key": "1557d8b2e7b8",
+  "span": "テメェの借金はテメェで払え。",
+  "start": 33,
+  "bold": [
+   4,
+   6
+  ],
+  "literal": "Pay your own damn debt yourself.",
+  "official": "It's your debt, you handle it.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:107": {
+  "key": "1468277d308f",
+  "span": "セカイにはあんなのがゴロゴロいるんデスヨ？",
+  "start": 32,
+  "bold": [
+   10,
+   14
+  ],
+  "literal": "There are tons of guys like that all over the world, you know?",
+  "official": "He's bargain-bin muscle. Dime a dozen.",
+  "unpacked": "セカイにはあんなのが<b>ゴロゴロ</b>いるのですよ？",
+  "untaught_in_span": []
+ },
+ "1:497": {
+  "key": "9cb5bd396051",
+  "span": "フゥ……　これくらいの相手でビビってちゃおハナシにならないネ……",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Whew... Getting spooked by an opponent this small is out of the question, you know...",
+  "official": null,
+  "unpacked": "<b>フゥ</b>……　これくらいの相手でビビってはおハナシにならないね……",
+  "untaught_in_span": []
+ },
+ "1:498": {
+  "key": "8c881fd2f174",
+  "span": "フゥ……　これくらいの相手でビビってちゃおハナシにならないネ……",
+  "start": 0,
+  "bold": [
+   14,
+   20
+  ],
+  "literal": "Whew... Getting spooked by an opponent this small is out of the question, you know...",
+  "official": null,
+  "unpacked": "フゥ……　これくらいの相手で<b>ビビっては</b>おハナシにならないね……",
+  "untaught_in_span": []
+ },
+ "1:108": {
+  "key": "c7d79e59883c",
+  "span": "オーケイ、ワカリマシタ！",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Okay, understood!",
+  "official": "Okay, all right!",
+  "unpacked": "<b>オーケイ</b>、ワカリました！",
+  "untaught_in_span": []
+ },
+ "1:109": {
+  "key": "d9e8f17e8e1e",
+  "span": "ワタシ、アナタに迷惑かけた。",
+  "start": 0,
+  "bold": [
+   8,
+   10
+  ],
+  "literal": "I've caused you trouble.",
+  "official": "I feel terrible, just terrible for all the hassle I caused.",
+  "unpacked": "ワタシ、アナタに<b>迷惑</b>をかけた。",
+  "untaught_in_span": []
+ },
+ "1:110": {
+  "key": "0e742b7f4b80",
+  "span": "信用できるか！",
+  "start": 13,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "How could I believe that?!",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:111": {
+  "key": "f7dba2599f3e",
+  "span": "この酔っぱらいが！",
+  "start": 20,
+  "bold": [
+   2,
+   7
+  ],
+  "literal": "Why you damn drunk!",
+  "official": "You're drunk off your ass, old man!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:112": {
+  "key": "e4011bf841cb",
+  "span": "……タダシ、条件があるヨ。",
+  "start": 28,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "...However, there's a condition.",
+  "official": "...On one condition.",
+  "unpacked": "……タダシ、<b>条件</b>があるよ。",
+  "untaught_in_span": []
+ },
+ "1:1649": {
+  "key": "fb8d0aad7c50",
+  "span": "……タダシ、条件があるヨ。",
+  "start": 28,
+  "bold": [
+   2,
+   5
+  ],
+  "literal": "...However, there's a condition.",
+  "official": "...On one condition.",
+  "unpacked": "……<b>タダシ</b>、条件があるよ。",
+  "untaught_in_span": []
+ },
+ "1:113": {
+  "key": "7d8e76d721bf",
+  "span": "そこの後ろの人がファイティングして、ワタシたち３人に勝ったら２００万円払うヨ！",
+  "start": 0,
+  "bold": [
+   8,
+   15
+  ],
+  "literal": "If that person behind you fights and beats the three of us, we'll pay two million yen!",
+  "official": null,
+  "unpacked": "そこの後ろの人が<b>ファイティング</b>して、ワタシたち３人に勝ったら２００万円を払うよ！",
+  "untaught_in_span": []
+ },
+ "1:115": {
+  "key": "ee89aff30e16",
+  "span": "お前ら３人が束になっても勝てやしねぇぞ？",
+  "start": 43,
+  "bold": [
+   6,
+   7
+  ],
+  "literal": "Even if the three of you gang up, you haven't got a chance, you know?",
+  "official": "All three of you could rush him at the same time and he'd snap you like twigs.",
+  "unpacked": "お前ら３人が<b>束</b>になっても勝てはしねぇぞ？",
+  "untaught_in_span": []
+ },
+ "1:116": {
+  "key": "df1a19e8cfcc",
+  "span": "言っとくが俺は手伝うつもりはねえからな。",
+  "start": 0,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "I'm telling you up front, I've got no intention of helping.",
+  "official": "I'll tell you right now I'm not bailing you out.",
+  "unpacked": "言っておくが俺は手伝う<b>つもり</b>はねえからな。",
+  "untaught_in_span": []
+ },
+ "1:1660": {
+  "key": "75a34e6c76aa",
+  "span": "まずはオラから行くよぉ！",
+  "start": 6,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "I'll go first!",
+  "official": null,
+  "unpacked": "まずは<b>オラ</b>から行くよ！",
+  "untaught_in_span": []
+ },
+ "1:119": {
+  "key": "8d0412ff9204",
+  "span": "シロウトが無理するもんじゃねぇ。",
+  "start": 37,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "An amateur shouldn't push his luck.",
+  "official": "You shouldn't push yourself like that.",
+  "unpacked": "<b>シロウト</b>が無理するものじゃねぇ。",
+  "untaught_in_span": []
+ },
+ "1:120": {
+  "key": "a0a50f372585",
+  "span": "向こうのパンチ、全然ヒットしてないネ。",
+  "start": 14,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "The other guy's punches aren't landing at all, huh.",
+  "official": "Big guy didn't land a single punch on him.",
+  "unpacked": "向こうのパンチ、全然<b>ヒット</b>してないね。",
+  "untaught_in_span": []
+ },
+ "1:121": {
+  "key": "2b443b98cbe0",
+  "span": "おい、そこのホームレス！",
+  "start": 0,
+  "bold": [
+   6,
+   11
+  ],
+  "literal": "Hey, you—the homeless guy over there!",
+  "official": "Hey, you in the coat. Homeless dude!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:122": {
+  "key": "83207206508a",
+  "span": "そのヘナチョコパンチでまだやるのか？",
+  "start": 27,
+  "bold": [
+   2,
+   7
+  ],
+  "literal": "You're gonna keep going with those wimpy little punches?",
+  "official": "You gonna try to finish the job with those weak-ass punches?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:365": {
+  "key": "f86b706c3f93",
+  "span": "ブル野はまだピンピンしてるぞ？",
+  "start": 12,
+  "bold": [
+   6,
+   10
+  ],
+  "literal": "Bruno's still full of energy, you know?",
+  "official": "Bruno's barely got a scratch on him.",
+  "unpacked": "ブル野はまだ<b>ピンピン</b>しているぞ？",
+  "untaught_in_span": []
+ },
+ "1:123": {
+  "key": "64afa10b1d6f",
+  "span": "フッ……　しょうがねえな。",
+  "start": 0,
+  "bold": [
+   5,
+   11
+  ],
+  "literal": "Heh... Well, guess there's no helping it.",
+  "official": "Heh... Yeah, all right.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:124": {
+  "key": "2752dd3325a4",
+  "span": "これっぽっちもやる気なんてなかったが、",
+  "start": 13,
+  "bold": [
+   7,
+   10
+  ],
+  "literal": "I didn't have the slightest bit of motivation for this, but...",
+  "official": "I meant it when I said I wouldn't bail you out,",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:126": {
+  "key": "931f2b809587",
+  "span": "ブル野、やっちまえ！",
+  "start": 31,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "Bruno, let 'em have it!",
+  "official": "Bruno? Take him!",
+  "unpacked": "<b>ブル野</b>、やってしまえ！",
+  "untaught_in_span": []
+ },
+ "1:508": {
+  "key": "36ab051b2cb7",
+  "span": "ほんじゃあ、２００万円の虐殺ショー、第２ラウンドといこうか!?",
+  "start": 0,
+  "bold": [
+   12,
+   14
+  ],
+  "literal": "Well then, shall we head into round two of the two-million-yen massacre show?!",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:509": {
+  "key": "d65b66b176ce",
+  "span": "ほんじゃあ、２００万円の虐殺ショー、第２ラウンドといこうか!?",
+  "start": 0,
+  "bold": [
+   14,
+   17
+  ],
+  "literal": "Well then, shall we head into round two of the two-million-yen massacre show?!",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:510": {
+  "key": "0aa5bcc6cf7b",
+  "span": "ほんじゃあ、２００万円の虐殺ショー、第２ラウンドといこうか!?",
+  "start": 0,
+  "bold": [
+   20,
+   24
+  ],
+  "literal": "Well then, shall we head into round two of the two-million-yen massacre show?!",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:127": {
+  "key": "d69f694ede09",
+  "span": "な……　ブル野がこんな一方的に……",
+  "start": 0,
+  "bold": [
+   11,
+   14
+  ],
+  "literal": "Wh... Bruno's getting beaten this one-sidedly...",
+  "official": "What just happened? Bruno barely got a punch in!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "1:128": {
+  "key": "2c1aec44dee0",
+  "span": "テメェ、一体何者なんだ？",
+  "start": 17,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "The hell—just who are you, anyway?",
+  "official": "Just who the hell ARE you?",
+  "unpacked": "テメェ、一体<b>何者</b>なのだ？",
+  "untaught_in_span": []
  }
 }
