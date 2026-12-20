@@ -1,0 +1,1692 @@
+[
+ {
+  "box": "01331132#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "たぶん、親っさんの後釜に座ろうって連中は間違いなくそこを突いてくる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たぶん、親っさんの後釜に座ろうって連中は",
+      "literal": "Probably, the guys angling to take the boss's place...",
+      "official": "Everybody with an eye on his position is going to come at this with everything they've got."
+     },
+     {
+      "line": "間違いなくそこを突いてくる。",
+      "literal": "They'll strike at that weak point without fail.",
+      "official": "Everybody with an eye on his position is going to come at this with everything they've got."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島組若頭補佐の３人とかな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組若頭補佐の３人とかな。",
+      "literal": "Like the three Dojima Family lieutenants, for instance.",
+      "official": "The three Dojima lieutenants, for starters."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "くそ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くそ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:167",
+    "word": "若頭補佐",
+    "reading": "わかがしらほさ",
+    "line": "堂島組若頭補佐の３人とかな。",
+    "target": "若頭補佐",
+    "untaught": [
+     "間違いなく"
+    ],
+    "taught_in": {
+     "間違いなく": null
+    },
+    "key": "b24150c30393"
+   }
+  ]
+ },
+ {
+  "box": "01331132#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "くそ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くそ……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そもそも半年前、親っさんがサツにパクられたのも、その３人の誰かに売られたって噂だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そもそも半年前、親っさんがサツにパクられたのも、",
+      "literal": "For that matter, the boss getting nabbed by the cops half a year ago—",
+      "official": "Rumor has it, it was one of them that sold Kazama-san out to the cops and got him pinched six months back."
+     },
+     {
+      "line": "その３人の誰かに売られたって噂だ。",
+      "literal": "Word is he was sold out by one of those three.",
+      "official": "Rumor has it, it was one of them that sold Kazama-san out to the cops and got him pinched six months back."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんだ、それは？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ、それは？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:168",
+    "word": "噂",
+    "reading": "うわさ",
+    "line": "その３人の誰かに売られたって噂だ。",
+    "target": "噂",
+    "untaught": [
+     "そもそも",
+     "サツ",
+     "パクら",
+     "半年"
+    ],
+    "taught_in": {
+     "そもそも": 365,
+     "サツ": 1,
+     "パクら": 367,
+     "半年": 366
+    },
+    "key": "f082ade75d8a"
+   },
+   {
+    "id": "1:545",
+    "word": "そもそも",
+    "reading": "そもそも",
+    "line": "そもそも半年前、親っさんがサツにパクられたのも、",
+    "target": "そもそも",
+    "untaught": [],
+    "taught_in": {},
+    "key": "25506c0f34e3"
+   },
+   {
+    "id": "1:546",
+    "word": "半年",
+    "reading": "はんとし",
+    "line": "そもそも半年前、親っさんがサツにパクられたのも、",
+    "target": "半年",
+    "untaught": [],
+    "taught_in": {},
+    "key": "be43d1a9ae89"
+   },
+   {
+    "id": "1:547",
+    "word": "パクる",
+    "reading": "パクる",
+    "line": "そもそも半年前、親っさんがサツにパクられたのも、",
+    "target": "パクられた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f0012293b55d"
+   }
+  ]
+ },
+ {
+  "box": "01331132#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "で、それが誰かっていやあ、３人の若頭補佐の１人……久瀬の兄貴だったって噂だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、それが誰かっていやあ、"
+     },
+     {
+      "line": "３人の若頭補佐の１人……"
+     },
+     {
+      "line": "久瀬の兄貴だったって噂だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "久瀬の兄貴が、親っさんをサツに売ったってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "久瀬の兄貴が、親っさんを"
+     },
+     {
+      "line": "サツに売ったってことか？",
+      "literal": "You mean they sold him out to the cops?",
+      "official": "You really think Kuze sold Kazama-san out to the cops?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もちろん証拠があるわけじゃない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん証拠があるわけじゃない。",
+      "literal": "Of course, it's not like I've got proof.",
+      "official": "Well, it's not like I've got hard proof."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:169",
+    "word": "サツ",
+    "reading": "さつ",
+    "line": "サツに売ったってことか？",
+    "target": "サツ",
+    "untaught": [
+     "証拠"
+    ],
+    "taught_in": {
+     "証拠": 1
+    },
+    "key": "bff7384495a4"
+   }
+  ]
+ },
+ {
+  "box": "01331132#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "久瀬の兄貴が、親っさんをサツに売ったってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "久瀬の兄貴が、親っさんを"
+     },
+     {
+      "line": "サツに売ったってことか？",
+      "literal": "You mean they sold him out to the cops?",
+      "official": "You really think Kuze sold Kazama-san out to the cops?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もちろん証拠があるわけじゃない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん証拠があるわけじゃない。",
+      "literal": "Of course, it's not like I've got proof.",
+      "official": "Well, it's not like I've got hard proof."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でもよ、その件で親っさんがムショにいってから久瀬はえらい勢いづいてる。火のないとこになんとやらだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもよ、その件で親っさんがムショにいってから"
+     },
+     {
+      "line": "久瀬はえらい勢いづいてる。火のないとこに",
+      "literal": "Kuze's really on a roll. And, well, where there's no smoke without fire...",
+      "official": "But you know Kuze's been on a power trip ever since the old man got locked up. And where there's smoke..."
+     },
+     {
+      "line": "なんとやらだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:170",
+    "word": "証拠",
+    "reading": "しょうこ",
+    "line": "もちろん証拠があるわけじゃない。",
+    "target": "証拠",
+    "untaught": [
+     "勢いづい"
+    ],
+    "taught_in": {
+     "勢いづい": 1
+    },
+    "key": "2d1b0471f8cf"
+   }
+  ]
+ },
+ {
+  "box": "01331132#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もちろん証拠があるわけじゃない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん証拠があるわけじゃない。",
+      "literal": "Of course, it's not like I've got proof.",
+      "official": "Well, it's not like I've got hard proof."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でもよ、その件で親っさんがムショにいってから久瀬はえらい勢いづいてる。火のないとこになんとやらだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもよ、その件で親っさんがムショにいってから"
+     },
+     {
+      "line": "久瀬はえらい勢いづいてる。火のないとこに",
+      "literal": "Kuze's really on a roll. And, well, where there's no smoke without fire...",
+      "official": "But you know Kuze's been on a power trip ever since the old man got locked up. And where there's smoke..."
+     },
+     {
+      "line": "なんとやらだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんにしろ、今は組に連絡するしかねえ。……だろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんにしろ、今は組に連絡するしかねえ。……だろ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:171",
+    "word": "勢いづく",
+    "reading": "いきおいづく",
+    "line": "久瀬はえらい勢いづいてる。火のないとこに",
+    "target": "勢いづいてる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b3e070400383"
+   }
+  ]
+ },
+ {
+  "box": "01331132#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうか……　そうだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうか……　そうだな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "わかった、俺はとりあえず知恵貸してくれる人を探してみる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかった、俺はとりあえず",
+      "literal": "All right. For now, I'll...",
+      "official": "All right, you go."
+     },
+     {
+      "line": "知恵貸してくれる人を探してみる。",
+      "literal": "I'll try to find someone who can lend me their wits.",
+      "official": "I'll see if I can get some advice."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "すまねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すまねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:172",
+    "word": "とりあえず",
+    "reading": "とりあえず",
+    "line": "わかった、俺はとりあえず",
+    "target": "とりあえず",
+    "untaught": [
+     "すまねえ",
+     "知恵"
+    ],
+    "taught_in": {
+     "すまねえ": null,
+     "知恵": 1
+    },
+    "key": "8a3087185b42"
+   },
+   {
+    "id": "1:173",
+    "word": "知恵",
+    "reading": "ちえ",
+    "line": "知恵貸してくれる人を探してみる。",
+    "target": "知恵",
+    "untaught": [
+     "すまねえ"
+    ],
+    "taught_in": {
+     "すまねえ": null
+    },
+    "key": "71de499dbc75"
+   }
+  ]
+ },
+ {
+  "box": "01331139#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "連中が何を企んでるかわからない以上、用心をしておくに越したことはないが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（連中が何を企んでるかわからない以上、",
+      "literal": "(Since I don't know what they're plotting,)",
+      "official": "(I don't know what they're up to...)"
+     },
+     {
+      "line": "用心をしておくに越したことはないが……）",
+      "literal": "(it can't hurt to be on my guard, but...)",
+      "official": "Better go in prepared."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よし、中に入ろう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（よし、中に入ろう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:174",
+    "word": "企む",
+    "reading": "たくらむ",
+    "line": "（連中が何を企んでるかわからない以上、",
+    "target": "企んでる",
+    "untaught": [
+     "用心",
+     "越し"
+    ],
+    "taught_in": {
+     "用心": 1,
+     "越し": 532
+    },
+    "key": "9c9e534ad675"
+   },
+   {
+    "id": "1:175",
+    "word": "用心",
+    "reading": "ようじん",
+    "line": "用心をしておくに越したことはないが……）",
+    "target": "用心",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e958064babfd"
+   }
+  ]
+ },
+ {
+  "box": "01331139#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "よし、中に入ろう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（よし、中に入ろう）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何が起こるかわからない。準備をしっかりしてからにしよう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（何が起こるかわからない。"
+     },
+     {
+      "line": "準備をしっかりしてからにしよう）",
+      "literal": "(I'd better get myself properly prepared first.)",
+      "official": "(No telling what's waiting in there. I need to be ready.)"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:176",
+    "word": "しっかり",
+    "reading": "しっかり",
+    "line": "準備をしっかりしてからにしよう）",
+    "target": "しっかり",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cce2d037daa7"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "し、信じられねえ。まさかここまで辿り着くかよ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "し、信じられねえ。まさかここまで辿り着くかよ……",
+      "literal": "I-I can't believe it. No way you actually made it this far...",
+      "official": "N-No way... How'd you make it here!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あとはあんただけだ、社長……じっくり話を聞かせてもらう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あとはあんただけだ、社長……"
+     },
+     {
+      "line": "じっくり話を聞かせてもらう。",
+      "literal": "I'm gonna have you tell me everything, nice and slow.",
+      "official": "Now we can talk without any interruptions."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:177",
+    "word": "辿り着く",
+    "reading": "たどりつく",
+    "line": "し、信じられねえ。まさかここまで辿り着くかよ……",
+    "target": "辿り着く",
+    "untaught": [
+     "じっくり"
+    ],
+    "taught_in": {
+     "じっくり": 1
+    },
+    "key": "ba6111cb88f1"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "し、信じられねえ。まさかここまで辿り着くかよ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "し、信じられねえ。まさかここまで辿り着くかよ……",
+      "literal": "I-I can't believe it. No way you actually made it this far...",
+      "official": "N-No way... How'd you make it here!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あとはあんただけだ、社長……じっくり話を聞かせてもらう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あとはあんただけだ、社長……"
+     },
+     {
+      "line": "じっくり話を聞かせてもらう。",
+      "literal": "I'm gonna have you tell me everything, nice and slow.",
+      "official": "Now we can talk without any interruptions."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "話？　何の話だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "話？　何の話だ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:178",
+    "word": "じっくり",
+    "reading": "じっくり",
+    "line": "じっくり話を聞かせてもらう。",
+    "target": "じっくり",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bc1e1fc7303c"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "話？　何の話だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "話？　何の話だ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今更とぼけたって時間の無駄だ。……なぜ俺をハメた？　あんたの目的はなんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今更とぼけたって時間の無駄だ。"
+     },
+     {
+      "line": "……なぜ俺をハメた？　あんたの目的はなんだ？",
+      "literal": "...Why did you set me up? What's your aim?",
+      "official": "Why did you set me up? What are you after?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい近づくな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい近づくな！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:179",
+    "word": "なぜ",
+    "reading": "なぜ",
+    "line": "……なぜ俺をハメた？　あんたの目的はなんだ？",
+    "target": "なぜ",
+    "untaught": [
+     "とぼけ",
+     "今更"
+    ],
+    "taught_in": {
+     "とぼけ": 96,
+     "今更": null
+    },
+    "key": "4ee2fc6ee15f"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "く……　わ、わかった！　全部話す！だから……　ちょっと待ってくれ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "く……　わ、わかった！　全部話す！"
+     },
+     {
+      "line": "だから……　ちょっと待ってくれ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺は、あんたをハメる気なんてなかった……ただ人から頼まれた通りに動いただけだよ。あんたに、あの場所で取り立てさせるようにって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺は、あんたをハメる気なんてなかった……"
+     },
+     {
+      "line": "ただ人から頼まれた通りに動いただけだよ。"
+     },
+     {
+      "line": "あんたに、あの場所で取り立てさせるようにって……",
+      "literal": "(I was told) to have you do the collection at that spot...",
+      "official": "He said I should have you collect the cash there in that back lot..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そいつを頼んだのは、誰だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そいつを頼んだのは、誰だ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:180",
+    "word": "取り立てる",
+    "reading": "とりたてる",
+    "line": "あんたに、あの場所で取り立てさせるようにって……",
+    "target": "取り立てさせる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0ffdf831b08a"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え、ええ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え、ええ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "桐生、お前何やってんだ？　あ？サツに自首するように言ったはずだろ。……寝ぼけたことやってんじゃねえぞ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生、お前何やってんだ？　あ？"
+     },
+     {
+      "line": "サツに自首するように言ったはずだろ。",
+      "literal": "I told you to turn yourself in to the cops, didn't I.",
+      "official": "Pretty sure I told you to turn yourself in,"
+     },
+     {
+      "line": "……寝ぼけたことやってんじゃねえぞ!!",
+      "literal": "...Don't go pulling this half-asleep bullshit!!",
+      "official": "and instead you're over here doing dumb shit!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ぅぐ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ぅぐ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:181",
+    "word": "自首",
+    "reading": "じしゅ",
+    "line": "サツに自首するように言ったはずだろ。",
+    "target": "自首",
+    "untaught": [
+     "寝ぼけ"
+    ],
+    "taught_in": {
+     "寝ぼけ": 1
+    },
+    "key": "3d12cb1c0719"
+   },
+   {
+    "id": "1:182",
+    "word": "寝ぼける",
+    "reading": "ねぼける",
+    "line": "……寝ぼけたことやってんじゃねえぞ!!",
+    "target": "寝ぼけた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2bca338a9c37"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ぅぐ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ぅぐ……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ、やっぱちょっとナマってんなぁ……現役の頃はガキのしつけなんざ１発で済んだんだがよ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、やっぱちょっとナマってんなぁ……",
+      "literal": "Ah, yeah, I really am a little rusty...",
+      "official": "Damn, I knew I was getting soft."
+     },
+     {
+      "line": "現役の頃はガキのしつけなんざ",
+      "literal": "Back in my active days, disciplining brats was something—",
+      "official": "Back in the day, one punch was enough to straighten out little shits like you."
+     },
+     {
+      "line": "１発で済んだんだがよ……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "社長さん、ちょっと外してもらえませんか？この若いのに説教しねえとなんねえもんでね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "社長さん、ちょっと外してもらえませんか？",
+      "literal": "Mr. President, could you give us a moment alone?",
+      "official": "Mr. President, think I could get a little privacy?"
+     },
+     {
+      "line": "この若いのに説教しねえとなんねえもんでね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:183",
+    "word": "ナマ",
+    "reading": "なま",
+    "line": "ああ、やっぱちょっとナマってんなぁ……",
+    "target": "ナマ",
+    "untaught": [
+     "しつけ",
+     "外し",
+     "現役"
+    ],
+    "taught_in": {
+     "しつけ": 359,
+     "外し": 1,
+     "現役": 291
+    },
+    "key": "6af97619ad66"
+   },
+   {
+    "id": "1:554",
+    "word": "しつけ",
+    "reading": "しつけ",
+    "line": "現役の頃はガキのしつけなんざ",
+    "target": "しつけ",
+    "untaught": [
+     "やっぱ"
+    ],
+    "taught_in": {
+     "やっぱ": null
+    },
+    "key": "a828fb749afc"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ、やっぱちょっとナマってんなぁ……現役の頃はガキのしつけなんざ１発で済んだんだがよ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、やっぱちょっとナマってんなぁ……",
+      "literal": "Ah, yeah, I really am a little rusty...",
+      "official": "Damn, I knew I was getting soft."
+     },
+     {
+      "line": "現役の頃はガキのしつけなんざ",
+      "literal": "Back in my active days, disciplining brats was something—",
+      "official": "Back in the day, one punch was enough to straighten out little shits like you."
+     },
+     {
+      "line": "１発で済んだんだがよ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "社長さん、ちょっと外してもらえませんか？この若いのに説教しねえとなんねえもんでね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "社長さん、ちょっと外してもらえませんか？",
+      "literal": "Mr. President, could you give us a moment alone?",
+      "official": "Mr. President, think I could get a little privacy?"
+     },
+     {
+      "line": "この若いのに説教しねえとなんねえもんでね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ご、ごゆっくり……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ご、ごゆっくり……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:184",
+    "word": "外す",
+    "reading": "はずす",
+    "line": "社長さん、ちょっと外してもらえませんか？",
+    "target": "外してもらえません",
+    "untaught": [
+     "しつけ",
+     "やっぱ",
+     "現役"
+    ],
+    "taught_in": {
+     "しつけ": 358,
+     "やっぱ": null,
+     "現役": 290
+    },
+    "key": "e000ccab189d"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "うめぇぞ、それ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うめぇぞ、それ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いい機会だ……　お前とは一度、腹割って話してえと思ってたからよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いい機会だ……　お前とは一度、",
+      "literal": "Good opportunity, this... With you, just once,",
+      "official": "I'm glad we have this opportunity."
+     },
+     {
+      "line": "腹割って話してえと思ってたからよ。",
+      "literal": "I'd been wanting to have a real heart-to-heart with you.",
+      "official": "I wanted to have a chat with you. No bullshit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前と錦山……　孤児なんだってな？風間のカシラがやっている施設の出なんだろ？たしか、「ヒマワリ」とかいう養護施設だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前と錦山……　孤児なんだってな？",
+      "literal": "You and Nishikiyama... you're orphans, I hear?",
+      "official": "You and Nishikiyama... You're orphans, right?"
+     },
+     {
+      "line": "風間のカシラがやっている施設の出なんだろ？",
+      "literal": "You came out of the facility that Kazama the lieutenant runs, right?",
+      "official": "Grew up in Kazama's joint. Sunflower Orphanage, wasn't it?"
+     },
+     {
+      "line": "たしか、「ヒマワリ」とかいう養護施設だ。",
+      "literal": "It was that care facility called 'Sunflower,' if I recall.",
+      "official": "Sunflower Orphanage, wasn't it?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:186",
+    "word": "腹を割って話す",
+    "reading": "はらをわってはなす",
+    "line": "腹割って話してえと思ってたからよ。",
+    "target": "腹割って話してえ",
+    "untaught": [
+     "ヒマワリ",
+     "孤児",
+     "施設",
+     "養護施設"
+    ],
+    "taught_in": {
+     "ヒマワリ": 358,
+     "孤児": 1,
+     "施設": 2,
+     "養護施設": 359
+    },
+    "key": "73ac3bf39b16"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いい機会だ……　お前とは一度、腹割って話してえと思ってたからよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いい機会だ……　お前とは一度、",
+      "literal": "Good opportunity, this... With you, just once,",
+      "official": "I'm glad we have this opportunity."
+     },
+     {
+      "line": "腹割って話してえと思ってたからよ。",
+      "literal": "I'd been wanting to have a real heart-to-heart with you.",
+      "official": "I wanted to have a chat with you. No bullshit."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前と錦山……　孤児なんだってな？風間のカシラがやっている施設の出なんだろ？たしか、「ヒマワリ」とかいう養護施設だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前と錦山……　孤児なんだってな？",
+      "literal": "You and Nishikiyama... you're orphans, I hear?",
+      "official": "You and Nishikiyama... You're orphans, right?"
+     },
+     {
+      "line": "風間のカシラがやっている施設の出なんだろ？",
+      "literal": "You came out of the facility that Kazama the lieutenant runs, right?",
+      "official": "Grew up in Kazama's joint. Sunflower Orphanage, wasn't it?"
+     },
+     {
+      "line": "たしか、「ヒマワリ」とかいう養護施設だ。",
+      "literal": "It was that care facility called 'Sunflower,' if I recall.",
+      "official": "Sunflower Orphanage, wasn't it?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、極道なんてまともに育ったやつの方が少ねえ。孤児だからって恥じる必要はねえぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、極道なんてまともに育ったやつの方が少ねえ。",
+      "literal": "Heh, among yakuza, the ones who were raised right are the rare exception.",
+      "official": "It's rare when a yakuza comes from a normal family."
+     },
+     {
+      "line": "孤児だからって恥じる必要はねえぞ。",
+      "literal": "There's no need to feel ashamed just because you're an orphan.",
+      "official": "There's no shame in being an orphan."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:187",
+    "word": "孤児",
+    "reading": "こじ",
+    "line": "お前と錦山……　孤児なんだってな？",
+    "target": "孤児",
+    "untaught": [
+     "まとも",
+     "やつ",
+     "ヒマワリ",
+     "恥じる",
+     "施設",
+     "極道",
+     "育っ",
+     "養護施設"
+    ],
+    "taught_in": {
+     "まとも": 359,
+     "やつ": 170,
+     "ヒマワリ": 357,
+     "恥じる": 2,
+     "施設": 1,
+     "極道": 21,
+     "育っ": 360,
+     "養護施設": 358
+    },
+    "key": "8635aa7b9c39"
+   },
+   {
+    "id": "1:188",
+    "word": "施設",
+    "reading": "しせつ",
+    "line": "風間のカシラがやっている施設の出なんだろ？",
+    "target": "施設",
+    "untaught": [
+     "まとも",
+     "やつ",
+     "ヒマワリ",
+     "恥じる",
+     "極道",
+     "育っ",
+     "養護施設"
+    ],
+    "taught_in": {
+     "まとも": 358,
+     "やつ": 169,
+     "ヒマワリ": 356,
+     "恥じる": 1,
+     "極道": 20,
+     "育っ": 359,
+     "養護施設": 357
+    },
+    "key": "d2c43c0e3c7c"
+   },
+   {
+    "id": "1:555",
+    "word": "ヒマワリ",
+    "reading": "ひまわり",
+    "line": "たしか、「ヒマワリ」とかいう養護施設だ。",
+    "target": "ヒマワリ",
+    "untaught": [
+     "まとも",
+     "育っ"
+    ],
+    "taught_in": {
+     "まとも": 2,
+     "育っ": 3
+    },
+    "key": "aa1c5186af19"
+   },
+   {
+    "id": "1:556",
+    "word": "養護施設",
+    "reading": "ようごしせつ",
+    "line": "たしか、「ヒマワリ」とかいう養護施設だ。",
+    "target": "養護施設",
+    "untaught": [
+     "まとも",
+     "育っ"
+    ],
+    "taught_in": {
+     "まとも": 1,
+     "育っ": 2
+    },
+    "key": "af03637b9790"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前と錦山……　孤児なんだってな？風間のカシラがやっている施設の出なんだろ？たしか、「ヒマワリ」とかいう養護施設だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前と錦山……　孤児なんだってな？",
+      "literal": "You and Nishikiyama... you're orphans, I hear?",
+      "official": "You and Nishikiyama... You're orphans, right?"
+     },
+     {
+      "line": "風間のカシラがやっている施設の出なんだろ？",
+      "literal": "You came out of the facility that Kazama the lieutenant runs, right?",
+      "official": "Grew up in Kazama's joint. Sunflower Orphanage, wasn't it?"
+     },
+     {
+      "line": "たしか、「ヒマワリ」とかいう養護施設だ。",
+      "literal": "It was that care facility called 'Sunflower,' if I recall.",
+      "official": "Sunflower Orphanage, wasn't it?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、極道なんてまともに育ったやつの方が少ねえ。孤児だからって恥じる必要はねえぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、極道なんてまともに育ったやつの方が少ねえ。",
+      "literal": "Heh, among yakuza, the ones who were raised right are the rare exception.",
+      "official": "It's rare when a yakuza comes from a normal family."
+     },
+     {
+      "line": "孤児だからって恥じる必要はねえぞ。",
+      "literal": "There's no need to feel ashamed just because you're an orphan.",
+      "official": "There's no shame in being an orphan."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ただな……　風間のカシラもえげつねえマネをするよなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただな……　風間のカシラも"
+     },
+     {
+      "line": "えげつねえマネをするよなぁ。",
+      "literal": "He pulls some real dirty stuff, huh.",
+      "official": "Still... That Kazama's a cruel son of a bitch."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:189",
+    "word": "恥じる",
+    "reading": "はじる",
+    "line": "孤児だからって恥じる必要はねえぞ。",
+    "target": "恥じる",
+    "untaught": [
+     "えげつねえ",
+     "まとも",
+     "やつ",
+     "ヒマワリ",
+     "マネ",
+     "極道",
+     "育っ",
+     "養護施設"
+    ],
+    "taught_in": {
+     "えげつねえ": 192,
+     "まとも": 357,
+     "やつ": 168,
+     "ヒマワリ": 355,
+     "マネ": null,
+     "極道": 19,
+     "育っ": 358,
+     "養護施設": 356
+    },
+    "key": "164daac4ecc6"
+   },
+   {
+    "id": "1:557",
+    "word": "まとも",
+    "reading": "まとも",
+    "line": "フッ、極道なんてまともに育ったやつの方が少ねえ。",
+    "target": "まとも",
+    "untaught": [],
+    "taught_in": {},
+    "key": "618c2939738c"
+   },
+   {
+    "id": "1:558",
+    "word": "育つ",
+    "reading": "そだつ",
+    "line": "フッ、極道なんてまともに育ったやつの方が少ねえ。",
+    "target": "育った",
+    "untaught": [],
+    "taught_in": {},
+    "key": "683af5aad822"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どういう意味ですか……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういう意味ですか……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "拾ってきたガキに育てた恩着せてよ。今じゃ立派にあの人の弾よけになってるじゃねえか、お前と錦山。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "拾ってきたガキに育てた恩着せてよ。",
+      "literal": "Lording the fact that he raised them over the kids he picked up off the street.",
+      "official": "He takes in these kids, then he owns them for life."
+     },
+     {
+      "line": "今じゃ立派にあの人の弾よけになってるじゃねえか、",
+      "literal": "And now you've turned into a fine little bullet-shield for him, haven't you—",
+      "official": "He's got you and your boy Nishikiyama acting like human shields for him."
+     },
+     {
+      "line": "お前と錦山。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "カシラのためなら命も惜しくねえってよ。こういうの、洗脳っていうのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カシラのためなら命も惜しくねえってよ。",
+      "literal": "Saying you wouldn't even mind laying down your life for the captain, huh.",
+      "official": "You'd be willing to give your life for him, wouldn't you?"
+     },
+     {
+      "line": "こういうの、洗脳っていうのか？",
+      "literal": "This kind of thing—is that what they call brainwashing?",
+      "official": "That's some brainwashing kind of shit right there."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:190",
+    "word": "立派",
+    "reading": "りっぱ",
+    "line": "今じゃ立派にあの人の弾よけになってるじゃねえか、",
+    "target": "立派",
+    "untaught": [
+     "命",
+     "恩",
+     "惜しく",
+     "洗脳",
+     "着せ",
+     "育て"
+    ],
+    "taught_in": {
+     "命": 361,
+     "恩": 359,
+     "惜しく": 362,
+     "洗脳": 1,
+     "着せ": 1984,
+     "育て": 358
+    },
+    "key": "1458cf7a5c05"
+   },
+   {
+    "id": "1:559",
+    "word": "育てる",
+    "reading": "そだてる",
+    "line": "拾ってきたガキに育てた恩着せてよ。",
+    "target": "育てた",
+    "untaught": [
+     "命",
+     "弾よけ",
+     "惜しく"
+    ],
+    "taught_in": {
+     "命": 3,
+     "弾よけ": null,
+     "惜しく": 4
+    },
+    "key": "e1ccfdf443a2"
+   },
+   {
+    "id": "1:560",
+    "word": "恩",
+    "reading": "おん",
+    "line": "拾ってきたガキに育てた恩着せてよ。",
+    "target": "恩",
+    "untaught": [
+     "命",
+     "弾よけ",
+     "惜しく"
+    ],
+    "taught_in": {
+     "命": 2,
+     "弾よけ": null,
+     "惜しく": 3
+    },
+    "key": "0a6f6b8105ce"
+   },
+   {
+    "id": "1:561",
+    "word": "恩に着せる",
+    "reading": "おんにきせる",
+    "line": "拾ってきたガキに育てた恩着せてよ。",
+    "target": "恩着せて",
+    "untaught": [
+     "命",
+     "弾よけ",
+     "惜しく"
+    ],
+    "taught_in": {
+     "命": 1,
+     "弾よけ": null,
+     "惜しく": 2
+    },
+    "key": "b97daed83e71"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "拾ってきたガキに育てた恩着せてよ。今じゃ立派にあの人の弾よけになってるじゃねえか、お前と錦山。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "拾ってきたガキに育てた恩着せてよ。",
+      "literal": "Lording the fact that he raised them over the kids he picked up off the street.",
+      "official": "He takes in these kids, then he owns them for life."
+     },
+     {
+      "line": "今じゃ立派にあの人の弾よけになってるじゃねえか、",
+      "literal": "And now you've turned into a fine little bullet-shield for him, haven't you—",
+      "official": "He's got you and your boy Nishikiyama acting like human shields for him."
+     },
+     {
+      "line": "お前と錦山。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "カシラのためなら命も惜しくねえってよ。こういうの、洗脳っていうのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カシラのためなら命も惜しくねえってよ。",
+      "literal": "Saying you wouldn't even mind laying down your life for the captain, huh.",
+      "official": "You'd be willing to give your life for him, wouldn't you?"
+     },
+     {
+      "line": "こういうの、洗脳っていうのか？",
+      "literal": "This kind of thing—is that what they call brainwashing?",
+      "official": "That's some brainwashing kind of shit right there."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そろそろ本題に入ってもらえませんか、久瀬の兄貴。……あんたの話はさっぱり先が見えねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そろそろ本題に入ってもらえませんか、久瀬の兄貴。",
+      "literal": "How about you get to the main point now, Kuze-aniki?",
+      "official": "And the point is, sir?"
+     },
+     {
+      "line": "……あんたの話はさっぱり先が見えねえ。",
+      "literal": "...I can't see where your story's going at all.",
+      "official": "I'm not seeing where you're going with all this."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:191",
+    "word": "洗脳",
+    "reading": "せんのう",
+    "line": "こういうの、洗脳っていうのか？",
+    "target": "洗脳",
+    "untaught": [
+     "さっぱり",
+     "命",
+     "弾よけ",
+     "恩",
+     "惜しく",
+     "本題",
+     "着せ",
+     "育て"
+    ],
+    "taught_in": {
+     "さっぱり": 2,
+     "命": 360,
+     "弾よけ": null,
+     "恩": 358,
+     "惜しく": 361,
+     "本題": 1,
+     "着せ": 1983,
+     "育て": 357
+    },
+    "key": "7c81d9777edd"
+   },
+   {
+    "id": "1:562",
+    "word": "命",
+    "reading": "いのち",
+    "line": "カシラのためなら命も惜しくねえってよ。",
+    "target": "命",
+    "untaught": [
+     "弾よけ"
+    ],
+    "taught_in": {
+     "弾よけ": null
+    },
+    "key": "71ad50fd2709"
+   },
+   {
+    "id": "1:563",
+    "word": "惜しい",
+    "reading": "おしい",
+    "line": "カシラのためなら命も惜しくねえってよ。",
+    "target": "惜しくねえ",
+    "untaught": [
+     "弾よけ"
+    ],
+    "taught_in": {
+     "弾よけ": null
+    },
+    "key": "14a1d0fa4a4a"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "カシラのためなら命も惜しくねえってよ。こういうの、洗脳っていうのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カシラのためなら命も惜しくねえってよ。",
+      "literal": "Saying you wouldn't even mind laying down your life for the captain, huh.",
+      "official": "You'd be willing to give your life for him, wouldn't you?"
+     },
+     {
+      "line": "こういうの、洗脳っていうのか？",
+      "literal": "This kind of thing—is that what they call brainwashing?",
+      "official": "That's some brainwashing kind of shit right there."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そろそろ本題に入ってもらえませんか、久瀬の兄貴。……あんたの話はさっぱり先が見えねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そろそろ本題に入ってもらえませんか、久瀬の兄貴。",
+      "literal": "How about you get to the main point now, Kuze-aniki?",
+      "official": "And the point is, sir?"
+     },
+     {
+      "line": "……あんたの話はさっぱり先が見えねえ。",
+      "literal": "...I can't see where your story's going at all.",
+      "official": "I'm not seeing where you're going with all this."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "桐生。お前……　風間のカシラをスパイしろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生。お前……　風間のカシラをスパイしろ。",
+      "literal": "Kiryu. You... spy on Captain Kazama.",
+      "official": "Kiryu... I want you to spy on Kazama for me."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:192",
+    "word": "本題",
+    "reading": "ほんだい",
+    "line": "そろそろ本題に入ってもらえませんか、久瀬の兄貴。",
+    "target": "本題",
+    "untaught": [
+     "さっぱり",
+     "スパイ",
+     "命",
+     "惜しく"
+    ],
+    "taught_in": {
+     "さっぱり": 1,
+     "スパイ": 2,
+     "命": 359,
+     "惜しく": 360
+    },
+    "key": "f9d280646f0f"
+   },
+   {
+    "id": "1:193",
+    "word": "さっぱり",
+    "reading": "さっぱり",
+    "line": "……あんたの話はさっぱり先が見えねえ。",
+    "target": "さっぱり",
+    "untaught": [
+     "スパイ",
+     "命",
+     "惜しく"
+    ],
+    "taught_in": {
+     "スパイ": 1,
+     "命": 358,
+     "惜しく": 359
+    },
+    "key": "fd3925a97bae"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そろそろ本題に入ってもらえませんか、久瀬の兄貴。……あんたの話はさっぱり先が見えねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そろそろ本題に入ってもらえませんか、久瀬の兄貴。",
+      "literal": "How about you get to the main point now, Kuze-aniki?",
+      "official": "And the point is, sir?"
+     },
+     {
+      "line": "……あんたの話はさっぱり先が見えねえ。",
+      "literal": "...I can't see where your story's going at all.",
+      "official": "I'm not seeing where you're going with all this."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "桐生。お前……　風間のカシラをスパイしろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生。お前……　風間のカシラをスパイしろ。",
+      "literal": "Kiryu. You... spy on Captain Kazama.",
+      "official": "Kiryu... I want you to spy on Kazama for me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なに……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:194",
+    "word": "スパイ",
+    "reading": "スパイ",
+    "line": "桐生。お前……　風間のカシラをスパイしろ。",
+    "target": "スパイ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "066e21dcec5a"
+   }
+  ]
+ }
+]

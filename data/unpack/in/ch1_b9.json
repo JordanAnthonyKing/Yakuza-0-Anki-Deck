@@ -1,0 +1,1845 @@
+[
+ {
+  "box": "01331143#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。……まず今、神室町のある一帯に大規模な再開発計画があってな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。……まず今、神室町のある一帯に",
+      "literal": "Yeah. ...First off, right now, over a certain area of Kamurocho—",
+      "official": "Yeah. There's a big redevelopment project in the works involving a chunk of Kamurocho."
+     },
+     {
+      "line": "大規模な再開発計画があってな。",
+      "literal": "There's a large-scale redevelopment plan in the works, see.",
+      "official": "There's a big redevelopment project in the works involving a chunk of Kamurocho."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島組の例の若頭補佐３人が食い争うように地上げをしている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組の例の若頭補佐３人が食い争うように",
+      "literal": "The way Dojima's three lieutenants were fighting each other tooth and nail to—",
+      "official": "Dojima's had those three racing against each other to clear out all the tenants in the area so he can get at the land."
+     },
+     {
+      "line": "地上げをしている。",
+      "literal": "they're doing land-sharking.",
+      "official": "to clear out all the tenants in the area so he can get at the land."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それなら聞いてます。権利者バラバラの土地根こそぎ買いあさってるって。そいつをまとめあげてデカく転売する腹でしょ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それなら聞いてます。権利者バラバラの土地",
+      "literal": "I've heard about that, then. Land whose ownership rights are scattered among many people—",
+      "official": "I did hear about that. They've been buying up land and buildings owned by a bunch of different people..."
+     },
+     {
+      "line": "根こそぎ買いあさってるって。",
+      "literal": "—they're buying it all up wholesale, is what I heard.",
+      "official": "They've been buying up land and buildings owned by a bunch of different people to bundle it all together and resell it for a major profit, right?"
+     },
+     {
+      "line": "そいつをまとめあげてデカく転売する腹でしょ？",
+      "literal": "The plan's to bundle it all together and resell it big, right?",
+      "official": "to bundle it all together"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:226",
+    "word": "地上げ",
+    "reading": "じあげ",
+    "line": "地上げをしている。",
+    "target": "地上げ",
+    "untaught": [
+     "まとめあげ",
+     "デカく",
+     "バラバラ",
+     "争う",
+     "再開発",
+     "大規模",
+     "根こそぎ",
+     "権利者",
+     "腹",
+     "買いあさっ",
+     "転売",
+     "食い"
+    ],
+    "taught_in": {
+     "まとめあげ": 338,
+     "デカく": 151,
+     "バラバラ": 335,
+     "争う": 157,
+     "再開発": 183,
+     "大規模": 333,
+     "根こそぎ": 336,
+     "権利者": 334,
+     "腹": 559,
+     "買いあさっ": 337,
+     "転売": 339,
+     "食い": 36
+    },
+    "key": "a37ef92ae9ac"
+   },
+   {
+    "id": "1:378",
+    "word": "争う",
+    "reading": "あらそう",
+    "line": "堂島組の例の若頭補佐３人が食い争うように",
+    "target": "争う",
+    "untaught": [
+     "まとめあげ",
+     "バラバラ",
+     "再開発",
+     "大規模",
+     "根こそぎ",
+     "権利者",
+     "腹",
+     "買いあさっ",
+     "転売"
+    ],
+    "taught_in": {
+     "まとめあげ": 181,
+     "バラバラ": 178,
+     "再開発": 26,
+     "大規模": 176,
+     "根こそぎ": 179,
+     "権利者": 177,
+     "腹": 402,
+     "買いあさっ": 180,
+     "転売": 182
+    },
+    "key": "ad2933645f67"
+   }
+  ]
+ },
+ {
+  "box": "01331143#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それが、「カラの一坪」……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それが、「カラの一坪」……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。……そいつは最近になって、一帯の地上げが８割方終わろうって時に見つかった土地でな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。……そいつは最近になって、一帯の地上げが"
+     },
+     {
+      "line": "８割方終わろうって時に見つかった土地でな。",
+      "literal": "It's a plot they found when they were about 80 percent done.",
+      "official": "They bought up 80% of the neighborhood before they found it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "厄介なもんで再開発用地のど真ん中にある。そこが手に入らん限り、いくらまわりの土地まとめても売りモンにならねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "厄介なもんで再開発用地のど真ん中にある。",
+      "literal": "The tricky part is, it sits smack in the dead center of the redevelopment site.",
+      "official": "And it's sitting in the dead center of the redevelopment area."
+     },
+     {
+      "line": "そこが手に入らん限り、いくらまわりの土地",
+      "literal": "As long as they can't get hold of that spot, no matter how much of the surrounding land—",
+      "official": "If they can't get that plot, there's no way they can sell any of what they've already bought."
+     },
+     {
+      "line": "まとめても売りモンにならねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:227",
+    "word": "割",
+    "reading": "わり",
+    "line": "８割方終わろうって時に見つかった土地でな。",
+    "target": "割",
+    "untaught": [
+     "再開発",
+     "厄介",
+     "限り"
+    ],
+    "taught_in": {
+     "再開発": 182,
+     "厄介": 339,
+     "限り": 1
+    },
+    "key": "a33e9c8cd0e2"
+   }
+  ]
+ },
+ {
+  "box": "01331143#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。……そいつは最近になって、一帯の地上げが８割方終わろうって時に見つかった土地でな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。……そいつは最近になって、一帯の地上げが"
+     },
+     {
+      "line": "８割方終わろうって時に見つかった土地でな。",
+      "literal": "It's a plot they found when they were about 80 percent done.",
+      "official": "They bought up 80% of the neighborhood before they found it."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "厄介なもんで再開発用地のど真ん中にある。そこが手に入らん限り、いくらまわりの土地まとめても売りモンにならねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "厄介なもんで再開発用地のど真ん中にある。",
+      "literal": "The tricky part is, it sits smack in the dead center of the redevelopment site.",
+      "official": "And it's sitting in the dead center of the redevelopment area."
+     },
+     {
+      "line": "そこが手に入らん限り、いくらまわりの土地",
+      "literal": "As long as they can't get hold of that spot, no matter how much of the surrounding land—",
+      "official": "If they can't get that plot, there's no way they can sell any of what they've already bought."
+     },
+     {
+      "line": "まとめても売りモンにならねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんなカラクリがあったのか……ところでその一坪、まだ誰も手に入れてないんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなカラクリがあったのか……"
+     },
+     {
+      "line": "ところでその一坪、"
+     },
+     {
+      "line": "まだ誰も手に入れてないんですか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:228",
+    "word": "限り",
+    "reading": "かぎり",
+    "line": "そこが手に入らん限り、いくらまわりの土地",
+    "target": "限り",
+    "untaught": [
+     "そんな",
+     "再開発",
+     "厄介"
+    ],
+    "taught_in": {
+     "そんな": 2474,
+     "再開発": 181,
+     "厄介": 338
+    },
+    "key": "c7f912f86181"
+   },
+   {
+    "id": "1:579",
+    "word": "厄介",
+    "reading": "やっかい",
+    "line": "厄介なもんで再開発用地のど真ん中にある。",
+    "target": "厄介",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2136
+    },
+    "key": "55644d13f3e4"
+   }
+  ]
+ },
+ {
+  "box": "01331143#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんなカラクリがあったのか……ところでその一坪、まだ誰も手に入れてないんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなカラクリがあったのか……"
+     },
+     {
+      "line": "ところでその一坪、"
+     },
+     {
+      "line": "まだ誰も手に入れてないんですか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "所有者が行方不明らしい。もし今出てくりゃ１０億って値になってんだがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "所有者が行方不明らしい。",
+      "literal": "Apparently the owner's gone missing.",
+      "official": "The owner's gone missing."
+     },
+     {
+      "line": "もし今出てくりゃ１０億って値になってんだがな。",
+      "literal": "If it came onto the market now, its price would be up to a billion yen.",
+      "official": "If they turned up now, the price I've heard being thrown around is one billion."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "１０億……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "１０億……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:229",
+    "word": "値",
+    "reading": "あたい",
+    "line": "もし今出てくりゃ１０億って値になってんだがな。",
+    "target": "値",
+    "untaught": [
+     "そんな",
+     "所有者",
+     "行方不明"
+    ],
+    "taught_in": {
+     "そんな": 2473,
+     "所有者": 338,
+     "行方不明": 339
+    },
+    "key": "ccfe6e4d3347"
+   },
+   {
+    "id": "1:580",
+    "word": "所有者",
+    "reading": "しょゆうしゃ",
+    "line": "所有者が行方不明らしい。",
+    "target": "所有者",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2135
+    },
+    "key": "a3a6091a484a"
+   },
+   {
+    "id": "1:581",
+    "word": "行方不明",
+    "reading": "ゆくえふめい",
+    "line": "所有者が行方不明らしい。",
+    "target": "行方不明",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2134
+    },
+    "key": "81d755a5c0d9"
+   }
+  ]
+ },
+ {
+  "box": "01331143#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "１０億……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "１０億……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "たった一坪の土地が!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たった一坪の土地が!?",
+      "literal": "For just one tsubo of land!?",
+      "official": "A billion yen for that tiny lot!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。「カラの一坪」が欠けりゃ再開発自体がひっくり返る。だが堂島組はまわり一帯の地上げにもう１００億以上つっこんでんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。「カラの一坪」が欠けりゃ再開発自体が",
+      "literal": "Yeah. If the “Empty Lot” falls through, the redevelopment itself—",
+      "official": "Sure. That tiny lot could sink the whole redevelopment project"
+     },
+     {
+      "line": "ひっくり返る。だが堂島組はまわり一帯の地上げに",
+      "literal": "the whole thing gets upended. But the Dojima Family, into land-sharking the whole surrounding area,",
+      "official": "That tiny lot could sink the whole redevelopment project,"
+     },
+     {
+      "line": "もう１００億以上つっこんでんだ。",
+      "literal": "have already plowed in over ten billion yen.",
+      "official": "and Dojima's already sunk ten billion plus into buying up the area."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:230",
+    "word": "たった",
+    "reading": "たった",
+    "line": "たった一坪の土地が!?",
+    "target": "たった",
+    "untaught": [
+     "つっこん",
+     "ひっくり返る",
+     "再開発",
+     "自体"
+    ],
+    "taught_in": {
+     "つっこん": 2,
+     "ひっくり返る": 1,
+     "再開発": 179,
+     "自体": 340
+    },
+    "key": "4b864e26391e"
+   }
+  ]
+ },
+ {
+  "box": "01331143#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "たった一坪の土地が!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たった一坪の土地が!?",
+      "literal": "For just one tsubo of land!?",
+      "official": "A billion yen for that tiny lot!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。「カラの一坪」が欠けりゃ再開発自体がひっくり返る。だが堂島組はまわり一帯の地上げにもう１００億以上つっこんでんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。「カラの一坪」が欠けりゃ再開発自体が",
+      "literal": "Yeah. If the “Empty Lot” falls through, the redevelopment itself—",
+      "official": "Sure. That tiny lot could sink the whole redevelopment project"
+     },
+     {
+      "line": "ひっくり返る。だが堂島組はまわり一帯の地上げに",
+      "literal": "the whole thing gets upended. But the Dojima Family, into land-sharking the whole surrounding area,",
+      "official": "That tiny lot could sink the whole redevelopment project,"
+     },
+     {
+      "line": "もう１００億以上つっこんでんだ。",
+      "literal": "have already plowed in over ten billion yen.",
+      "official": "and Dojima's already sunk ten billion plus into buying up the area."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "一坪１０億だろうがいまさら退けやしねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一坪１０億だろうがいまさら退けやしねえ。",
+      "literal": "Even at a billion yen a tsubo, there's no backing out now.",
+      "official": "They can't go back now, even if it means coughing up a billion yen for a postage stamp of land."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:231",
+    "word": "ひっくり返る",
+    "reading": "ひっくりかえる",
+    "line": "ひっくり返る。だが堂島組はまわり一帯の地上げに",
+    "target": "ひっくり返る",
+    "untaught": [
+     "いまさら",
+     "つっこん",
+     "再開発",
+     "自体",
+     "退け"
+    ],
+    "taught_in": {
+     "いまさら": null,
+     "つっこん": 1,
+     "再開発": 178,
+     "自体": 339,
+     "退け": null
+    },
+    "key": "a1e8585600f1"
+   },
+   {
+    "id": "1:232",
+    "word": "突き込む",
+    "reading": "つきこむ",
+    "line": "もう１００億以上つっこんでんだ。",
+    "target": "つっこんで",
+    "untaught": [
+     "いまさら",
+     "再開発",
+     "自体",
+     "退け"
+    ],
+    "taught_in": {
+     "いまさら": null,
+     "再開発": 177,
+     "自体": 338,
+     "退け": null
+    },
+    "key": "80b79e6aa59f"
+   },
+   {
+    "id": "1:583",
+    "word": "欠ける",
+    "reading": "かける",
+    "line": "ああ。「カラの一坪」が欠けりゃ再開発自体が",
+    "target": "欠けりゃ",
+    "untaught": [
+     "退け"
+    ],
+    "taught_in": {
+     "退け": null
+    },
+    "key": "22e8025fad4f"
+   },
+   {
+    "id": "1:584",
+    "word": "自体",
+    "reading": "じたい",
+    "line": "ああ。「カラの一坪」が欠けりゃ再開発自体が",
+    "target": "自体",
+    "untaught": [
+     "退け"
+    ],
+    "taught_in": {
+     "退け": null
+    },
+    "key": "5f21af48b5c0"
+   }
+  ]
+ },
+ {
+  "box": "01331143#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "一坪１０億だろうがいまさら退けやしねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一坪１０億だろうがいまさら退けやしねえ。",
+      "literal": "Even at a billion yen a tsubo, there's no backing out now.",
+      "official": "They can't go back now, even if it means coughing up a billion yen for a postage stamp of land."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "久瀬は……　その土地を手に入れるのに必要なある情報を風間の親っさんが握っていると言っていました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "久瀬は……　その土地を手に入れるのに必要な"
+     },
+     {
+      "line": "ある情報を風間の親っさんが握っていると",
+      "literal": "[He said] boss Kazama is holding onto a certain piece of information.",
+      "official": "Kuze said that Kazama-san had some key piece of info they needed in order to get the land."
+     },
+     {
+      "line": "言っていました。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "風間の親っさんの持っている情報って何です？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間の親っさんの持っている情報って何です？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:233",
+    "word": "握る",
+    "reading": "にぎる",
+    "line": "ある情報を風間の親っさんが握っていると",
+    "target": "握っている",
+    "untaught": [
+     "いまさら",
+     "退け"
+    ],
+    "taught_in": {
+     "いまさら": null,
+     "退け": null
+    },
+    "key": "03772c31c8bf"
+   }
+  ]
+ },
+ {
+  "box": "01331143#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "風間の親っさんの持っている情報って何です？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間の親っさんの持っている情報って何です？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや、わからねえ。俺も初耳だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、わからねえ。俺も初耳だ。",
+      "literal": "No, I don't know. It's the first I've heard of it too.",
+      "official": "I couldn't say. That's the first I've heard of it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でもやっぱり、姿消している土地の所有者に関係することでしょうね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもやっぱり、姿消している土地の所有者に",
+      "literal": "But still, the landowner who's vanished—",
+      "official": "But you figure it's gotta have something to do with the missing owner, right?"
+     },
+     {
+      "line": "関係することでしょうね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:234",
+    "word": "初耳",
+    "reading": "はつみみ",
+    "line": "いや、わからねえ。俺も初耳だ。",
+    "target": "初耳",
+    "untaught": [
+     "姿消し",
+     "所有者"
+    ],
+    "taught_in": {
+     "姿消し": 337,
+     "所有者": 333
+    },
+    "key": "201d56f8b9a1"
+   }
+  ]
+ },
+ {
+  "box": "01331143#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "でもやっぱり、姿消している土地の所有者に関係することでしょうね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもやっぱり、姿消している土地の所有者に",
+      "literal": "But still, the landowner who's vanished—",
+      "official": "But you figure it's gotta have something to do with the missing owner, right?"
+     },
+     {
+      "line": "関係することでしょうね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんにしても久瀬は、その情報を親っさんから探らせるために桐生をハメたってわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんにしても久瀬は、その情報を親っさんから"
+     },
+     {
+      "line": "探らせるために桐生をハメたってわけか。",
+      "literal": "So he framed Kiryu to make him dig it out, huh.",
+      "official": "Well, whatever it is, Kuze set Kiryu up to force him to get that info out of Kazama."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ……　そのために人ひとり殺してまでな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　そのために人ひとり殺してまでな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:235",
+    "word": "探る",
+    "reading": "さぐる",
+    "line": "探らせるために桐生をハメたってわけか。",
+    "target": "探らせる",
+    "untaught": [
+     "姿消し",
+     "所有者"
+    ],
+    "taught_in": {
+     "姿消し": 336,
+     "所有者": 332
+    },
+    "key": "68e8634557a2"
+   }
+  ]
+ },
+ {
+  "box": "01331143#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前ら今の状況わかるか？　桐生は当然として、追い詰められてんのは風間の親父も同じだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前ら今の状況わかるか？　桐生は当然として、",
+      "literal": "You lot get the situation we're in? Kiryu goes without saying, and—",
+      "official": "You two realize the situation we're in, right? Kiryu's in the crosshairs here,"
+     },
+     {
+      "line": "追い詰められてんのは風間の親父も同じだ。",
+      "literal": "Kazama, the boss, is just as cornered.",
+      "official": "but so is Kazama."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "桐生がカタギ殺したってことで、後見人の親父もケジメを迫られる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生がカタギ殺したってことで、",
+      "literal": "By pinning it on Kiryu as having killed a civilian,",
+      "official": "They make Kiryu out to have murdered a civilian,"
+     },
+     {
+      "line": "後見人の親父もケジメを迫られる。",
+      "literal": "And the boss, as his guarantor, gets pressured to answer for it too.",
+      "official": "they can demand accountability from Kazama"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その上、久瀬が「カラの一坪」手にして若頭になってみろ。やつは親父を、必ず組から追い出す。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その上、久瀬が「カラの一坪」手にして"
+     },
+     {
+      "line": "若頭になってみろ。"
+     },
+     {
+      "line": "やつは親父を、必ず組から追い出す。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:236",
+    "word": "カタギ",
+    "reading": "かたぎ",
+    "line": "桐生がカタギ殺したってことで、",
+    "target": "カタギ",
+    "untaught": [
+     "やつ",
+     "ケジメ",
+     "同じ",
+     "当然",
+     "後見人",
+     "状況",
+     "迫ら",
+     "追い出す",
+     "追い詰め"
+    ],
+    "taught_in": {
+     "やつ": 120,
+     "ケジメ": 15,
+     "同じ": 172,
+     "当然": 337,
+     "後見人": 339,
+     "状況": 336,
+     "迫ら": 340,
+     "追い出す": 1,
+     "追い詰め": 338
+    },
+    "key": "aa06ea5ed633"
+   },
+   {
+    "id": "1:589",
+    "word": "後見人",
+    "reading": "こうけんにん",
+    "line": "後見人の親父もケジメを迫られる。",
+    "target": "後見人",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ff78d14a4dd0"
+   },
+   {
+    "id": "1:590",
+    "word": "迫る",
+    "reading": "せまる",
+    "line": "後見人の親父もケジメを迫られる。",
+    "target": "迫られる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "236c92b2004a"
+   }
+  ]
+ },
+ {
+  "box": "01331143#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その上、久瀬が「カラの一坪」手にして若頭になってみろ。やつは親父を、必ず組から追い出す。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その上、久瀬が「カラの一坪」手にして"
+     },
+     {
+      "line": "若頭になってみろ。"
+     },
+     {
+      "line": "やつは親父を、必ず組から追い出す。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "組から追い出す……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組から追い出す……？",
+      "literal": "Drive him out of the family...?",
+      "official": "Drive him out?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まさか……　堂島組の破門もありうると？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさか……　堂島組の破門もありうると？",
+      "literal": "You mean... expulsion from the Dojima Family is even on the table?",
+      "official": "No way... You really think they could get him expelled!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:237",
+    "word": "追い出す",
+    "reading": "おいだす",
+    "line": "組から追い出す……？",
+    "target": "追い出す",
+    "untaught": [
+     "やつ",
+     "破門"
+    ],
+    "taught_in": {
+     "やつ": 119,
+     "破門": 1
+    },
+    "key": "4675f6f1d783"
+   }
+  ]
+ },
+ {
+  "box": "01331143#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "組から追い出す……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組から追い出す……？",
+      "literal": "Drive him out of the family...?",
+      "official": "Drive him out?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まさか……　堂島組の破門もありうると？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさか……　堂島組の破門もありうると？",
+      "literal": "You mean... expulsion from the Dojima Family is even on the table?",
+      "official": "No way... You really think they could get him expelled!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ……　親父もムショにいる以上、今は何も手が打てねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　親父もムショにいる以上、"
+     },
+     {
+      "line": "今は何も手が打てねえ。",
+      "literal": "Right now there's nothing we can do about it.",
+      "official": "And with Kazama in prison now, he can't stop them."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:238",
+    "word": "破門",
+    "reading": "はもん",
+    "line": "まさか……　堂島組の破門もありうると？",
+    "target": "破門",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5604f9ac8572"
+   }
+  ]
+ },
+ {
+  "box": "01331143#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まさか……　堂島組の破門もありうると？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさか……　堂島組の破門もありうると？",
+      "literal": "You mean... expulsion from the Dojima Family is even on the table?",
+      "official": "No way... You really think they could get him expelled!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ……　親父もムショにいる以上、今は何も手が打てねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　親父もムショにいる以上、"
+     },
+     {
+      "line": "今は何も手が打てねえ。",
+      "literal": "Right now there's nothing we can do about it.",
+      "official": "And with Kazama in prison now, he can't stop them."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの親っさんが、破門……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの親っさんが、破門……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:239",
+    "word": "手を打つ",
+    "reading": "てをうつ",
+    "line": "今は何も手が打てねえ。",
+    "target": "手が打てねえ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ba7b643c8762"
+   }
+  ]
+ },
+ {
+  "box": "0133119a#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もしその話が本当だとしたらお前は誰かにハメられたって事になる。そうだな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もしその話が本当だとしたら"
+     },
+     {
+      "line": "お前は誰かにハメられたって事になる。そうだな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "はい。間違っても俺は銃を撃ったりはしていません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい。間違っても俺は銃を撃ったりはしていません。",
+      "literal": "Yes. I certainly never fired a gun at anyone.",
+      "official": "Yes, sir. No matter what happened there, I didn't shoot him."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "と言っているが、どうしますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "と言っているが、どうしますか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:642",
+    "word": "間違う",
+    "reading": "まちがう",
+    "line": "はい。間違っても俺は銃を撃ったりはしていません。",
+    "target": "間違って",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9c7f813e6143"
+   }
+  ]
+ },
+ {
+  "box": "01331143#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あの親っさんが、破門……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの親っさんが、破門……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "破門された極道の末路は……言わなくてもわかるな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "破門された極道の末路は……",
+      "literal": "The fate awaiting an expelled yakuza is...",
+      "official": "Getting kicked to the curb after having climbed all the way to the top..."
+     },
+     {
+      "line": "言わなくてもわかるな？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "一度上までのしあがった後で、底辺の屈辱に耐えられる人間は少ねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一度上までのしあがった後で、底辺の屈辱に",
+      "literal": "After clawing your way to the top, then facing the humiliation of the very bottom—",
+      "official": "Getting kicked to the curb after having climbed all the way to the top... Most men don't survive that humiliation."
+     },
+     {
+      "line": "耐えられる人間は少ねえ。",
+      "literal": "Few people can endure it.",
+      "official": "Most men don't survive that humiliation."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:240",
+    "word": "末路",
+    "reading": "まつろ",
+    "line": "破門された極道の末路は……",
+    "target": "末路",
+    "untaught": [
+     "屈辱",
+     "底辺",
+     "耐え"
+    ],
+    "taught_in": {
+     "屈辱": 337,
+     "底辺": 336,
+     "耐え": 1
+    },
+    "key": "9e6aadbf30e2"
+   }
+  ]
+ },
+ {
+  "box": "01331143#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "破門された極道の末路は……言わなくてもわかるな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "破門された極道の末路は……",
+      "literal": "The fate awaiting an expelled yakuza is...",
+      "official": "Getting kicked to the curb after having climbed all the way to the top..."
+     },
+     {
+      "line": "言わなくてもわかるな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "一度上までのしあがった後で、底辺の屈辱に耐えられる人間は少ねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一度上までのしあがった後で、底辺の屈辱に",
+      "literal": "After clawing your way to the top, then facing the humiliation of the very bottom—",
+      "official": "Getting kicked to the curb after having climbed all the way to the top... Most men don't survive that humiliation."
+     },
+     {
+      "line": "耐えられる人間は少ねえ。",
+      "literal": "Few people can endure it.",
+      "official": "Most men don't survive that humiliation."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "自殺したホームレスに元極道って肩書がついているのは珍しい話じゃない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自殺したホームレスに",
+      "literal": "Among the homeless who've killed themselves—",
+      "official": "\"Ex-yakuza\" is a common phrase in the obituaries for homeless suicides."
+     },
+     {
+      "line": "元極道って肩書がついているのは珍しい話じゃない。",
+      "literal": "It's no rare thing to end up saddled with the label “ex-yakuza.”",
+      "official": "\"Ex-yakuza\" is a common phrase in the obituaries for homeless suicides."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:241",
+    "word": "耐える",
+    "reading": "たえる",
+    "line": "耐えられる人間は少ねえ。",
+    "target": "耐えられる",
+    "untaught": [
+     "元",
+     "屈辱",
+     "底辺",
+     "肩書",
+     "自殺"
+    ],
+    "taught_in": {
+     "元": 337,
+     "屈辱": 336,
+     "底辺": 335,
+     "肩書": 338,
+     "自殺": 1
+    },
+    "key": "77c75523eacc"
+   },
+   {
+    "id": "1:591",
+    "word": "底辺",
+    "reading": "ていへん",
+    "line": "一度上までのしあがった後で、底辺の屈辱に",
+    "target": "底辺",
+    "untaught": [
+     "元",
+     "肩書"
+    ],
+    "taught_in": {
+     "元": 2,
+     "肩書": 3
+    },
+    "key": "d0abe0de920e"
+   },
+   {
+    "id": "1:592",
+    "word": "屈辱",
+    "reading": "くつじょく",
+    "line": "一度上までのしあがった後で、底辺の屈辱に",
+    "target": "屈辱",
+    "untaught": [
+     "元",
+     "肩書"
+    ],
+    "taught_in": {
+     "元": 1,
+     "肩書": 2
+    },
+    "key": "44614bb607ed"
+   }
+  ]
+ },
+ {
+  "box": "01331143#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "一度上までのしあがった後で、底辺の屈辱に耐えられる人間は少ねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一度上までのしあがった後で、底辺の屈辱に",
+      "literal": "After clawing your way to the top, then facing the humiliation of the very bottom—",
+      "official": "Getting kicked to the curb after having climbed all the way to the top... Most men don't survive that humiliation."
+     },
+     {
+      "line": "耐えられる人間は少ねえ。",
+      "literal": "Few people can endure it.",
+      "official": "Most men don't survive that humiliation."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "自殺したホームレスに元極道って肩書がついているのは珍しい話じゃない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自殺したホームレスに",
+      "literal": "Among the homeless who've killed themselves—",
+      "official": "\"Ex-yakuza\" is a common phrase in the obituaries for homeless suicides."
+     },
+     {
+      "line": "元極道って肩書がついているのは珍しい話じゃない。",
+      "literal": "It's no rare thing to end up saddled with the label “ex-yakuza.”",
+      "official": "\"Ex-yakuza\" is a common phrase in the obituaries for homeless suicides."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "で、でも……桐生は実際、殺しはやってないんです！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、でも……"
+     },
+     {
+      "line": "桐生は実際、殺しはやってないんです！",
+      "literal": "Kiryu really didn't do the killing!",
+      "official": "But... Kiryu didn't actually kill anybody!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:242",
+    "word": "自殺",
+    "reading": "じさつ",
+    "line": "自殺したホームレスに",
+    "target": "自殺",
+    "untaught": [
+     "元",
+     "実際",
+     "屈辱",
+     "底辺",
+     "肩書"
+    ],
+    "taught_in": {
+     "元": 336,
+     "実際": 143,
+     "屈辱": 335,
+     "底辺": 334,
+     "肩書": 337
+    },
+    "key": "f46ef4fddf49"
+   },
+   {
+    "id": "1:593",
+    "word": "元",
+    "reading": "もと",
+    "line": "元極道って肩書がついているのは珍しい話じゃない。",
+    "target": "元",
+    "untaught": [],
+    "taught_in": {},
+    "key": "06b5b8019a18"
+   },
+   {
+    "id": "1:594",
+    "word": "肩書",
+    "reading": "かたがき",
+    "line": "元極道って肩書がついているのは珍しい話じゃない。",
+    "target": "肩書",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1822566618dd"
+   }
+  ]
+ },
+ {
+  "box": "01331143#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "疑いを晴らすには、真犯人を押さえる必要がある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "疑いを晴らすには、真犯人を押さえる",
+      "literal": "To clear his name, we've got to catch the real culprit—",
+      "official": "The only way to prove that is to catch the guy who did it."
+     },
+     {
+      "line": "必要がある。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうだ。だが……　久瀬が真犯人を握ってる以上、手は出せん。相手は堂島組の幹部だ。この世界で上に噛みつくことはなにがあっても許されねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだ。だが……　久瀬が真犯人を握ってる以上、",
+      "literal": "That's right. But... as long as Kuze has the real culprit in his grip,",
+      "official": "Right. But whoever it is, he's in Kuze's pocket."
+     },
+     {
+      "line": "手は出せん。相手は堂島組の幹部だ。この世界で",
+      "literal": "we can't touch him. He's a Dojima Family exec. In this world—",
+      "official": "We can't make a move against a Dojima lieutenant. Pick a fight with the brass in our world, and you're finished."
+     },
+     {
+      "line": "上に噛みつくことはなにがあっても許されねえ。",
+      "literal": "Snapping at those above you is never forgiven, no matter what.",
+      "official": "Pick a fight with the brass in our world, and you're finished."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でもこのままじゃ桐生はムショにぶちこまれんですよ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもこのままじゃ桐生はムショに",
+      "literal": "But at this rate Kiryu's going to get thrown in the slammer—",
+      "official": "But if we don't do something, Kiryu'll get thrown in jail!"
+     },
+     {
+      "line": "ぶちこまれんですよ!?",
+      "literal": "he'll get chucked in, won't he!?",
+      "official": "Kiryu'll get thrown in jail!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:243",
+    "word": "真犯人",
+    "reading": "しんはんにん",
+    "line": "そうだ。だが……　久瀬が真犯人を握ってる以上、",
+    "target": "真犯人",
+    "untaught": [
+     "このまま",
+     "ぶちこま",
+     "噛みつく",
+     "幹部",
+     "押さえる",
+     "晴らす",
+     "疑い",
+     "許さ"
+    ],
+    "taught_in": {
+     "このまま": 2,
+     "ぶちこま": 3,
+     "噛みつく": 340,
+     "幹部": 1,
+     "押さえる": 339,
+     "晴らす": 338,
+     "疑い": 337,
+     "許さ": 148
+    },
+    "key": "7ce22041a13f"
+   },
+   {
+    "id": "1:244",
+    "word": "幹部",
+    "reading": "かんぶ",
+    "line": "手は出せん。相手は堂島組の幹部だ。この世界で",
+    "target": "幹部",
+    "untaught": [
+     "このまま",
+     "ぶちこま",
+     "噛みつく",
+     "押さえる",
+     "晴らす",
+     "疑い",
+     "許さ"
+    ],
+    "taught_in": {
+     "このまま": 1,
+     "ぶちこま": 2,
+     "噛みつく": 339,
+     "押さえる": 338,
+     "晴らす": 337,
+     "疑い": 336,
+     "許さ": 147
+    },
+    "key": "f1a18a70a1ee"
+   },
+   {
+    "id": "1:598",
+    "word": "噛みつく",
+    "reading": "かみつく",
+    "line": "上に噛みつくことはなにがあっても許されねえ。",
+    "target": "噛みつく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0d92168a6217"
+   }
+  ]
+ },
+ {
+  "box": "01331143#51",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうだ。だが……　久瀬が真犯人を握ってる以上、手は出せん。相手は堂島組の幹部だ。この世界で上に噛みつくことはなにがあっても許されねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだ。だが……　久瀬が真犯人を握ってる以上、",
+      "literal": "That's right. But... as long as Kuze has the real culprit in his grip,",
+      "official": "Right. But whoever it is, he's in Kuze's pocket."
+     },
+     {
+      "line": "手は出せん。相手は堂島組の幹部だ。この世界で",
+      "literal": "we can't touch him. He's a Dojima Family exec. In this world—",
+      "official": "We can't make a move against a Dojima lieutenant. Pick a fight with the brass in our world, and you're finished."
+     },
+     {
+      "line": "上に噛みつくことはなにがあっても許されねえ。",
+      "literal": "Snapping at those above you is never forgiven, no matter what.",
+      "official": "Pick a fight with the brass in our world, and you're finished."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でもこのままじゃ桐生はムショにぶちこまれんですよ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもこのままじゃ桐生はムショに",
+      "literal": "But at this rate Kiryu's going to get thrown in the slammer—",
+      "official": "But if we don't do something, Kiryu'll get thrown in jail!"
+     },
+     {
+      "line": "ぶちこまれんですよ!?",
+      "literal": "he'll get chucked in, won't he!?",
+      "official": "Kiryu'll get thrown in jail!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺らが久瀬に手を出せば、風間の親父は余計立場が悪くなる。その時点で破門は確実になるな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺らが久瀬に手を出せば、風間の親父は"
+     },
+     {
+      "line": "余計立場が悪くなる。"
+     },
+     {
+      "line": "その時点で破門は確実になるな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:245",
+    "word": "このまま",
+    "reading": "このまま",
+    "line": "でもこのままじゃ桐生はムショに",
+    "target": "このまま",
+    "untaught": [
+     "ぶちこま",
+     "余計",
+     "噛みつく",
+     "立場",
+     "許さ"
+    ],
+    "taught_in": {
+     "ぶちこま": 1,
+     "余計": 283,
+     "噛みつく": 338,
+     "立場": 285,
+     "許さ": 146
+    },
+    "key": "69c590f32522"
+   },
+   {
+    "id": "1:246",
+    "word": "ぶちこむ",
+    "reading": "ぶちこむ",
+    "line": "ぶちこまれんですよ!?",
+    "target": "ぶちこまれ",
+    "untaught": [
+     "余計",
+     "噛みつく",
+     "立場",
+     "許さ"
+    ],
+    "taught_in": {
+     "余計": 282,
+     "噛みつく": 337,
+     "立場": 284,
+     "許さ": 145
+    },
+    "key": "7cc45e599a83"
+   }
+  ]
+ },
+ {
+  "box": "01331143#56",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "とりあえず、俺の濡れ衣も「カラの一坪」も後回しだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とりあえず、俺の濡れ衣も",
+      "literal": "For now, my false accusation, too—",
+      "official": "My innocence and the Empty Lot can both wait."
+     },
+     {
+      "line": "「カラの一坪」も後回しだ。",
+      "literal": "the \"Empty Lot\" can wait too.",
+      "official": "My innocence and the Empty Lot can both wait."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今はとにかく……俺は親っさんを守るために動きます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今はとにかく……"
+     },
+     {
+      "line": "俺は親っさんを守るために動きます。",
+      "literal": "I'll make my move to protect the boss.",
+      "official": "What matters most to me right now is protecting Kazama-san, and that's what I'm going to do."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:247",
+    "word": "濡れ衣",
+    "reading": "ぬれぎぬ",
+    "line": "とりあえず、俺の濡れ衣も",
+    "target": "濡れ衣",
+    "untaught": [
+     "後回し"
+    ],
+    "taught_in": {
+     "後回し": 1
+    },
+    "key": "2049c5ab8886"
+   },
+   {
+    "id": "1:248",
+    "word": "後回し",
+    "reading": "あとまわし",
+    "line": "「カラの一坪」も後回しだ。",
+    "target": "後回し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "28400b81304a"
+   }
+  ]
+ },
+ {
+  "box": "01331143#57",
+  "context": [
+   {
+    "pos": -1,
+    "text": "とりあえず、俺の濡れ衣も「カラの一坪」も後回しだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とりあえず、俺の濡れ衣も",
+      "literal": "For now, my false accusation, too—",
+      "official": "My innocence and the Empty Lot can both wait."
+     },
+     {
+      "line": "「カラの一坪」も後回しだ。",
+      "literal": "the \"Empty Lot\" can wait too.",
+      "official": "My innocence and the Empty Lot can both wait."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今はとにかく……俺は親っさんを守るために動きます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今はとにかく……"
+     },
+     {
+      "line": "俺は親っさんを守るために動きます。",
+      "literal": "I'll make my move to protect the boss.",
+      "official": "What matters most to me right now is protecting Kazama-san, and that's what I'm going to do."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何かいい手があるのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何かいい手があるのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:249",
+    "word": "守る",
+    "reading": "まもる",
+    "line": "俺は親っさんを守るために動きます。",
+    "target": "守る",
+    "untaught": [],
+    "taught_in": {},
+    "key": "93cbbf11f565"
+   }
+  ]
+ },
+ {
+  "box": "01331143#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何かいい手があるのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何かいい手があるのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ええ……俺の不始末は、俺ひとりでケジメつけます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ……"
+     },
+     {
+      "line": "俺の不始末は、俺ひとりでケジメつけます。",
+      "literal": "I'll answer for my own screwup by myself.",
+      "official": "I let this happen. I'll take responsibility for it alone."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "親っさんに責任がいかねえようにするにはもう、この手しか残ってねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "親っさんに責任がいかねえようにするには"
+     },
+     {
+      "line": "もう、この手しか残ってねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:250",
+    "word": "ケジメ",
+    "reading": "けじめ",
+    "line": "俺の不始末は、俺ひとりでケジメつけます。",
+    "target": "ケジメ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "27e07f43321c"
+   }
+  ]
+ },
+ {
+  "box": "0133116c#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "フッ、知らなかったぜ。お前があんなにカラオケ好きだったとはよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、知らなかったぜ。"
+     },
+     {
+      "line": "お前があんなにカラオケ好きだったとはよ。",
+      "literal": "I never knew you were that into karaoke.",
+      "official": "Ha. I never knew you took karaoke so seriously."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "馬鹿、そりゃお前がハメ外そうとか言うから、仕方なく付き合ってやっただけで……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "馬鹿、そりゃお前がハメ外そうとか言うから、",
+      "literal": "Idiot, that's because you were the one saying to cut loose,",
+      "official": "Hey, you're the one who said to get crazy."
+     },
+     {
+      "line": "仕方なく付き合ってやっただけで……",
+      "literal": "I only went along with it because I had no choice—",
+      "official": "I was just trying to humor you."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:251",
+    "word": "あんなに",
+    "reading": "あんなに",
+    "line": "お前があんなにカラオケ好きだったとはよ。",
+    "target": "あんなに",
+    "untaught": [
+     "ハメ",
+     "仕方なく"
+    ],
+    "taught_in": {
+     "ハメ": null,
+     "仕方なく": 2
+    },
+    "key": "4b6af4cb7e3e"
+   }
+  ]
+ }
+]

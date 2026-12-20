@@ -1,0 +1,1687 @@
+[
+ {
+  "box": "0133113a#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なに……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「カラの一坪」の話はしたな？それさえ手にすりゃ、俺が次の若頭……堂島組の跡目よ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」の話はしたな？",
+      "literal": "I told you about the \"Empty Lot,\" didn't I?",
+      "official": "I told you about the Empty Lot, right?"
+     },
+     {
+      "line": "それさえ手にすりゃ、俺が次の若頭……"
+     },
+     {
+      "line": "堂島組の跡目よ。",
+      "literal": "It's about the succession of the Dojima Family.",
+      "official": "Next in line to lead the Dojima Family."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だがそのために必要なあの土地の“ある情報”ってやつを、檻ん中のカシラが握ってやがる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だがそのために必要なあの土地の“ある情報”って",
+      "literal": "But there's a certain piece of information about that land that's needed for it—",
+      "official": "But there's one piece of information I need in order to get it, and Kazama's sitting on it."
+     },
+     {
+      "line": "やつを、檻ん中のカシラが握ってやがる。",
+      "literal": "That info—the boss inside the cage is the one sitting on it.",
+      "official": "Kazama's sitting on it."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:195",
+    "word": "カラの一坪",
+    "reading": "からのひとつぼ",
+    "line": "「カラの一坪」の話はしたな？",
+    "target": "カラの一坪",
+    "untaught": [
+     "やつ",
+     "土地",
+     "握っ",
+     "檻",
+     "跡目"
+    ],
+    "taught_in": {
+     "やつ": 162,
+     "土地": 2,
+     "握っ": 39,
+     "檻": 187,
+     "跡目": 1
+    },
+    "key": "b3d8527c0b5c"
+   },
+   {
+    "id": "1:196",
+    "word": "跡目",
+    "reading": "あとめ",
+    "line": "堂島組の跡目よ。",
+    "target": "跡目",
+    "untaught": [
+     "やつ",
+     "土地",
+     "握っ",
+     "檻"
+    ],
+    "taught_in": {
+     "やつ": 161,
+     "土地": 1,
+     "握っ": 38,
+     "檻": 186
+    },
+    "key": "2665718a4462"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「カラの一坪」の話はしたな？それさえ手にすりゃ、俺が次の若頭……堂島組の跡目よ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」の話はしたな？",
+      "literal": "I told you about the \"Empty Lot,\" didn't I?",
+      "official": "I told you about the Empty Lot, right?"
+     },
+     {
+      "line": "それさえ手にすりゃ、俺が次の若頭……"
+     },
+     {
+      "line": "堂島組の跡目よ。",
+      "literal": "It's about the succession of the Dojima Family.",
+      "official": "Next in line to lead the Dojima Family."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だがそのために必要なあの土地の“ある情報”ってやつを、檻ん中のカシラが握ってやがる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だがそのために必要なあの土地の“ある情報”って",
+      "literal": "But there's a certain piece of information about that land that's needed for it—",
+      "official": "But there's one piece of information I need in order to get it, and Kazama's sitting on it."
+     },
+     {
+      "line": "やつを、檻ん中のカシラが握ってやがる。",
+      "literal": "That info—the boss inside the cage is the one sitting on it.",
+      "official": "Kazama's sitting on it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ある情報……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ある情報……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:197",
+    "word": "土地",
+    "reading": "とち",
+    "line": "だがそのために必要なあの土地の“ある情報”って",
+    "target": "土地",
+    "untaught": [
+     "やつ",
+     "握っ",
+     "檻"
+    ],
+    "taught_in": {
+     "やつ": 160,
+     "握っ": 37,
+     "檻": 185
+    },
+    "key": "4f4642c2a640"
+   },
+   {
+    "id": "1:376",
+    "word": "檻",
+    "reading": "おり",
+    "line": "やつを、檻ん中のカシラが握ってやがる。",
+    "target": "檻",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ae9e22be7454"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ある情報……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ある情報……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おお。お前、そいつをカシラから探り出せ。うまくやりゃ組での将来を俺が約束してやる。あの人もまさかお前に裏切られるとは思ってねえからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おお。お前、そいつをカシラから探り出せ。",
+      "literal": "Yeah. You go dig that out of the captain.",
+      "official": "Yeah. And I want you to get it out of him."
+     },
+     {
+      "line": "うまくやりゃ組での将来を俺が約束してやる。あの人も",
+      "literal": "Pull it off well and I'll guarantee your future in the family. And that guy too—",
+      "official": "Pull this off, and I'll personally guarantee your future in the family."
+     },
+     {
+      "line": "まさかお前に裏切られるとは思ってねえからな。",
+      "literal": "There's no way he'd ever expect to be betrayed by you.",
+      "official": "I doubt he'd ever think to suspect you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "構成員２万５０００の東城会……その直系堂島組でのしあがったとなりゃたいした出世だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "構成員２万５０００の東城会……",
+      "literal": "The Tojo Clan, 25,000 members strong...",
+      "official": "The Tojo Clan's 25,000 men deep,"
+     },
+     {
+      "line": "その直系堂島組でのしあがったとなりゃ",
+      "literal": "…and if you've clawed your way up in the Dojima Family, one of its direct affiliates,",
+      "official": "and the Dojima Family is one of the major players in it."
+     },
+     {
+      "line": "たいした出世だ。",
+      "literal": "that's quite a step up in the world.",
+      "official": "Making the upper ranks here is no small accomplishment."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:198",
+    "word": "探り出す",
+    "reading": "さぐりだす",
+    "line": "おお。お前、そいつをカシラから探り出せ。",
+    "target": "探り出せ",
+    "untaught": [
+     "出世",
+     "構成員",
+     "直系",
+     "裏切ら"
+    ],
+    "taught_in": {
+     "出世": 5,
+     "構成員": 3,
+     "直系": 4,
+     "裏切ら": 2
+    },
+    "key": "4119f531223a"
+   },
+   {
+    "id": "1:199",
+    "word": "うまい",
+    "reading": "うまい",
+    "line": "うまくやりゃ組での将来を俺が約束してやる。あの人も",
+    "target": "うまく",
+    "untaught": [
+     "出世",
+     "構成員",
+     "直系",
+     "裏切ら"
+    ],
+    "taught_in": {
+     "出世": 4,
+     "構成員": 2,
+     "直系": 3,
+     "裏切ら": 1
+    },
+    "key": "faca403f0b4f"
+   },
+   {
+    "id": "1:200",
+    "word": "裏切る",
+    "reading": "うらぎる",
+    "line": "まさかお前に裏切られるとは思ってねえからな。",
+    "target": "裏切られる",
+    "untaught": [
+     "出世",
+     "構成員",
+     "直系"
+    ],
+    "taught_in": {
+     "出世": 3,
+     "構成員": 1,
+     "直系": 2
+    },
+    "key": "dd3d0bfa43ba"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おお。お前、そいつをカシラから探り出せ。うまくやりゃ組での将来を俺が約束してやる。あの人もまさかお前に裏切られるとは思ってねえからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おお。お前、そいつをカシラから探り出せ。",
+      "literal": "Yeah. You go dig that out of the captain.",
+      "official": "Yeah. And I want you to get it out of him."
+     },
+     {
+      "line": "うまくやりゃ組での将来を俺が約束してやる。あの人も",
+      "literal": "Pull it off well and I'll guarantee your future in the family. And that guy too—",
+      "official": "Pull this off, and I'll personally guarantee your future in the family."
+     },
+     {
+      "line": "まさかお前に裏切られるとは思ってねえからな。",
+      "literal": "There's no way he'd ever expect to be betrayed by you.",
+      "official": "I doubt he'd ever think to suspect you."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "構成員２万５０００の東城会……その直系堂島組でのしあがったとなりゃたいした出世だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "構成員２万５０００の東城会……",
+      "literal": "The Tojo Clan, 25,000 members strong...",
+      "official": "The Tojo Clan's 25,000 men deep,"
+     },
+     {
+      "line": "その直系堂島組でのしあがったとなりゃ",
+      "literal": "…and if you've clawed your way up in the Dojima Family, one of its direct affiliates,",
+      "official": "and the Dojima Family is one of the major players in it."
+     },
+     {
+      "line": "たいした出世だ。",
+      "literal": "that's quite a step up in the world.",
+      "official": "Making the upper ranks here is no small accomplishment."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それに……　例の殺しの真犯人も渡してやる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに……　例の殺しの真犯人も渡してやる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:201",
+    "word": "構成員",
+    "reading": "こうせいいん",
+    "line": "構成員２万５０００の東城会……",
+    "target": "構成員",
+    "untaught": [
+     "出世",
+     "殺し",
+     "直系",
+     "真犯人"
+    ],
+    "taught_in": {
+     "出世": 2,
+     "殺し": 84,
+     "直系": 1,
+     "真犯人": 44
+    },
+    "key": "455af48cb130"
+   },
+   {
+    "id": "1:202",
+    "word": "直系",
+    "reading": "ちょっけい",
+    "line": "その直系堂島組でのしあがったとなりゃ",
+    "target": "直系",
+    "untaught": [
+     "出世",
+     "殺し",
+     "真犯人"
+    ],
+    "taught_in": {
+     "出世": 1,
+     "殺し": 83,
+     "真犯人": 43
+    },
+    "key": "1dae292aed25"
+   },
+   {
+    "id": "1:203",
+    "word": "出世",
+    "reading": "しゅっせ",
+    "line": "たいした出世だ。",
+    "target": "出世",
+    "untaught": [
+     "殺し",
+     "真犯人"
+    ],
+    "taught_in": {
+     "殺し": 82,
+     "真犯人": 42
+    },
+    "key": "53dd3688fc6b"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やっぱり……　あんたが俺をハメたんだな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっぱり……　あんたが俺をハメたんだな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さあな。……ただこの話を蹴りゃお前は確実にムショ行きだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さあな。……ただこの話を蹴りゃ",
+      "literal": "Who knows. ...But if you kick this offer aside,",
+      "official": "Maybe, maybe not. But... if you turn this offer down"
+     },
+     {
+      "line": "お前は確実にムショ行きだ。",
+      "literal": "you're definitely headed for the slammer.",
+      "official": "you can be damn sure you're serving time"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺につくか、もう先のねえ風間につくか。好きな方を選べ。……だが返事は今だ、この場でしろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺につくか、もう先のねえ風間につくか。"
+     },
+     {
+      "line": "好きな方を選べ。……だが返事は今だ、この場でしろ。",
+      "literal": "Pick whichever you like. ...But your answer's due now, right here on the spot.",
+      "official": "Choice is yours. ...But I want your answer right now. Right here."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:204",
+    "word": "蹴る",
+    "reading": "ける",
+    "line": "さあな。……ただこの話を蹴りゃ",
+    "target": "蹴りゃ",
+    "untaught": [
+     "場",
+     "確実"
+    ],
+    "taught_in": {
+     "場": 2,
+     "確実": 1
+    },
+    "key": "15a50757a871"
+   },
+   {
+    "id": "1:205",
+    "word": "確実",
+    "reading": "かくじつ",
+    "line": "お前は確実にムショ行きだ。",
+    "target": "確実",
+    "untaught": [
+     "場"
+    ],
+    "taught_in": {
+     "場": 1
+    },
+    "key": "856dbe626377"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さあな。……ただこの話を蹴りゃお前は確実にムショ行きだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さあな。……ただこの話を蹴りゃ",
+      "literal": "Who knows. ...But if you kick this offer aside,",
+      "official": "Maybe, maybe not. But... if you turn this offer down"
+     },
+     {
+      "line": "お前は確実にムショ行きだ。",
+      "literal": "you're definitely headed for the slammer.",
+      "official": "you can be damn sure you're serving time"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺につくか、もう先のねえ風間につくか。好きな方を選べ。……だが返事は今だ、この場でしろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺につくか、もう先のねえ風間につくか。"
+     },
+     {
+      "line": "好きな方を選べ。……だが返事は今だ、この場でしろ。",
+      "literal": "Pick whichever you like. ...But your answer's due now, right here on the spot.",
+      "official": "Choice is yours. ...But I want your answer right now. Right here."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……久瀬の兄貴。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……久瀬の兄貴。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:206",
+    "word": "場",
+    "reading": "ば",
+    "line": "好きな方を選べ。……だが返事は今だ、この場でしろ。",
+    "target": "場",
+    "untaught": [],
+    "taught_in": {},
+    "key": "070088dfdfd9"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたは賢いつもりで立ち回ってるんだろうが……全然器じゃねえよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたは賢いつもりで立ち回ってるんだろうが……",
+      "literal": "You figure you're being clever with how you maneuver, but...",
+      "official": "You think you're smart enough to control the board..."
+     },
+     {
+      "line": "全然器じゃねえよ。",
+      "literal": "You've got none of the caliber for it.",
+      "official": "But you're too clumsy to hold the pieces."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:207",
+    "word": "器",
+    "reading": "うつわ",
+    "line": "全然器じゃねえよ。",
+    "target": "器",
+    "untaught": [
+     "立ち回っ",
+     "賢い"
+    ],
+    "taught_in": {
+     "立ち回っ": 347,
+     "賢い": 346
+    },
+    "key": "c0714da1e698"
+   },
+   {
+    "id": "1:564",
+    "word": "賢い",
+    "reading": "かしこい",
+    "line": "あんたは賢いつもりで立ち回ってるんだろうが……",
+    "target": "賢い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4e1d83890a9e"
+   },
+   {
+    "id": "1:565",
+    "word": "立ち回る",
+    "reading": "たちまわる",
+    "line": "あんたは賢いつもりで立ち回ってるんだろうが……",
+    "target": "立ち回ってる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2f39827002dd"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ガキが！　この俺を敵に回すのか？本当にその覚悟があんだろうな!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ガキが！　この俺を敵に回すのか？"
+     },
+     {
+      "line": "本当にその覚悟があんだろうな!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "覚悟ならありますよ。それが……極道ってもんでしょうが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "覚悟ならありますよ。それが……"
+     },
+     {
+      "line": "極道ってもんでしょうが。",
+      "literal": "That's what being a yakuza is all about, isn't it.",
+      "official": "If I weren't, I'd have no business calling myself a yakuza."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……俺が来るのは、先刻承知ってわけか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺が来るのは、先刻承知ってわけか？",
+      "literal": "...So you knew all along that I'd be coming, huh?",
+      "official": "Looks like you've been expecting me."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:209",
+    "word": "極道",
+    "reading": "ごくどう",
+    "line": "極道ってもんでしょうが。",
+    "target": "極道",
+    "untaught": [
+     "先刻承知"
+    ],
+    "taught_in": {
+     "先刻承知": 347
+    },
+    "key": "0b76dfd8360e"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ウチの社長はあんたに会う気はありませんよ、桐生さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチの社長はあんたに会う気はありませんよ、"
+     },
+     {
+      "line": "桐生さん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "じゃあ……お前ら半殺しにして、会う気にさせてやる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃあ……"
+     },
+     {
+      "line": "お前ら半殺しにして、会う気にさせてやる。",
+      "literal": "I'll beat you lot half to death and make him willing to see me.",
+      "official": "Well... I guess I'll have to change his mind by beating you guys half to death."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "この人数相手に、あんたひとりでか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この人数相手に、あんたひとりでか？",
+      "literal": "Against this many guys, all by yourself?",
+      "official": "You alone, against all of us?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:210",
+    "word": "半殺し",
+    "reading": "はんごろし",
+    "line": "お前ら半殺しにして、会う気にさせてやる。",
+    "target": "半殺し",
+    "untaught": [
+     "人数"
+    ],
+    "taught_in": {
+     "人数": 1
+    },
+    "key": "0f3ad3b5faaa"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "じゃあ……お前ら半殺しにして、会う気にさせてやる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃあ……"
+     },
+     {
+      "line": "お前ら半殺しにして、会う気にさせてやる。",
+      "literal": "I'll beat you lot half to death and make him willing to see me.",
+      "official": "Well... I guess I'll have to change his mind by beating you guys half to death."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "この人数相手に、あんたひとりでか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この人数相手に、あんたひとりでか？",
+      "literal": "Against this many guys, all by yourself?",
+      "official": "You alone, against all of us?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。こっちはいい加減爆発しそうになってんだ……さっさと道空けねえか、チンピラぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。こっちはいい加減爆発しそうになってんだ……",
+      "literal": "Yeah. I'm just about ready to blow my top over here...",
+      "official": "Yeah. I'm pretty close to blowing a fuse at this point..."
+     },
+     {
+      "line": "さっさと道空けねえか、チンピラぁ!!",
+      "literal": "Get out of the way already, you punk!!",
+      "official": "So clear a path, you punk-ass trash!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:211",
+    "word": "人数",
+    "reading": "にんずう",
+    "line": "この人数相手に、あんたひとりでか？",
+    "target": "人数",
+    "untaught": [
+     "いい加減",
+     "爆発"
+    ],
+    "taught_in": {
+     "いい加減": 346,
+     "爆発": 347
+    },
+    "key": "7bde704eddab"
+   }
+  ]
+ },
+ {
+  "box": "0133113a#51",
+  "context": [
+   {
+    "pos": -1,
+    "text": "この人数相手に、あんたひとりでか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この人数相手に、あんたひとりでか？",
+      "literal": "Against this many guys, all by yourself?",
+      "official": "You alone, against all of us?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。こっちはいい加減爆発しそうになってんだ……さっさと道空けねえか、チンピラぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。こっちはいい加減爆発しそうになってんだ……",
+      "literal": "Yeah. I'm just about ready to blow my top over here...",
+      "official": "Yeah. I'm pretty close to blowing a fuse at this point..."
+     },
+     {
+      "line": "さっさと道空けねえか、チンピラぁ!!",
+      "literal": "Get out of the way already, you punk!!",
+      "official": "So clear a path, you punk-ass trash!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:212",
+    "word": "空ける",
+    "reading": "あける",
+    "line": "さっさと道空けねえか、チンピラぁ!!",
+    "target": "空けねえ",
+    "untaught": [
+     "いい加減",
+     "爆発"
+    ],
+    "taught_in": {
+     "いい加減": 345,
+     "爆発": 346
+    },
+    "key": "64bc2ac1d7c5"
+   },
+   {
+    "id": "1:568",
+    "word": "いい加減",
+    "reading": "いいかげん",
+    "line": "ああ。こっちはいい加減爆発しそうになってんだ……",
+    "target": "いい加減",
+    "untaught": [],
+    "taught_in": {},
+    "key": "10bfdf3bbf99"
+   },
+   {
+    "id": "1:569",
+    "word": "爆発",
+    "reading": "ばくはつ",
+    "line": "ああ。こっちはいい加減爆発しそうになってんだ……",
+    "target": "爆発",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a0d3372aba60"
+   }
+  ]
+ },
+ {
+  "box": "01331143#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はい？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よく無事だったな。お前が本家から呼び出されたってとこまでは錦山から聞いている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よく無事だったな。",
+      "literal": "I'm glad you made it out safe.",
+      "official": "I'm glad you're okay."
+     },
+     {
+      "line": "お前が本家から呼び出されたってとこまでは",
+      "literal": "up to the part where you got summoned by the head family—",
+      "official": "Nishikiyama filled me in up to the point where HQ called you in."
+     },
+     {
+      "line": "錦山から聞いている。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そっから先、何があったかはおおかた予想がつく。久瀬の伯父貴あたりが……　“風間を裏切れ”とでも言ってきたんじゃねえか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっから先、何があったかはおおかた予想がつく。",
+      "literal": "I can pretty much guess what happened from there on.",
+      "official": "I've got a pretty good guess what happened after that, too."
+     },
+     {
+      "line": "久瀬の伯父貴あたりが……　“風間を裏切れ”",
+      "literal": "Someone like Kuze-ojiki... [telling you to] \"betray Kazama\"—",
+      "official": "Did Kuze approach you? Ask you to sell out Kazama?"
+     },
+     {
+      "line": "とでも言ってきたんじゃねえか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:214",
+    "word": "無事",
+    "reading": "ぶじ",
+    "line": "よく無事だったな。",
+    "target": "無事",
+    "untaught": [
+     "おおかた",
+     "予想",
+     "伯父貴",
+     "本家"
+    ],
+    "taught_in": {
+     "おおかた": 346,
+     "予想": 347,
+     "伯父貴": 2,
+     "本家": 1
+    },
+    "key": "b450e9f45bbf"
+   },
+   {
+    "id": "1:215",
+    "word": "本家",
+    "reading": "ほんけ",
+    "line": "お前が本家から呼び出されたってとこまでは",
+    "target": "本家",
+    "untaught": [
+     "おおかた",
+     "予想",
+     "伯父貴"
+    ],
+    "taught_in": {
+     "おおかた": 345,
+     "予想": 346,
+     "伯父貴": 1
+    },
+    "key": "076e54f7ed19"
+   }
+  ]
+ },
+ {
+  "box": "01331143#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "よく無事だったな。お前が本家から呼び出されたってとこまでは錦山から聞いている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よく無事だったな。",
+      "literal": "I'm glad you made it out safe.",
+      "official": "I'm glad you're okay."
+     },
+     {
+      "line": "お前が本家から呼び出されたってとこまでは",
+      "literal": "up to the part where you got summoned by the head family—",
+      "official": "Nishikiyama filled me in up to the point where HQ called you in."
+     },
+     {
+      "line": "錦山から聞いている。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そっから先、何があったかはおおかた予想がつく。久瀬の伯父貴あたりが……　“風間を裏切れ”とでも言ってきたんじゃねえか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっから先、何があったかはおおかた予想がつく。",
+      "literal": "I can pretty much guess what happened from there on.",
+      "official": "I've got a pretty good guess what happened after that, too."
+     },
+     {
+      "line": "久瀬の伯父貴あたりが……　“風間を裏切れ”",
+      "literal": "Someone like Kuze-ojiki... [telling you to] \"betray Kazama\"—",
+      "official": "Did Kuze approach you? Ask you to sell out Kazama?"
+     },
+     {
+      "line": "とでも言ってきたんじゃねえか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ええ。そうです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。そうです。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:216",
+    "word": "伯父貴",
+    "reading": "おじき",
+    "line": "久瀬の伯父貴あたりが……　“風間を裏切れ”",
+    "target": "伯父貴",
+    "untaught": [
+     "おおかた",
+     "予想"
+    ],
+    "taught_in": {
+     "おおかた": 344,
+     "予想": 345
+    },
+    "key": "c284fe65e310"
+   },
+   {
+    "id": "1:570",
+    "word": "おおかた",
+    "reading": "おおかた",
+    "line": "そっから先、何があったかはおおかた予想がつく。",
+    "target": "おおかた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "30d31af4c230"
+   },
+   {
+    "id": "1:571",
+    "word": "予想",
+    "reading": "よそう",
+    "line": "そっから先、何があったかはおおかた予想がつく。",
+    "target": "予想",
+    "untaught": [],
+    "taught_in": {},
+    "key": "261a54ab602c"
+   }
+  ]
+ },
+ {
+  "box": "01331143#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ど、どういうことなんです!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ど、どういうことなんです!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「カラの一坪」で桐生が死なせたって死体は銃で殺されていた。もちろんこいつがそんなことするわけがねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」で桐生が死なせたって死体は",
+      "literal": "The body Kiryu supposedly let die at the \"Empty Lot\"—",
+      "official": "The man who Kiryu allegedly killed in the Empty Lot"
+     },
+     {
+      "line": "銃で殺されていた。もちろんこいつが",
+      "literal": "had been killed with a gun. Of course, that this guy [did it]—",
+      "official": "was shot to death. Of course, I don't need to tell you he wouldn't do that."
+     },
+     {
+      "line": "そんなことするわけがねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "つまり……　誰かにハメられたんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり……　誰かにハメられたんだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:217",
+    "word": "死体",
+    "reading": "したい",
+    "line": "「カラの一坪」で桐生が死なせたって死体は",
+    "target": "死体",
+    "untaught": [
+     "こいつ",
+     "そんな",
+     "殺さ"
+    ],
+    "taught_in": {
+     "こいつ": 2,
+     "そんな": 2488,
+     "殺さ": 1
+    },
+    "key": "69bf82c1bb86"
+   },
+   {
+    "id": "1:218",
+    "word": "殺す",
+    "reading": "ころす",
+    "line": "銃で殺されていた。もちろんこいつが",
+    "target": "殺されていた",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2487
+    },
+    "key": "9486f8ebdb6c"
+   },
+   {
+    "id": "1:1663",
+    "word": "こいつ",
+    "reading": "こいつ",
+    "line": "銃で殺されていた。もちろんこいつが",
+    "target": "こいつ",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2486
+    },
+    "key": "fdbcc352309f"
+   }
+  ]
+ },
+ {
+  "box": "01331143#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "つまり……　誰かにハメられたんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり……　誰かにハメられたんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "たはぁ～っ！ それ、もっと早く言ってくださいよ。俺ぁもう本当に兄弟が人殺しになっちまったのかと……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たはぁ～っ！ それ、もっと早く言ってくださいよ。"
+     },
+     {
+      "line": "俺ぁもう本当に兄弟が人殺しに",
+      "literal": "I really thought my sworn brother had turned into a killer—",
+      "official": "This whole time I was thinking my brother actually offed a guy!"
+     },
+     {
+      "line": "なっちまったのかと……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "錦。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:219",
+    "word": "人殺し",
+    "reading": "ひとごろし",
+    "line": "俺ぁもう本当に兄弟が人殺しに",
+    "target": "人殺し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cf2e56a48a1c"
+   }
+  ]
+ },
+ {
+  "box": "01331143#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "面倒なことになったな、桐生。とにかく、久瀬と何があったか全部話せ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "面倒なことになったな、桐生。"
+     },
+     {
+      "line": "とにかく、久瀬と何があったか全部話せ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……なるほど。つまり若頭補佐の３人衆がカシラの座を争っているってわけだ。風間の親父がいないのをいいことにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なるほど。つまり若頭補佐の３人衆が"
+     },
+     {
+      "line": "カシラの座を争っているってわけだ。",
+      "literal": "So they're fighting over the captain's seat.",
+      "official": "So the three lieutenants are all jockeying for Kazama's place while he's out of the picture in prison."
+     },
+     {
+      "line": "風間の親父がいないのをいいことにな。",
+      "literal": "Taking advantage of the fact that Boss Kazama isn't around.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "冗談じゃねえ、親っさん以外に堂島のカシラが務まるかよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "冗談じゃねえ、親っさん以外に",
+      "literal": "You've gotta be kidding—other than the boss,",
+      "official": "That's crazy. Nobody but Kazama-san"
+     },
+     {
+      "line": "堂島のカシラが務まるかよ！",
+      "literal": "who could possibly serve as Dojima's captain!",
+      "official": "could hack it as Dojima captain!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:1650",
+    "word": "親父",
+    "reading": "おやじ",
+    "line": "風間の親父がいないのをいいことにな。",
+    "target": "親父",
+    "untaught": [
+     "争っ",
+     "冗談",
+     "務まる",
+     "座"
+    ],
+    "taught_in": {
+     "争っ": 165,
+     "冗談": 1,
+     "務まる": 2,
+     "座": 172
+    },
+    "key": "a96907bda6ac"
+   },
+   {
+    "id": "1:385",
+    "word": "座",
+    "reading": "ざ",
+    "line": "カシラの座を争っているってわけだ。",
+    "target": "座",
+    "untaught": [],
+    "taught_in": {},
+    "key": "873870724bd8"
+   }
+  ]
+ },
+ {
+  "box": "01331143#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……なるほど。つまり若頭補佐の３人衆がカシラの座を争っているってわけだ。風間の親父がいないのをいいことにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なるほど。つまり若頭補佐の３人衆が"
+     },
+     {
+      "line": "カシラの座を争っているってわけだ。",
+      "literal": "So they're fighting over the captain's seat.",
+      "official": "So the three lieutenants are all jockeying for Kazama's place while he's out of the picture in prison."
+     },
+     {
+      "line": "風間の親父がいないのをいいことにな。",
+      "literal": "Taking advantage of the fact that Boss Kazama isn't around.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "冗談じゃねえ、親っさん以外に堂島のカシラが務まるかよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "冗談じゃねえ、親っさん以外に",
+      "literal": "You've gotta be kidding—other than the boss,",
+      "official": "That's crazy. Nobody but Kazama-san"
+     },
+     {
+      "line": "堂島のカシラが務まるかよ！",
+      "literal": "who could possibly serve as Dojima's captain!",
+      "official": "could hack it as Dojima captain!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "落ち着け、錦山。……それより、久瀬の話に出た「カラの一坪」だ。お前らが知っているのはほんのさわりだけだな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "落ち着け、錦山。",
+      "literal": "Calm down, Nishikiyama.",
+      "official": "Calm down, Nishiki."
+     },
+     {
+      "line": "……それより、久瀬の話に出た「カラの一坪」だ。"
+     },
+     {
+      "line": "お前らが知っているのはほんのさわりだけだな？",
+      "literal": "What you guys know is just the surface of it, right?",
+      "official": "You boys are only just hearing about it, right?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:220",
+    "word": "冗談",
+    "reading": "じょうだん",
+    "line": "冗談じゃねえ、親っさん以外に",
+    "target": "冗談",
+    "untaught": [
+     "さわり",
+     "ほんの",
+     "争っ",
+     "務まる",
+     "座",
+     "落ち着け"
+    ],
+    "taught_in": {
+     "さわり": 3,
+     "ほんの": 4,
+     "争っ": 164,
+     "務まる": 1,
+     "座": 171,
+     "落ち着け": 2
+    },
+    "key": "6e203b1174b4"
+   },
+   {
+    "id": "1:221",
+    "word": "務まる",
+    "reading": "つとまる",
+    "line": "堂島のカシラが務まるかよ！",
+    "target": "務まる",
+    "untaught": [
+     "さわり",
+     "ほんの",
+     "争っ",
+     "座",
+     "落ち着け"
+    ],
+    "taught_in": {
+     "さわり": 2,
+     "ほんの": 3,
+     "争っ": 163,
+     "座": 170,
+     "落ち着け": 1
+    },
+    "key": "0defa7898a8a"
+   }
+  ]
+ },
+ {
+  "box": "01331143#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "冗談じゃねえ、親っさん以外に堂島のカシラが務まるかよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "冗談じゃねえ、親っさん以外に",
+      "literal": "You've gotta be kidding—other than the boss,",
+      "official": "That's crazy. Nobody but Kazama-san"
+     },
+     {
+      "line": "堂島のカシラが務まるかよ！",
+      "literal": "who could possibly serve as Dojima's captain!",
+      "official": "could hack it as Dojima captain!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "落ち着け、錦山。……それより、久瀬の話に出た「カラの一坪」だ。お前らが知っているのはほんのさわりだけだな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "落ち着け、錦山。",
+      "literal": "Calm down, Nishikiyama.",
+      "official": "Calm down, Nishiki."
+     },
+     {
+      "line": "……それより、久瀬の話に出た「カラの一坪」だ。"
+     },
+     {
+      "line": "お前らが知っているのはほんのさわりだけだな？",
+      "literal": "What you guys know is just the surface of it, right?",
+      "official": "You boys are only just hearing about it, right?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ええ。柏木さんはくわしく御存知なんスか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。柏木さんはくわしく御存知なんスか？",
+      "literal": "Yeah. Do you know the details, Kashiwagi-san?",
+      "official": "Yes, sir. Kashiwagi-san, do you know more about it?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:222",
+    "word": "落ち着ける",
+    "reading": "おちつける",
+    "line": "落ち着け、錦山。",
+    "target": "落ち着け",
+    "untaught": [
+     "さわり",
+     "ほんの",
+     "御存知"
+    ],
+    "taught_in": {
+     "さわり": 1,
+     "ほんの": 2,
+     "御存知": 3
+    },
+    "key": "5f4b573e94c9"
+   },
+   {
+    "id": "1:223",
+    "word": "さわり",
+    "reading": "さわり",
+    "line": "お前らが知っているのはほんのさわりだけだな？",
+    "target": "さわり",
+    "untaught": [
+     "御存知"
+    ],
+    "taught_in": {
+     "御存知": 2
+    },
+    "key": "9b067b66b266"
+   },
+   {
+    "id": "1:1664",
+    "word": "ほんの",
+    "reading": "ほんの",
+    "line": "お前らが知っているのはほんのさわりだけだな？",
+    "target": "ほんの",
+    "untaught": [
+     "御存知"
+    ],
+    "taught_in": {
+     "御存知": 1
+    },
+    "key": "5ffb93e201e7"
+   }
+  ]
+ },
+ {
+  "box": "01331143#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "落ち着け、錦山。……それより、久瀬の話に出た「カラの一坪」だ。お前らが知っているのはほんのさわりだけだな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "落ち着け、錦山。",
+      "literal": "Calm down, Nishikiyama.",
+      "official": "Calm down, Nishiki."
+     },
+     {
+      "line": "……それより、久瀬の話に出た「カラの一坪」だ。"
+     },
+     {
+      "line": "お前らが知っているのはほんのさわりだけだな？",
+      "literal": "What you guys know is just the surface of it, right?",
+      "official": "You boys are only just hearing about it, right?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ええ。柏木さんはくわしく御存知なんスか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。柏木さんはくわしく御存知なんスか？",
+      "literal": "Yeah. Do you know the details, Kashiwagi-san?",
+      "official": "Yes, sir. Kashiwagi-san, do you know more about it?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。……まず今、神室町のある一帯に大規模な再開発計画があってな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。……まず今、神室町のある一帯に",
+      "literal": "Yeah. ...First off, right now, over a certain area of Kamurocho—",
+      "official": "Yeah. There's a big redevelopment project in the works involving a chunk of Kamurocho."
+     },
+     {
+      "line": "大規模な再開発計画があってな。",
+      "literal": "There's a large-scale redevelopment plan in the works, see.",
+      "official": "There's a big redevelopment project in the works involving a chunk of Kamurocho."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:224",
+    "word": "御存知",
+    "reading": "ごぞんじ",
+    "line": "ええ。柏木さんはくわしく御存知なんスか？",
+    "target": "御存知",
+    "untaught": [
+     "一帯",
+     "再開発",
+     "大規模"
+    ],
+    "taught_in": {
+     "一帯": 1,
+     "再開発": 185,
+     "大規模": 335
+    },
+    "key": "2c0223164ae5"
+   }
+  ]
+ },
+ {
+  "box": "01331143#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ。柏木さんはくわしく御存知なんスか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。柏木さんはくわしく御存知なんスか？",
+      "literal": "Yeah. Do you know the details, Kashiwagi-san?",
+      "official": "Yes, sir. Kashiwagi-san, do you know more about it?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。……まず今、神室町のある一帯に大規模な再開発計画があってな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。……まず今、神室町のある一帯に",
+      "literal": "Yeah. ...First off, right now, over a certain area of Kamurocho—",
+      "official": "Yeah. There's a big redevelopment project in the works involving a chunk of Kamurocho."
+     },
+     {
+      "line": "大規模な再開発計画があってな。",
+      "literal": "There's a large-scale redevelopment plan in the works, see.",
+      "official": "There's a big redevelopment project in the works involving a chunk of Kamurocho."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島組の例の若頭補佐３人が食い争うように地上げをしている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組の例の若頭補佐３人が食い争うように",
+      "literal": "The way Dojima's three lieutenants were fighting each other tooth and nail to—",
+      "official": "Dojima's had those three racing against each other to clear out all the tenants in the area so he can get at the land."
+     },
+     {
+      "line": "地上げをしている。",
+      "literal": "they're doing land-sharking.",
+      "official": "to clear out all the tenants in the area so he can get at the land."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "1:225",
+    "word": "一帯",
+    "reading": "いったい",
+    "line": "ああ。……まず今、神室町のある一帯に",
+    "target": "一帯",
+    "untaught": [
+     "争う",
+     "再開発",
+     "地上げ",
+     "大規模",
+     "食い"
+    ],
+    "taught_in": {
+     "争う": 158,
+     "再開発": 184,
+     "地上げ": 1,
+     "大規模": 334,
+     "食い": 37
+    },
+    "key": "0a1a889f0875"
+   },
+   {
+    "id": "1:572",
+    "word": "大規模",
+    "reading": "だいきぼ",
+    "line": "大規模な再開発計画があってな。",
+    "target": "大規模",
+    "untaught": [],
+    "taught_in": {},
+    "key": "db01fef7474b"
+   }
+  ]
+ }
+]
