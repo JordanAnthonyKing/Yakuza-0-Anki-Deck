@@ -1,0 +1,1110 @@
+[
+ {
+  "box": "01331267#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "風間のカシラが面倒見てるってハナシだったから、さぞかし豪華なトコだと思っていたが、ありゃ犬小屋だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間のカシラが面倒見てるってハナシだったから、",
+      "literal": "I heard Kazama, the captain, was looking after the place, so",
+      "official": "After hearin' Kazama was lookin' after the joint,"
+     },
+     {
+      "line": "さぞかし豪華なトコだと思っていたが、",
+      "literal": "I figured it must be a really luxurious place, but",
+      "official": "I figured it'd be nigh palatial, but nope."
+     },
+     {
+      "line": "ありゃ犬小屋だな。",
+      "literal": "That's a doghouse.",
+      "official": "Was more like a kennel."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……「ヒマワリ」だったか。初老の園長さん……　お元気だったよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……「ヒマワリ」だったか。"
+     },
+     {
+      "line": "初老の園長さん……　お元気だったよ。",
+      "literal": "The elderly director... he was doing just fine.",
+      "official": "The geezer runnin' it seemed lively, for his age."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前……　ヒマワリに何したんだ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前……　ヒマワリに何したんだ!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:33",
+    "word": "園長",
+    "reading": "えんちょう",
+    "line": "初老の園長さん……　お元気だったよ。",
+    "target": "園長",
+    "untaught": [
+     "さぞかし",
+     "豪華"
+    ],
+    "taught_in": {
+     "さぞかし": 28,
+     "豪華": 29
+    },
+    "key": "adf5fdac0703"
+   }
+  ]
+ },
+ {
+  "box": "01331267#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前も自分のせいで、何の罪もねえあの園長さんを、悲しませるようなマネしたくねえだろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前も自分のせいで、何の罪もねえあの園長さんを、",
+      "literal": "Because of you, that completely innocent director...",
+      "official": "You wouldn't want to make an innocent guy like that sad because of somethin' you did, wouldya?"
+     },
+     {
+      "line": "悲しませるようなマネしたくねえだろ？",
+      "literal": "You wouldn't want to do anything that'd make him grieve, would you?",
+      "official": "You wouldn't want to make an innocent guy like that sad because of somethin' you did, wouldya?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "くっ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くっ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:34",
+    "word": "罪",
+    "reading": "つみ",
+    "line": "お前も自分のせいで、何の罪もねえあの園長さんを、",
+    "target": "罪",
+    "untaught": [
+     "悲しま"
+    ],
+    "taught_in": {
+     "悲しま": 1
+    },
+    "key": "9b786da0c811"
+   },
+   {
+    "id": "6:35",
+    "word": "悲しむ",
+    "reading": "かなしむ",
+    "line": "悲しませるようなマネしたくねえだろ？",
+    "target": "悲しませる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3de5abd5b5d9"
+   }
+  ]
+ },
+ {
+  "box": "01331267#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……とまぁそういうコトだ。今、お前が生き延びたところで、逃げ場所は何処にもねぇんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……とまぁそういうコトだ。"
+     },
+     {
+      "line": "今、お前が生き延びたところで、"
+     },
+     {
+      "line": "逃げ場所は何処にもねぇんだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前の友人関係から住んでるアパート、行きつけのラーメン屋から、育った場所まで、全部調べはついてる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前の友人関係から住んでるアパート、",
+      "literal": "From your friends to the apartment you live in,",
+      "official": "'Bout your friends, where you live,"
+     },
+     {
+      "line": "行きつけのラーメン屋から、育った場所まで、",
+      "literal": "from your regular ramen joint to the place you grew up,",
+      "official": "where you grew up, even your favorite ramen joint."
+     },
+     {
+      "line": "全部調べはついてる。",
+      "literal": "I've looked into all of it.",
+      "official": "I know every li'l thing about you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まあ悪く思うな。昔から堂島組には役割があってなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあ悪く思うな。"
+     },
+     {
+      "line": "昔から堂島組には役割があってなぁ。",
+      "literal": "The Dojima Family's always had its roles.",
+      "official": "The Dojima Family's always split up the responsibilities."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:36",
+    "word": "友人",
+    "reading": "ゆうじん",
+    "line": "お前の友人関係から住んでるアパート、",
+    "target": "友人",
+    "untaught": [
+     "まぁ",
+     "役割",
+     "行きつけ",
+     "調べ"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "役割": 3,
+     "行きつけ": 1,
+     "調べ": 2
+    },
+    "key": "f84a7bf43860"
+   },
+   {
+    "id": "6:37",
+    "word": "行きつけ",
+    "reading": "いきつけ",
+    "line": "行きつけのラーメン屋から、育った場所まで、",
+    "target": "行きつけ",
+    "untaught": [
+     "まぁ",
+     "役割",
+     "調べ"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "役割": 2,
+     "調べ": 1
+    },
+    "key": "4391bef995a9"
+   },
+   {
+    "id": "6:38",
+    "word": "調べ",
+    "reading": "しらべ",
+    "line": "全部調べはついてる。",
+    "target": "調べ",
+    "untaught": [
+     "まぁ",
+     "役割"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "役割": 1
+    },
+    "key": "1f8f0ec9b0cf"
+   }
+  ]
+ },
+ {
+  "box": "01331267#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前の友人関係から住んでるアパート、行きつけのラーメン屋から、育った場所まで、全部調べはついてる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前の友人関係から住んでるアパート、",
+      "literal": "From your friends to the apartment you live in,",
+      "official": "'Bout your friends, where you live,"
+     },
+     {
+      "line": "行きつけのラーメン屋から、育った場所まで、",
+      "literal": "from your regular ramen joint to the place you grew up,",
+      "official": "where you grew up, even your favorite ramen joint."
+     },
+     {
+      "line": "全部調べはついてる。",
+      "literal": "I've looked into all of it.",
+      "official": "I know every li'l thing about you."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まあ悪く思うな。昔から堂島組には役割があってなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあ悪く思うな。"
+     },
+     {
+      "line": "昔から堂島組には役割があってなぁ。",
+      "literal": "The Dojima Family's always had its roles.",
+      "official": "The Dojima Family's always split up the responsibilities."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "組の絵描くのは風間組。喧嘩番長、久瀬拳王会。面倒な事務方は渋澤組……　そして俺は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組の絵描くのは風間組。喧嘩番長、久瀬拳王会。",
+      "literal": "The Kazama Family draws up the family's plans. The fight boss is Kuze's Kenno Clan.",
+      "official": "The Kazama Family writes the script, the Kenno Clan's the muscle."
+     },
+     {
+      "line": "面倒な事務方は渋澤組……　そして俺は……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:39",
+    "word": "役割",
+    "reading": "やくわり",
+    "line": "昔から堂島組には役割があってなぁ。",
+    "target": "役割",
+    "untaught": [
+     "事務方",
+     "王",
+     "番長"
+    ],
+    "taught_in": {
+     "事務方": null,
+     "王": null,
+     "番長": 1
+    },
+    "key": "130df69db705"
+   }
+  ]
+ },
+ {
+  "box": "01331267#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まあ悪く思うな。昔から堂島組には役割があってなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあ悪く思うな。"
+     },
+     {
+      "line": "昔から堂島組には役割があってなぁ。",
+      "literal": "The Dojima Family's always had its roles.",
+      "official": "The Dojima Family's always split up the responsibilities."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "組の絵描くのは風間組。喧嘩番長、久瀬拳王会。面倒な事務方は渋澤組……　そして俺は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組の絵描くのは風間組。喧嘩番長、久瀬拳王会。",
+      "literal": "The Kazama Family draws up the family's plans. The fight boss is Kuze's Kenno Clan.",
+      "official": "The Kazama Family writes the script, the Kenno Clan's the muscle."
+     },
+     {
+      "line": "面倒な事務方は渋澤組……　そして俺は……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "渉外……　つまり「脅し」担当なんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渉外……　つまり「脅し」担当なんだよ。",
+      "literal": "Public relations... in other words, I'm in charge of \"threats.\"",
+      "official": "\"Public relations.\" Extortion's my department."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:40",
+    "word": "番長",
+    "reading": "ばんちょう",
+    "line": "組の絵描くのは風間組。喧嘩番長、久瀬拳王会。",
+    "target": "番長",
+    "untaught": [
+     "事務方",
+     "担当",
+     "渉外"
+    ],
+    "taught_in": {
+     "事務方": null,
+     "担当": 24,
+     "渉外": 23
+    },
+    "key": "bc8098b76d74"
+   }
+  ]
+ },
+ {
+  "box": "01331267#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "桐生。俺は久瀬とは違う。……極道としての生き方なんざどうでもいいと思ってる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生。俺は久瀬とは違う。……極道としての"
+     },
+     {
+      "line": "生き方なんざどうでもいいと思ってる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "良いメシ食って、良いモン身につけて、良いクルマでぶっ飛ばす。たまにゃ、オンナもつまみ食いしながらな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "良いメシ食って、良いモン身につけて、"
+     },
+     {
+      "line": "良いクルマでぶっ飛ばす。",
+      "literal": "Tearing around in a nice car.",
+      "official": "and blast down the highway in a sweet-ass car."
+     },
+     {
+      "line": "たまにゃ、オンナもつまみ食いしながらな。",
+      "literal": "And now and then, helping myself to a woman along the way.",
+      "official": "If I got a hot girl during that, so much the better."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺にとっちゃ極道なんて“職業”は、そういった人生を楽しむための手段に過ぎねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺にとっちゃ極道なんて“職業”は、",
+      "literal": "For me, this \"profession\" called being yakuza",
+      "official": "Being yakuza's a career for me. A job."
+     },
+     {
+      "line": "そういった人生を楽しむための手段に過ぎねぇ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:41",
+    "word": "ぶっ飛ばす",
+    "reading": "ぶっとばす",
+    "line": "良いクルマでぶっ飛ばす。",
+    "target": "ぶっ飛ばす",
+    "untaught": [
+     "つまみ食い",
+     "職業"
+    ],
+    "taught_in": {
+     "つまみ食い": 1,
+     "職業": 2
+    },
+    "key": "dcbef2a80066"
+   },
+   {
+    "id": "6:42",
+    "word": "つまみ食い",
+    "reading": "つまみぐい",
+    "line": "たまにゃ、オンナもつまみ食いしながらな。",
+    "target": "つまみ食い",
+    "untaught": [
+     "職業"
+    ],
+    "taught_in": {
+     "職業": 1
+    },
+    "key": "1de2ea3df592"
+   }
+  ]
+ },
+ {
+  "box": "01331267#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "良いメシ食って、良いモン身につけて、良いクルマでぶっ飛ばす。たまにゃ、オンナもつまみ食いしながらな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "良いメシ食って、良いモン身につけて、"
+     },
+     {
+      "line": "良いクルマでぶっ飛ばす。",
+      "literal": "Tearing around in a nice car.",
+      "official": "and blast down the highway in a sweet-ass car."
+     },
+     {
+      "line": "たまにゃ、オンナもつまみ食いしながらな。",
+      "literal": "And now and then, helping myself to a woman along the way.",
+      "official": "If I got a hot girl during that, so much the better."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺にとっちゃ極道なんて“職業”は、そういった人生を楽しむための手段に過ぎねぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺にとっちゃ極道なんて“職業”は、",
+      "literal": "For me, this \"profession\" called being yakuza",
+      "official": "Being yakuza's a career for me. A job."
+     },
+     {
+      "line": "そういった人生を楽しむための手段に過ぎねぇ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "コッチに来いや、桐生。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "コッチに来いや、桐生。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:43",
+    "word": "職業",
+    "reading": "しょくぎょう",
+    "line": "俺にとっちゃ極道なんて“職業”は、",
+    "target": "職業",
+    "untaught": [],
+    "taught_in": {},
+    "key": "85d4b63a89ff"
+   }
+  ]
+ },
+ {
+  "box": "01331267#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "コッチに来いや、桐生。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "コッチに来いや、桐生。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今、あの不動産屋、立華を俺に売りゃぁ、お前は勝ち組……　一生楽しく暮らせる。そして、売らなきゃみじめに死んじまうだけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、あの不動産屋、立華を俺に売りゃぁ、"
+     },
+     {
+      "line": "お前は勝ち組……　一生楽しく暮らせる。",
+      "literal": "You'd be one of the winners... you could live happily for the rest of your life.",
+      "official": "you're on the winning team. Set for life on easy street."
+     },
+     {
+      "line": "そして、売らなきゃみじめに死んじまうだけだ。",
+      "literal": "And if you don't sell, you'll just die a miserable death.",
+      "official": "And if you don't, you'll die a painful, pointless death."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの犬小屋から錦山と一緒に、必死に這い出たばっかりなんだろう？人生無駄にする必要はねえ。……な？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの犬小屋から錦山と一緒に、"
+     },
+     {
+      "line": "必死に這い出たばっかりなんだろう？",
+      "literal": "You only just crawled your way out of there by the skin of your teeth, right?",
+      "official": "You only just clawed your way outta that kennel with Nishikiyama, right?"
+     },
+     {
+      "line": "人生無駄にする必要はねえ。……な？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:44",
+    "word": "みじめ",
+    "reading": "みじめ",
+    "line": "そして、売らなきゃみじめに死んじまうだけだ。",
+    "target": "みじめ",
+    "untaught": [
+     "一生",
+     "勝ち組",
+     "這い出"
+    ],
+    "taught_in": {
+     "一生": 22,
+     "勝ち組": 21,
+     "這い出": 1
+    },
+    "key": "23714dfc6b94"
+   },
+   {
+    "id": "6:67",
+    "word": "勝ち組",
+    "reading": "かちぐみ",
+    "line": "お前は勝ち組……　一生楽しく暮らせる。",
+    "target": "勝ち組",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fecd48a6f24b"
+   },
+   {
+    "id": "6:68",
+    "word": "一生",
+    "reading": "いっしょう",
+    "line": "お前は勝ち組……　一生楽しく暮らせる。",
+    "target": "一生",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a4985076f3f9"
+   }
+  ]
+ },
+ {
+  "box": "01331267#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今、あの不動産屋、立華を俺に売りゃぁ、お前は勝ち組……　一生楽しく暮らせる。そして、売らなきゃみじめに死んじまうだけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、あの不動産屋、立華を俺に売りゃぁ、"
+     },
+     {
+      "line": "お前は勝ち組……　一生楽しく暮らせる。",
+      "literal": "You'd be one of the winners... you could live happily for the rest of your life.",
+      "official": "you're on the winning team. Set for life on easy street."
+     },
+     {
+      "line": "そして、売らなきゃみじめに死んじまうだけだ。",
+      "literal": "And if you don't sell, you'll just die a miserable death.",
+      "official": "And if you don't, you'll die a painful, pointless death."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの犬小屋から錦山と一緒に、必死に這い出たばっかりなんだろう？人生無駄にする必要はねえ。……な？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの犬小屋から錦山と一緒に、"
+     },
+     {
+      "line": "必死に這い出たばっかりなんだろう？",
+      "literal": "You only just crawled your way out of there by the skin of your teeth, right?",
+      "official": "You only just clawed your way outta that kennel with Nishikiyama, right?"
+     },
+     {
+      "line": "人生無駄にする必要はねえ。……な？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:45",
+    "word": "這い出る",
+    "reading": "はいでる",
+    "line": "必死に這い出たばっかりなんだろう？",
+    "target": "這い出た",
+    "untaught": [
+     "一生",
+     "勝ち組"
+    ],
+    "taught_in": {
+     "一生": 21,
+     "勝ち組": 20
+    },
+    "key": "2b852dd56430"
+   }
+  ]
+ },
+ {
+  "box": "01331264#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……たしかにあんたの店は変わってる。こんなとこに出れんのか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……たしかにあんたの店は変わってる。"
+     },
+     {
+      "line": "こんなとこに出れんのか……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "店の前のオーナーが、カタギじゃなかったみたいね。何に怯えてたか知らないけど、こんな抜け道用意してさ。……臭いは我慢して。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "店の前のオーナーが、カタギじゃなかったみたいね。"
+     },
+     {
+      "line": "何に怯えてたか知らないけど、こんな抜け道",
+      "literal": "I don't know what he was scared of, but a secret passage like this",
+      "official": "I dunno what he was so afraid of, but he wanted a quiet escape route."
+     },
+     {
+      "line": "用意してさ。……臭いは我慢して。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "この先は、どこまでつながってる？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この先は、どこまでつながってる？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:46",
+    "word": "怯える",
+    "reading": "おびえる",
+    "line": "何に怯えてたか知らないけど、こんな抜け道",
+    "target": "怯えてた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "406d0913189f"
+   }
+  ]
+ },
+ {
+  "box": "0133124d#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ただ……　こうまで早く堂島組の幹部に目ぇつけられちまうとはな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ……　こうまで早く堂島組の幹部に"
+     },
+     {
+      "line": "目ぇつけられちまうとはな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "阿波野の兄貴を甘く見過ぎだ。あの人は……久瀬なんかとは比べものにならねえよ。キレ者だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "阿波野の兄貴を甘く見過ぎだ。あの人は……"
+     },
+     {
+      "line": "久瀬なんかとは比べものにならねえよ。キレ者だ。",
+      "literal": "He's not even comparable to the likes of Kuze. He's sharp.",
+      "official": "You can't lump him in with a brute like Kuze. He's actually pretty sharp."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……とにかく社長と話してみる。ママ、電話貸してくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……とにかく社長と話してみる。"
+     },
+     {
+      "line": "ママ、電話貸してくれ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:49",
+    "word": "比べもの",
+    "reading": "くらべもの",
+    "line": "久瀬なんかとは比べものにならねえよ。キレ者だ。",
+    "target": "比べもの",
+    "untaught": [
+     "ママ"
+    ],
+    "taught_in": {
+     "ママ": null
+    },
+    "key": "f59c8295ef56"
+   },
+   {
+    "id": "6:50",
+    "word": "キレ者",
+    "reading": "きれもの",
+    "line": "久瀬なんかとは比べものにならねえよ。キレ者だ。",
+    "target": "キレ者",
+    "untaught": [
+     "ママ"
+    ],
+    "taught_in": {
+     "ママ": null
+    },
+    "key": "05794316ad20"
+   }
+  ]
+ },
+ {
+  "box": "01331252#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ……　ですが御心配なく。私は神室町から姿を消しはしません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ……　ですが御心配なく。"
+     },
+     {
+      "line": "私は神室町から姿を消しはしません。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島組がウチの動きに気づくまでもう少し時間がかかると思っていましたが……それでも想定の範囲内です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組がウチの動きに気づくまで"
+     },
+     {
+      "line": "もう少し時間がかかると思っていましたが……"
+     },
+     {
+      "line": "それでも想定の範囲内です。",
+      "literal": "Even so, it is within the range of what I anticipated.",
+      "official": "but the situation is still well within expected tolerances."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そのわりに、尾田は泡食ってたがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのわりに、尾田は泡食ってたがな。",
+      "literal": "For all that, Oda sure was flustered.",
+      "official": "Oda sure didn't seem to think so."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:51",
+    "word": "想定",
+    "reading": "そうてい",
+    "line": "それでも想定の範囲内です。",
+    "target": "想定",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b665c1e620e5"
+   },
+   {
+    "id": "6:52",
+    "word": "範囲内",
+    "reading": "はんいない",
+    "line": "それでも想定の範囲内です。",
+    "target": "範囲内",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c4421f97c6d5"
+   }
+  ]
+ },
+ {
+  "box": "01331252#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「カラの一坪」の持ち主は、いつ押さえられるんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」の持ち主は、いつ押さえられるんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……１日ください。ただし、他言無用です。たとえ相手が、錦山さんや柏木さんであっても。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……１日ください。ただし、他言無用です。",
+      "literal": "...Give me one day. However, you must not tell anyone.",
+      "official": "Give me one day. I must ask, however, that you tell no one."
+     },
+     {
+      "line": "たとえ相手が、錦山さんや柏木さんであっても。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんたを今阿波野に売り渡せば……俺は堂島組に狙われずに済むんだがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたを今阿波野に売り渡せば……",
+      "literal": "If I sold you out to Awano right now...",
+      "official": "You realize I could just sell you out to Awano, and get taken off the Dojima hit list altogether."
+     },
+     {
+      "line": "俺は堂島組に狙われずに済むんだがな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:53",
+    "word": "他言無用",
+    "reading": "たごんむよう",
+    "line": "……１日ください。ただし、他言無用です。",
+    "target": "他言無用",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4af9c5b53af5"
+   }
+  ]
+ },
+ {
+  "box": "01331267#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前は知らないかも知れないが、ゴルフ場ってのはメシがうめぇ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は知らないかも知れないが、"
+     },
+     {
+      "line": "ゴルフ場ってのはメシがうめぇ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "コース廻った後のカレーとサウナ。アレ覚えちまったら、世の中の他の遊びがバカらしくなるくらいだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "コース廻った後のカレーとサウナ。",
+      "literal": "Curry and a sauna after going around the course.",
+      "official": "...then curry 'n a sauna."
+     },
+     {
+      "line": "アレ覚えちまったら、世の中の他の遊びが"
+     },
+     {
+      "line": "バカらしくなるくらいだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "世間話を聞くつもりはねえ。早く本題を言ったらどうだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "世間話を聞くつもりはねえ。"
+     },
+     {
+      "line": "早く本題を言ったらどうだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:61",
+    "word": "カレー",
+    "reading": "カレー",
+    "line": "コース廻った後のカレーとサウナ。",
+    "target": "カレー",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4cc1eec13c40"
+   },
+   {
+    "id": "6:62",
+    "word": "サウナ",
+    "reading": "サウナ",
+    "line": "コース廻った後のカレーとサウナ。",
+    "target": "サウナ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5b7355319b00"
+   }
+  ]
+ },
+ {
+  "box": "01331267#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "組の絵描くのは風間組。喧嘩番長、久瀬拳王会。面倒な事務方は渋澤組……　そして俺は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組の絵描くのは風間組。喧嘩番長、久瀬拳王会。",
+      "literal": "The Kazama Family draws up the family's plans. The fight boss is Kuze's Kenno Clan.",
+      "official": "The Kazama Family writes the script, the Kenno Clan's the muscle."
+     },
+     {
+      "line": "面倒な事務方は渋澤組……　そして俺は……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "渉外……　つまり「脅し」担当なんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渉外……　つまり「脅し」担当なんだよ。",
+      "literal": "Public relations... in other words, I'm in charge of \"threats.\"",
+      "official": "\"Public relations.\" Extortion's my department."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "桐生。俺は久瀬とは違う。……極道としての生き方なんざどうでもいいと思ってる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生。俺は久瀬とは違う。……極道としての"
+     },
+     {
+      "line": "生き方なんざどうでもいいと思ってる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:65",
+    "word": "渉外",
+    "reading": "しょうがい",
+    "line": "渉外……　つまり「脅し」担当なんだよ。",
+    "target": "渉外",
+    "untaught": [
+     "事務方",
+     "王"
+    ],
+    "taught_in": {
+     "事務方": null,
+     "王": null
+    },
+    "key": "e35760d6a62f"
+   },
+   {
+    "id": "6:66",
+    "word": "担当",
+    "reading": "たんとう",
+    "line": "渉外……　つまり「脅し」担当なんだよ。",
+    "target": "担当",
+    "untaught": [
+     "事務方",
+     "王"
+    ],
+    "taught_in": {
+     "事務方": null,
+     "王": null
+    },
+    "key": "c3a8898f6b10"
+   }
+  ]
+ }
+]

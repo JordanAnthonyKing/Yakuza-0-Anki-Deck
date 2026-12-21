@@ -1,0 +1,1964 @@
+[
+ {
+  "box": "0133121e#69",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それはまあ、安く済めばそれに越したことはないですけど。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それはまあ、安く済めば"
+     },
+     {
+      "line": "それに越したことはないですけど。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もともとあんたがそいつに金出すスジはねんだ。俺ならビタ一文払う気になれねえな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もともとあんたがそいつに金出すスジはねんだ。"
+     },
+     {
+      "line": "俺ならビタ一文払う気になれねえな。",
+      "literal": "If it were me, I wouldn't feel like paying a single penny.",
+      "official": "If it were me, I wouldn't cough up a damn yen."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい、失礼だろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、失礼だろ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:141",
+    "word": "文",
+    "reading": "もん",
+    "line": "俺ならビタ一文払う気になれねえな。",
+    "target": "文",
+    "untaught": [
+     "はね"
+    ],
+    "taught_in": {
+     "はね": null
+    },
+    "key": "8e9b6549e623"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#71",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい、失礼だろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、失礼だろ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その辻って男、自分にはヤクザがついているなんて言うもんで。もめると後が怖いんですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その辻って男、自分にはヤクザがついている"
+     },
+     {
+      "line": "なんて言うもんで。もめると後が怖いんですよ。",
+      "literal": "...or so he says. If things turn into a dispute, I'm scared of what comes after.",
+      "official": "If I put up a fuss now, it could mean worse trouble later."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お察しします。でもご安心ください。ウチの桐生はヤクザを扱うエキスパートですから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お察しします。でもご安心ください。",
+      "literal": "I understand how you feel. But please, rest assured.",
+      "official": "I understand your concern, sir. But please, rest assured."
+     },
+     {
+      "line": "ウチの桐生はヤクザを扱うエキスパートですから。",
+      "literal": "Our Kiryu here is an expert at handling yakuza.",
+      "official": "Our man Kiryu here is an expert at handling yakuza."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:142",
+    "word": "もめる",
+    "reading": "もめる",
+    "line": "なんて言うもんで。もめると後が怖いんですよ。",
+    "target": "もめる",
+    "untaught": [
+     "ください",
+     "エキスパート",
+     "察し",
+     "扱う"
+    ],
+    "taught_in": {
+     "ください": null,
+     "エキスパート": 2,
+     "察し": 1,
+     "扱う": 119
+    },
+    "key": "d1cea4486894"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#72",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その辻って男、自分にはヤクザがついているなんて言うもんで。もめると後が怖いんですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その辻って男、自分にはヤクザがついている"
+     },
+     {
+      "line": "なんて言うもんで。もめると後が怖いんですよ。",
+      "literal": "...or so he says. If things turn into a dispute, I'm scared of what comes after.",
+      "official": "If I put up a fuss now, it could mean worse trouble later."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お察しします。でもご安心ください。ウチの桐生はヤクザを扱うエキスパートですから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お察しします。でもご安心ください。",
+      "literal": "I understand how you feel. But please, rest assured.",
+      "official": "I understand your concern, sir. But please, rest assured."
+     },
+     {
+      "line": "ウチの桐生はヤクザを扱うエキスパートですから。",
+      "literal": "Our Kiryu here is an expert at handling yakuza.",
+      "official": "Our man Kiryu here is an expert at handling yakuza."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:143",
+    "word": "察し",
+    "reading": "さっし",
+    "line": "お察しします。でもご安心ください。",
+    "target": "察し",
+    "untaught": [
+     "エキスパート",
+     "扱う"
+    ],
+    "taught_in": {
+     "エキスパート": 1,
+     "扱う": 118
+    },
+    "key": "ed0e7fb2b8d4"
+   },
+   {
+    "id": "5:256",
+    "word": "扱う",
+    "reading": "あつかう",
+    "line": "ウチの桐生はヤクザを扱うエキスパートですから。",
+    "target": "扱う",
+    "untaught": [
+     "ください"
+    ],
+    "taught_in": {
+     "ください": null
+    },
+    "key": "2ff5181e0456"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#74",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ヤクザのエキスパート……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ヤクザのエキスパート……？",
+      "literal": "A yakuza expert...?",
+      "official": "A yakuza expert...?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そういえばさっきも堂島組の、とか言ってましたね。もしかして桐生さんは、そのスジの方で……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういえばさっきも堂島組の、とか言ってましたね。"
+     },
+     {
+      "line": "もしかして桐生さんは、そのスジの方で……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:144",
+    "word": "エキスパート",
+    "reading": "エキスパート",
+    "line": "ヤクザのエキスパート……？",
+    "target": "エキスパート",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3387dfef7879"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#76",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そういえばさっきも堂島組の、とか言ってましたね。もしかして桐生さんは、そのスジの方で……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういえばさっきも堂島組の、とか言ってましたね。"
+     },
+     {
+      "line": "もしかして桐生さんは、そのスジの方で……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いやあ、こいつはなんていうか……ちょっと気合の入ったヤクザオタクでしてね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやあ、こいつはなんていうか……"
+     },
+     {
+      "line": "ちょっと気合の入ったヤクザオタクでしてね。",
+      "literal": "He's a yakuza otaku who's really into it, you see.",
+      "official": "He's a yakuza otaku who really gets into character when he starts nerding out."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ときどき、ヤクザになりきっちゃあ悦に入ってるんですよ。な？　桐生君。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ときどき、ヤクザになりきっちゃあ"
+     },
+     {
+      "line": "悦に入ってるんですよ。な？　桐生君。",
+      "literal": "He gets a real kick out of it. Right, Kiryu-kun?",
+      "official": "Sometimes he likes to play dress-up and pretend he's a real yakuza for the hell of it. Isn't that right, Kiryu-kun?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:145",
+    "word": "気合",
+    "reading": "きあい",
+    "line": "ちょっと気合の入ったヤクザオタクでしてね。",
+    "target": "気合",
+    "untaught": [
+     "悦"
+    ],
+    "taught_in": {
+     "悦": 2
+    },
+    "key": "b6b87934f067"
+   },
+   {
+    "id": "5:1371",
+    "word": "オタク",
+    "reading": "オタク",
+    "line": "ちょっと気合の入ったヤクザオタクでしてね。",
+    "target": "オタク",
+    "untaught": [
+     "悦"
+    ],
+    "taught_in": {
+     "悦": 1
+    },
+    "key": "cc33716dd40c"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#77",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いやあ、こいつはなんていうか……ちょっと気合の入ったヤクザオタクでしてね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやあ、こいつはなんていうか……"
+     },
+     {
+      "line": "ちょっと気合の入ったヤクザオタクでしてね。",
+      "literal": "He's a yakuza otaku who's really into it, you see.",
+      "official": "He's a yakuza otaku who really gets into character when he starts nerding out."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ときどき、ヤクザになりきっちゃあ悦に入ってるんですよ。な？　桐生君。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ときどき、ヤクザになりきっちゃあ"
+     },
+     {
+      "line": "悦に入ってるんですよ。な？　桐生君。",
+      "literal": "He gets a real kick out of it. Right, Kiryu-kun?",
+      "official": "Sometimes he likes to play dress-up and pretend he's a real yakuza for the hell of it. Isn't that right, Kiryu-kun?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、そうだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、そうだな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:146",
+    "word": "悦",
+    "reading": "えつ",
+    "line": "悦に入ってるんですよ。な？　桐生君。",
+    "target": "悦",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e44b0ad10825"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#80",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まあ、立ち退き料はできるだけ安く済ませますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあ、立ち退き料はできるだけ安く済ませますよ。",
+      "literal": "Well, we'll keep the eviction compensation as low as we can.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それじゃ頼めますか？もちろんあなた方への謝礼は別に用意しますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ頼めますか？"
+     },
+     {
+      "line": "もちろんあなた方への謝礼は別に用意しますから。",
+      "literal": "Of course, I'll prepare a separate reward for you all.",
+      "official": "Needless to say, I've also set aside funds to thank you for your services."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それはありがたいんですが……立華から謝礼は遠慮するようにと言われています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それはありがたいんですが……"
+     },
+     {
+      "line": "立華から謝礼は遠慮するようにと言われています。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:147",
+    "word": "謝礼",
+    "reading": "しゃれい",
+    "line": "もちろんあなた方への謝礼は別に用意しますから。",
+    "target": "謝礼",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d63935f73ccf"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#83",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いつも山野井さんにはお世話になってますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いつも山野井さんにはお世話になってますから。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "本当ですか？　いやあさすが立華不動産だ！やることが粋だねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本当ですか？　いやあさすが立華不動産だ！"
+     },
+     {
+      "line": "やることが粋だねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "で、問題のビルというのはどちらに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、問題のビルというのはどちらに？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:1372",
+    "word": "粋",
+    "reading": "いき",
+    "line": "やることが粋だねえ。",
+    "target": "粋",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b520234e3fef"
+   }
+  ]
+ },
+ {
+  "box": "01331224#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それをあんたがいつまでも立ち退いてくれないって困ってんですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それをあんたがいつまでも立ち退いてくれない"
+     },
+     {
+      "line": "って困ってんですよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "民法３９５条。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "民法３９５条。",
+      "literal": "Civil Code, Article 395.",
+      "official": "Civil Code, Article 395."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はい？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:150",
+    "word": "民法",
+    "reading": "みんぽう",
+    "line": "民法３９５条。",
+    "target": "民法",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f27d44b07ae8"
+   }
+  ]
+ },
+ {
+  "box": "01331224#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はい？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたも不動産屋なら勉強しな。たとえ抵当権が設定された不動産でも、短期賃貸借の場合、抵当権者に対抗することができる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたも不動産屋なら勉強しな。たとえ抵当権が",
+      "literal": "If you're in real estate, do your homework. Even if a mortgage...",
+      "official": "If you're in real estate, do your homework."
+     },
+     {
+      "line": "設定された不動産でも、短期賃貸借の場合、",
+      "literal": "...even for real estate that's been mortgaged, in the case of a short-term lease,",
+      "official": "In the case of mortgaged property, short-term rental tenants are legally protected from the mortgagee's demands."
+     },
+     {
+      "line": "抵当権者に対抗することができる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "要するに俺は、法律に守られてここにいるんだ……なんなら出るとこ出るか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "要するに俺は、法律に守られてここにいるんだ……"
+     },
+     {
+      "line": "なんなら出るとこ出るか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:151",
+    "word": "抵当権",
+    "reading": "ていとうけん",
+    "line": "あんたも不動産屋なら勉強しな。たとえ抵当権が",
+    "target": "抵当権",
+    "untaught": [
+     "抵当権者",
+     "短期",
+     "賃貸借"
+    ],
+    "taught_in": {
+     "抵当権者": null,
+     "短期": 163,
+     "賃貸借": 164
+    },
+    "key": "fc84808e7a5e"
+   },
+   {
+    "id": "5:314",
+    "word": "短期",
+    "reading": "たんき",
+    "line": "設定された不動産でも、短期賃貸借の場合、",
+    "target": "短期",
+    "untaught": [
+     "抵当権者"
+    ],
+    "taught_in": {
+     "抵当権者": null
+    },
+    "key": "10540ae93242"
+   },
+   {
+    "id": "5:315",
+    "word": "賃貸借",
+    "reading": "ちんたいしゃく",
+    "line": "設定された不動産でも、短期賃貸借の場合、",
+    "target": "賃貸借",
+    "untaught": [
+     "抵当権者"
+    ],
+    "taught_in": {
+     "抵当権者": null
+    },
+    "key": "1c0b5dedde20"
+   }
+  ]
+ },
+ {
+  "box": "01331224#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "要するに俺は、法律に守られてここにいるんだ……なんなら出るとこ出るか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "要するに俺は、法律に守られてここにいるんだ……"
+     },
+     {
+      "line": "なんなら出るとこ出るか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堅いこと言わないでくださいよ。立ち退いてくれるなら引越し費用はこっちで持ちます。ここの物件と同程度のとこをうちでご紹介しますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堅いこと言わないでくださいよ。立ち退いて"
+     },
+     {
+      "line": "くれるなら引越し費用はこっちで持ちます。",
+      "literal": "...if you'll do that, we'll cover your moving costs.",
+      "official": "If you agree to move out, we would be happy to cover your expenses."
+     },
+     {
+      "line": "ここの物件と同程度のとこをうちでご紹介しますよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あのなあ、俺はここが気に入ってんだよ。そうやってなんでも金で解決しようってのは感心しないねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あのなあ、俺はここが気に入ってんだよ。そうやって"
+     },
+     {
+      "line": "なんでも金で解決しようってのは感心しないねえ。",
+      "literal": "Trying to solve everything with money isn't something I admire.",
+      "official": "And I don't take kindly to you thinking you can throw money at me to make me go away."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:152",
+    "word": "費用",
+    "reading": "ひよう",
+    "line": "くれるなら引越し費用はこっちで持ちます。",
+    "target": "費用",
+    "untaught": [
+     "感心",
+     "気に入っ"
+    ],
+    "taught_in": {
+     "感心": 1,
+     "気に入っ": null
+    },
+    "key": "1abbe3a05f2e"
+   }
+  ]
+ },
+ {
+  "box": "01331224#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堅いこと言わないでくださいよ。立ち退いてくれるなら引越し費用はこっちで持ちます。ここの物件と同程度のとこをうちでご紹介しますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堅いこと言わないでくださいよ。立ち退いて"
+     },
+     {
+      "line": "くれるなら引越し費用はこっちで持ちます。",
+      "literal": "...if you'll do that, we'll cover your moving costs.",
+      "official": "If you agree to move out, we would be happy to cover your expenses."
+     },
+     {
+      "line": "ここの物件と同程度のとこをうちでご紹介しますよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あのなあ、俺はここが気に入ってんだよ。そうやってなんでも金で解決しようってのは感心しないねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あのなあ、俺はここが気に入ってんだよ。そうやって"
+     },
+     {
+      "line": "なんでも金で解決しようってのは感心しないねえ。",
+      "literal": "Trying to solve everything with money isn't something I admire.",
+      "official": "And I don't take kindly to you thinking you can throw money at me to make me go away."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立ち退き料目当ての占有屋がよく言うな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立ち退き料目当ての占有屋がよく言うな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:153",
+    "word": "感心",
+    "reading": "かんしん",
+    "line": "なんでも金で解決しようってのは感心しないねえ。",
+    "target": "感心",
+    "untaught": [
+     "気に入っ"
+    ],
+    "taught_in": {
+     "気に入っ": null
+    },
+    "key": "2a15376ea1a1"
+   }
+  ]
+ },
+ {
+  "box": "01331224#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立ち退き料目当ての占有屋がよく言うな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立ち退き料目当ての占有屋がよく言うな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんだよ、占有屋って。てめえ、言いがかりつける気か？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだよ、占有屋って。"
+     },
+     {
+      "line": "てめえ、言いがかりつける気か？",
+      "literal": "You trying to pin false accusations on me?",
+      "official": "Are you slinging baseless accusations at me now?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ねえ辻さん。茶番はよしませんか？新しいオーナーさんとしては、さっさとこんなボロビル転売してひと儲けしたいわけです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ねえ辻さん。茶番はよしませんか？",
+      "literal": "Say, Tsuji-san. Why don't we drop this charade?",
+      "official": "C'mon, Tsuji-san. Let's drop the act."
+     },
+     {
+      "line": "新しいオーナーさんとしては、さっさとこんな"
+     },
+     {
+      "line": "ボロビル転売してひと儲けしたいわけです。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:154",
+    "word": "言いがかり",
+    "reading": "いいがかり",
+    "line": "てめえ、言いがかりつける気か？",
+    "target": "言いがかり",
+    "untaught": [
+     "ボロ",
+     "茶番"
+    ],
+    "taught_in": {
+     "ボロ": null,
+     "茶番": 1
+    },
+    "key": "430195298d29"
+   }
+  ]
+ },
+ {
+  "box": "01331224#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだよ、占有屋って。てめえ、言いがかりつける気か？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだよ、占有屋って。"
+     },
+     {
+      "line": "てめえ、言いがかりつける気か？",
+      "literal": "You trying to pin false accusations on me?",
+      "official": "Are you slinging baseless accusations at me now?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ねえ辻さん。茶番はよしませんか？新しいオーナーさんとしては、さっさとこんなボロビル転売してひと儲けしたいわけです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ねえ辻さん。茶番はよしませんか？",
+      "literal": "Say, Tsuji-san. Why don't we drop this charade?",
+      "official": "C'mon, Tsuji-san. Let's drop the act."
+     },
+     {
+      "line": "新しいオーナーさんとしては、さっさとこんな"
+     },
+     {
+      "line": "ボロビル転売してひと儲けしたいわけです。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんなもんそっちの都合だろ？お前ら下っ端じゃ話になんねえ。そのオーナー連れてこいや、あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなもんそっちの都合だろ？"
+     },
+     {
+      "line": "お前ら下っ端じゃ話になんねえ。"
+     },
+     {
+      "line": "そのオーナー連れてこいや、あ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:155",
+    "word": "茶番",
+    "reading": "ちゃばん",
+    "line": "ねえ辻さん。茶番はよしませんか？",
+    "target": "茶番",
+    "untaught": [
+     "そんな",
+     "ボロ"
+    ],
+    "taught_in": {
+     "そんな": 1122,
+     "ボロ": null
+    },
+    "key": "a10911a25b7e"
+   }
+  ]
+ },
+ {
+  "box": "01331224#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ヤクザ？　何の話かわからねえなあ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ヤクザ？　何の話かわからねえなあ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だから、そんな猿芝居はいらねえってんだよ。部屋に居座るだけが能のチンピラが、でけえ口たたくな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だから、そんな猿芝居はいらねえってんだよ。",
+      "literal": "Like I said, we don't need that monkey show of yours.",
+      "official": "I told you not to bother with your piss-poor performance."
+     },
+     {
+      "line": "部屋に居座るだけが能のチンピラが、"
+     },
+     {
+      "line": "でけえ口たたくな。",
+      "literal": "Don't talk so big.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんだと！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだと！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:156",
+    "word": "猿芝居",
+    "reading": "さるしばい",
+    "line": "だから、そんな猿芝居はいらねえってんだよ。",
+    "target": "猿芝居",
+    "untaught": [
+     "口たたく"
+    ],
+    "taught_in": {
+     "口たたく": 1
+    },
+    "key": "c2214e2490e4"
+   },
+   {
+    "id": "5:157",
+    "word": "口をたたく",
+    "reading": "くちをたたく",
+    "line": "でけえ口たたくな。",
+    "target": "口たたく",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1120
+    },
+    "key": "060ab108459c"
+   }
+  ]
+ },
+ {
+  "box": "01331224#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんたごときにオーナーは出てこねえよ。バックのヤクザに伝えとけ。お前らの交渉相手はこの立華不動産だってな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたごときにオーナーは出てこねえよ。"
+     },
+     {
+      "line": "バックのヤクザに伝えとけ。"
+     },
+     {
+      "line": "お前らの交渉相手はこの立華不動産だってな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……あんま調子に乗んなよ。不動産屋風情が。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……あんま調子に乗んなよ。不動産屋風情が。",
+      "literal": "...Don't get too cocky, you lowly real estate guy.",
+      "official": "You talk an awful big game for a fucking real estate agent."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それじゃ、用件は伝えましたよ、辻さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ、用件は伝えましたよ、辻さん。",
+      "literal": "Well then, I've delivered our message, Tsuji-san.",
+      "official": "You have your message. We're done here, Tsuji-san."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:158",
+    "word": "風情",
+    "reading": "ふぜい",
+    "line": "……あんま調子に乗んなよ。不動産屋風情が。",
+    "target": "風情",
+    "untaught": [
+     "用件"
+    ],
+    "taught_in": {
+     "用件": 1
+    },
+    "key": "d069a3d62469"
+   }
+  ]
+ },
+ {
+  "box": "01331224#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……あんま調子に乗んなよ。不動産屋風情が。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……あんま調子に乗んなよ。不動産屋風情が。",
+      "literal": "...Don't get too cocky, you lowly real estate guy.",
+      "official": "You talk an awful big game for a fucking real estate agent."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それじゃ、用件は伝えましたよ、辻さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ、用件は伝えましたよ、辻さん。",
+      "literal": "Well then, I've delivered our message, Tsuji-san.",
+      "official": "You have your message. We're done here, Tsuji-san."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:159",
+    "word": "用件",
+    "reading": "ようけん",
+    "line": "それじゃ、用件は伝えましたよ、辻さん。",
+    "target": "用件",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0763db777d65"
+   }
+  ]
+ },
+ {
+  "box": "01331234#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ。後でご紹介しますよ。なかなか可愛い子ですから、桐生さんも気に入ると思います。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。後でご紹介しますよ。"
+     },
+     {
+      "line": "なかなか可愛い子ですから、桐生さんも"
+     },
+     {
+      "line": "気に入ると思います。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……ではすみませんが、掃除が終わるまでの間、外で少し時間でも潰していてください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ではすみませんが、掃除が終わるまでの間、"
+     },
+     {
+      "line": "外で少し時間でも潰していてください。",
+      "literal": "Please go kill some time outside for a bit.",
+      "official": "So, can I ask you to step out for a bit while I get the office put together?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "分かった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:161",
+    "word": "潰す",
+    "reading": "つぶす",
+    "line": "外で少し時間でも潰していてください。",
+    "target": "潰していてください",
+    "untaught": [
+     "気に入る"
+    ],
+    "taught_in": {
+     "気に入る": null
+    },
+    "key": "2ebfca18180e"
+   }
+  ]
+ },
+ {
+  "box": "01331234#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや、それは別にかまわん。……それより、大丈夫なのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、それは別にかまわん。"
+     },
+     {
+      "line": "……それより、大丈夫なのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ええ。おかげさまで。大した傷じゃないですよ。はは……　いててて……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。おかげさまで。大した傷じゃないですよ。"
+     },
+     {
+      "line": "はは……　いててて……",
+      "literal": "Haha... ow, ow, ow...",
+      "official": "Haha-- Ohhh, that's tender..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "しかし……　一体、どうしたというんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし……　一体、どうしたというんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:162",
+    "word": "いてる",
+    "reading": "いてる",
+    "line": "はは……　いててて……",
+    "target": "いててて",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "bd63cfd75a1e"
+   }
+  ]
+ },
+ {
+  "box": "01331234#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "実は、うちを潰そうとしている連中がいましてね。そいつらの要求を断り続けていたら、やられちゃって。ハハハ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "実は、うちを潰そうとしている連中がいましてね。"
+     },
+     {
+      "line": "そいつらの要求を断り続けていたら、"
+     },
+     {
+      "line": "やられちゃって。ハハハ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたを潰そうとしている連中……もしかして、娯楽王とか何とかいう奴らか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたを潰そうとしている連中……"
+     },
+     {
+      "line": "もしかして、娯楽王とか何とかいう奴らか？",
+      "literal": "Could it be those guys, the Leisure King or whatever he's called?",
+      "official": "They're not related to someone called the Leisure King, are they?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "え？　……桐生さん、どうしてそれを？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　……桐生さん、どうしてそれを？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:163",
+    "word": "娯楽",
+    "reading": "ごらく",
+    "line": "もしかして、娯楽王とか何とかいう奴らか？",
+    "target": "娯楽",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4900ebb8a5cd"
+   }
+  ]
+ },
+ {
+  "box": "01331234#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？　……桐生さん、どうしてそれを？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　……桐生さん、どうしてそれを？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さっき、向かう途中で絡まれてな。……山野井を消すだの殴っただの、物騒なことを言っていたから、もしやと思ったんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっき、向かう途中で絡まれてな。"
+     },
+     {
+      "line": "……山野井を消すだの殴っただの、物騒なことを",
+      "literal": "...He was saying dangerous stuff, about getting rid of Yamanoi and beating him up,",
+      "official": "He was talking about driving you out, beating you down... Rough stuff."
+     },
+     {
+      "line": "言っていたから、もしやと思ったんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうですか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうですか……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:164",
+    "word": "物騒",
+    "reading": "ぶっそう",
+    "line": "……山野井を消すだの殴っただの、物騒なことを",
+    "target": "物騒",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7cadc34d6d55"
+   }
+  ]
+ },
+ {
+  "box": "01331234#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……一体なんなんだ、あの娯楽王ってのは？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……一体なんなんだ、あの娯楽王ってのは？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「娯楽王」……　パチンコ経営をはじめとした娯楽産業で成り上がった億万長者です。「ファイブビリオネア」のひとりと言われています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「娯楽王」……　パチンコ経営をはじめとした"
+     },
+     {
+      "line": "娯楽産業で成り上がった億万長者です。",
+      "literal": "He's a billionaire who rose to the top through the entertainment industry.",
+      "official": "The Leisure King is a tycoon who made his fortune running pachinko parlors and other attractions."
+     },
+     {
+      "line": "「ファイブビリオネア」のひとりと言われています。",
+      "literal": "He's said to be one of the \"Five Billionaires.\"",
+      "official": "Now he's one of the Five Billionaires."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ファイブビリオネア……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ファイブビリオネア……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:165",
+    "word": "ファイブ",
+    "reading": "ファイブ",
+    "line": "「ファイブビリオネア」のひとりと言われています。",
+    "target": "ファイブ",
+    "untaught": [
+     "成り上がっ",
+     "王",
+     "産業"
+    ],
+    "taught_in": {
+     "成り上がっ": 152,
+     "王": null,
+     "産業": 151
+    },
+    "key": "d8ae0a5a2ff2"
+   },
+   {
+    "id": "5:317",
+    "word": "産業",
+    "reading": "さんぎょう",
+    "line": "娯楽産業で成り上がった億万長者です。",
+    "target": "産業",
+    "untaught": [
+     "王"
+    ],
+    "taught_in": {
+     "王": null
+    },
+    "key": "e0a50cbd6c49"
+   },
+   {
+    "id": "5:318",
+    "word": "成り上がる",
+    "reading": "なりあがる",
+    "line": "娯楽産業で成り上がった億万長者です。",
+    "target": "成り上がった",
+    "untaught": [
+     "王"
+    ],
+    "taught_in": {
+     "王": null
+    },
+    "key": "d7526b828a78"
+   }
+  ]
+ },
+ {
+  "box": "01331234#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今、神室町で最も多くの金を動かしていると言われる５人の億万長者の総称です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、神室町で最も多くの金を動かしていると"
+     },
+     {
+      "line": "言われる５人の億万長者の総称です。",
+      "literal": "It's the collective name for five billionaires who are said to...",
+      "official": "A group of five men. Between them, it's said they move more money around Kamurocho than anyone else."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「娯楽王」の他にも「風俗王」「電脳王」「賭博王」「芸能王」と呼ばれる億万長者達が、神室町の物件に次々と手を付け始めているんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「娯楽王」の他にも「風俗王」「電脳王」「賭博王」",
+      "literal": "Besides the \"Leisure King,\" there's the \"Pleasure King,\" the \"Electronics King,\" the \"Gambling King,\"",
+      "official": "There's the Leisure King, the Pleasure King, the Electronics King, the Gambling King,"
+     },
+     {
+      "line": "「芸能王」と呼ばれる億万長者達が、",
+      "literal": "and the \"Media King\" - these billionaires",
+      "official": "and the Media King."
+     },
+     {
+      "line": "神室町の物件に次々と手を付け始めているんです。",
+      "literal": "have started getting their hands on one Kamurocho property after another.",
+      "official": "They've been snatching up every property in Kamurocho they can."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その圧倒的な資金力と、金をバラ撒いて従えた悪い連中たちを使った圧力と暴力でね……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その圧倒的な資金力と、金をバラ撒いて従えた",
+      "literal": "With their overwhelming financial power, and the men they've brought under their control by throwing money around,",
+      "official": "And when their overwhelming capital can't seal a deal, they use violence and extortion through the thugs they've bought."
+     },
+     {
+      "line": "悪い連中たちを使った圧力と暴力でね……",
+      "literal": "Through pressure and violence, using bad people...",
+      "official": "they use violence and extortion through the thugs they've bought."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:166",
+    "word": "電脳",
+    "reading": "でんのう",
+    "line": "「娯楽王」の他にも「風俗王」「電脳王」「賭博王」",
+    "target": "電脳",
+    "untaught": [
+     "バラ",
+     "圧倒的",
+     "圧力",
+     "従え",
+     "撒い",
+     "次々",
+     "総称",
+     "資金力"
+    ],
+    "taught_in": {
+     "バラ": 153,
+     "圧倒的": 152,
+     "圧力": 3,
+     "従え": 154,
+     "撒い": null,
+     "次々": 2,
+     "総称": 95,
+     "資金力": null
+    },
+    "key": "823d13313ee1"
+   },
+   {
+    "id": "5:167",
+    "word": "長者",
+    "reading": "ちょうじゃ",
+    "line": "「芸能王」と呼ばれる億万長者達が、",
+    "target": "長者",
+    "untaught": [
+     "バラ",
+     "圧倒的",
+     "圧力",
+     "従え",
+     "撒い",
+     "次々",
+     "総称",
+     "資金力"
+    ],
+    "taught_in": {
+     "バラ": 152,
+     "圧倒的": 151,
+     "圧力": 2,
+     "従え": 153,
+     "撒い": null,
+     "次々": 1,
+     "総称": 94,
+     "資金力": null
+    },
+    "key": "c83424e9181f"
+   },
+   {
+    "id": "5:168",
+    "word": "次々",
+    "reading": "つぎつぎ",
+    "line": "神室町の物件に次々と手を付け始めているんです。",
+    "target": "次々",
+    "untaught": [
+     "バラ",
+     "圧倒的",
+     "圧力",
+     "従え",
+     "撒い",
+     "王",
+     "総称",
+     "資金力"
+    ],
+    "taught_in": {
+     "バラ": 151,
+     "圧倒的": 150,
+     "圧力": 1,
+     "従え": 152,
+     "撒い": null,
+     "王": null,
+     "総称": 93,
+     "資金力": null
+    },
+    "key": "c12b65d77451"
+   }
+  ]
+ },
+ {
+  "box": "01331234#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「娯楽王」の他にも「風俗王」「電脳王」「賭博王」「芸能王」と呼ばれる億万長者達が、神室町の物件に次々と手を付け始めているんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「娯楽王」の他にも「風俗王」「電脳王」「賭博王」",
+      "literal": "Besides the \"Leisure King,\" there's the \"Pleasure King,\" the \"Electronics King,\" the \"Gambling King,\"",
+      "official": "There's the Leisure King, the Pleasure King, the Electronics King, the Gambling King,"
+     },
+     {
+      "line": "「芸能王」と呼ばれる億万長者達が、",
+      "literal": "and the \"Media King\" - these billionaires",
+      "official": "and the Media King."
+     },
+     {
+      "line": "神室町の物件に次々と手を付け始めているんです。",
+      "literal": "have started getting their hands on one Kamurocho property after another.",
+      "official": "They've been snatching up every property in Kamurocho they can."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その圧倒的な資金力と、金をバラ撒いて従えた悪い連中たちを使った圧力と暴力でね……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その圧倒的な資金力と、金をバラ撒いて従えた",
+      "literal": "With their overwhelming financial power, and the men they've brought under their control by throwing money around,",
+      "official": "And when their overwhelming capital can't seal a deal, they use violence and extortion through the thugs they've bought."
+     },
+     {
+      "line": "悪い連中たちを使った圧力と暴力でね……",
+      "literal": "Through pressure and violence, using bad people...",
+      "official": "they use violence and extortion through the thugs they've bought."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんなやつらがいたのか。知らなかった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなやつらがいたのか。"
+     },
+     {
+      "line": "知らなかった……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:169",
+    "word": "圧力",
+    "reading": "あつりょく",
+    "line": "悪い連中たちを使った圧力と暴力でね……",
+    "target": "圧力",
+    "untaught": [
+     "そんな",
+     "バラ",
+     "圧倒的",
+     "従え",
+     "撒い",
+     "王",
+     "資金力"
+    ],
+    "taught_in": {
+     "そんな": 1108,
+     "バラ": 150,
+     "圧倒的": 149,
+     "従え": 151,
+     "撒い": null,
+     "王": null,
+     "資金力": null
+    },
+    "key": "1c232ff9eb7b"
+   },
+   {
+    "id": "5:319",
+    "word": "圧倒的",
+    "reading": "あっとうてき",
+    "line": "その圧倒的な資金力と、金をバラ撒いて従えた",
+    "target": "圧倒的",
+    "untaught": [
+     "そんな",
+     "王"
+    ],
+    "taught_in": {
+     "そんな": 959,
+     "王": null
+    },
+    "key": "5882820eb554"
+   },
+   {
+    "id": "5:320",
+    "word": "バラ",
+    "reading": "ばら",
+    "line": "その圧倒的な資金力と、金をバラ撒いて従えた",
+    "target": "バラ",
+    "untaught": [
+     "そんな",
+     "王"
+    ],
+    "taught_in": {
+     "そんな": 958,
+     "王": null
+    },
+    "key": "07521eefe708"
+   },
+   {
+    "id": "5:321",
+    "word": "従える",
+    "reading": "したがえる",
+    "line": "その圧倒的な資金力と、金をバラ撒いて従えた",
+    "target": "従えた",
+    "untaught": [
+     "そんな",
+     "王"
+    ],
+    "taught_in": {
+     "そんな": 957,
+     "王": null
+    },
+    "key": "46ff9090f768"
+   }
+  ]
+ },
+ {
+  "box": "01331234#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんなやつらがいたのか。知らなかった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなやつらがいたのか。"
+     },
+     {
+      "line": "知らなかった……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "彼ら５人は、神室町を５つのエリアに分け、それぞれを自分のものにしようとしています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼ら５人は、神室町を５つのエリアに分け、",
+      "literal": "The five of them divided Kamurocho into five areas,",
+      "official": "The lot of them have sliced Kamurocho up into five areas, each dominion claimed by its respective king."
+     },
+     {
+      "line": "それぞれを自分のものにしようとしています。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "うちに目を付けている娯楽王は、その中のひとつである、この天下一通りエリアを手に入れようとしている、というわけです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うちに目を付けている娯楽王は、"
+     },
+     {
+      "line": "その中のひとつである、この天下一通りエリアを"
+     },
+     {
+      "line": "手に入れようとしている、というわけです。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:170",
+    "word": "エリア",
+    "reading": "エリア",
+    "line": "彼ら５人は、神室町を５つのエリアに分け、",
+    "target": "エリア",
+    "untaught": [
+     "そんな",
+     "王"
+    ],
+    "taught_in": {
+     "そんな": 1107,
+     "王": null
+    },
+    "key": "0cc40d7becdf"
+   }
+  ]
+ },
+ {
+  "box": "01331234#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "私も多少ですが、この辺りの有力な物件を所有していますから、娯楽王はそれを狙って、私を……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私も多少ですが、この辺りの有力な物件を",
+      "literal": "I too own a few, if only a few, of the prime properties around here",
+      "official": "I have a few key holdings in the area, you see."
+     },
+     {
+      "line": "所有していますから、",
+      "literal": "Since I own it,",
+      "official": null
+     },
+     {
+      "line": "娯楽王はそれを狙って、私を……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なるほどな。奴らの狙いは、あんた自身ではなく、あんたの所有する物件、ということか……しかし、なぜ連中はそんなに物件を欲しがるんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。奴らの狙いは、あんた自身ではなく、"
+     },
+     {
+      "line": "あんたの所有する物件、ということか……"
+     },
+     {
+      "line": "しかし、なぜ連中はそんなに物件を欲しがるんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "つまるところ、金儲けです。……マネーゲームを楽しむためですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまるところ、金儲けです。"
+     },
+     {
+      "line": "……マネーゲームを楽しむためですよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:1373",
+    "word": "自身",
+    "reading": "じしん",
+    "line": "なるほどな。奴らの狙いは、あんた自身ではなく、",
+    "target": "自身",
+    "untaught": [
+     "しかし",
+     "つまる",
+     "マネーゲーム",
+     "多少",
+     "所有",
+     "有力",
+     "王"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "つまる": null,
+     "マネーゲーム": null,
+     "多少": 150,
+     "所有": 1,
+     "有力": 151,
+     "王": null
+    },
+    "key": "dd1cda682e01"
+   }
+  ]
+ },
+ {
+  "box": "01331234#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "うちに目を付けている娯楽王は、その中のひとつである、この天下一通りエリアを手に入れようとしている、というわけです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うちに目を付けている娯楽王は、"
+     },
+     {
+      "line": "その中のひとつである、この天下一通りエリアを"
+     },
+     {
+      "line": "手に入れようとしている、というわけです。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私も多少ですが、この辺りの有力な物件を所有していますから、娯楽王はそれを狙って、私を……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私も多少ですが、この辺りの有力な物件を",
+      "literal": "I too own a few, if only a few, of the prime properties around here",
+      "official": "I have a few key holdings in the area, you see."
+     },
+     {
+      "line": "所有していますから、",
+      "literal": "Since I own it,",
+      "official": null
+     },
+     {
+      "line": "娯楽王はそれを狙って、私を……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほどな。奴らの狙いは、あんた自身ではなく、あんたの所有する物件、ということか……しかし、なぜ連中はそんなに物件を欲しがるんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。奴らの狙いは、あんた自身ではなく、"
+     },
+     {
+      "line": "あんたの所有する物件、ということか……"
+     },
+     {
+      "line": "しかし、なぜ連中はそんなに物件を欲しがるんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:1367",
+    "word": "所有",
+    "reading": "しょゆう",
+    "line": "所有していますから、",
+    "target": "所有",
+    "untaught": [
+     "しかし",
+     "多少",
+     "有力",
+     "王"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "多少": 149,
+     "有力": 150,
+     "王": null
+    },
+    "key": "eae41be06a2a"
+   },
+   {
+    "id": "5:322",
+    "word": "多少",
+    "reading": "たしょう",
+    "line": "私も多少ですが、この辺りの有力な物件を",
+    "target": "多少",
+    "untaught": [
+     "しかし",
+     "王"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "王": null
+    },
+    "key": "8a0a5809cb6c"
+   },
+   {
+    "id": "5:323",
+    "word": "有力",
+    "reading": "ゆうりょく",
+    "line": "私も多少ですが、この辺りの有力な物件を",
+    "target": "有力",
+    "untaught": [
+     "しかし",
+     "王"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "王": null
+    },
+    "key": "6c7eae2910c1"
+   }
+  ]
+ }
+]

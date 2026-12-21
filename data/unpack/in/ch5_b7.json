@@ -1,0 +1,1889 @@
+[
+ {
+  "box": "01331234#66",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フフ。昔、ちょっとね……　詳しくは言えないが、ひとつだけ言えるとしたら……　風間さんは、私がこの世で最も信頼している男だということです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ。昔、ちょっとね……　詳しくは言えないが、"
+     },
+     {
+      "line": "ひとつだけ言えるとしたら……　風間さんは、"
+     },
+     {
+      "line": "私がこの世で最も信頼している男だということです。",
+      "literal": "That he is the man I trust most in this world.",
+      "official": "Kazama-san is the man I trust most in this world."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そんな風間さんを慕う、昔の彼にそっくりの、ギラギラとした、しかし綺麗な目をしている男になら、私の全てを託してみてもいいかな、と思いましてね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな風間さんを慕う、昔の彼にそっくりの、",
+      "literal": "A man who looks up to Kazama-san and is the spitting image of him in his younger days,",
+      "official": "a man who respects him, and who so closely resembles him in his youth."
+     },
+     {
+      "line": "ギラギラとした、しかし綺麗な目をしている男になら、",
+      "literal": "a man with fierce, glaring, yet clear eyes,",
+      "official": "You have his clear eyes and piercing gaze."
+     },
+     {
+      "line": "私の全てを託してみてもいいかな、と思いましてね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……お願いできませんか、桐生さん。今の神室町には、あなたのような男が必要なんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お願いできませんか、桐生さん。"
+     },
+     {
+      "line": "今の神室町には、あなたのような男が必要なんです。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:200",
+    "word": "そっくり",
+    "reading": "そっくり",
+    "line": "そんな風間さんを慕う、昔の彼にそっくりの、",
+    "target": "そっくり",
+    "untaught": [
+     "しかし",
+     "ギラギラ"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "ギラギラ": 1
+    },
+    "key": "8022d9c6e855"
+   },
+   {
+    "id": "5:201",
+    "word": "ギラギラ",
+    "reading": "ギラギラ",
+    "line": "ギラギラとした、しかし綺麗な目をしている男になら、",
+    "target": "ギラギラ",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1070
+    },
+    "key": "01153f4f33a3"
+   }
+  ]
+ },
+ {
+  "box": "01331234#69",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……分かった。そこまで言うなら、勉強のつもりでやらせてもらおう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……分かった。そこまで言うなら、"
+     },
+     {
+      "line": "勉強のつもりでやらせてもらおう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ただ……　失敗しても、恨みっこなしだぜ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ……　失敗しても、恨みっこなしだぜ？",
+      "literal": "But... if I fail, no hard feelings, right?",
+      "official": "Just... don't blame me if everything falls apart."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もちろん。ひとつ、よろしくお願いしますよ。桐生さん……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん。"
+     },
+     {
+      "line": "ひとつ、よろしくお願いしますよ。桐生さん……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:202",
+    "word": "恨みっこなし",
+    "reading": "うらみっこなし",
+    "line": "ただ……　失敗しても、恨みっこなしだぜ？",
+    "target": "恨みっこなし",
+    "untaught": [],
+    "taught_in": {},
+    "key": "572e06627b81"
+   }
+  ]
+ },
+ {
+  "box": "01331237#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "セレナ……　ここやな。錦山がよく飲んどるいうんは……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（セレナ……　ここやな。"
+     },
+     {
+      "line": "錦山がよく飲んどるいうんは……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ここにおらんかったら、話は振り出しに戻る。何が何でも桐生の居場所を掴まんと……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ここにおらんかったら、話は振り出しに戻る。",
+      "literal": "If he's not here, we're back to square one.",
+      "official": "(If he ain't in here, it's back to square one.)"
+     },
+     {
+      "line": "何が何でも桐生の居場所を掴まんと……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "…………よし、行くで！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（…………よし、行くで！）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:203",
+    "word": "振り出し",
+    "reading": "ふりだし",
+    "line": "ここにおらんかったら、話は振り出しに戻る。",
+    "target": "振り出し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c0d2de0ea0e0"
+   }
+  ]
+ },
+ {
+  "box": "01331237#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "セレナ、か……　ここのママなら俺を匿ってくれるかもしれない……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（セレナ、か……　ここのママなら"
+     },
+     {
+      "line": "俺を匿ってくれるかもしれない……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だが、俺が行けば危険に晒される。迷惑をかけるわけにはいかねえ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（だが、俺が行けば危険に晒される。",
+      "literal": "But if I go, she'll be exposed to danger.",
+      "official": "(But if I go, I'm putting her in danger.)"
+     },
+     {
+      "line": "迷惑をかけるわけにはいかねえ）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まずは山野井から経営の説明を聞かなくては……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（まずは山野井から"
+     },
+     {
+      "line": "経営の説明を聞かなくては……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:204",
+    "word": "晒す",
+    "reading": "さらす",
+    "line": "だが、俺が行けば危険に晒される。",
+    "target": "晒される",
+    "untaught": [
+     "ママ"
+    ],
+    "taught_in": {
+     "ママ": null
+    },
+    "key": "9b9c3e75d2ce"
+   }
+  ]
+ },
+ {
+  "box": "01331239#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうよ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうよ……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "錦山クン、すごい！　プロみたいだったわ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦山クン、すごい！　プロみたいだったわ！",
+      "literal": "Nishikiyama-kun, that was amazing! You were like a pro!",
+      "official": "Amazing, Nishikiyama-kun! You sounded like a pro!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だろ？　だろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だろ？　だろ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:205",
+    "word": "プロ",
+    "reading": "プロ",
+    "line": "錦山クン、すごい！　プロみたいだったわ！",
+    "target": "プロ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "023128635ba3"
+   }
+  ]
+ },
+ {
+  "box": "01331239#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、しょうがねぇからノッてやっただけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、しょうがねぇからノッてやっただけだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ったく、素直じゃねぇなぁ。本当はお前も歌いたいんじゃねえのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ったく、素直じゃねぇなぁ。",
+      "literal": "Jeez, you just can't be honest, can you?",
+      "official": "Riiight. You're so full of it."
+     },
+     {
+      "line": "本当はお前も歌いたいんじゃねえのか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんなわけないだろう。ったく……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなわけないだろう。ったく……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:206",
+    "word": "素直",
+    "reading": "すなお",
+    "line": "ったく、素直じゃねぇなぁ。",
+    "target": "素直",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1065
+    },
+    "key": "99ed85bb141c"
+   }
+  ]
+ },
+ {
+  "box": "01331239#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんなわけないだろう。ったく……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなわけないだろう。ったく……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前さぁ、もっとなんとかできないわけ？合いの手を入れるなら入れる、入れないなら入れない。中途半端なんだよなぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前さぁ、もっとなんとかできないわけ？"
+     },
+     {
+      "line": "合いの手を入れるなら入れる、",
+      "literal": "If you're going to chime in, then chime in,",
+      "official": "If you're going to clap along, just DO IT."
+     },
+     {
+      "line": "入れないなら入れない。中途半端なんだよなぁ！",
+      "literal": "and if you're not, then don't. You're so half-assed about it!",
+      "official": "If not, then don't bother at all. You're so half-assed about it!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "チッ、うるせぇなぁ……お前の歌が下手くそなんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、うるせぇなぁ……"
+     },
+     {
+      "line": "お前の歌が下手くそなんだよ。",
+      "literal": "It's because your singing is lousy.",
+      "official": "How am I supposed to get into it when you're practically tone-deaf?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:207",
+    "word": "合いの手",
+    "reading": "あいのて",
+    "line": "合いの手を入れるなら入れる、",
+    "target": "合いの手",
+    "untaught": [
+     "そんな",
+     "下手くそ",
+     "中途半端"
+    ],
+    "taught_in": {
+     "そんな": 1064,
+     "下手くそ": 2,
+     "中途半端": 1
+    },
+    "key": "90b60516074b"
+   },
+   {
+    "id": "5:208",
+    "word": "中途半端",
+    "reading": "ちゅうとはんぱ",
+    "line": "入れないなら入れない。中途半端なんだよなぁ！",
+    "target": "中途半端",
+    "untaught": [
+     "そんな",
+     "下手くそ"
+    ],
+    "taught_in": {
+     "そんな": 1063,
+     "下手くそ": 1
+    },
+    "key": "3d63c779f8b1"
+   }
+  ]
+ },
+ {
+  "box": "01331239#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前さぁ、もっとなんとかできないわけ？合いの手を入れるなら入れる、入れないなら入れない。中途半端なんだよなぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前さぁ、もっとなんとかできないわけ？"
+     },
+     {
+      "line": "合いの手を入れるなら入れる、",
+      "literal": "If you're going to chime in, then chime in,",
+      "official": "If you're going to clap along, just DO IT."
+     },
+     {
+      "line": "入れないなら入れない。中途半端なんだよなぁ！",
+      "literal": "and if you're not, then don't. You're so half-assed about it!",
+      "official": "If not, then don't bother at all. You're so half-assed about it!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "チッ、うるせぇなぁ……お前の歌が下手くそなんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、うるせぇなぁ……"
+     },
+     {
+      "line": "お前の歌が下手くそなんだよ。",
+      "literal": "It's because your singing is lousy.",
+      "official": "How am I supposed to get into it when you're practically tone-deaf?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あっ、俺のせいにする？それじゃお前歌ってみろよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あっ、俺のせいにする？"
+     },
+     {
+      "line": "それじゃお前歌ってみろよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:209",
+    "word": "下手くそ",
+    "reading": "へたくそ",
+    "line": "お前の歌が下手くそなんだよ。",
+    "target": "下手くそ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "031692e8e094"
+   }
+  ]
+ },
+ {
+  "box": "01331239#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや、だから俺は歌わねぇって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、だから俺は歌わねぇって……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それにしても尾田ってヤツ、ホントに遅いな。お前の話を聞く限り、そんなルーズなヤツとも思えねぇけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それにしても尾田ってヤツ、ホントに遅いな。"
+     },
+     {
+      "line": "お前の話を聞く限り、そんなルーズなヤツとも",
+      "literal": "From what you've told me, he doesn't seem like such a sloppy guy,",
+      "official": "From how you talk about him, he doesn't seem like the flaky type."
+     },
+     {
+      "line": "思えねぇけどな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ホントね。事故にでも遭ったんじゃないかしら……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホントね。事故にでも遭ったんじゃないかしら……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:210",
+    "word": "ルーズ",
+    "reading": "ルーズ",
+    "line": "お前の話を聞く限り、そんなルーズなヤツとも",
+    "target": "ルーズ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4e2fb9cf86d9"
+   }
+  ]
+ },
+ {
+  "box": "01331239#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうする？　もう１杯呑むか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうする？　もう１杯呑むか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや、待つよ。先輩を放っといて、俺だけ出来上がっちまうわけにもいかないからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、待つよ。先輩を放っといて、"
+     },
+     {
+      "line": "俺だけ出来上がっちまうわけにもいかないからな。",
+      "literal": "I can't go getting drunk all by myself.",
+      "official": "Would be rude to get plastered on my own before the guy who's buying even shows up."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お？　なんだよ、お前も少しはサラリーマンっぽくなってきたじゃねぇか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お？　なんだよ、お前も少しは"
+     },
+     {
+      "line": "サラリーマンっぽくなってきたじゃねぇか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:212",
+    "word": "出来上がる",
+    "reading": "できあがる",
+    "line": "俺だけ出来上がっちまうわけにもいかないからな。",
+    "target": "出来上がっちまう",
+    "untaught": [
+     "放っ"
+    ],
+    "taught_in": {
+     "放っ": null
+    },
+    "key": "1fd8624c2bd4"
+   }
+  ]
+ },
+ {
+  "box": "01331239#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お？　なんだよ、お前も少しはサラリーマンっぽくなってきたじゃねぇか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お？　なんだよ、お前も少しは"
+     },
+     {
+      "line": "サラリーマンっぽくなってきたじゃねぇか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これくらいで何言ってんだ。ただのマナー。常識だろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これくらいで何言ってんだ。"
+     },
+     {
+      "line": "ただのマナー。常識だろ。",
+      "literal": "It's just manners. Common sense, right?",
+      "official": "It's just basic manners. Common courtesy."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その常識がねぇのがお前だったろうが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その常識がねぇのがお前だったろうが。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:213",
+    "word": "常識",
+    "reading": "じょうしき",
+    "line": "ただのマナー。常識だろ。",
+    "target": "常識",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c5e3294c0c0c"
+   }
+  ]
+ },
+ {
+  "box": "01331239#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "チッ、しょうがねぇなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、しょうがねぇなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よし、そうと決まれば善は急げだ。ミュージックスタート！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よし、そうと決まれば善は急げだ。",
+      "literal": "All right, now that that's settled, no time like the present.",
+      "official": "Sweet! In that case, let's get right to it!"
+     },
+     {
+      "line": "ミュージックスタート！",
+      "literal": "Music, start!",
+      "official": "Music, START!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、それにしても……　奇遇だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、それにしても……　奇遇だな。",
+      "literal": "Heh, but anyway... what a coincidence.",
+      "official": "Heh, talk about surprises. What are the odds?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:214",
+    "word": "善",
+    "reading": "ぜん",
+    "line": "よし、そうと決まれば善は急げだ。",
+    "target": "善",
+    "untaught": [
+     "ミュージック",
+     "奇遇"
+    ],
+    "taught_in": {
+     "ミュージック": 1,
+     "奇遇": 2
+    },
+    "key": "00193dd25983"
+   },
+   {
+    "id": "5:215",
+    "word": "ミュージック",
+    "reading": "ミュージック",
+    "line": "ミュージックスタート！",
+    "target": "ミュージック",
+    "untaught": [
+     "奇遇"
+    ],
+    "taught_in": {
+     "奇遇": 1
+    },
+    "key": "d21a3f046e69"
+   }
+  ]
+ },
+ {
+  "box": "01331239#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "よし、そうと決まれば善は急げだ。ミュージックスタート！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よし、そうと決まれば善は急げだ。",
+      "literal": "All right, now that that's settled, no time like the present.",
+      "official": "Sweet! In that case, let's get right to it!"
+     },
+     {
+      "line": "ミュージックスタート！",
+      "literal": "Music, start!",
+      "official": "Music, START!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、それにしても……　奇遇だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、それにしても……　奇遇だな。",
+      "literal": "Heh, but anyway... what a coincidence.",
+      "official": "Heh, talk about surprises. What are the odds?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。お前はよく来るのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。お前はよく来るのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:216",
+    "word": "奇遇",
+    "reading": "きぐう",
+    "line": "フッ、それにしても……　奇遇だな。",
+    "target": "奇遇",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e44975b59072"
+   }
+  ]
+ },
+ {
+  "box": "01331239#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まあな。組の兄貴たちもまだこの店は知らねえ。落ち着いて飲めるんでな、そのうちお前も誘おうと思ってた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあな。組の兄貴たちもまだこの店は知らねえ。"
+     },
+     {
+      "line": "落ち着いて飲めるんでな、そのうちお前も誘おうと"
+     },
+     {
+      "line": "思ってた。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なら、ちょうど手間が省けたな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なら、ちょうど手間が省けたな。",
+      "literal": "Then that saves me the trouble.",
+      "official": "Guess I saved you the trouble."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そういや、お前さっき待ち合わせって言ってたか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういや、お前さっき待ち合わせ"
+     },
+     {
+      "line": "って言ってたか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:217",
+    "word": "省く",
+    "reading": "はぶく",
+    "line": "なら、ちょうど手間が省けたな。",
+    "target": "省けた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "18d3cdb53ca4"
+   }
+  ]
+ },
+ {
+  "box": "01331239#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、もともと尾田におごられる予定だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、もともと尾田におごられる予定だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんだ。あまり上客じゃないみたいね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ。あまり上客じゃないみたいね。",
+      "literal": "Oh. Seems you're not exactly prized customers.",
+      "official": "Uh oh. I'm not getting the sense you're a big spender."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なぁに、俺たちはこれからの人間だからよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なぁに、俺たちはこれからの人間だからよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:218",
+    "word": "上客",
+    "reading": "じょうきゃく",
+    "line": "なんだ。あまり上客じゃないみたいね。",
+    "target": "上客",
+    "untaught": [],
+    "taught_in": {},
+    "key": "86331a15b882"
+   }
+  ]
+ },
+ {
+  "box": "01331239#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そこはせめて兄貴みたいって言ってやれよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そこはせめて兄貴みたいって言ってやれよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフ、失言ね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ、失言ね。",
+      "literal": "Heh, slip of the tongue.",
+      "official": "Haha, my mistake."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:219",
+    "word": "失言",
+    "reading": "しつげん",
+    "line": "フフ、失言ね。",
+    "target": "失言",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7dbb5e926dc0"
+   }
+  ]
+ },
+ {
+  "box": "013315b5#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ん……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ん……？）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "自分の物件なんてもうほとんど残ってない状態なのに、あれだけ圧力かけられても、まだ抗うとは。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自分の物件なんてもうほとんど残ってない"
+     },
+     {
+      "line": "状態なのに、あれだけ圧力かけられても、",
+      "literal": "...in that state, and even with all that pressure put on him,",
+      "official": "Barely any properties left to his name, and the old cuss still won't back down, even with all the \"encouragement\" you've given him."
+     },
+     {
+      "line": "まだ抗うとは。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まったくだ。しかし、今回は体にみっちり教え込んでやったからな。いい加減、次は落ちるだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まったくだ。しかし、今回は体にみっちり",
+      "literal": "You said it. But this time, I made sure his body",
+      "official": "You said it. I'm hoping a few bruised ribs will serve as a reminder the next time he forgets his place."
+     },
+     {
+      "line": "教え込んでやったからな。",
+      "literal": "learned the lesson thoroughly.",
+      "official": "I'm hoping a few bruised ribs will serve as a reminder the next time he forgets his place."
+     },
+     {
+      "line": "いい加減、次は落ちるだろう。",
+      "literal": "Surely he'll finally give in next time.",
+      "official": "Though my bet is, there won't be a next time."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:220",
+    "word": "状態",
+    "reading": "じょうたい",
+    "line": "状態なのに、あれだけ圧力かけられても、",
+    "target": "状態",
+    "untaught": [
+     "しかし",
+     "みっちり",
+     "教え込ん"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "みっちり": 1,
+     "教え込ん": 2
+    },
+    "key": "ec37ad0fa9b5"
+   }
+  ]
+ },
+ {
+  "box": "013315b5#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "自分の物件なんてもうほとんど残ってない状態なのに、あれだけ圧力かけられても、まだ抗うとは。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自分の物件なんてもうほとんど残ってない"
+     },
+     {
+      "line": "状態なのに、あれだけ圧力かけられても、",
+      "literal": "...in that state, and even with all that pressure put on him,",
+      "official": "Barely any properties left to his name, and the old cuss still won't back down, even with all the \"encouragement\" you've given him."
+     },
+     {
+      "line": "まだ抗うとは。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まったくだ。しかし、今回は体にみっちり教え込んでやったからな。いい加減、次は落ちるだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まったくだ。しかし、今回は体にみっちり",
+      "literal": "You said it. But this time, I made sure his body",
+      "official": "You said it. I'm hoping a few bruised ribs will serve as a reminder the next time he forgets his place."
+     },
+     {
+      "line": "教え込んでやったからな。",
+      "literal": "learned the lesson thoroughly.",
+      "official": "I'm hoping a few bruised ribs will serve as a reminder the next time he forgets his place."
+     },
+     {
+      "line": "いい加減、次は落ちるだろう。",
+      "literal": "Surely he'll finally give in next time.",
+      "official": "Though my bet is, there won't be a next time."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "山野井さえいなくなれば、あのエリア一帯は、「娯楽王」とまで呼ばれている、設楽さんのものになったも同然ですからね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "山野井さえいなくなれば、あのエリア一帯は、"
+     },
+     {
+      "line": "「娯楽王」とまで呼ばれている、"
+     },
+     {
+      "line": "設楽さんのものになったも同然ですからね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:221",
+    "word": "みっちり",
+    "reading": "みっちり",
+    "line": "まったくだ。しかし、今回は体にみっちり",
+    "target": "みっちり",
+    "untaught": [
+     "教え込ん",
+     "王"
+    ],
+    "taught_in": {
+     "教え込ん": 1,
+     "王": null
+    },
+    "key": "a0914d3e49fd"
+   },
+   {
+    "id": "5:222",
+    "word": "教え込む",
+    "reading": "おしえこむ",
+    "line": "教え込んでやったからな。",
+    "target": "教え込んでやった",
+    "untaught": [
+     "しかし",
+     "王"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "王": null
+    },
+    "key": "d7a3c015780c"
+   },
+   {
+    "id": "5:223",
+    "word": "いい加減",
+    "reading": "いいかげん",
+    "line": "いい加減、次は落ちるだろう。",
+    "target": "いい加減",
+    "untaught": [
+     "しかし",
+     "王"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "王": null
+    },
+    "key": "065a101972f5"
+   }
+  ]
+ },
+ {
+  "box": "013315b5#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "てめぇ、何突っ立ってやがる！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "てめぇ、何突っ立ってやがる！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まぁまぁ、いいじゃねぇか。俺は今日は、もう人を殴る気分じゃねぇんだ。さっき殴りつかれちまったからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁまぁ、いいじゃねぇか。",
+      "literal": "Now, now, it's fine.",
+      "official": "Easy, bucko. It's no problem."
+     },
+     {
+      "line": "俺は今日は、もう人を殴る気分じゃねぇんだ。"
+     },
+     {
+      "line": "さっき殴りつかれちまったからな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それに……　俺って器が広いからよぉ～！……見逃してやるよ、兄ちゃん。金持ち喧嘩せずって言うしな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに……　俺って器が広いからよぉ～！"
+     },
+     {
+      "line": "……見逃してやるよ、兄ちゃん。"
+     },
+     {
+      "line": "金持ち喧嘩せずって言うしな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:224",
+    "word": "まぁまぁ",
+    "reading": "まあまあ",
+    "line": "まぁまぁ、いいじゃねぇか。",
+    "target": "まぁまぁ",
+    "untaught": [
+     "てめぇ",
+     "突っ立っ"
+    ],
+    "taught_in": {
+     "てめぇ": null,
+     "突っ立っ": null
+    },
+    "key": "828a12602d1e"
+   }
+  ]
+ },
+ {
+  "box": "013315e6#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "テストするぞ、いいか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "テストするぞ、いいか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "コリジョンOFFと共に移動開始。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "コリジョンOFFと共に移動開始。",
+      "literal": "Start moving with collision turned OFF.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "コリジョンOFFにします。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "コリジョンOFFにします。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:226",
+    "word": "コリジョン",
+    "reading": "コリジョン",
+    "line": "コリジョンOFFと共に移動開始。",
+    "target": "コリジョン",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1f0f736b6f21"
+   }
+  ]
+ },
+ {
+  "box": "013315e6#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "コリジョンOFFにします。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "コリジョンOFFにします。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ページを挟む。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ページを挟む。",
+      "literal": "Insert a page break.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "移動開始。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "移動開始。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:227",
+    "word": "挟む",
+    "reading": "はさむ",
+    "line": "ページを挟む。",
+    "target": "挟む",
+    "untaught": [],
+    "taught_in": {},
+    "key": "366d4a54b8cf"
+   }
+  ]
+ },
+ {
+  "box": "0133164d#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、ああ。綺麗……　だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ああ。綺麗……　だな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "杉田ビルのオフィスが「アジト」として使用可能になりました。アジトは「シノギ」の拠点となる重要な場所です。\nストーリーが進むことで、アジトの電話にアクセスして、主人公の切り替えが行えるようになるほか、ダウンロードコンテンツをインストール済みの場合に限り、服装の変更なども行うことができるようになります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "杉田ビルのオフィスが「アジト」として使用可能になりました。",
+      "literal": "The office in the Sugita Building can now be used as your \"hideout.\"",
+      "official": "You can now use the office in the Sugita Building as your hideout."
+     },
+     {
+      "line": "アジトは「シノギ」の拠点となる重要な場所です。",
+      "literal": "The hideout is an important place that serves as the base for your \"business.\"",
+      "official": "your hideout, which also serves as your business headquarters."
+     },
+     {
+      "line": "ストーリーが進むことで、アジトの電話にアクセスして、",
+      "literal": "As the story progresses, you'll be able to access the hideout's telephone and...",
+      "official": "As the story advances, you'll unlock the ability to switch protagonists using the hideout telephone"
+     },
+     {
+      "line": "主人公の切り替えが行えるようになるほか、",
+      "literal": "In addition to being able to switch protagonists,",
+      "official": "you'll unlock the ability to switch protagonists using the hideout telephone"
+     },
+     {
+      "line": "ダウンロードコンテンツをインストール済みの場合に限り、",
+      "literal": "Only if you have installed downloadable content,",
+      "official": null
+     },
+     {
+      "line": "服装の変更なども行うことができるようになります。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "さて、それでは経営の仕方のレクチャーにうつりましょうかね。準備はよろしいですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さて、それでは経営の仕方の"
+     },
+     {
+      "line": "レクチャーにうつりましょうかね。",
+      "literal": "Shall we move on to the lecture?",
+      "official": "Now, how about I walk you through some business basics?"
+     },
+     {
+      "line": "準備はよろしいですか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:228",
+    "word": "アジト",
+    "reading": "アジト",
+    "line": "杉田ビルのオフィスが「アジト」として使用可能になりました。",
+    "target": "アジト",
+    "untaught": [
+     "さて",
+     "アクセス",
+     "インストール",
+     "シノギ",
+     "ストーリー",
+     "ダウンロードコンテンツ",
+     "レクチャー",
+     "主人公",
+     "切り替え",
+     "拠点",
+     "重要"
+    ],
+    "taught_in": {
+     "さて": null,
+     "アクセス": 8,
+     "インストール": 113,
+     "シノギ": 73,
+     "ストーリー": 32,
+     "ダウンロードコンテンツ": 112,
+     "レクチャー": 3,
+     "主人公": 2,
+     "切り替え": 1,
+     "拠点": 110,
+     "重要": 111
+    },
+    "key": "a4c7cfd84977"
+   },
+   {
+    "id": "5:229",
+    "word": "切り替え",
+    "reading": "きりかえ",
+    "line": "主人公の切り替えが行えるようになるほか、",
+    "target": "切り替え",
+    "untaught": [
+     "さて",
+     "アクセス",
+     "インストール",
+     "シノギ",
+     "ストーリー",
+     "ダウンロードコンテンツ",
+     "レクチャー",
+     "拠点",
+     "重要"
+    ],
+    "taught_in": {
+     "さて": null,
+     "アクセス": 7,
+     "インストール": 112,
+     "シノギ": 72,
+     "ストーリー": 31,
+     "ダウンロードコンテンツ": 111,
+     "レクチャー": 2,
+     "拠点": 109,
+     "重要": 110
+    },
+    "key": "8d62970ea517"
+   },
+   {
+    "id": "5:364",
+    "word": "主人公",
+    "reading": "しゅじんこう",
+    "line": "主人公の切り替えが行えるようになるほか、",
+    "target": "主人公",
+    "untaught": [
+     "さて",
+     "アクセス",
+     "インストール",
+     "シノギ",
+     "ストーリー",
+     "ダウンロードコンテンツ",
+     "レクチャー",
+     "拠点",
+     "重要"
+    ],
+    "taught_in": {
+     "さて": null,
+     "アクセス": 6,
+     "インストール": 111,
+     "シノギ": 71,
+     "ストーリー": 30,
+     "ダウンロードコンテンツ": 110,
+     "レクチャー": 1,
+     "拠点": 108,
+     "重要": 109
+    },
+    "key": "eba29b222060"
+   },
+   {
+    "id": "5:261",
+    "word": "ストーリー",
+    "reading": "ストーリー",
+    "line": "ストーリーが進むことで、アジトの電話にアクセスして、",
+    "target": "ストーリー",
+    "untaught": [
+     "さて",
+     "インストール",
+     "シノギ",
+     "ダウンロードコンテンツ",
+     "拠点",
+     "重要"
+    ],
+    "taught_in": {
+     "さて": null,
+     "インストール": 81,
+     "シノギ": 41,
+     "ダウンロードコンテンツ": 80,
+     "拠点": 78,
+     "重要": 79
+    },
+    "key": "498cebf20461"
+   },
+   {
+    "id": "5:345",
+    "word": "拠点",
+    "reading": "きょてん",
+    "line": "アジトは「シノギ」の拠点となる重要な場所です。",
+    "target": "拠点",
+    "untaught": [
+     "さて",
+     "インストール",
+     "ダウンロードコンテンツ"
+    ],
+    "taught_in": {
+     "さて": null,
+     "インストール": 3,
+     "ダウンロードコンテンツ": 2
+    },
+    "key": "30036d396347"
+   },
+   {
+    "id": "5:346",
+    "word": "重要",
+    "reading": "じゅうよう",
+    "line": "アジトは「シノギ」の拠点となる重要な場所です。",
+    "target": "重要",
+    "untaught": [
+     "さて",
+     "インストール",
+     "ダウンロードコンテンツ"
+    ],
+    "taught_in": {
+     "さて": null,
+     "インストール": 2,
+     "ダウンロードコンテンツ": 1
+    },
+    "key": "e5e8cd635fa5"
+   },
+   {
+    "id": "5:347",
+    "word": "ダウンロードコンテンツ",
+    "reading": "ダウンロードコンテンツ",
+    "line": "ダウンロードコンテンツをインストール済みの場合に限り、",
+    "target": "ダウンロードコンテンツ",
+    "untaught": [
+     "さて"
+    ],
+    "taught_in": {
+     "さて": null
+    },
+    "key": "1d33586fbfa6"
+   },
+   {
+    "id": "5:349",
+    "word": "インストール",
+    "reading": "インストール",
+    "line": "ダウンロードコンテンツをインストール済みの場合に限り、",
+    "target": "インストール",
+    "untaught": [
+     "さて"
+    ],
+    "taught_in": {
+     "さて": null
+    },
+    "key": "f9a954f43eab"
+   }
+  ]
+ },
+ {
+  "box": "0133164d#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "杉田ビルのオフィスが「アジト」として使用可能になりました。アジトは「シノギ」の拠点となる重要な場所です。\nストーリーが進むことで、アジトの電話にアクセスして、主人公の切り替えが行えるようになるほか、ダウンロードコンテンツをインストール済みの場合に限り、服装の変更なども行うことができるようになります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "杉田ビルのオフィスが「アジト」として使用可能になりました。",
+      "literal": "The office in the Sugita Building can now be used as your \"hideout.\"",
+      "official": "You can now use the office in the Sugita Building as your hideout."
+     },
+     {
+      "line": "アジトは「シノギ」の拠点となる重要な場所です。",
+      "literal": "The hideout is an important place that serves as the base for your \"business.\"",
+      "official": "your hideout, which also serves as your business headquarters."
+     },
+     {
+      "line": "ストーリーが進むことで、アジトの電話にアクセスして、",
+      "literal": "As the story progresses, you'll be able to access the hideout's telephone and...",
+      "official": "As the story advances, you'll unlock the ability to switch protagonists using the hideout telephone"
+     },
+     {
+      "line": "主人公の切り替えが行えるようになるほか、",
+      "literal": "In addition to being able to switch protagonists,",
+      "official": "you'll unlock the ability to switch protagonists using the hideout telephone"
+     },
+     {
+      "line": "ダウンロードコンテンツをインストール済みの場合に限り、",
+      "literal": "Only if you have installed downloadable content,",
+      "official": null
+     },
+     {
+      "line": "服装の変更なども行うことができるようになります。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さて、それでは経営の仕方のレクチャーにうつりましょうかね。準備はよろしいですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さて、それでは経営の仕方の"
+     },
+     {
+      "line": "レクチャーにうつりましょうかね。",
+      "literal": "Shall we move on to the lecture?",
+      "official": "Now, how about I walk you through some business basics?"
+     },
+     {
+      "line": "準備はよろしいですか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ちょっと待ってもらってもいいか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょっと待ってもらってもいいか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:230",
+    "word": "レクチャー",
+    "reading": "レクチャー",
+    "line": "レクチャーにうつりましょうかね。",
+    "target": "レクチャー",
+    "untaught": [
+     "さて",
+     "アクセス",
+     "インストール",
+     "シノギ",
+     "ストーリー",
+     "ダウンロードコンテンツ",
+     "拠点",
+     "重要"
+    ],
+    "taught_in": {
+     "さて": null,
+     "アクセス": 5,
+     "インストール": 110,
+     "シノギ": 70,
+     "ストーリー": 29,
+     "ダウンロードコンテンツ": 109,
+     "拠点": 107,
+     "重要": 108
+    },
+    "key": "24c13d13821d"
+   }
+  ]
+ },
+ {
+  "box": "0133164d#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "早速ですけど、現在保有している店舗の利益の回収を始める指示を出してみてください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "早速ですけど、現在保有している店舗の",
+      "literal": "Let's get right to it: for the stores we currently own,",
+      "official": "Then let's get to it. Please give the order to begin collections for our current property holdings."
+     },
+     {
+      "line": "利益の回収を始める指示を出してみてください。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オフィスのテーブルから神室町 マネーアイランドのメニューを開き「マネーアイランド管理」から「娯楽王エリア」を選択し、で回収開始を指示してください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オフィスのテーブルから"
+     },
+     {
+      "line": "神室町 マネーアイランドのメニューを開き",
+      "literal": "Open the Kamurocho Money Island menu,",
+      "official": "Use the office table to access the Real Estate Royale menu"
+     },
+     {
+      "line": "「マネーアイランド管理」から「娯楽王エリア」を",
+      "literal": "and from \"Money Island Management,\" select \"Leisure King Area\"",
+      "official": "choose \"Real Estate Royale Management,\" then select \"Leisure King Area\""
+     },
+     {
+      "line": "選択し、で回収開始を指示してください。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "操作方法やルール説明については、メニュー内の「ヘルプ」からいつでも確認できます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "操作方法やルール説明については、"
+     },
+     {
+      "line": "メニュー内の「ヘルプ」からいつでも確認できます。",
+      "literal": "You can check it at any time via \"Help\" in the menu.",
+      "official": "You can review the rules and controls any time you need to via \"Help\" in the same menu."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:231",
+    "word": "アイランド",
+    "reading": "アイランド",
+    "line": "神室町 マネーアイランドのメニューを開き",
+    "target": "アイランド",
+    "untaught": [
+     "ヘルプ",
+     "保有",
+     "店舗",
+     "王",
+     "現在",
+     "管理"
+    ],
+    "taught_in": {
+     "ヘルプ": 2,
+     "保有": 110,
+     "店舗": 111,
+     "王": null,
+     "現在": 86,
+     "管理": 1
+    },
+    "key": "cec846b20af0"
+   },
+   {
+    "id": "5:232",
+    "word": "管理",
+    "reading": "かんり",
+    "line": "「マネーアイランド管理」から「娯楽王エリア」を",
+    "target": "管理",
+    "untaught": [
+     "ヘルプ",
+     "保有",
+     "店舗",
+     "現在"
+    ],
+    "taught_in": {
+     "ヘルプ": 1,
+     "保有": 109,
+     "店舗": 110,
+     "現在": 85
+    },
+    "key": "ccf693f6bb6a"
+   }
+  ]
+ },
+ {
+  "box": "0133164d#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "オフィスのテーブルから神室町 マネーアイランドのメニューを開き「マネーアイランド管理」から「娯楽王エリア」を選択し、で回収開始を指示してください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オフィスのテーブルから"
+     },
+     {
+      "line": "神室町 マネーアイランドのメニューを開き",
+      "literal": "Open the Kamurocho Money Island menu,",
+      "official": "Use the office table to access the Real Estate Royale menu"
+     },
+     {
+      "line": "「マネーアイランド管理」から「娯楽王エリア」を",
+      "literal": "and from \"Money Island Management,\" select \"Leisure King Area\"",
+      "official": "choose \"Real Estate Royale Management,\" then select \"Leisure King Area\""
+     },
+     {
+      "line": "選択し、で回収開始を指示してください。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "操作方法やルール説明については、メニュー内の「ヘルプ」からいつでも確認できます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "操作方法やルール説明については、"
+     },
+     {
+      "line": "メニュー内の「ヘルプ」からいつでも確認できます。",
+      "literal": "You can check it at any time via \"Help\" in the menu.",
+      "official": "You can review the rules and controls any time you need to via \"Help\" in the same menu."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:233",
+    "word": "ヘルプ",
+    "reading": "ヘルプ",
+    "line": "メニュー内の「ヘルプ」からいつでも確認できます。",
+    "target": "ヘルプ",
+    "untaught": [
+     "王"
+    ],
+    "taught_in": {
+     "王": null
+    },
+    "key": "9d787e9dfa2b"
+   }
+  ]
+ },
+ {
+  "box": "0133167d#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "寄り道をしている場合じゃない。早くタクシーで堂島組本部へ行かなければ……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（寄り道をしている場合じゃない。",
+      "literal": "This is no time for side trips.",
+      "official": "(No time for detours.)"
+     },
+     {
+      "line": "早くタクシーで堂島組本部へ行かなければ……）",
+      "literal": "I need to hurry and take a taxi to the Dojima Family headquarters...",
+      "official": "I need to take a cab to Dojima HQ right now."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:234",
+    "word": "寄り道",
+    "reading": "よりみち",
+    "line": "寄り道をしている場合じゃない。",
+    "target": "寄り道",
+    "untaught": [
+     "タクシー",
+     "本部"
+    ],
+    "taught_in": {
+     "タクシー": 109,
+     "本部": 110
+    },
+    "key": "27e2a3ca5480"
+   },
+   {
+    "id": "5:352",
+    "word": "タクシー",
+    "reading": "タクシー",
+    "line": "早くタクシーで堂島組本部へ行かなければ……",
+    "target": "タクシー",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a11a9d085b14"
+   },
+   {
+    "id": "5:353",
+    "word": "本部",
+    "reading": "ほんぶ",
+    "line": "早くタクシーで堂島組本部へ行かなければ……",
+    "target": "本部",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bc1e4fc0268a"
+   }
+  ]
+ }
+]

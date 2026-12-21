@@ -1,0 +1,2085 @@
+[
+ {
+  "box": "01331278#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "すぐ食うもん買うてきたる。なんかほしいもんあるか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すぐ食うもん買うてきたる。"
+     },
+     {
+      "line": "なんかほしいもんあるか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……それなら、たこ焼き。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……それなら、たこ焼き。",
+      "literal": "...Then, takoyaki.",
+      "official": "...Some takoyaki, then."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんや、やっぱり腹減っとるんやないか。わかった、ちょう待っとけ。ええな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんや、やっぱり腹減っとるんやないか。"
+     },
+     {
+      "line": "わかった、ちょう待っとけ。ええな？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:29",
+    "word": "たこ焼き",
+    "reading": "たこやき",
+    "line": "……それなら、たこ焼き。",
+    "target": "たこ焼き",
+    "untaught": [
+     "ちょう"
+    ],
+    "taught_in": {
+     "ちょう": null
+    },
+    "key": "368ca7e14f54"
+   }
+  ]
+ },
+ {
+  "box": "01331278#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "うん。でも……　お腹すいた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うん。でも……　お腹すいた。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、それでええんや。人間、腹に物入れんと力が出ん。……待っとけ。今食わしたるわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、それでええんや。"
+     },
+     {
+      "line": "人間、腹に物入れんと力が出ん。",
+      "literal": "People can't muster any strength without putting something in their stomachs.",
+      "official": "People're machines and food's fuel."
+     },
+     {
+      "line": "……待っとけ。今食わしたるわ。",
+      "literal": "...Hang on. I'll get you fed right now.",
+      "official": "Gimme half a shake, I'll have a plate ready for ya."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:30",
+    "word": "物入れ",
+    "reading": "ものいれ",
+    "line": "人間、腹に物入れんと力が出ん。",
+    "target": "物入れ",
+    "untaught": [
+     "食わし"
+    ],
+    "taught_in": {
+     "食わし": 1
+    },
+    "key": "73204dbaf2d3"
+   },
+   {
+    "id": "7:31",
+    "word": "食わす",
+    "reading": "くわす",
+    "line": "……待っとけ。今食わしたるわ。",
+    "target": "食わし",
+    "untaught": [],
+    "taught_in": {},
+    "key": "03d1eda74ece"
+   }
+  ]
+ },
+ {
+  "box": "01331278#53",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その……　片目が、なんで見えなくなったのかなって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その……　片目が、"
+     },
+     {
+      "line": "なんで見えなくなったのかなって……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ……　俺の場合は、怪我っちゅうかな。事故みたいなもんで、もう完全に潰れてもうた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　俺の場合は、怪我っちゅうかな。"
+     },
+     {
+      "line": "事故みたいなもんで、もう完全に潰れてもうた。",
+      "literal": "It was kind of an accident, and it got completely crushed.",
+      "official": "Almost more of an accident. Totally destroyed."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:32",
+    "word": "潰れる",
+    "reading": "つぶれる",
+    "line": "事故みたいなもんで、もう完全に潰れてもうた。",
+    "target": "潰れて",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 821
+    },
+    "key": "44696c931313"
+   }
+  ]
+ },
+ {
+  "box": "01331278#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……アホか、お前の方がよっぽどやろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……アホか、お前の方がよっぽどやろ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私の目は、心因性だからいつか治るかもって。李さんが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私の目は、心因性だからいつか治るかもって。",
+      "literal": "They said my eyes are psychogenic, so they might heal someday.",
+      "official": "But mine is caused by emotional trauma, so there's a chance I'll recover."
+     },
+     {
+      "line": "李さんが……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうなんか？なら、望みはまだあるっちゅうことやな。よかったやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんか？"
+     },
+     {
+      "line": "なら、望みはまだあるっちゅうことやな。"
+     },
+     {
+      "line": "よかったやないか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:33",
+    "word": "心因性",
+    "reading": "しんいんせい",
+    "line": "私の目は、心因性だからいつか治るかもって。",
+    "target": "心因性",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c85f1020271a"
+   }
+  ]
+ },
+ {
+  "box": "01331278#64",
+  "context": [
+   {
+    "pos": -1,
+    "text": "男前なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "男前なんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "目が揃っとったらな。お見せできんのが残念やで、ほんま。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "目が揃っとったらな。",
+      "literal": "When I had both eyes, anyway.",
+      "official": "I was with a matchin' pair of eyes, anyway."
+     },
+     {
+      "line": "お見せできんのが残念やで、ほんま。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フフ……　うん、残念。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ……　うん、残念。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:35",
+    "word": "揃う",
+    "reading": "そろう",
+    "line": "目が揃っとったらな。",
+    "target": "揃っとったら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "55d6a4fff11e"
+   }
+  ]
+ },
+ {
+  "box": "01331278#69",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？　う、うん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　う、うん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "見えへんのに、けったいなやっちゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "見えへんのに、けったいなやっちゃ。",
+      "literal": "You can't even see it. You're a weird one.",
+      "official": "Ain't that a little odd for a blind girl?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まぁ、ね。でも、かわいいでしょ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ、ね。でも、かわいいでしょ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:36",
+    "word": "けったい",
+    "reading": "けったい",
+    "line": "見えへんのに、けったいなやっちゃ。",
+    "target": "けったい",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "e2b32e7ef0cb"
+   }
+  ]
+ },
+ {
+  "box": "01331278#72",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやから、見えへんのやろちゅうとるやろが。まったく……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやから、見えへんのやろちゅうとるやろが。"
+     },
+     {
+      "line": "まったく……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "わかってるよ。でもね、これオルゴールの曲が鳴るの。それがまた可愛くって、癒されるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかってるよ。"
+     },
+     {
+      "line": "でもね、これオルゴールの曲が鳴るの。",
+      "literal": "But you know, this plays a music box tune.",
+      "official": "But this one plays a little music box chime."
+     },
+     {
+      "line": "それがまた可愛くって、癒されるんだ。",
+      "literal": "It's so cute, and it soothes me.",
+      "official": "It sounds so cute, it always makes me smile."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ホー。どないな音や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホー。どないな音や？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:37",
+    "word": "オルゴール",
+    "reading": "オルゴール",
+    "line": "でもね、これオルゴールの曲が鳴るの。",
+    "target": "オルゴール",
+    "untaught": [
+     "癒さ"
+    ],
+    "taught_in": {
+     "癒さ": 1
+    },
+    "key": "b5355df77bed"
+   },
+   {
+    "id": "7:38",
+    "word": "癒す",
+    "reading": "いやす",
+    "line": "それがまた可愛くって、癒されるんだ。",
+    "target": "癒される",
+    "untaught": [],
+    "taught_in": {},
+    "key": "528bcc29fd79"
+   }
+  ]
+ },
+ {
+  "box": "01331278#78",
+  "context": [
+   {
+    "pos": -1,
+    "text": "目が見えなくなって、時間も分からなくなって、時計も壊れて、音も出なくなって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "目が見えなくなって、時間も分からなくなって、"
+     },
+     {
+      "line": "時計も壊れて、音も出なくなって……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だからわかってるよ。そんなもの必要ないって。でも私がまだ元気だった頃の証なの。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だからわかってるよ。そんなもの必要ないって。"
+     },
+     {
+      "line": "でも私がまだ元気だった頃の証なの。",
+      "literal": "But it's a token of the time when I was still well.",
+      "official": "But it's a memento of back when my life was still normal."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それを捨てちゃったら、私は……　本当に……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それを捨てちゃったら、私は……　本当に……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:39",
+    "word": "証",
+    "reading": "あかし",
+    "line": "でも私がまだ元気だった頃の証なの。",
+    "target": "証",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 814
+    },
+    "key": "995696abee6d"
+   }
+  ]
+ },
+ {
+  "box": "01331278#87",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……？　どないした？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……？　どないした？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やっぱり、違うよね。そんなものにこだわってるから、いつまで経っても私には現実が見えてないんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっぱり、違うよね。"
+     },
+     {
+      "line": "そんなものにこだわってるから、",
+      "literal": "Because I keep fixating on things like that,",
+      "official": "It's because I keep clinging on to stuff like this"
+     },
+     {
+      "line": "いつまで経っても私には現実が見えてないんだ。",
+      "literal": "no matter how much time passes, I never see reality.",
+      "official": "that I still can't face reality."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:40",
+    "word": "こだわる",
+    "reading": "こだわる",
+    "line": "そんなものにこだわってるから、",
+    "target": "こだわってる",
+    "untaught": [
+     "現実"
+    ],
+    "taught_in": {
+     "現実": 1
+    },
+    "key": "be96625bb05b"
+   },
+   {
+    "id": "7:41",
+    "word": "現実",
+    "reading": "げんじつ",
+    "line": "いつまで経っても私には現実が見えてないんだ。",
+    "target": "現実",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 812
+    },
+    "key": "85f47b414ded"
+   }
+  ]
+ },
+ {
+  "box": "01331278#93",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……せや、まだ言うとらんかったけどな。李のおっさんは、なんややることがある言うとったわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……せや、まだ言うとらんかったけどな。"
+     },
+     {
+      "line": "李のおっさんは、なんややることがある"
+     },
+     {
+      "line": "言うとったわ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それが済んだら、ここに迎えに来させる。それまでもう少しの辛抱や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それが済んだら、ここに迎えに来させる。"
+     },
+     {
+      "line": "それまでもう少しの辛抱や。",
+      "literal": "Just hang in there a little longer till then.",
+      "official": "Just sit tight till then, yeah?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "うん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うん……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:42",
+    "word": "辛抱",
+    "reading": "しんぼう",
+    "line": "それまでもう少しの辛抱や。",
+    "target": "辛抱",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1d5435e5319d"
+   }
+  ]
+ },
+ {
+  "box": "01331278#97",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……そろそろ仕事の時間なんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そろそろ仕事の時間なんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……佐川って名前に聞き覚えあるか？近江連合の極道や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……佐川って名前に聞き覚えあるか？",
+      "literal": "...Does the name Sagawa ring a bell?",
+      "official": "You ever heard the name Sagawa before?"
+     },
+     {
+      "line": "近江連合の極道や。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……知らない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……知らない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:43",
+    "word": "聞き覚え",
+    "reading": "ききおぼえ",
+    "line": "……佐川って名前に聞き覚えあるか？",
+    "target": "聞き覚え",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8abb91269f4f"
+   }
+  ]
+ },
+ {
+  "box": "01331278#101",
+  "context": [
+   {
+    "pos": -1,
+    "text": "けど……　なんでお前みたいなんが極道に狙われるんや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど……　なんでお前みたいなんが"
+     },
+     {
+      "line": "極道に狙われるんや……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あなたは……　その佐川って人に脅されてるの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたは……　その佐川って人に脅されてるの？",
+      "literal": "Are you... being threatened by this Sagawa person?",
+      "official": "So is this Sagawa person blackmailing you into this?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……似たようなもんやな。けど、俺はお前を殺すことで褒美をもらえることになっとった。東城会に戻れるっちゅうな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……似たようなもんやな。"
+     },
+     {
+      "line": "けど、俺はお前を殺すことで褒美をもらえることに",
+      "literal": "But I was set to get a reward for killing you.",
+      "official": "But I ain't innocent here. Killing you was the price of him doin' me a favor."
+     },
+     {
+      "line": "なっとった。東城会に戻れるっちゅうな……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:44",
+    "word": "脅す",
+    "reading": "おどす",
+    "line": "あなたは……　その佐川って人に脅されてるの？",
+    "target": "脅されてる",
+    "untaught": [
+     "褒美"
+    ],
+    "taught_in": {
+     "褒美": 1
+    },
+    "key": "f260667ada65"
+   }
+  ]
+ },
+ {
+  "box": "01331278#102",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あなたは……　その佐川って人に脅されてるの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたは……　その佐川って人に脅されてるの？",
+      "literal": "Are you... being threatened by this Sagawa person?",
+      "official": "So is this Sagawa person blackmailing you into this?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……似たようなもんやな。けど、俺はお前を殺すことで褒美をもらえることになっとった。東城会に戻れるっちゅうな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……似たようなもんやな。"
+     },
+     {
+      "line": "けど、俺はお前を殺すことで褒美をもらえることに",
+      "literal": "But I was set to get a reward for killing you.",
+      "official": "But I ain't innocent here. Killing you was the price of him doin' me a favor."
+     },
+     {
+      "line": "なっとった。東城会に戻れるっちゅうな……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "東城会……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:45",
+    "word": "褒美",
+    "reading": "ほうび",
+    "line": "けど、俺はお前を殺すことで褒美をもらえることに",
+    "target": "褒美",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8dc2a4ce9da4"
+   }
+  ]
+ },
+ {
+  "box": "01331278#121",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんやと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやと……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "大陸系の組織に雇われとった。最後に仕事したんは……　半年前や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大陸系の組織に雇われとった。",
+      "literal": "I was employed by a mainland Chinese organization.",
+      "official": "Did contract work for a mainland organization."
+     },
+     {
+      "line": "最後に仕事したんは……　半年前や。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "半年前……？　たしか、あんたがこの娘拾ったんもその頃や言うてたな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "半年前……？　たしか、あんたがこの娘"
+     },
+     {
+      "line": "拾ったんもその頃や言うてたな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:46",
+    "word": "大陸",
+    "reading": "たいりく",
+    "line": "大陸系の組織に雇われとった。",
+    "target": "大陸",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9780d73a4d73"
+   }
+  ]
+ },
+ {
+  "box": "01331278#124",
+  "context": [
+   {
+    "pos": -1,
+    "text": "よう覚えとったの。フッ、せやけど考えてみい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よう覚えとったの。"
+     },
+     {
+      "line": "フッ、せやけど考えてみい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "組織に監禁されとる女がおったとして、どないしてワシがそれ拾えんのや。道端にでも落ちとるか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組織に監禁されとる女がおったとして、"
+     },
+     {
+      "line": "どないしてワシがそれ拾えんのや。"
+     },
+     {
+      "line": "道端にでも落ちとるか？",
+      "literal": "You think she was just lying by the roadside?",
+      "official": "You think she was just lyin' on the side of the road?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "半年前、ワシは組織に雇われて韓国系の連中を襲撃した……　女のシノギめぐってごたついとったんや。そん時までにこっちも何人かやられとった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "半年前、ワシは組織に雇われて韓国系の連中を襲撃"
+     },
+     {
+      "line": "した……　女のシノギめぐってごたついとったんや。",
+      "literal": "...did. They'd been in a mess fighting over the racket in women.",
+      "official": "Turf war over the slave trade."
+     },
+     {
+      "line": "そん時までにこっちも何人かやられとった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:47",
+    "word": "道端",
+    "reading": "みちばた",
+    "line": "道端にでも落ちとるか？",
+    "target": "道端",
+    "untaught": [
+     "ごたつい"
+    ],
+    "taught_in": {
+     "ごたつい": 1
+    },
+    "key": "77872f1365e6"
+   }
+  ]
+ },
+ {
+  "box": "01331278#125",
+  "context": [
+   {
+    "pos": -1,
+    "text": "組織に監禁されとる女がおったとして、どないしてワシがそれ拾えんのや。道端にでも落ちとるか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組織に監禁されとる女がおったとして、"
+     },
+     {
+      "line": "どないしてワシがそれ拾えんのや。"
+     },
+     {
+      "line": "道端にでも落ちとるか？",
+      "literal": "You think she was just lying by the roadside?",
+      "official": "You think she was just lyin' on the side of the road?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "半年前、ワシは組織に雇われて韓国系の連中を襲撃した……　女のシノギめぐってごたついとったんや。そん時までにこっちも何人かやられとった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "半年前、ワシは組織に雇われて韓国系の連中を襲撃"
+     },
+     {
+      "line": "した……　女のシノギめぐってごたついとったんや。",
+      "literal": "...did. They'd been in a mess fighting over the racket in women.",
+      "official": "Turf war over the slave trade."
+     },
+     {
+      "line": "そん時までにこっちも何人かやられとった。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "倉庫におったんは２人。そいつら始末してみるとそこに半裸の女がぎょうさん監禁されとってな……鍵あけた途端、みんな我先に逃げよった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "倉庫におったんは２人。そいつら始末してみると",
+      "literal": "There were two guys in the warehouse. When I took care of 'em,",
+      "official": "There was two of 'em in that storehouse. After killin' them,"
+     },
+     {
+      "line": "そこに半裸の女がぎょうさん監禁されとってな……",
+      "literal": "there were a whole bunch of half-naked women locked up in there...",
+      "official": "I'm left with a room fulla half-naked girls in cages."
+     },
+     {
+      "line": "鍵あけた途端、みんな我先に逃げよった。",
+      "literal": "The moment I unlocked it, they all scrambled to escape first.",
+      "official": "Soon as I unlocked the doors, they all bolted..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:48",
+    "word": "ごたつく",
+    "reading": "ごたつく",
+    "line": "した……　女のシノギめぐってごたついとったんや。",
+    "target": "ごたついとった",
+    "untaught": [
+     "倉庫",
+     "半裸",
+     "途端"
+    ],
+    "taught_in": {
+     "倉庫": 1,
+     "半裸": 2,
+     "途端": 3
+    },
+    "key": "40372912e2b3"
+   }
+  ]
+ },
+ {
+  "box": "01331278#126",
+  "context": [
+   {
+    "pos": -1,
+    "text": "半年前、ワシは組織に雇われて韓国系の連中を襲撃した……　女のシノギめぐってごたついとったんや。そん時までにこっちも何人かやられとった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "半年前、ワシは組織に雇われて韓国系の連中を襲撃"
+     },
+     {
+      "line": "した……　女のシノギめぐってごたついとったんや。",
+      "literal": "...did. They'd been in a mess fighting over the racket in women.",
+      "official": "Turf war over the slave trade."
+     },
+     {
+      "line": "そん時までにこっちも何人かやられとった。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "倉庫におったんは２人。そいつら始末してみるとそこに半裸の女がぎょうさん監禁されとってな……鍵あけた途端、みんな我先に逃げよった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "倉庫におったんは２人。そいつら始末してみると",
+      "literal": "There were two guys in the warehouse. When I took care of 'em,",
+      "official": "There was two of 'em in that storehouse. After killin' them,"
+     },
+     {
+      "line": "そこに半裸の女がぎょうさん監禁されとってな……",
+      "literal": "there were a whole bunch of half-naked women locked up in there...",
+      "official": "I'm left with a room fulla half-naked girls in cages."
+     },
+     {
+      "line": "鍵あけた途端、みんな我先に逃げよった。",
+      "literal": "The moment I unlocked it, they all scrambled to escape first.",
+      "official": "Soon as I unlocked the doors, they all bolted..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けどそん中に……ひとりだけ身動きできん娘がおった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けどそん中に……"
+     },
+     {
+      "line": "ひとりだけ身動きできん娘がおった。",
+      "literal": "There was just one girl who couldn't move.",
+      "official": "All except one. One of 'em couldn't move an inch."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:49",
+    "word": "倉庫",
+    "reading": "そうこ",
+    "line": "倉庫におったんは２人。そいつら始末してみると",
+    "target": "倉庫",
+    "untaught": [
+     "半裸",
+     "身動き",
+     "途端"
+    ],
+    "taught_in": {
+     "半裸": 1,
+     "身動き": 3,
+     "途端": 2
+    },
+    "key": "9bac793f0683"
+   },
+   {
+    "id": "7:50",
+    "word": "半裸",
+    "reading": "はんら",
+    "line": "そこに半裸の女がぎょうさん監禁されとってな……",
+    "target": "半裸",
+    "untaught": [
+     "身動き",
+     "途端"
+    ],
+    "taught_in": {
+     "身動き": 2,
+     "途端": 1
+    },
+    "key": "6383ab8c7e2e"
+   },
+   {
+    "id": "7:51",
+    "word": "途端",
+    "reading": "とたん",
+    "line": "鍵あけた途端、みんな我先に逃げよった。",
+    "target": "途端",
+    "untaught": [
+     "身動き"
+    ],
+    "taught_in": {
+     "身動き": 1
+    },
+    "key": "b69c584eae8b"
+   }
+  ]
+ },
+ {
+  "box": "01331278#127",
+  "context": [
+   {
+    "pos": -1,
+    "text": "倉庫におったんは２人。そいつら始末してみるとそこに半裸の女がぎょうさん監禁されとってな……鍵あけた途端、みんな我先に逃げよった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "倉庫におったんは２人。そいつら始末してみると",
+      "literal": "There were two guys in the warehouse. When I took care of 'em,",
+      "official": "There was two of 'em in that storehouse. After killin' them,"
+     },
+     {
+      "line": "そこに半裸の女がぎょうさん監禁されとってな……",
+      "literal": "there were a whole bunch of half-naked women locked up in there...",
+      "official": "I'm left with a room fulla half-naked girls in cages."
+     },
+     {
+      "line": "鍵あけた途端、みんな我先に逃げよった。",
+      "literal": "The moment I unlocked it, they all scrambled to escape first.",
+      "official": "Soon as I unlocked the doors, they all bolted..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けどそん中に……ひとりだけ身動きできん娘がおった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けどそん中に……"
+     },
+     {
+      "line": "ひとりだけ身動きできん娘がおった。",
+      "literal": "There was just one girl who couldn't move.",
+      "official": "All except one. One of 'em couldn't move an inch."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それが……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:52",
+    "word": "身動き",
+    "reading": "みうごき",
+    "line": "ひとりだけ身動きできん娘がおった。",
+    "target": "身動き",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a9f3378148be"
+   }
+  ]
+ },
+ {
+  "box": "01331278#130",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ……　マコトや。この娘は、見えん目でワシの手探してな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　マコトや。"
+     },
+     {
+      "line": "この娘は、見えん目でワシの手探してな……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ぎゅっと握って離さんかった。泣きながら“ありがとう”繰り返して……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ぎゅっと握って離さんかった。",
+      "literal": "She gripped it tight and wouldn't let go.",
+      "official": "Once she found it, she latched on and wouldn't let go."
+     },
+     {
+      "line": "泣きながら“ありがとう”繰り返して……",
+      "literal": "Crying and repeating 'thank you' over and over...",
+      "official": "Just knelt there cryin' and saying \"thank you\" over and over."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ワシは、その小っさい手……どうにも離すことができんかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシは、その小っさい手……"
+     },
+     {
+      "line": "どうにも離すことができんかった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:53",
+    "word": "離す",
+    "reading": "はなす",
+    "line": "ぎゅっと握って離さんかった。",
+    "target": "離さんかった",
+    "untaught": [
+     "さい",
+     "繰り返し"
+    ],
+    "taught_in": {
+     "さい": null,
+     "繰り返し": 1
+    },
+    "key": "c89bccbfe9b1"
+   },
+   {
+    "id": "7:54",
+    "word": "繰り返す",
+    "reading": "くりかえす",
+    "line": "泣きながら“ありがとう”繰り返して……",
+    "target": "繰り返して",
+    "untaught": [
+     "ぎゅっと",
+     "さい"
+    ],
+    "taught_in": {
+     "ぎゅっと": null,
+     "さい": null
+    },
+    "key": "cdba5b67f047"
+   }
+  ]
+ },
+ {
+  "box": "01331278#132",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ワシは、その小っさい手……どうにも離すことができんかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシは、その小っさい手……"
+     },
+     {
+      "line": "どうにも離すことができんかった。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたは……　それ以来の親がわりっちゅうわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたは……　それ以来の親がわりっちゅうわけか。",
+      "literal": "So you've... been like a parent to her ever since.",
+      "official": "So you've been playin' big daddy to her ever since."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。せやけどワシも昔は……ほんまの娘持つ親やった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。せやけどワシも昔は……"
+     },
+     {
+      "line": "ほんまの娘持つ親やった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:55",
+    "word": "親がわり",
+    "reading": "おやがわり",
+    "line": "あんたは……　それ以来の親がわりっちゅうわけか。",
+    "target": "親がわり",
+    "untaught": [
+     "さい"
+    ],
+    "taught_in": {
+     "さい": null
+    },
+    "key": "d11f53131a97"
+   }
+  ]
+ },
+ {
+  "box": "01331278#135",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "小っさいときから病気がちでな。薬の副作用で最期は……　よう目が見えんようなった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "小っさいときから病気がちでな。薬の副作用で",
+      "literal": "She was sickly ever since she was little. From the side effects of her medicine,",
+      "official": "She was always real sick, even as a baby. The side effects of the drugs she needed were rough..."
+     },
+     {
+      "line": "最期は……　よう目が見えんようなった。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そのしぐさが……　あんときのマコトと重なり合うてもうたんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのしぐさが……　あんときのマコトと",
+      "literal": "That gesture... with the Makoto from back then,",
+      "official": "That grip on my hand..."
+     },
+     {
+      "line": "重なり合うてもうたんや。",
+      "literal": "it ended up overlapping.",
+      "official": "It was just like the one I remembered."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:56",
+    "word": "副作用",
+    "reading": "ふくさよう",
+    "line": "小っさいときから病気がちでな。薬の副作用で",
+    "target": "副作用",
+    "untaught": [
+     "しぐさ",
+     "最期",
+     "重なり合う"
+    ],
+    "taught_in": {
+     "しぐさ": 2,
+     "最期": 1,
+     "重なり合う": 3
+    },
+    "key": "34558bcba3f6"
+   },
+   {
+    "id": "7:1267",
+    "word": "最期",
+    "reading": "さいご",
+    "line": "最期は……　よう目が見えんようなった。",
+    "target": "最期",
+    "untaught": [
+     "さい",
+     "しぐさ",
+     "重なり合う"
+    ],
+    "taught_in": {
+     "さい": null,
+     "しぐさ": 1,
+     "重なり合う": 2
+    },
+    "key": "b7df50bc23fc"
+   }
+  ]
+ },
+ {
+  "box": "01331278#136",
+  "context": [
+   {
+    "pos": -1,
+    "text": "小っさいときから病気がちでな。薬の副作用で最期は……　よう目が見えんようなった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "小っさいときから病気がちでな。薬の副作用で",
+      "literal": "She was sickly ever since she was little. From the side effects of her medicine,",
+      "official": "She was always real sick, even as a baby. The side effects of the drugs she needed were rough..."
+     },
+     {
+      "line": "最期は……　よう目が見えんようなった。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そのしぐさが……　あんときのマコトと重なり合うてもうたんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのしぐさが……　あんときのマコトと",
+      "literal": "That gesture... with the Makoto from back then,",
+      "official": "That grip on my hand..."
+     },
+     {
+      "line": "重なり合うてもうたんや。",
+      "literal": "it ended up overlapping.",
+      "official": "It was just like the one I remembered."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "真島。ワシはもう自分より先に……娘逝かせるわけにいかんのや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島。ワシはもう自分より先に……"
+     },
+     {
+      "line": "娘逝かせるわけにいかんのや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:57",
+    "word": "しぐさ",
+    "reading": "しぐさ",
+    "line": "そのしぐさが……　あんときのマコトと",
+    "target": "しぐさ",
+    "untaught": [
+     "さい",
+     "逝か",
+     "重なり合う"
+    ],
+    "taught_in": {
+     "さい": null,
+     "逝か": 2,
+     "重なり合う": 1
+    },
+    "key": "92ad326e3d50"
+   },
+   {
+    "id": "7:58",
+    "word": "重なり合う",
+    "reading": "かさなりあう",
+    "line": "重なり合うてもうたんや。",
+    "target": "重なり合うて",
+    "untaught": [
+     "さい",
+     "逝か"
+    ],
+    "taught_in": {
+     "さい": null,
+     "逝か": 1
+    },
+    "key": "eaa3dd947a8d"
+   }
+  ]
+ },
+ {
+  "box": "01331278#137",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そのしぐさが……　あんときのマコトと重なり合うてもうたんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのしぐさが……　あんときのマコトと",
+      "literal": "That gesture... with the Makoto from back then,",
+      "official": "That grip on my hand..."
+     },
+     {
+      "line": "重なり合うてもうたんや。",
+      "literal": "it ended up overlapping.",
+      "official": "It was just like the one I remembered."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "真島。ワシはもう自分より先に……娘逝かせるわけにいかんのや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島。ワシはもう自分より先に……"
+     },
+     {
+      "line": "娘逝かせるわけにいかんのや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "娘守るためやったら……赤の他人なんぞいくらでもぶっ殺したる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "娘守るためやったら……"
+     },
+     {
+      "line": "赤の他人なんぞいくらでもぶっ殺したる。",
+      "literal": "I'll kill as many total strangers as it takes.",
+      "official": "If it's to protect my girl, I'll kill any stranger you put in front of me."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:1268",
+    "word": "逝く",
+    "reading": "いく",
+    "line": "娘逝かせるわけにいかんのや。",
+    "target": "逝かせる",
+    "untaught": [
+     "赤"
+    ],
+    "taught_in": {
+     "赤": 1
+    },
+    "key": "6cbc7611ba82"
+   }
+  ]
+ },
+ {
+  "box": "01331278#138",
+  "context": [
+   {
+    "pos": -1,
+    "text": "真島。ワシはもう自分より先に……娘逝かせるわけにいかんのや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島。ワシはもう自分より先に……"
+     },
+     {
+      "line": "娘逝かせるわけにいかんのや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "娘守るためやったら……赤の他人なんぞいくらでもぶっ殺したる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "娘守るためやったら……"
+     },
+     {
+      "line": "赤の他人なんぞいくらでもぶっ殺したる。",
+      "literal": "I'll kill as many total strangers as it takes.",
+      "official": "If it's to protect my girl, I'll kill any stranger you put in front of me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それがええことやないこともわかってる。せやけど……　もう他に手はないんや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それがええことやないこともわかってる。"
+     },
+     {
+      "line": "せやけど……　もう他に手はないんや！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:59",
+    "word": "赤",
+    "reading": "あか",
+    "line": "赤の他人なんぞいくらでもぶっ殺したる。",
+    "target": "赤",
+    "untaught": [],
+    "taught_in": {},
+    "key": "91de6b32c39a"
+   }
+  ]
+ },
+ {
+  "box": "01331278#143",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "極道ナメすぎや。……そない小細工すぐバレる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "極道ナメすぎや。……そない小細工すぐバレる。",
+      "literal": "You're underestimating the yakuza way too much. ...A cheap trick like that'll get exposed in no time.",
+      "official": "You ain't givin' the yakuza near enough credit. He'll see through a trick like that in no time."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやったら……　ほかにどんな手があるっちゅうねん!?　言うてみい!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったら……　ほかにどんな手がある"
+     },
+     {
+      "line": "っちゅうねん!?　言うてみい!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:60",
+    "word": "小細工",
+    "reading": "こざいく",
+    "line": "極道ナメすぎや。……そない小細工すぐバレる。",
+    "target": "小細工",
+    "untaught": [],
+    "taught_in": {},
+    "key": "eb2f64a0cedf"
+   }
+  ]
+ },
+ {
+  "box": "01331278#149",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……なんやと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なんやと？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんやかや理由つけて、おのれの手ぇ汚さんとずっと自分を正当化してきたんとちゃうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやかや理由つけて、おのれの手ぇ汚さんと"
+     },
+     {
+      "line": "ずっと自分を正当化してきたんとちゃうか？",
+      "literal": "Ain't you been justifying yourself this whole time?",
+      "official": "Sure, you got yer justifications, but I'll bet you came all this way without ever gettin' yer hands dirty, actin' like a damn choir boy."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けど、お前も所詮、元は極道やったんや。一度“黒”に染まったモンは……どこまで行っても“黒”。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、お前も所詮、元は極道やったんや。"
+     },
+     {
+      "line": "一度“黒”に染まったモンは……",
+      "literal": "Once someone's been stained 'black'...",
+      "official": "Once a man steps into the shadows like that, he's black as night till the day he dies."
+     },
+     {
+      "line": "どこまで行っても“黒”。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:62",
+    "word": "正当化",
+    "reading": "せいとうか",
+    "line": "ずっと自分を正当化してきたんとちゃうか？",
+    "target": "正当化",
+    "untaught": [
+     "おのれ",
+     "染まっ"
+    ],
+    "taught_in": {
+     "おのれ": null,
+     "染まっ": 1
+    },
+    "key": "c3ecca88b301"
+   }
+  ]
+ },
+ {
+  "box": "01331278#150",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんやかや理由つけて、おのれの手ぇ汚さんとずっと自分を正当化してきたんとちゃうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやかや理由つけて、おのれの手ぇ汚さんと"
+     },
+     {
+      "line": "ずっと自分を正当化してきたんとちゃうか？",
+      "literal": "Ain't you been justifying yourself this whole time?",
+      "official": "Sure, you got yer justifications, but I'll bet you came all this way without ever gettin' yer hands dirty, actin' like a damn choir boy."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けど、お前も所詮、元は極道やったんや。一度“黒”に染まったモンは……どこまで行っても“黒”。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、お前も所詮、元は極道やったんや。"
+     },
+     {
+      "line": "一度“黒”に染まったモンは……",
+      "literal": "Once someone's been stained 'black'...",
+      "official": "Once a man steps into the shadows like that, he's black as night till the day he dies."
+     },
+     {
+      "line": "どこまで行っても“黒”。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやったら……　腹ぁ決めて地獄落ちたらんかい!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったら……　腹ぁ決めて地獄落ちたらんかい!!",
+      "literal": "In that case... make up your mind and go to hell already!!",
+      "official": "In that case, sack up and meet hell halfway already!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:63",
+    "word": "染まる",
+    "reading": "そまる",
+    "line": "一度“黒”に染まったモンは……",
+    "target": "染まった",
+    "untaught": [
+     "おのれ",
+     "地獄"
+    ],
+    "taught_in": {
+     "おのれ": null,
+     "地獄": 1
+    },
+    "key": "4204130a4212"
+   }
+  ]
+ },
+ {
+  "box": "01331278#151",
+  "context": [
+   {
+    "pos": -1,
+    "text": "けど、お前も所詮、元は極道やったんや。一度“黒”に染まったモンは……どこまで行っても“黒”。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、お前も所詮、元は極道やったんや。"
+     },
+     {
+      "line": "一度“黒”に染まったモンは……",
+      "literal": "Once someone's been stained 'black'...",
+      "official": "Once a man steps into the shadows like that, he's black as night till the day he dies."
+     },
+     {
+      "line": "どこまで行っても“黒”。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやったら……　腹ぁ決めて地獄落ちたらんかい!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったら……　腹ぁ決めて地獄落ちたらんかい!!",
+      "literal": "In that case... make up your mind and go to hell already!!",
+      "official": "In that case, sack up and meet hell halfway already!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前が、俺の何を知っとるんや、ボケ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が、俺の何を知っとるんや、ボケ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:64",
+    "word": "地獄",
+    "reading": "じごく",
+    "line": "せやったら……　腹ぁ決めて地獄落ちたらんかい!!",
+    "target": "地獄",
+    "untaught": [],
+    "taught_in": {},
+    "key": "33080327a7cf"
+   }
+  ]
+ },
+ {
+  "box": "01331278#153",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前が、俺の何を知っとるんや、ボケ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が、俺の何を知っとるんや、ボケ……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……最後にもういっぺん聞いとく。ワシの話に乗る気は……　ほんまにないんやな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……最後にもういっぺん聞いとく。",
+      "literal": "...I'll ask you one more time, for the last time.",
+      "official": "I'll ask just one more time..."
+     },
+     {
+      "line": "ワシの話に乗る気は……　ほんまにないんやな？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ないな……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ないな……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:65",
+    "word": "もういっぺん",
+    "reading": "もういっぺん",
+    "line": "……最後にもういっぺん聞いとく。",
+    "target": "もういっぺん",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bf53baa6264e"
+   }
+  ]
+ },
+ {
+  "box": "01331278#155",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ないな……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ないな……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうか。そしたら……“黒”に染まったモンの流儀、教えたるわ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうか。そしたら……"
+     },
+     {
+      "line": "“黒”に染まったモンの流儀、教えたるわ……",
+      "literal": "I'll teach you how those of us dyed \"black\" do things...",
+      "official": "I'll show ya how we do things in the shadows."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どのみちワシの計画知ったからには、生きてここから出すわけにはいかん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どのみちワシの計画知ったからには、"
+     },
+     {
+      "line": "生きてここから出すわけにはいかん……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:66",
+    "word": "流儀",
+    "reading": "りゅうぎ",
+    "line": "“黒”に染まったモンの流儀、教えたるわ……",
+    "target": "流儀",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2483acfb217d"
+   }
+  ]
+ },
+ {
+  "box": "0133127b#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "山形……　朝早くに済まんかったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "山形……　朝早くに済まんかったな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オデッセイでもほとんど使わん物置や。あんなんであんたに貸し作れんなら……安いモンやで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オデッセイでもほとんど使わん物置や。",
+      "literal": "It's a storeroom that even Odyssey hardly ever uses.",
+      "official": "Odyssey hardly uses that shed."
+     },
+     {
+      "line": "あんなんであんたに貸し作れんなら……"
+     },
+     {
+      "line": "安いモンやで。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けど、女閉じ込めるために部屋貸せなんて、あんたもええ趣味してんなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、女閉じ込めるために部屋貸せなんて、",
+      "literal": "But asking me to lend you a room so you can lock a woman up,",
+      "official": "Still, askin' me to lend you space to keep a girl locked up?"
+     },
+     {
+      "line": "あんたもええ趣味してんなぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:67",
+    "word": "物置",
+    "reading": "ものおき",
+    "line": "オデッセイでもほとんど使わん物置や。",
+    "target": "物置",
+    "untaught": [
+     "閉じ込める"
+    ],
+    "taught_in": {
+     "閉じ込める": 1
+    },
+    "key": "6792e04a3758"
+   }
+  ]
+ },
+ {
+  "box": "0133127b#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "オデッセイでもほとんど使わん物置や。あんなんであんたに貸し作れんなら……安いモンやで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オデッセイでもほとんど使わん物置や。",
+      "literal": "It's a storeroom that even Odyssey hardly ever uses.",
+      "official": "Odyssey hardly uses that shed."
+     },
+     {
+      "line": "あんなんであんたに貸し作れんなら……"
+     },
+     {
+      "line": "安いモンやで。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けど、女閉じ込めるために部屋貸せなんて、あんたもええ趣味してんなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、女閉じ込めるために部屋貸せなんて、",
+      "literal": "But asking me to lend you a room so you can lock a woman up,",
+      "official": "Still, askin' me to lend you space to keep a girl locked up?"
+     },
+     {
+      "line": "あんたもええ趣味してんなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "女のことは他言無用や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "女のことは他言無用や。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:68",
+    "word": "閉じ込める",
+    "reading": "とじこめる",
+    "line": "けど、女閉じ込めるために部屋貸せなんて、",
+    "target": "閉じ込める",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b127ae5a52fc"
+   }
+  ]
+ }
+]

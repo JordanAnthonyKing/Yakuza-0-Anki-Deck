@@ -1,0 +1,2028 @@
+[
+ {
+  "box": "01331234#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……彼らは、ゲームで大いに力を発揮してくれる、そんな優秀なコマを何としても手に入れたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……彼らは、ゲームで大いに力を発揮してくれる、",
+      "literal": "...To them, these are pieces that will show great power in their game,",
+      "official": "Those five are preparing to play financial chess, so right now they're all desperate to secure the strongest pieces."
+     },
+     {
+      "line": "そんな優秀なコマを何としても手に入れたい。",
+      "literal": "They want to get their hands on such excellent pieces no matter what.",
+      "official": "right now they're all desperate to secure the strongest pieces."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "物件をコマ扱いか……だがそのコマには、懸命に働いている奴らや、平和に暮らしている奴らがいるわけだろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "物件をコマ扱いか……",
+      "literal": "Treating properties like chess pieces, huh...",
+      "official": "Properties as chess pieces, huh?"
+     },
+     {
+      "line": "だがそのコマには、懸命に働いている奴らや、",
+      "literal": "But among those pieces are people working hard, and",
+      "official": "What about the hardworking people on the board trying to live their lives in peace?"
+     },
+     {
+      "line": "平和に暮らしている奴らがいるわけだろ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もちろん。だが、彼らは自分たちの儲けばかりを考えて、そこで生きる人々や、神室町という街のことを一切考えていない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん。だが、彼らは自分たちの儲けばかりを"
+     },
+     {
+      "line": "考えて、そこで生きる人々や、",
+      "literal": "...think about it, and the people who live there, and",
+      "official": "The lives of their tenants and the state of Kamurocho don't factor in at all."
+     },
+     {
+      "line": "神室町という街のことを一切考えていない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:171",
+    "word": "コマ",
+    "reading": "コマ",
+    "line": "だがそのコマには、懸命に働いている奴らや、",
+    "target": "コマ",
+    "untaught": [
+     "そんな",
+     "一切",
+     "人々",
+     "優秀",
+     "大いに",
+     "扱い",
+     "発揮"
+    ],
+    "taught_in": {
+     "そんな": 1104,
+     "一切": 2,
+     "人々": 1,
+     "優秀": 89,
+     "大いに": 156,
+     "扱い": 90,
+     "発揮": 157
+    },
+    "key": "8e571faab812"
+   },
+   {
+    "id": "5:259",
+    "word": "扱い",
+    "reading": "あつかい",
+    "line": "物件をコマ扱いか……",
+    "target": "扱い",
+    "untaught": [
+     "そんな",
+     "大いに",
+     "懸命",
+     "発揮"
+    ],
+    "taught_in": {
+     "そんな": 1014,
+     "大いに": 66,
+     "懸命": null,
+     "発揮": 67
+    },
+    "key": "bc3875c699a5"
+   }
+  ]
+ },
+ {
+  "box": "01331234#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "物件をコマ扱いか……だがそのコマには、懸命に働いている奴らや、平和に暮らしている奴らがいるわけだろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "物件をコマ扱いか……",
+      "literal": "Treating properties like chess pieces, huh...",
+      "official": "Properties as chess pieces, huh?"
+     },
+     {
+      "line": "だがそのコマには、懸命に働いている奴らや、",
+      "literal": "But among those pieces are people working hard, and",
+      "official": "What about the hardworking people on the board trying to live their lives in peace?"
+     },
+     {
+      "line": "平和に暮らしている奴らがいるわけだろ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もちろん。だが、彼らは自分たちの儲けばかりを考えて、そこで生きる人々や、神室町という街のことを一切考えていない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん。だが、彼らは自分たちの儲けばかりを"
+     },
+     {
+      "line": "考えて、そこで生きる人々や、",
+      "literal": "...think about it, and the people who live there, and",
+      "official": "The lives of their tenants and the state of Kamurocho don't factor in at all."
+     },
+     {
+      "line": "神室町という街のことを一切考えていない。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "彼らのマネーゲームに巻き込まれて、悲惨な目にあっている人達が、すでに大勢いる。私は、何とかしてそれを食い止めたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼らのマネーゲームに巻き込まれて、"
+     },
+     {
+      "line": "悲惨な目にあっている人達が、すでに大勢いる。",
+      "literal": "There are already a great many people who've suffered terribly.",
+      "official": "Their games have already ruined the lives of so many."
+     },
+     {
+      "line": "私は、何とかしてそれを食い止めたい。",
+      "literal": "I want to stop it somehow.",
+      "official": "I want to stop them, if such a thing is even possible."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:172",
+    "word": "人々",
+    "reading": "ひとびと",
+    "line": "考えて、そこで生きる人々や、",
+    "target": "人々",
+    "untaught": [
+     "マネーゲーム",
+     "一切",
+     "悲惨",
+     "懸命",
+     "扱い",
+     "食い止め"
+    ],
+    "taught_in": {
+     "マネーゲーム": null,
+     "一切": 1,
+     "悲惨": 2,
+     "懸命": null,
+     "扱い": 89,
+     "食い止め": 3
+    },
+    "key": "18a4361811ab"
+   },
+   {
+    "id": "5:1375",
+    "word": "一切",
+    "reading": "いっさい",
+    "line": "神室町という街のことを一切考えていない。",
+    "target": "一切",
+    "untaught": [
+     "マネーゲーム",
+     "悲惨",
+     "懸命",
+     "扱い",
+     "食い止め"
+    ],
+    "taught_in": {
+     "マネーゲーム": null,
+     "悲惨": 1,
+     "懸命": null,
+     "扱い": 88,
+     "食い止め": 2
+    },
+    "key": "7d6718bfed97"
+   }
+  ]
+ },
+ {
+  "box": "01331234#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もちろん。だが、彼らは自分たちの儲けばかりを考えて、そこで生きる人々や、神室町という街のことを一切考えていない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん。だが、彼らは自分たちの儲けばかりを"
+     },
+     {
+      "line": "考えて、そこで生きる人々や、",
+      "literal": "...think about it, and the people who live there, and",
+      "official": "The lives of their tenants and the state of Kamurocho don't factor in at all."
+     },
+     {
+      "line": "神室町という街のことを一切考えていない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "彼らのマネーゲームに巻き込まれて、悲惨な目にあっている人達が、すでに大勢いる。私は、何とかしてそれを食い止めたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼らのマネーゲームに巻き込まれて、"
+     },
+     {
+      "line": "悲惨な目にあっている人達が、すでに大勢いる。",
+      "literal": "There are already a great many people who've suffered terribly.",
+      "official": "Their games have already ruined the lives of so many."
+     },
+     {
+      "line": "私は、何とかしてそれを食い止めたい。",
+      "literal": "I want to stop it somehow.",
+      "official": "I want to stop them, if such a thing is even possible."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……この異常な景気で、日本は豊かになったように見える。だがいつかは、この景気の波にも終わりが来ると私は思っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……この異常な景気で、日本は豊かになったように",
+      "literal": "...With this abnormal boom, it looks like Japan has become prosperous,",
+      "official": "At first glance, you'd think this economy has made Japan a more prosperous place."
+     },
+     {
+      "line": "見える。だがいつかは、この景気の波にも"
+     },
+     {
+      "line": "終わりが来ると私は思っている。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:173",
+    "word": "悲惨",
+    "reading": "ひさん",
+    "line": "悲惨な目にあっている人達が、すでに大勢いる。",
+    "target": "悲惨",
+    "untaught": [
+     "マネーゲーム",
+     "異常",
+     "豊か",
+     "食い止め"
+    ],
+    "taught_in": {
+     "マネーゲーム": null,
+     "異常": 3,
+     "豊か": 2,
+     "食い止め": 1
+    },
+    "key": "2890cc116b1c"
+   },
+   {
+    "id": "5:174",
+    "word": "食い止める",
+    "reading": "くいとめる",
+    "line": "私は、何とかしてそれを食い止めたい。",
+    "target": "食い止めたい",
+    "untaught": [
+     "マネーゲーム",
+     "異常",
+     "豊か"
+    ],
+    "taught_in": {
+     "マネーゲーム": null,
+     "異常": 2,
+     "豊か": 1
+    },
+    "key": "f6c3e976eaed"
+   }
+  ]
+ },
+ {
+  "box": "01331234#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "彼らのマネーゲームに巻き込まれて、悲惨な目にあっている人達が、すでに大勢いる。私は、何とかしてそれを食い止めたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼らのマネーゲームに巻き込まれて、"
+     },
+     {
+      "line": "悲惨な目にあっている人達が、すでに大勢いる。",
+      "literal": "There are already a great many people who've suffered terribly.",
+      "official": "Their games have already ruined the lives of so many."
+     },
+     {
+      "line": "私は、何とかしてそれを食い止めたい。",
+      "literal": "I want to stop it somehow.",
+      "official": "I want to stop them, if such a thing is even possible."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……この異常な景気で、日本は豊かになったように見える。だがいつかは、この景気の波にも終わりが来ると私は思っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……この異常な景気で、日本は豊かになったように",
+      "literal": "...With this abnormal boom, it looks like Japan has become prosperous,",
+      "official": "At first glance, you'd think this economy has made Japan a more prosperous place."
+     },
+     {
+      "line": "見える。だがいつかは、この景気の波にも"
+     },
+     {
+      "line": "終わりが来ると私は思っている。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その時……　神室町は、このままマネーゲームで引っ掻き回され続ければ、雑草一本生えない荒れ地になってしまいかねない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その時……　神室町は、このままマネーゲームで"
+     },
+     {
+      "line": "引っ掻き回され続ければ、雑草一本生えない",
+      "literal": "If it keeps getting torn apart like this, it'll become land where not a single weed grows",
+      "official": "if Kamurocho keeps serving as the board for these men to play their money games on--it'll end up a wasteland, stripped completely bare."
+     },
+     {
+      "line": "荒れ地になってしまいかねない。",
+      "literal": "It could end up becoming a wasteland.",
+      "official": "it'll end up a wasteland, stripped completely bare."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:175",
+    "word": "豊か",
+    "reading": "ゆたか",
+    "line": "……この異常な景気で、日本は豊かになったように",
+    "target": "豊か",
+    "untaught": [
+     "マネーゲーム",
+     "引っ掻き回さ",
+     "生え",
+     "荒れ地",
+     "雑草"
+    ],
+    "taught_in": {
+     "マネーゲーム": null,
+     "引っ掻き回さ": 153,
+     "生え": 155,
+     "荒れ地": 2,
+     "雑草": 154
+    },
+    "key": "61f7cb8701f8"
+   },
+   {
+    "id": "5:1374",
+    "word": "異常",
+    "reading": "いじょう",
+    "line": "……この異常な景気で、日本は豊かになったように",
+    "target": "異常",
+    "untaught": [
+     "マネーゲーム",
+     "引っ掻き回さ",
+     "生え",
+     "荒れ地",
+     "雑草"
+    ],
+    "taught_in": {
+     "マネーゲーム": null,
+     "引っ掻き回さ": 152,
+     "生え": 154,
+     "荒れ地": 1,
+     "雑草": 153
+    },
+    "key": "c142689071ac"
+   }
+  ]
+ },
+ {
+  "box": "01331234#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……この異常な景気で、日本は豊かになったように見える。だがいつかは、この景気の波にも終わりが来ると私は思っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……この異常な景気で、日本は豊かになったように",
+      "literal": "...With this abnormal boom, it looks like Japan has become prosperous,",
+      "official": "At first glance, you'd think this economy has made Japan a more prosperous place."
+     },
+     {
+      "line": "見える。だがいつかは、この景気の波にも"
+     },
+     {
+      "line": "終わりが来ると私は思っている。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その時……　神室町は、このままマネーゲームで引っ掻き回され続ければ、雑草一本生えない荒れ地になってしまいかねない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その時……　神室町は、このままマネーゲームで"
+     },
+     {
+      "line": "引っ掻き回され続ければ、雑草一本生えない",
+      "literal": "If it keeps getting torn apart like this, it'll become land where not a single weed grows",
+      "official": "if Kamurocho keeps serving as the board for these men to play their money games on--it'll end up a wasteland, stripped completely bare."
+     },
+     {
+      "line": "荒れ地になってしまいかねない。",
+      "literal": "It could end up becoming a wasteland.",
+      "official": "it'll end up a wasteland, stripped completely bare."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "私も長く、この街と共に生きてきた男。……神室町が大好きだ。だから、この街をそんなことにはさせたくない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私も長く、この街と共に生きてきた男。",
+      "literal": "I'm a man who has lived a long time alongside this city, too.",
+      "official": "I've shared the better part of my life with this city."
+     },
+     {
+      "line": "……神室町が大好きだ。",
+      "literal": "...I love Kamurocho.",
+      "official": "I love Kamurocho."
+     },
+     {
+      "line": "だから、この街をそんなことにはさせたくない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:176",
+    "word": "荒れ地",
+    "reading": "あれち",
+    "line": "荒れ地になってしまいかねない。",
+    "target": "荒れ地",
+    "untaught": [
+     "そんな",
+     "マネーゲーム",
+     "共",
+     "大好き",
+     "引っ掻き回さ",
+     "生え",
+     "雑草"
+    ],
+    "taught_in": {
+     "そんな": 1097,
+     "マネーゲーム": null,
+     "共": 1,
+     "大好き": 2,
+     "引っ掻き回さ": 151,
+     "生え": 153,
+     "雑草": 152
+    },
+    "key": "cc9635f76046"
+   },
+   {
+    "id": "5:332",
+    "word": "引っ掻き回す",
+    "reading": "ひっかきまわす",
+    "line": "引っ掻き回され続ければ、雑草一本生えない",
+    "target": "引っ掻き回され",
+    "untaught": [
+     "そんな",
+     "マネーゲーム"
+    ],
+    "taught_in": {
+     "そんな": 946,
+     "マネーゲーム": null
+    },
+    "key": "2a139c1443f9"
+   },
+   {
+    "id": "5:333",
+    "word": "雑草",
+    "reading": "ざっそう",
+    "line": "引っ掻き回され続ければ、雑草一本生えない",
+    "target": "雑草",
+    "untaught": [
+     "そんな",
+     "マネーゲーム"
+    ],
+    "taught_in": {
+     "そんな": 945,
+     "マネーゲーム": null
+    },
+    "key": "0ae1341c492a"
+   },
+   {
+    "id": "5:334",
+    "word": "生える",
+    "reading": "はえる",
+    "line": "引っ掻き回され続ければ、雑草一本生えない",
+    "target": "生えない",
+    "untaught": [
+     "そんな",
+     "マネーゲーム"
+    ],
+    "taught_in": {
+     "そんな": 944,
+     "マネーゲーム": null
+    },
+    "key": "40d9aeb9cc9f"
+   }
+  ]
+ },
+ {
+  "box": "01331234#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その時……　神室町は、このままマネーゲームで引っ掻き回され続ければ、雑草一本生えない荒れ地になってしまいかねない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その時……　神室町は、このままマネーゲームで"
+     },
+     {
+      "line": "引っ掻き回され続ければ、雑草一本生えない",
+      "literal": "If it keeps getting torn apart like this, it'll become land where not a single weed grows",
+      "official": "if Kamurocho keeps serving as the board for these men to play their money games on--it'll end up a wasteland, stripped completely bare."
+     },
+     {
+      "line": "荒れ地になってしまいかねない。",
+      "literal": "It could end up becoming a wasteland.",
+      "official": "it'll end up a wasteland, stripped completely bare."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私も長く、この街と共に生きてきた男。……神室町が大好きだ。だから、この街をそんなことにはさせたくない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私も長く、この街と共に生きてきた男。",
+      "literal": "I'm a man who has lived a long time alongside this city, too.",
+      "official": "I've shared the better part of my life with this city."
+     },
+     {
+      "line": "……神室町が大好きだ。",
+      "literal": "...I love Kamurocho.",
+      "official": "I love Kamurocho."
+     },
+     {
+      "line": "だから、この街をそんなことにはさせたくない。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そのために、抗ってきたんですが……さすがに、この老体には荷が重すぎたようだ。もう限界ですかな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのために、抗ってきたんですが……",
+      "literal": "That's why I've been resisting them, but...",
+      "official": "That's why I've been fighting them for so long, but..."
+     },
+     {
+      "line": "さすがに、この老体には荷が重すぎたようだ。",
+      "literal": "It seems this was too heavy a burden for this old body after all.",
+      "official": "I'm afraid this old body just can't take any more."
+     },
+     {
+      "line": "もう限界ですかな……",
+      "literal": "Perhaps I've reached my limit...",
+      "official": "I've reached my limit."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:177",
+    "word": "共",
+    "reading": "とも",
+    "line": "私も長く、この街と共に生きてきた男。",
+    "target": "共",
+    "untaught": [
+     "そんな",
+     "マネーゲーム",
+     "大好き",
+     "引っ掻き回さ",
+     "抗っ",
+     "生え",
+     "老体",
+     "荷",
+     "限界",
+     "雑草"
+    ],
+    "taught_in": {
+     "そんな": 1096,
+     "マネーゲーム": null,
+     "大好き": 1,
+     "引っ掻き回さ": 150,
+     "抗っ": 2,
+     "生え": 152,
+     "老体": 3,
+     "荷": 4,
+     "限界": 5,
+     "雑草": 151
+    },
+    "key": "f472ca8d4b49"
+   },
+   {
+    "id": "5:178",
+    "word": "大好き",
+    "reading": "だいすき",
+    "line": "……神室町が大好きだ。",
+    "target": "大好き",
+    "untaught": [
+     "そんな",
+     "マネーゲーム",
+     "引っ掻き回さ",
+     "抗っ",
+     "生え",
+     "老体",
+     "荷",
+     "限界",
+     "雑草"
+    ],
+    "taught_in": {
+     "そんな": 1095,
+     "マネーゲーム": null,
+     "引っ掻き回さ": 149,
+     "抗っ": 1,
+     "生え": 151,
+     "老体": 2,
+     "荷": 3,
+     "限界": 4,
+     "雑草": 150
+    },
+    "key": "c2cd141ca1bc"
+   }
+  ]
+ },
+ {
+  "box": "01331234#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "私も長く、この街と共に生きてきた男。……神室町が大好きだ。だから、この街をそんなことにはさせたくない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私も長く、この街と共に生きてきた男。",
+      "literal": "I'm a man who has lived a long time alongside this city, too.",
+      "official": "I've shared the better part of my life with this city."
+     },
+     {
+      "line": "……神室町が大好きだ。",
+      "literal": "...I love Kamurocho.",
+      "official": "I love Kamurocho."
+     },
+     {
+      "line": "だから、この街をそんなことにはさせたくない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そのために、抗ってきたんですが……さすがに、この老体には荷が重すぎたようだ。もう限界ですかな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのために、抗ってきたんですが……",
+      "literal": "That's why I've been resisting them, but...",
+      "official": "That's why I've been fighting them for so long, but..."
+     },
+     {
+      "line": "さすがに、この老体には荷が重すぎたようだ。",
+      "literal": "It seems this was too heavy a burden for this old body after all.",
+      "official": "I'm afraid this old body just can't take any more."
+     },
+     {
+      "line": "もう限界ですかな……",
+      "literal": "Perhaps I've reached my limit...",
+      "official": "I've reached my limit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……そう言わずに、もう少し頑張れないのか？そんな奴らの金遊びのために、神室町を荒らされるなんて、たまったもんじゃないぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そう言わずに、もう少し頑張れないのか？"
+     },
+     {
+      "line": "そんな奴らの金遊びのために、神室町を",
+      "literal": "For the money games of guys like that, Kamurocho...",
+      "official": "The city of Kamurocho deserves better than to get torn apart by a pack of hyenas like them."
+     },
+     {
+      "line": "荒らされるなんて、たまったもんじゃないぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:179",
+    "word": "抗う",
+    "reading": "あらがう",
+    "line": "そのために、抗ってきたんですが……",
+    "target": "抗ってきた",
+    "untaught": [
+     "そんな",
+     "老体",
+     "荷",
+     "遊び",
+     "限界"
+    ],
+    "taught_in": {
+     "そんな": 1094,
+     "老体": 1,
+     "荷": 2,
+     "遊び": 4,
+     "限界": 3
+    },
+    "key": "9c7639fe467a"
+   },
+   {
+    "id": "5:180",
+    "word": "老体",
+    "reading": "ろうたい",
+    "line": "さすがに、この老体には荷が重すぎたようだ。",
+    "target": "老体",
+    "untaught": [
+     "そんな",
+     "遊び",
+     "限界"
+    ],
+    "taught_in": {
+     "そんな": 1093,
+     "遊び": 3,
+     "限界": 2
+    },
+    "key": "cde3679562bc"
+   },
+   {
+    "id": "5:1376",
+    "word": "荷",
+    "reading": "に",
+    "line": "さすがに、この老体には荷が重すぎたようだ。",
+    "target": "荷",
+    "untaught": [
+     "そんな",
+     "遊び",
+     "限界"
+    ],
+    "taught_in": {
+     "そんな": 1092,
+     "遊び": 2,
+     "限界": 1
+    },
+    "key": "31e69c61247f"
+   },
+   {
+    "id": "5:181",
+    "word": "限界",
+    "reading": "げんかい",
+    "line": "もう限界ですかな……",
+    "target": "限界",
+    "untaught": [
+     "そんな",
+     "遊び"
+    ],
+    "taught_in": {
+     "そんな": 1091,
+     "遊び": 1
+    },
+    "key": "1059942c47ee"
+   }
+  ]
+ },
+ {
+  "box": "01331234#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そのために、抗ってきたんですが……さすがに、この老体には荷が重すぎたようだ。もう限界ですかな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのために、抗ってきたんですが……",
+      "literal": "That's why I've been resisting them, but...",
+      "official": "That's why I've been fighting them for so long, but..."
+     },
+     {
+      "line": "さすがに、この老体には荷が重すぎたようだ。",
+      "literal": "It seems this was too heavy a burden for this old body after all.",
+      "official": "I'm afraid this old body just can't take any more."
+     },
+     {
+      "line": "もう限界ですかな……",
+      "literal": "Perhaps I've reached my limit...",
+      "official": "I've reached my limit."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……そう言わずに、もう少し頑張れないのか？そんな奴らの金遊びのために、神室町を荒らされるなんて、たまったもんじゃないぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そう言わずに、もう少し頑張れないのか？"
+     },
+     {
+      "line": "そんな奴らの金遊びのために、神室町を",
+      "literal": "For the money games of guys like that, Kamurocho...",
+      "official": "The city of Kamurocho deserves better than to get torn apart by a pack of hyenas like them."
+     },
+     {
+      "line": "荒らされるなんて、たまったもんじゃないぜ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もちろん、私も神室町をあいつらから奪い返して、昔の健全な状態に戻したいという想いはある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん、私も神室町をあいつらから奪い返して、",
+      "literal": "Of course, I also want to take Kamurocho back from them, and",
+      "official": "Believe me, I'm right there with you in wanting to take the city back from them and restore Kamurocho to the way it was."
+     },
+     {
+      "line": "昔の健全な状態に戻したいという想いはある。",
+      "literal": "I do have the wish to return it to its old, healthy state.",
+      "official": "Believe me, I'm right there with you in wanting to take the city back from them and restore Kamurocho to the way it was."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:182",
+    "word": "遊び",
+    "reading": "あそび",
+    "line": "そんな奴らの金遊びのために、神室町を",
+    "target": "遊び",
+    "untaught": [
+     "健全",
+     "奪い返し",
+     "状態"
+    ],
+    "taught_in": {
+     "健全": 77,
+     "奪い返し": 1,
+     "状態": 38
+    },
+    "key": "29f8d65a004d"
+   }
+  ]
+ },
+ {
+  "box": "01331234#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……そう言わずに、もう少し頑張れないのか？そんな奴らの金遊びのために、神室町を荒らされるなんて、たまったもんじゃないぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そう言わずに、もう少し頑張れないのか？"
+     },
+     {
+      "line": "そんな奴らの金遊びのために、神室町を",
+      "literal": "For the money games of guys like that, Kamurocho...",
+      "official": "The city of Kamurocho deserves better than to get torn apart by a pack of hyenas like them."
+     },
+     {
+      "line": "荒らされるなんて、たまったもんじゃないぜ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もちろん、私も神室町をあいつらから奪い返して、昔の健全な状態に戻したいという想いはある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん、私も神室町をあいつらから奪い返して、",
+      "literal": "Of course, I also want to take Kamurocho back from them, and",
+      "official": "Believe me, I'm right there with you in wanting to take the city back from them and restore Kamurocho to the way it was."
+     },
+     {
+      "line": "昔の健全な状態に戻したいという想いはある。",
+      "literal": "I do have the wish to return it to its old, healthy state.",
+      "official": "Believe me, I'm right there with you in wanting to take the city back from them and restore Kamurocho to the way it was."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だが、ファイブビリオネアには膨大な金があるし、暴力に訴えかけることもできる。この老体には、それがない……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが、ファイブビリオネアには膨大な金があるし、",
+      "literal": "But the Five Billionaires have an enormous amount of money,",
+      "official": "But the Five Billionaires have more money than you or I can imagine,"
+     },
+     {
+      "line": "暴力に訴えかけることもできる。",
+      "literal": "and they can resort to violence.",
+      "official": "and no compunction about using violence to get what they want."
+     },
+     {
+      "line": "この老体には、それがない……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:183",
+    "word": "奪い返す",
+    "reading": "うばいかえす",
+    "line": "もちろん、私も神室町をあいつらから奪い返して、",
+    "target": "奪い返して",
+    "untaught": [
+     "そんな",
+     "健全",
+     "状態",
+     "膨大",
+     "訴えかける"
+    ],
+    "taught_in": {
+     "そんな": 1089,
+     "健全": 76,
+     "状態": 37,
+     "膨大": 1,
+     "訴えかける": 2
+    },
+    "key": "c8a7b7d7b987"
+   },
+   {
+    "id": "5:260",
+    "word": "健全",
+    "reading": "けんぜん",
+    "line": "昔の健全な状態に戻したいという想いはある。",
+    "target": "健全",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1013
+    },
+    "key": "9208fbe3d5c8"
+   }
+  ]
+ },
+ {
+  "box": "01331234#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もちろん、私も神室町をあいつらから奪い返して、昔の健全な状態に戻したいという想いはある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん、私も神室町をあいつらから奪い返して、",
+      "literal": "Of course, I also want to take Kamurocho back from them, and",
+      "official": "Believe me, I'm right there with you in wanting to take the city back from them and restore Kamurocho to the way it was."
+     },
+     {
+      "line": "昔の健全な状態に戻したいという想いはある。",
+      "literal": "I do have the wish to return it to its old, healthy state.",
+      "official": "Believe me, I'm right there with you in wanting to take the city back from them and restore Kamurocho to the way it was."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だが、ファイブビリオネアには膨大な金があるし、暴力に訴えかけることもできる。この老体には、それがない……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが、ファイブビリオネアには膨大な金があるし、",
+      "literal": "But the Five Billionaires have an enormous amount of money,",
+      "official": "But the Five Billionaires have more money than you or I can imagine,"
+     },
+     {
+      "line": "暴力に訴えかけることもできる。",
+      "literal": "and they can resort to violence.",
+      "official": "and no compunction about using violence to get what they want."
+     },
+     {
+      "line": "この老体には、それがない……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……くそっ。なんとかならんもんなのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……くそっ。"
+     },
+     {
+      "line": "なんとかならんもんなのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:184",
+    "word": "膨大",
+    "reading": "ぼうだい",
+    "line": "だが、ファイブビリオネアには膨大な金があるし、",
+    "target": "膨大",
+    "untaught": [
+     "健全",
+     "状態",
+     "訴えかける"
+    ],
+    "taught_in": {
+     "健全": 75,
+     "状態": 36,
+     "訴えかける": 1
+    },
+    "key": "2d40d6ef28ff"
+   },
+   {
+    "id": "5:185",
+    "word": "訴えかける",
+    "reading": "うったえかける",
+    "line": "暴力に訴えかけることもできる。",
+    "target": "訴えかける",
+    "untaught": [
+     "健全",
+     "状態"
+    ],
+    "taught_in": {
+     "健全": 74,
+     "状態": 35
+    },
+    "key": "42d33bc25f89"
+   }
+  ]
+ },
+ {
+  "box": "01331234#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あなたには奴らに対抗できる腕力も、悪い奴らを許さない正義感も、揉め事を解決する力もある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたには奴らに対抗できる腕力も、",
+      "literal": "You have the physical strength to stand up to them,",
+      "official": "You have the physical strength to match their goons,"
+     },
+     {
+      "line": "悪い奴らを許さない正義感も、",
+      "literal": "a sense of justice that won't let bad people get away with it,",
+      "official": "and a strong sense of uncompromising justice."
+     },
+     {
+      "line": "揉め事を解決する力もある。",
+      "literal": "and the ability to settle disputes.",
+      "official": "You also have the personal skills to minimize loss and resolve conflict."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "占有屋の件も、私が手に負えなかったところを、あなたはすぐに解決してくれた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "占有屋の件も、私が手に負えなかったところを、",
+      "literal": "The squatter matter too, which was more than I could handle,",
+      "official": "Take the matter with that squatter. You solved a problem I couldn't handle, in no time flat."
+     },
+     {
+      "line": "あなたはすぐに解決してくれた。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:186",
+    "word": "腕力",
+    "reading": "わんりょく",
+    "line": "あなたには奴らに対抗できる腕力も、",
+    "target": "腕力",
+    "untaught": [
+     "手に負えなかっ",
+     "揉め事",
+     "正義感"
+    ],
+    "taught_in": {
+     "手に負えなかっ": 3,
+     "揉め事": 2,
+     "正義感": 1
+    },
+    "key": "90507bff3d01"
+   },
+   {
+    "id": "5:187",
+    "word": "正義感",
+    "reading": "せいぎかん",
+    "line": "悪い奴らを許さない正義感も、",
+    "target": "正義感",
+    "untaught": [
+     "手に負えなかっ",
+     "揉め事"
+    ],
+    "taught_in": {
+     "手に負えなかっ": 2,
+     "揉め事": 1
+    },
+    "key": "c1945924d37d"
+   },
+   {
+    "id": "5:188",
+    "word": "揉め事",
+    "reading": "もめごと",
+    "line": "揉め事を解決する力もある。",
+    "target": "揉め事",
+    "untaught": [
+     "手に負えなかっ"
+    ],
+    "taught_in": {
+     "手に負えなかっ": 1
+    },
+    "key": "c61d08a81e43"
+   }
+  ]
+ },
+ {
+  "box": "01331234#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あなたには奴らに対抗できる腕力も、悪い奴らを許さない正義感も、揉め事を解決する力もある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたには奴らに対抗できる腕力も、",
+      "literal": "You have the physical strength to stand up to them,",
+      "official": "You have the physical strength to match their goons,"
+     },
+     {
+      "line": "悪い奴らを許さない正義感も、",
+      "literal": "a sense of justice that won't let bad people get away with it,",
+      "official": "and a strong sense of uncompromising justice."
+     },
+     {
+      "line": "揉め事を解決する力もある。",
+      "literal": "and the ability to settle disputes.",
+      "official": "You also have the personal skills to minimize loss and resolve conflict."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "占有屋の件も、私が手に負えなかったところを、あなたはすぐに解決してくれた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "占有屋の件も、私が手に負えなかったところを、",
+      "literal": "The squatter matter too, which was more than I could handle,",
+      "official": "Take the matter with that squatter. You solved a problem I couldn't handle, in no time flat."
+     },
+     {
+      "line": "あなたはすぐに解決してくれた。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんなあなたがこの事務所をついでくれれば……もしかしたら、彼らに一矢報いることができるかもしれない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなあなたがこの事務所をついでくれれば……",
+      "literal": "If someone like you would take over this office...",
+      "official": "If you were to take over this office... it's possible we might just be able to take a stand against them."
+     },
+     {
+      "line": "もしかしたら、彼らに一矢報いることが",
+      "literal": "Perhaps we might be able to strike back at them",
+      "official": "it's possible we might just be able to take a stand against them."
+     },
+     {
+      "line": "できるかもしれない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:189",
+    "word": "手に負えない",
+    "reading": "てにおえない",
+    "line": "占有屋の件も、私が手に負えなかったところを、",
+    "target": "手に負えなかっ",
+    "untaught": [
+     "そんな",
+     "つい",
+     "一矢",
+     "報いる"
+    ],
+    "taught_in": {
+     "そんな": 1083,
+     "つい": 1,
+     "一矢": 140,
+     "報いる": 141
+    },
+    "key": "44e4859b0c41"
+   }
+  ]
+ },
+ {
+  "box": "01331234#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "占有屋の件も、私が手に負えなかったところを、あなたはすぐに解決してくれた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "占有屋の件も、私が手に負えなかったところを、",
+      "literal": "The squatter matter too, which was more than I could handle,",
+      "official": "Take the matter with that squatter. You solved a problem I couldn't handle, in no time flat."
+     },
+     {
+      "line": "あなたはすぐに解決してくれた。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そんなあなたがこの事務所をついでくれれば……もしかしたら、彼らに一矢報いることができるかもしれない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなあなたがこの事務所をついでくれれば……",
+      "literal": "If someone like you would take over this office...",
+      "official": "If you were to take over this office... it's possible we might just be able to take a stand against them."
+     },
+     {
+      "line": "もしかしたら、彼らに一矢報いることが",
+      "literal": "Perhaps we might be able to strike back at them",
+      "official": "it's possible we might just be able to take a stand against them."
+     },
+     {
+      "line": "できるかもしれない。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何言ってるんだ……　買いかぶりすぎだ。俺には経営能力もなければ、経験もない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何言ってるんだ……　買いかぶりすぎだ。",
+      "literal": "What are you talking about... You're overestimating me.",
+      "official": "That's crazy talk. You're giving me way too much credit."
+     },
+     {
+      "line": "俺には経営能力もなければ、経験もない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:190",
+    "word": "つぐ",
+    "reading": "つぐ",
+    "line": "そんなあなたがこの事務所をついでくれれば……",
+    "target": "ついでくれれば",
+    "untaught": [
+     "一矢",
+     "報いる",
+     "買いかぶり"
+    ],
+    "taught_in": {
+     "一矢": 139,
+     "報いる": 140,
+     "買いかぶり": 1
+    },
+    "key": "9a70ce5f32e1"
+   },
+   {
+    "id": "5:335",
+    "word": "一矢",
+    "reading": "いっし",
+    "line": "もしかしたら、彼らに一矢報いることが",
+    "target": "一矢",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 943
+    },
+    "key": "5721c076a2b3"
+   },
+   {
+    "id": "5:336",
+    "word": "報いる",
+    "reading": "むくいる",
+    "line": "もしかしたら、彼らに一矢報いることが",
+    "target": "報いる",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 942
+    },
+    "key": "b9b5b16f84a3"
+   }
+  ]
+ },
+ {
+  "box": "01331234#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんなあなたがこの事務所をついでくれれば……もしかしたら、彼らに一矢報いることができるかもしれない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなあなたがこの事務所をついでくれれば……",
+      "literal": "If someone like you would take over this office...",
+      "official": "If you were to take over this office... it's possible we might just be able to take a stand against them."
+     },
+     {
+      "line": "もしかしたら、彼らに一矢報いることが",
+      "literal": "Perhaps we might be able to strike back at them",
+      "official": "it's possible we might just be able to take a stand against them."
+     },
+     {
+      "line": "できるかもしれない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何言ってるんだ……　買いかぶりすぎだ。俺には経営能力もなければ、経験もない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何言ってるんだ……　買いかぶりすぎだ。",
+      "literal": "What are you talking about... You're overestimating me.",
+      "official": "That's crazy talk. You're giving me way too much credit."
+     },
+     {
+      "line": "俺には経営能力もなければ、経験もない。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "誰でも最初はそうです。難しく考えないでいい。私もあなたにお願いする以上、できる限りの協力はさせてもらうつもりです。ご安心を。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "誰でも最初はそうです。難しく考えないでいい。"
+     },
+     {
+      "line": "私もあなたにお願いする以上、できる限りの"
+     },
+     {
+      "line": "協力はさせてもらうつもりです。ご安心を。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:191",
+    "word": "買いかぶる",
+    "reading": "かいかぶる",
+    "line": "何言ってるんだ……　買いかぶりすぎだ。",
+    "target": "買いかぶり",
+    "untaught": [
+     "そんな",
+     "一矢",
+     "報いる"
+    ],
+    "taught_in": {
+     "そんな": 1081,
+     "一矢": 138,
+     "報いる": 139
+    },
+    "key": "073a36cacf79"
+   }
+  ]
+ },
+ {
+  "box": "01331234#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "誰でも最初はそうです。難しく考えないでいい。私もあなたにお願いする以上、できる限りの協力はさせてもらうつもりです。ご安心を。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "誰でも最初はそうです。難しく考えないでいい。"
+     },
+     {
+      "line": "私もあなたにお願いする以上、できる限りの"
+     },
+     {
+      "line": "協力はさせてもらうつもりです。ご安心を。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それに、この任務は……不動産のイロハを学ぶ上でも、きっと良い経験になると思いますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに、この任務は……",
+      "literal": "Besides, this mission...",
+      "official": "Besides... This endeavor is sure to be an invaluable experience."
+     },
+     {
+      "line": "不動産のイロハを学ぶ上でも、",
+      "literal": "even in terms of learning the ABCs of real estate,",
+      "official": "Besides, you're looking to learn about real estate, aren't you?"
+     },
+     {
+      "line": "きっと良い経験になると思いますよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……別に失敗してもかまいません。どうせ遅かれ早かれ、このままいけばこの事務所は潰れてしまう運命だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……別に失敗してもかまいません。"
+     },
+     {
+      "line": "どうせ遅かれ早かれ、このままいけば"
+     },
+     {
+      "line": "この事務所は潰れてしまう運命だ。",
+      "literal": "This office is doomed to go under.",
+      "official": "As it stands now, it's simply a matter of time before this office folds."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:192",
+    "word": "任務",
+    "reading": "にんむ",
+    "line": "それに、この任務は……",
+    "target": "任務",
+    "untaught": [
+     "学ぶ",
+     "潰れ",
+     "運命"
+    ],
+    "taught_in": {
+     "学ぶ": 1,
+     "潰れ": 139,
+     "運命": 140
+    },
+    "key": "20c9c60e25aa"
+   },
+   {
+    "id": "5:193",
+    "word": "学ぶ",
+    "reading": "まなぶ",
+    "line": "不動産のイロハを学ぶ上でも、",
+    "target": "学ぶ",
+    "untaught": [
+     "潰れ",
+     "運命"
+    ],
+    "taught_in": {
+     "潰れ": 138,
+     "運命": 139
+    },
+    "key": "a807db9720b2"
+   }
+  ]
+ },
+ {
+  "box": "01331234#52",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……別に失敗してもかまいません。どうせ遅かれ早かれ、このままいけばこの事務所は潰れてしまう運命だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……別に失敗してもかまいません。"
+     },
+     {
+      "line": "どうせ遅かれ早かれ、このままいけば"
+     },
+     {
+      "line": "この事務所は潰れてしまう運命だ。",
+      "literal": "This office is doomed to go under.",
+      "official": "As it stands now, it's simply a matter of time before this office folds."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "しかし……　別に俺じゃなくても、他に適任そうな奴がいるんじゃないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし……　別に俺じゃなくても、"
+     },
+     {
+      "line": "他に適任そうな奴がいるんじゃないか？",
+      "literal": "Isn't there someone else who'd be better suited for this?",
+      "official": "Still... There has to be somebody out there better qualified for the job than me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なかなか桐生さんほどの男はいないと思うがね。それに……　私はあなたを信頼しているんですよ。あなたが思っている以上にね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なかなか桐生さんほどの男はいないと思うがね。"
+     },
+     {
+      "line": "それに……　私はあなたを信頼しているんですよ。"
+     },
+     {
+      "line": "あなたが思っている以上にね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:194",
+    "word": "適任",
+    "reading": "てきにん",
+    "line": "他に適任そうな奴がいるんじゃないか？",
+    "target": "適任",
+    "untaught": [
+     "しかし",
+     "潰れ",
+     "運命"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "潰れ": 137,
+     "運命": 138
+    },
+    "key": "1595b62c300a"
+   }
+  ]
+ },
+ {
+  "box": "01331234#56",
+  "context": [
+   {
+    "pos": -1,
+    "text": "桐生さん……　あなた、風間新太郎という男を知っているね？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さん……　あなた、風間新太郎という男を"
+     },
+     {
+      "line": "知っているね？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あなたは風間さんが経営する施設の出だそうですね？つまり、彼はあなたにとって育ての親だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたは風間さんが経営する施設の出だそうですね？"
+     },
+     {
+      "line": "つまり、彼はあなたにとって育ての親だ。",
+      "literal": "In other words, he's the man who raised you.",
+      "official": "That makes him a sort of father figure to you, I would imagine."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そして、堂島組の若衆として盃を受けた今もその恩を忘れず、風間新太郎を親として慕い続けている……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして、堂島組の若衆として盃を受けた今もその",
+      "literal": "And even now, having taken the sake cup as a young member of the Dojima Family, that",
+      "official": null
+     },
+     {
+      "line": "恩を忘れず、風間新太郎を親として慕い続けている……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:195",
+    "word": "育ての親",
+    "reading": "そだてのおや",
+    "line": "つまり、彼はあなたにとって育ての親だ。",
+    "target": "育ての親",
+    "untaught": [
+     "若衆"
+    ],
+    "taught_in": {
+     "若衆": 1
+    },
+    "key": "fe3029d198b3"
+   }
+  ]
+ },
+ {
+  "box": "01331234#57",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あなたは風間さんが経営する施設の出だそうですね？つまり、彼はあなたにとって育ての親だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたは風間さんが経営する施設の出だそうですね？"
+     },
+     {
+      "line": "つまり、彼はあなたにとって育ての親だ。",
+      "literal": "In other words, he's the man who raised you.",
+      "official": "That makes him a sort of father figure to you, I would imagine."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そして、堂島組の若衆として盃を受けた今もその恩を忘れず、風間新太郎を親として慕い続けている……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして、堂島組の若衆として盃を受けた今もその",
+      "literal": "And even now, having taken the sake cup as a young member of the Dojima Family, that",
+      "official": null
+     },
+     {
+      "line": "恩を忘れず、風間新太郎を親として慕い続けている……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんた……　一体どうしてそれを……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんた……　一体どうしてそれを……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:1368",
+    "word": "若衆",
+    "reading": "わかしゅ",
+    "line": "そして、堂島組の若衆として盃を受けた今もその",
+    "target": "若衆",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2b783966529f"
+   }
+  ]
+ },
+ {
+  "box": "01331234#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんた……　一体どうしてそれを……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんた……　一体どうしてそれを……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "誰か信頼できる人間はいないかと捜す私に、あなたを推薦してくれたんですよ。立華さんが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "誰か信頼できる人間はいないかと捜す私に、"
+     },
+     {
+      "line": "あなたを推薦してくれたんですよ。立華さんが。",
+      "literal": "He's the one who recommended you. Tachibana-san.",
+      "official": "Tachibana-san recommended you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立華が？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華が？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:196",
+    "word": "推薦",
+    "reading": "すいせん",
+    "line": "あなたを推薦してくれたんですよ。立華さんが。",
+    "target": "推薦",
+    "untaught": [],
+    "taught_in": {},
+    "key": "50f781d394bf"
+   }
+  ]
+ },
+ {
+  "box": "01331234#61",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華が？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華が？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ええ、くれぐれも内密に、と念を押された上であなたのことを色々と話してくれました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ、くれぐれも内密に、と念を押された上で",
+      "literal": "Yes, after stressing that I keep it strictly confidential,",
+      "official": "Yes. He was kind enough to share your story with me, under the condition it remain strictly confidential, of course."
+     },
+     {
+      "line": "あなたのことを色々と話してくれました。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ということはつまり……さっきの話は全部、立華も承知の上ってことか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ということはつまり……"
+     },
+     {
+      "line": "さっきの話は全部、立華も承知の上ってことか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:197",
+    "word": "内密",
+    "reading": "ないみつ",
+    "line": "ええ、くれぐれも内密に、と念を押された上で",
+    "target": "内密",
+    "untaught": [],
+    "taught_in": {},
+    "key": "11d656bb6266"
+   }
+  ]
+ },
+ {
+  "box": "01331234#64",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ。立華さんも、あなたがこの仕事を継ぐにふさわしい人物だと思っているんでしょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。立華さんも、あなたがこの仕事を継ぐに"
+     },
+     {
+      "line": "ふさわしい人物だと思っているんでしょう。",
+      "literal": "He probably thinks you're the right person for it.",
+      "official": "I expect Tachibana-san also believes that you are the right man to take on this role."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "…………あんた、風間の親っさんのことを知っているような口ぶりだが、どういう関係なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…………あんた、風間の親っさんのことを"
+     },
+     {
+      "line": "知っているような口ぶりだが、どういう関係なんだ？",
+      "literal": "You talk like you know him. What's your relationship with him?",
+      "official": "You... From the way you're talking, it sounds like you know Kazama personally. What's your connection to him?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フフ。昔、ちょっとね……　詳しくは言えないが、ひとつだけ言えるとしたら……　風間さんは、私がこの世で最も信頼している男だということです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ。昔、ちょっとね……　詳しくは言えないが、"
+     },
+     {
+      "line": "ひとつだけ言えるとしたら……　風間さんは、"
+     },
+     {
+      "line": "私がこの世で最も信頼している男だということです。",
+      "literal": "That he is the man I trust most in this world.",
+      "official": "Kazama-san is the man I trust most in this world."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:198",
+    "word": "口ぶり",
+    "reading": "くちぶり",
+    "line": "知っているような口ぶりだが、どういう関係なんだ？",
+    "target": "口ぶり",
+    "untaught": [
+     "この世",
+     "ふさわしい",
+     "人物"
+    ],
+    "taught_in": {
+     "この世": 1,
+     "ふさわしい": 134,
+     "人物": 135
+    },
+    "key": "66ce6c19c1a1"
+   }
+  ]
+ },
+ {
+  "box": "01331234#65",
+  "context": [
+   {
+    "pos": -1,
+    "text": "…………あんた、風間の親っさんのことを知っているような口ぶりだが、どういう関係なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…………あんた、風間の親っさんのことを"
+     },
+     {
+      "line": "知っているような口ぶりだが、どういう関係なんだ？",
+      "literal": "You talk like you know him. What's your relationship with him?",
+      "official": "You... From the way you're talking, it sounds like you know Kazama personally. What's your connection to him?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフ。昔、ちょっとね……　詳しくは言えないが、ひとつだけ言えるとしたら……　風間さんは、私がこの世で最も信頼している男だということです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ。昔、ちょっとね……　詳しくは言えないが、"
+     },
+     {
+      "line": "ひとつだけ言えるとしたら……　風間さんは、"
+     },
+     {
+      "line": "私がこの世で最も信頼している男だということです。",
+      "literal": "That he is the man I trust most in this world.",
+      "official": "Kazama-san is the man I trust most in this world."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんな風間さんを慕う、昔の彼にそっくりの、ギラギラとした、しかし綺麗な目をしている男になら、私の全てを託してみてもいいかな、と思いましてね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな風間さんを慕う、昔の彼にそっくりの、",
+      "literal": "A man who looks up to Kazama-san and is the spitting image of him in his younger days,",
+      "official": "a man who respects him, and who so closely resembles him in his youth."
+     },
+     {
+      "line": "ギラギラとした、しかし綺麗な目をしている男になら、",
+      "literal": "a man with fierce, glaring, yet clear eyes,",
+      "official": "You have his clear eyes and piercing gaze."
+     },
+     {
+      "line": "私の全てを託してみてもいいかな、と思いましてね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:199",
+    "word": "この世",
+    "reading": "このよ",
+    "line": "私がこの世で最も信頼している男だということです。",
+    "target": "この世",
+    "untaught": [
+     "しかし",
+     "そっくり",
+     "そんな",
+     "ギラギラ"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "そっくり": 1,
+     "そんな": 1072,
+     "ギラギラ": 2
+    },
+    "key": "becac408a3d2"
+   }
+  ]
+ }
+]

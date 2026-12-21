@@ -1,0 +1,1849 @@
+[
+ {
+  "box": "0133169a#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "この辺りはマフィアのシマらしい。下手に動きまわるとマズい……今は尾田についていこう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（この辺りはマフィアのシマらしい。",
+      "literal": "This area seems to be mafia turf.",
+      "official": "(This whole place is mafia turf.)"
+     },
+     {
+      "line": "下手に動きまわるとマズい……"
+     },
+     {
+      "line": "今は尾田についていこう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:239",
+    "word": "マフィア",
+    "reading": "マフィア",
+    "line": "この辺りはマフィアのシマらしい。",
+    "target": "マフィア",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9560d7d44274"
+   }
+  ]
+ },
+ {
+  "box": "013316aa#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "……マコトの様子を見に行こう。どのみち立華の居所がわかるまで何もできねえ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……マコトの様子を見に行こう。"
+     },
+     {
+      "line": "どのみち立華の居所がわかるまで何もできねえ）",
+      "literal": "Either way, I can't do anything until I know where Tachibana is.",
+      "official": "Not like I can do much till they find Tachibana anyway."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:240",
+    "word": "どのみち",
+    "reading": "どのみち",
+    "line": "どのみち立華の居所がわかるまで何もできねえ",
+    "target": "どのみち",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4cbed7145e30"
+   }
+  ]
+ },
+ {
+  "box": "013316ad#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "ほぐし快館はこっちやない。ウロウロしてたら目立ってまう。寄り道せんとまっすぐ向かおう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ほぐし快館はこっちやない。"
+     },
+     {
+      "line": "ウロウロしてたら目立ってまう。",
+      "literal": "If I wander around, I'm gonna stand out.",
+      "official": "Dick around too long and I'm gonna get spotted."
+     },
+     {
+      "line": "寄り道せんとまっすぐ向かおう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:241",
+    "word": "ウロウロ",
+    "reading": "うろうろ",
+    "line": "ウロウロしてたら目立ってまう。",
+    "target": "ウロウロ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ec003ca76f92"
+   }
+  ]
+ },
+ {
+  "box": "013317bd#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まずは山野井さんに紹介された店を見に行ってみるとするか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（まずは山野井さんに紹介された店を"
+     },
+     {
+      "line": "見に行ってみるとするか）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "手に入れた資金を持って、天下一通りの「すき焼き　村中」を獲得しにいきましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "手に入れた資金を持って、天下一通りの",
+      "literal": "Take the funds you've obtained to Tenkaichi Street's",
+      "official": "Take the capital you've secured to Tenkaichi Street"
+     },
+     {
+      "line": "「すき焼き　村中」を獲得しにいきましょう。",
+      "literal": "Let's go acquire \"Sukiyaki Muranaka.\"",
+      "official": "and acquire Sukiyaki Muranaka."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:242",
+    "word": "資金",
+    "reading": "しきん",
+    "line": "手に入れた資金を持って、天下一通りの",
+    "target": "資金",
+    "untaught": [
+     "獲得"
+    ],
+    "taught_in": {
+     "獲得": 1
+    },
+    "key": "d6d3f82cb7f0"
+   },
+   {
+    "id": "5:243",
+    "word": "獲得",
+    "reading": "かくとく",
+    "line": "「すき焼き　村中」を獲得しにいきましょう。",
+    "target": "獲得",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0bca9de02a6e"
+   }
+  ]
+ },
+ {
+  "box": "013318bc#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……この階段の奥がカラの一坪だったな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……この階段の奥がカラの一坪だったな）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今の俺の状況で殺人現場に近づくのは良くない。もし警察がいたら厄介なことになる。あまりここには近づかないでおこう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（今の俺の状況で殺人現場に近づくのは良くない。"
+     },
+     {
+      "line": "もし警察がいたら厄介なことになる。",
+      "literal": "If the police are there, it'll be a real pain.",
+      "official": "It'll be bad if the police are still around."
+     },
+     {
+      "line": "あまりここには近づかないでおこう……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:244",
+    "word": "警察",
+    "reading": "けいさつ",
+    "line": "もし警察がいたら厄介なことになる。",
+    "target": "警察",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b2b375158965"
+   }
+  ]
+ },
+ {
+  "box": "013318c5#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いやぁ、見てた人の話やと、車に爆弾が仕掛けられとったんやないかって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやぁ、見てた人の話やと、"
+     },
+     {
+      "line": "車に爆弾が仕掛けられとったんやないかって……",
+      "literal": "They're sayin' maybe a bomb had been planted in the car...",
+      "official": "people who saw it were sayin' it looked like somebody planted a bomb in the car."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "爆弾!?　そらぁ、つまり……李さんは誰かに殺されたっちゅうわけか……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "爆弾!?　そらぁ、つまり……",
+      "literal": "A bomb!? So that means...",
+      "official": "A bomb!? So what, you're sayin' somebody murdered Lee-san on purpose?"
+     },
+     {
+      "line": "李さんは誰かに殺されたっちゅうわけか……!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやなぁ……　きっとヤクザの仕業や。中国系の人らが言うには、なんや近江連合と揉めてはったらしいわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやなぁ……　きっとヤクザの仕業や。",
+      "literal": "Yeah... It must've been the yakuza's doing.",
+      "official": "Well, yeah... Musta been the yakuza."
+     },
+     {
+      "line": "中国系の人らが言うには、"
+     },
+     {
+      "line": "なんや近江連合と揉めてはったらしいわ。",
+      "literal": "Apparently he'd been feuding with the Omi Alliance over something.",
+      "official": "The other Chinese folk were sayin' he'd been goin' at it with the Omi Alliance over somethin'."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:245",
+    "word": "爆弾",
+    "reading": "ばくだん",
+    "line": "爆弾!?　そらぁ、つまり……",
+    "target": "爆弾",
+    "untaught": [
+     "仕掛け",
+     "仕業"
+    ],
+    "taught_in": {
+     "仕掛け": 16,
+     "仕業": 1
+    },
+    "key": "6923ddc1ae89"
+   }
+  ]
+ },
+ {
+  "box": "013318c5#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "爆弾!?　そらぁ、つまり……李さんは誰かに殺されたっちゅうわけか……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "爆弾!?　そらぁ、つまり……",
+      "literal": "A bomb!? So that means...",
+      "official": "A bomb!? So what, you're sayin' somebody murdered Lee-san on purpose?"
+     },
+     {
+      "line": "李さんは誰かに殺されたっちゅうわけか……!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやなぁ……　きっとヤクザの仕業や。中国系の人らが言うには、なんや近江連合と揉めてはったらしいわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやなぁ……　きっとヤクザの仕業や。",
+      "literal": "Yeah... It must've been the yakuza's doing.",
+      "official": "Well, yeah... Musta been the yakuza."
+     },
+     {
+      "line": "中国系の人らが言うには、"
+     },
+     {
+      "line": "なんや近江連合と揉めてはったらしいわ。",
+      "literal": "Apparently he'd been feuding with the Omi Alliance over something.",
+      "official": "The other Chinese folk were sayin' he'd been goin' at it with the Omi Alliance over somethin'."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうやったんか……　この界隈のみんなのために、色々尽力してくれてはってた立派な人やのになぁ……ホンマ、惜しい人を失くしたで……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうやったんか……　この界隈のみんなのために、",
+      "literal": "Is that so... For everyone in this neighborhood,",
+      "official": "Yeesh, I hadn't heard... He was a good guy, did a lot to help people around here who couldn't help themselves."
+     },
+     {
+      "line": "色々尽力してくれてはってた立派な人やのになぁ……",
+      "literal": "he was such a fine man who did so much for them...",
+      "official": "He was a good guy, did a lot to help people around here who couldn't help themselves. Talk about a loss..."
+     },
+     {
+      "line": "ホンマ、惜しい人を失くしたで……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:246",
+    "word": "仕業",
+    "reading": "しわざ",
+    "line": "せやなぁ……　きっとヤクザの仕業や。",
+    "target": "仕業",
+    "untaught": [
+     "尽力",
+     "界隈"
+    ],
+    "taught_in": {
+     "尽力": 2,
+     "界隈": 1
+    },
+    "key": "4879deb068bf"
+   }
+  ]
+ },
+ {
+  "box": "013318c5#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやなぁ……　きっとヤクザの仕業や。中国系の人らが言うには、なんや近江連合と揉めてはったらしいわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやなぁ……　きっとヤクザの仕業や。",
+      "literal": "Yeah... It must've been the yakuza's doing.",
+      "official": "Well, yeah... Musta been the yakuza."
+     },
+     {
+      "line": "中国系の人らが言うには、"
+     },
+     {
+      "line": "なんや近江連合と揉めてはったらしいわ。",
+      "literal": "Apparently he'd been feuding with the Omi Alliance over something.",
+      "official": "The other Chinese folk were sayin' he'd been goin' at it with the Omi Alliance over somethin'."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうやったんか……　この界隈のみんなのために、色々尽力してくれてはってた立派な人やのになぁ……ホンマ、惜しい人を失くしたで……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうやったんか……　この界隈のみんなのために、",
+      "literal": "Is that so... For everyone in this neighborhood,",
+      "official": "Yeesh, I hadn't heard... He was a good guy, did a lot to help people around here who couldn't help themselves."
+     },
+     {
+      "line": "色々尽力してくれてはってた立派な人やのになぁ……",
+      "literal": "he was such a fine man who did so much for them...",
+      "official": "He was a good guy, did a lot to help people around here who couldn't help themselves. Talk about a loss..."
+     },
+     {
+      "line": "ホンマ、惜しい人を失くしたで……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "誰かがヤクザに殺されたらしいな……さすがに「カラの一坪」の件とは関係ないだろうが、大阪も物騒なようだ……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（誰かがヤクザに殺されたらしいな……"
+     },
+     {
+      "line": "さすがに「カラの一坪」の件とは関係ないだろうが、"
+     },
+     {
+      "line": "大阪も物騒なようだ……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:248",
+    "word": "界隈",
+    "reading": "かいわい",
+    "line": "そうやったんか……　この界隈のみんなのために、",
+    "target": "界隈",
+    "untaught": [
+     "尽力"
+    ],
+    "taught_in": {
+     "尽力": 1
+    },
+    "key": "8fa839d1ad0f"
+   },
+   {
+    "id": "5:249",
+    "word": "尽力",
+    "reading": "じんりょく",
+    "line": "色々尽力してくれてはってた立派な人やのになぁ……",
+    "target": "尽力",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7b1eb9b0c749"
+   }
+  ]
+ },
+ {
+  "box": "0033126f#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ひょっとして、例の殺人犯が逃走中とか!?このあたりにいたらどうしよう!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひょっとして、例の殺人犯が逃走中とか!?",
+      "literal": "Could it be that that murderer is on the run!?",
+      "official": "Maybe they've got the guy from the last one on the run!"
+     },
+     {
+      "line": "このあたりにいたらどうしよう!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まさか。警察の現場検証も終わってるし。犯人が近寄るわけないから、誰も探さないでしょ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさか。警察の現場検証も終わってるし。",
+      "literal": "No way. The police have already finished inspecting the scene.",
+      "official": "Please. The cops are done with the scene and everything."
+     },
+     {
+      "line": "犯人が近寄るわけないから、誰も探さないでしょ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうよね……　はぁ、早く今のバイトあがって、普通の仕事がしたいわ～。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうよね……　はぁ、早く今のバイトあがって、"
+     },
+     {
+      "line": "普通の仕事がしたいわ～。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:250",
+    "word": "現場検証",
+    "reading": "げんばけんしょう",
+    "line": "まさか。警察の現場検証も終わってるし。",
+    "target": "現場検証",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b1cc25d9c8ec"
+   }
+  ]
+ },
+ {
+  "box": "00331274#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんでも、ヘマやらかしたガキ、追ってるそうです。下部組織の人間も総出の大捜索だとか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでも、ヘマやらかしたガキ、追ってるそうです。",
+      "literal": "Apparently they're chasing some kid who screwed up.",
+      "official": "Way I hear it, they're hunting down some kid who royally screwed up."
+     },
+     {
+      "line": "下部組織の人間も総出の大捜索だとか。",
+      "literal": "I hear it's a huge search, with even the guys from their subsidiary groups all out looking.",
+      "official": "They even got their subsidiaries searching!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "へっ、内輪でモメ起こすとは、堂島組も案外大したことねぇな。これはヤツらのシマを奪うチャンスかも知れねぇぞ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へっ、内輪でモメ起こすとは、堂島組も",
+      "literal": "Heh, stirring up trouble within their own ranks... the Dojima Family",
+      "official": "Heh. Infighting, huh? Guess the Dojima Family ain't all that impressive after all."
+     },
+     {
+      "line": "案外大したことねぇな。これはヤツらの"
+     },
+     {
+      "line": "シマを奪うチャンスかも知れねぇぞ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:251",
+    "word": "内輪",
+    "reading": "うちわ",
+    "line": "へっ、内輪でモメ起こすとは、堂島組も",
+    "target": "内輪",
+    "untaught": [
+     "下部組織",
+     "捜索",
+     "総出"
+    ],
+    "taught_in": {
+     "下部組織": 19,
+     "捜索": 21,
+     "総出": 20
+    },
+    "key": "03e06938ed41"
+   }
+  ]
+ },
+ {
+  "box": "01331210#113",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうだなぁ……　７００万ってところか。あのビル転売したら億は儲けが出るでしょ？７００なんて良心的だと思わない？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだなぁ……　７００万ってところか。"
+     },
+     {
+      "line": "あのビル転売したら億は儲けが出るでしょ？",
+      "literal": "If you resell that building, you'll make a hundred million in profit, right?",
+      "official": "Sell a building that size, you're looking at 100 million yen in profit."
+     },
+     {
+      "line": "７００なんて良心的だと思わない？",
+      "literal": "Don't you think 700 is a fair price?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ほんの少し部屋に居座っただけで７００万？あんたらラクして儲けすぎでしょ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんの少し部屋に居座っただけで７００万？"
+     },
+     {
+      "line": "あんたらラクして儲けすぎでしょ。",
+      "literal": "You guys are making way too much money way too easily.",
+      "official": "Seems like a lot of easy money."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ラクして儲けてんのはお互い様だろ？今どきの不動産屋は濡れ手で粟だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ラクして儲けてんのはお互い様だろ？"
+     },
+     {
+      "line": "今どきの不動産屋は濡れ手で粟だ。",
+      "literal": "Real estate agents these days are raking in easy money.",
+      "official": "These days, you real estate fat cats are tripping over your piles of cash."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:254",
+    "word": "儲ける",
+    "reading": "もうける",
+    "line": "あんたらラクして儲けすぎでしょ。",
+    "target": "儲け",
+    "untaught": [
+     "濡れ手で粟"
+    ],
+    "taught_in": {
+     "濡れ手で粟": 41
+    },
+    "key": "9502f725a5d9"
+   }
+  ]
+ },
+ {
+  "box": "01331210#121",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや……　そうでもねえさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや……　そうでもねえさ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "チッ、シロウトが余計な手間かけさせやがる……この手間賃も仲介料に上乗せするぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、シロウトが余計な手間かけさせやがる……"
+     },
+     {
+      "line": "この手間賃も仲介料に上乗せするぜ。",
+      "literal": "I'm tacking this handling fee onto the brokerage fee.",
+      "official": "I'm adding a fee to that previous quote for wasting my time."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、その手間賃ってのはいくらだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、その手間賃ってのはいくらだ？",
+      "literal": "Heh, and how much is this fee for your trouble?",
+      "official": "Heh, and just how much will that run us?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:255",
+    "word": "上乗せ",
+    "reading": "うわのせ",
+    "line": "この手間賃も仲介料に上乗せするぜ。",
+    "target": "上乗せ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8482121abffc"
+   }
+  ]
+ },
+ {
+  "box": "01331234#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ファイブビリオネア……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ファイブビリオネア……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今、神室町で最も多くの金を動かしていると言われる５人の億万長者の総称です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、神室町で最も多くの金を動かしていると"
+     },
+     {
+      "line": "言われる５人の億万長者の総称です。",
+      "literal": "It's the collective name for five billionaires who are said to...",
+      "official": "A group of five men. Between them, it's said they move more money around Kamurocho than anyone else."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「娯楽王」の他にも「風俗王」「電脳王」「賭博王」「芸能王」と呼ばれる億万長者達が、神室町の物件に次々と手を付け始めているんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「娯楽王」の他にも「風俗王」「電脳王」「賭博王」",
+      "literal": "Besides the \"Leisure King,\" there's the \"Pleasure King,\" the \"Electronics King,\" the \"Gambling King,\"",
+      "official": "There's the Leisure King, the Pleasure King, the Electronics King, the Gambling King,"
+     },
+     {
+      "line": "「芸能王」と呼ばれる億万長者達が、",
+      "literal": "and the \"Media King\" - these billionaires",
+      "official": "and the Media King."
+     },
+     {
+      "line": "神室町の物件に次々と手を付け始めているんです。",
+      "literal": "have started getting their hands on one Kamurocho property after another.",
+      "official": "They've been snatching up every property in Kamurocho they can."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:257",
+    "word": "総称",
+    "reading": "そうしょう",
+    "line": "言われる５人の億万長者の総称です。",
+    "target": "総称",
+    "untaught": [
+     "王"
+    ],
+    "taught_in": {
+     "王": null
+    },
+    "key": "c362a5175f6f"
+   }
+  ]
+ },
+ {
+  "box": "01331234#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "現在の異常なまでの景気で、物件や土地は転がせば転がすだけ金が儲かる、まさに打ち出の小槌です。東洋一の歓楽街・神室町の物件は、特にね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "現在の異常なまでの景気で、物件や土地は転がせば",
+      "literal": "With the economy as absurdly booming as it is now, if you flip properties and land",
+      "official": "In this bizarre boom economy we're in, every property you flip nets major profits."
+     },
+     {
+      "line": "転がすだけ金が儲かる、まさに打ち出の小槌です。",
+      "literal": "You make money just by flipping them. They're truly a magic mallet of fortune.",
+      "official": "every property you flip nets major profits. Money's growing on trees"
+     },
+     {
+      "line": "東洋一の歓楽街・神室町の物件は、特にね。",
+      "literal": "Especially properties in Kamurocho, the greatest pleasure district in the East.",
+      "official": "especially here in Asia's biggest pleasure district."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……彼らは、ゲームで大いに力を発揮してくれる、そんな優秀なコマを何としても手に入れたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……彼らは、ゲームで大いに力を発揮してくれる、",
+      "literal": "...To them, these are pieces that will show great power in their game,",
+      "official": "Those five are preparing to play financial chess, so right now they're all desperate to secure the strongest pieces."
+     },
+     {
+      "line": "そんな優秀なコマを何としても手に入れたい。",
+      "literal": "They want to get their hands on such excellent pieces no matter what.",
+      "official": "right now they're all desperate to secure the strongest pieces."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "物件をコマ扱いか……だがそのコマには、懸命に働いている奴らや、平和に暮らしている奴らがいるわけだろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "物件をコマ扱いか……",
+      "literal": "Treating properties like chess pieces, huh...",
+      "official": "Properties as chess pieces, huh?"
+     },
+     {
+      "line": "だがそのコマには、懸命に働いている奴らや、",
+      "literal": "But among those pieces are people working hard, and",
+      "official": "What about the hardworking people on the board trying to live their lives in peace?"
+     },
+     {
+      "line": "平和に暮らしている奴らがいるわけだろ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:258",
+    "word": "優秀",
+    "reading": "ゆうしゅう",
+    "line": "そんな優秀なコマを何としても手に入れたい。",
+    "target": "優秀",
+    "untaught": [
+     "まさに",
+     "大いに",
+     "小槌",
+     "懸命",
+     "扱い",
+     "東洋",
+     "歓楽街",
+     "現在",
+     "発揮"
+    ],
+    "taught_in": {
+     "まさに": 63,
+     "大いに": 67,
+     "小槌": 64,
+     "懸命": null,
+     "扱い": 1,
+     "東洋": 65,
+     "歓楽街": 66,
+     "現在": 61,
+     "発揮": 68
+    },
+    "key": "a51301ade1c2"
+   },
+   {
+    "id": "5:330",
+    "word": "大いに",
+    "reading": "おおいに",
+    "line": "……彼らは、ゲームで大いに力を発揮してくれる、",
+    "target": "大いに",
+    "untaught": [
+     "そんな",
+     "懸命"
+    ],
+    "taught_in": {
+     "そんな": 948,
+     "懸命": null
+    },
+    "key": "dd70d6152c16"
+   },
+   {
+    "id": "5:331",
+    "word": "発揮",
+    "reading": "はっき",
+    "line": "……彼らは、ゲームで大いに力を発揮してくれる、",
+    "target": "発揮",
+    "untaught": [
+     "そんな",
+     "懸命"
+    ],
+    "taught_in": {
+     "そんな": 947,
+     "懸命": null
+    },
+    "key": "1840d873a0ea"
+   }
+  ]
+ },
+ {
+  "box": "013318c5#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……爆発って、ガスとか、そんなんとちゃうんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……爆発って、ガスとか、そんなんとちゃうんか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いやぁ、見てた人の話やと、車に爆弾が仕掛けられとったんやないかって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやぁ、見てた人の話やと、"
+     },
+     {
+      "line": "車に爆弾が仕掛けられとったんやないかって……",
+      "literal": "They're sayin' maybe a bomb had been planted in the car...",
+      "official": "people who saw it were sayin' it looked like somebody planted a bomb in the car."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "爆弾!?　そらぁ、つまり……李さんは誰かに殺されたっちゅうわけか……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "爆弾!?　そらぁ、つまり……",
+      "literal": "A bomb!? So that means...",
+      "official": "A bomb!? So what, you're sayin' somebody murdered Lee-san on purpose?"
+     },
+     {
+      "line": "李さんは誰かに殺されたっちゅうわけか……!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:262",
+    "word": "仕掛ける",
+    "reading": "しかける",
+    "line": "車に爆弾が仕掛けられとったんやないかって……",
+    "target": "仕掛けられ",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1011
+    },
+    "key": "ed482868e0fa"
+   }
+  ]
+ },
+ {
+  "box": "00331217#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。それじゃいくぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。それじゃいくぞ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ、お手並み拝見といこうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、お手並み拝見といこうか。",
+      "literal": "Yeah, let's see what you can do.",
+      "official": "Yeah. Time for you to show me what you got."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、まぁ見てな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、まぁ見てな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:263",
+    "word": "手並み",
+    "reading": "てなみ",
+    "line": "ああ、お手並み拝見といこうか。",
+    "target": "手並み",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "da11fd5f6f43"
+   },
+   {
+    "id": "5:264",
+    "word": "拝見",
+    "reading": "はいけん",
+    "line": "ああ、お手並み拝見といこうか。",
+    "target": "拝見",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "18363fae28cd"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "とりあえずはそこの社員って形だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とりあえずはそこの社員って形だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "社員？　……へえ、そんじゃ極道からの華麗なる転身ってとこか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "社員？　……へえ、そんじゃ極道からの"
+     },
+     {
+      "line": "華麗なる転身ってとこか。",
+      "literal": "A splendid career change, I guess.",
+      "official": "Wow, look at you and your overnight jump to a legit career."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ま、そこもカタギにゃ思えねえけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ま、そこもカタギにゃ思えねえけどな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:277",
+    "word": "華麗",
+    "reading": "かれい",
+    "line": "華麗なる転身ってとこか。",
+    "target": "華麗",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c7eb57bc7676"
+   },
+   {
+    "id": "5:278",
+    "word": "転身",
+    "reading": "てんしん",
+    "line": "華麗なる転身ってとこか。",
+    "target": "転身",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bd0bbbeeb403"
+   }
+  ]
+ },
+ {
+  "box": "01331210#62",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さてと……　それじゃ早速始めっか。まず、今からこの店で得意先のジイさんと待ち合わせてる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さてと……　それじゃ早速始めっか。"
+     },
+     {
+      "line": "まず、今からこの店で得意先のジイさんと",
+      "literal": "First, we're meeting an old man who's a client of ours here at this shop...",
+      "official": "First off, we're meeting a regular of ours here. Older gentleman."
+     },
+     {
+      "line": "待ち合わせてる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そいつが年のわりに世間知らずの資産家でね。どうもタチのわりい「占有屋」に目ぇつけられたらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そいつが年のわりに世間知らずの資産家でね。",
+      "literal": "He's a wealthy man who's naive about the world for his age.",
+      "official": "Naive for his age, though, and too rich for his own good."
+     },
+     {
+      "line": "どうもタチのわりい「占有屋」に"
+     },
+     {
+      "line": "目ぇつけられたらしい。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "占有屋？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "占有屋？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:286",
+    "word": "世間",
+    "reading": "せけん",
+    "line": "そいつが年のわりに世間知らずの資産家でね。",
+    "target": "世間",
+    "untaught": [
+     "さて"
+    ],
+    "taught_in": {
+     "さて": null
+    },
+    "key": "55e91ce52e94"
+   },
+   {
+    "id": "5:287",
+    "word": "資産家",
+    "reading": "しさんか",
+    "line": "そいつが年のわりに世間知らずの資産家でね。",
+    "target": "資産家",
+    "untaught": [
+     "さて"
+    ],
+    "taught_in": {
+     "さて": null
+    },
+    "key": "3772991e9162"
+   }
+  ]
+ },
+ {
+  "box": "01331210#72",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そういうこと。もっとも、占有屋はたいていビルの元の持ち主とグルだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういうこと。もっとも、占有屋は"
+     },
+     {
+      "line": "たいていビルの元の持ち主とグルだ。",
+      "literal": "They're usually in cahoots with the building's original owner.",
+      "official": "Though most of the time, the squatters are in cahoots with the previous owner."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "占有屋はせしめた立ち退き料から元の持ち主に分け前を払うって仕組みになっている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "占有屋はせしめた立ち退き料から元の持ち主に"
+     },
+     {
+      "line": "分け前を払うって仕組みになっている。",
+      "literal": "...and it's set up so they pay them a share.",
+      "official": "in exchange for a cut of whatever they extort."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それじゃ……　その占有屋を力ずくで追い出すのが俺らの仕事ってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ……　その占有屋を力ずくで"
+     },
+     {
+      "line": "追い出すのが俺らの仕事ってことか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:292",
+    "word": "分け前",
+    "reading": "わけまえ",
+    "line": "分け前を払うって仕組みになっている。",
+    "target": "分け前",
+    "untaught": [
+     "もっとも"
+    ],
+    "taught_in": {
+     "もっとも": null
+    },
+    "key": "6f01d9afcd29"
+   },
+   {
+    "id": "5:293",
+    "word": "仕組み",
+    "reading": "しくみ",
+    "line": "分け前を払うって仕組みになっている。",
+    "target": "仕組み",
+    "untaught": [
+     "もっとも"
+    ],
+    "taught_in": {
+     "もっとも": null
+    },
+    "key": "38088c880996"
+   }
+  ]
+ },
+ {
+  "box": "01331210#102",
+  "context": [
+   {
+    "pos": -1,
+    "text": "本物の交渉相手……　バックにいるヤクザか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本物の交渉相手……　バックにいるヤクザか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。結局、向こうも金が目当てなんだからよ。お互いぶっちゃけたら、あとはさっさと話進めようってことになる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。結局、向こうも金が目当てなんだからよ。"
+     },
+     {
+      "line": "お互いぶっちゃけたら、あとはさっさと話進めよう",
+      "literal": "Once we've both been upfront with each other, let's move the talks along quickly.",
+      "official": "Once we can get past pretenses, we should both be eager to get this deal done."
+     },
+     {
+      "line": "ってことになる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんだ、こいつらは？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ、こいつらは？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:296",
+    "word": "打ち明ける",
+    "reading": "ぶちあける",
+    "line": "お互いぶっちゃけたら、あとはさっさと話進めよう",
+    "target": "ぶっちゃけたら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "70d0ab951046"
+   },
+   {
+    "id": "5:297",
+    "word": "進める",
+    "reading": "すすめる",
+    "line": "お互いぶっちゃけたら、あとはさっさと話進めよう",
+    "target": "進めよう",
+    "untaught": [],
+    "taught_in": {},
+    "key": "362edbc2329c"
+   }
+  ]
+ },
+ {
+  "box": "01331210#114",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほんの少し部屋に居座っただけで７００万？あんたらラクして儲けすぎでしょ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんの少し部屋に居座っただけで７００万？"
+     },
+     {
+      "line": "あんたらラクして儲けすぎでしょ。",
+      "literal": "You guys are making way too much money way too easily.",
+      "official": "Seems like a lot of easy money."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ラクして儲けてんのはお互い様だろ？今どきの不動産屋は濡れ手で粟だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ラクして儲けてんのはお互い様だろ？"
+     },
+     {
+      "line": "今どきの不動産屋は濡れ手で粟だ。",
+      "literal": "Real estate agents these days are raking in easy money.",
+      "official": "These days, you real estate fat cats are tripping over your piles of cash."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だからってあんたらに払う金はないよ。ただ……それでも、あんたらには占有屋に口きいてもらう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だからってあんたらに払う金はないよ。ただ……"
+     },
+     {
+      "line": "それでも、あんたらには占有屋に口きいてもらう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:298",
+    "word": "濡れ手で粟",
+    "reading": "ぬれてであわ",
+    "line": "今どきの不動産屋は濡れ手で粟だ。",
+    "target": "濡れ手で粟",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6dbbf6745f04"
+   }
+  ]
+ },
+ {
+  "box": "01331210#153",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ただの小さなクラブだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただの小さなクラブだよ。",
+      "literal": "It's just a small club.",
+      "official": "Just a cozy little bar."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……安心しな、今度は仕事じゃない。ささやかながら今日の打ち上げといこうじゃないの。俺のおごりだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……安心しな、今度は仕事じゃない。"
+     },
+     {
+      "line": "ささやかながら今日の打ち上げといこうじゃないの。",
+      "literal": "Let's have a modest little after-work celebration for today.",
+      "official": "I figured we'd have a little post-work drink to celebrate."
+     },
+     {
+      "line": "俺のおごりだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "案外気前がいいんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "案外気前がいいんだな。",
+      "literal": "You're more generous than I expected.",
+      "official": "Surprisingly generous of you."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:302",
+    "word": "ささやか",
+    "reading": "ささやか",
+    "line": "ささやかながら今日の打ち上げといこうじゃないの。",
+    "target": "ささやか",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fd5a42988e71"
+   },
+   {
+    "id": "5:303",
+    "word": "打ち上げる",
+    "reading": "うちあげる",
+    "line": "ささやかながら今日の打ち上げといこうじゃないの。",
+    "target": "打ち上げとい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "21d20586572b"
+   }
+  ]
+ },
+ {
+  "box": "01331210#202",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やつはうまいこと隠れまわってるようでなぁ……会うにはお前に仲立ちしてもらうのが手っ取り早い。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やつはうまいこと隠れまわってるようでなぁ……"
+     },
+     {
+      "line": "会うにはお前に仲立ちしてもらうのが手っ取り早い。",
+      "literal": "The quickest way to meet him is to have you act as go-between.",
+      "official": "Having you arrange it seems like the quickest route to the guy."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺はもう堂島組を抜けてる。あんたに指図される義理はねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はもう堂島組を抜けてる。"
+     },
+     {
+      "line": "あんたに指図される義理はねえ。",
+      "literal": "I'm under no obligation to take orders from you.",
+      "official": "I've got no reason to do you any favors now."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "やってくれりゃ占有屋の件は水に流してやる。お前や風間が、「カラの一坪」に手ぇ出そうとしたこともな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やってくれりゃ占有屋の件は水に流してやる。"
+     },
+     {
+      "line": "お前や風間が、「カラの一坪」に"
+     },
+     {
+      "line": "手ぇ出そうとしたこともな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:308",
+    "word": "指図",
+    "reading": "さしず",
+    "line": "あんたに指図される義理はねえ。",
+    "target": "指図",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5c7fcb72be84"
+   },
+   {
+    "id": "5:309",
+    "word": "義理",
+    "reading": "ぎり",
+    "line": "あんたに指図される義理はねえ。",
+    "target": "義理",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7db6d1916d8a"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "かしこまりました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "かしこまりました。",
+      "literal": "Certainly, sir.",
+      "official": "Of course, sir."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前、先に注文する気だったんじゃねえだろな？客を待ちながら優雅にコーヒーなんざすすってちゃ話になんねえぞ。それがビジネスマナーってもんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前、先に注文する気だったんじゃねえだろな？"
+     },
+     {
+      "line": "客を待ちながら優雅にコーヒーなんざすすってちゃ",
+      "literal": "If you're elegantly sipping coffee while waiting for the client...",
+      "official": "You gonna sit there leisurely sipping your coffee while you wait for the client?"
+     },
+     {
+      "line": "話になんねえぞ。それがビジネスマナーってもんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そういうもんか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういうもんか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:310",
+    "word": "優雅",
+    "reading": "ゆうが",
+    "line": "客を待ちながら優雅にコーヒーなんざすすってちゃ",
+    "target": "優雅",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fba9f76d0324"
+   },
+   {
+    "id": "5:311",
+    "word": "すする",
+    "reading": "すする",
+    "line": "客を待ちながら優雅にコーヒーなんざすすってちゃ",
+    "target": "すすってちゃ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a52ebe37cab0"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組の桐生だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組の桐生だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島組じゃねえだろ。だいたい名刺は両手で渡す。タメ口もやめろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組じゃねえだろ。"
+     },
+     {
+      "line": "だいたい名刺は両手で渡す。タメ口もやめろ。",
+      "literal": "Besides, you hand over business cards with both hands. And quit talking so casually.",
+      "official": "And you offer business cards with two hands, kid. And how about a \"sir\"?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "失礼しました。立華不動産の桐生です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "失礼しました。立華不動産の桐生です。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:312",
+    "word": "両手",
+    "reading": "りょうて",
+    "line": "だいたい名刺は両手で渡す。タメ口もやめろ。",
+    "target": "両手",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f52e305f8c74"
+   },
+   {
+    "id": "5:313",
+    "word": "タメ口",
+    "reading": "タメぐち",
+    "line": "だいたい名刺は両手で渡す。タメ口もやめろ。",
+    "target": "タメ口",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f3bce8432180"
+   }
+  ]
+ },
+ {
+  "box": "01331234#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "つまるところ、金儲けです。……マネーゲームを楽しむためですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまるところ、金儲けです。"
+     },
+     {
+      "line": "……マネーゲームを楽しむためですよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "現在の異常なまでの景気で、物件や土地は転がせば転がすだけ金が儲かる、まさに打ち出の小槌です。東洋一の歓楽街・神室町の物件は、特にね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "現在の異常なまでの景気で、物件や土地は転がせば",
+      "literal": "With the economy as absurdly booming as it is now, if you flip properties and land",
+      "official": "In this bizarre boom economy we're in, every property you flip nets major profits."
+     },
+     {
+      "line": "転がすだけ金が儲かる、まさに打ち出の小槌です。",
+      "literal": "You make money just by flipping them. They're truly a magic mallet of fortune.",
+      "official": "every property you flip nets major profits. Money's growing on trees"
+     },
+     {
+      "line": "東洋一の歓楽街・神室町の物件は、特にね。",
+      "literal": "Especially properties in Kamurocho, the greatest pleasure district in the East.",
+      "official": "especially here in Asia's biggest pleasure district."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……彼らは、ゲームで大いに力を発揮してくれる、そんな優秀なコマを何としても手に入れたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……彼らは、ゲームで大いに力を発揮してくれる、",
+      "literal": "...To them, these are pieces that will show great power in their game,",
+      "official": "Those five are preparing to play financial chess, so right now they're all desperate to secure the strongest pieces."
+     },
+     {
+      "line": "そんな優秀なコマを何としても手に入れたい。",
+      "literal": "They want to get their hands on such excellent pieces no matter what.",
+      "official": "right now they're all desperate to secure the strongest pieces."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:324",
+    "word": "現在",
+    "reading": "げんざい",
+    "line": "現在の異常なまでの景気で、物件や土地は転がせば",
+    "target": "現在",
+    "untaught": [
+     "そんな",
+     "つまる",
+     "まさに",
+     "マネーゲーム",
+     "大いに",
+     "小槌",
+     "東洋",
+     "歓楽街",
+     "発揮"
+    ],
+    "taught_in": {
+     "そんな": 954,
+     "つまる": null,
+     "まさに": 2,
+     "マネーゲーム": null,
+     "大いに": 6,
+     "小槌": 3,
+     "東洋": 4,
+     "歓楽街": 5,
+     "発揮": 7
+    },
+    "key": "16fb92c1af3a"
+   },
+   {
+    "id": "5:325",
+    "word": "転がす",
+    "reading": "ころがす",
+    "line": "現在の異常なまでの景気で、物件や土地は転がせば",
+    "target": "転がせば",
+    "untaught": [
+     "そんな",
+     "つまる",
+     "まさに",
+     "マネーゲーム",
+     "大いに",
+     "小槌",
+     "東洋",
+     "歓楽街",
+     "発揮"
+    ],
+    "taught_in": {
+     "そんな": 953,
+     "つまる": null,
+     "まさに": 1,
+     "マネーゲーム": null,
+     "大いに": 5,
+     "小槌": 2,
+     "東洋": 3,
+     "歓楽街": 4,
+     "発揮": 6
+    },
+    "key": "0be61c430e22"
+   },
+   {
+    "id": "5:326",
+    "word": "まさに",
+    "reading": "まさに",
+    "line": "転がすだけ金が儲かる、まさに打ち出の小槌です。",
+    "target": "まさに",
+    "untaught": [
+     "そんな",
+     "つまる",
+     "マネーゲーム",
+     "大いに",
+     "東洋",
+     "歓楽街",
+     "発揮"
+    ],
+    "taught_in": {
+     "そんな": 952,
+     "つまる": null,
+     "マネーゲーム": null,
+     "大いに": 4,
+     "東洋": 2,
+     "歓楽街": 3,
+     "発揮": 5
+    },
+    "key": "f481498e6036"
+   },
+   {
+    "id": "5:327",
+    "word": "小槌",
+    "reading": "こづち",
+    "line": "転がすだけ金が儲かる、まさに打ち出の小槌です。",
+    "target": "小槌",
+    "untaught": [
+     "そんな",
+     "つまる",
+     "マネーゲーム",
+     "大いに",
+     "東洋",
+     "歓楽街",
+     "発揮"
+    ],
+    "taught_in": {
+     "そんな": 951,
+     "つまる": null,
+     "マネーゲーム": null,
+     "大いに": 3,
+     "東洋": 1,
+     "歓楽街": 2,
+     "発揮": 4
+    },
+    "key": "cd69da8d3ad4"
+   },
+   {
+    "id": "5:328",
+    "word": "東洋",
+    "reading": "とうよう",
+    "line": "東洋一の歓楽街・神室町の物件は、特にね。",
+    "target": "東洋",
+    "untaught": [
+     "そんな",
+     "つまる",
+     "マネーゲーム",
+     "大いに",
+     "発揮"
+    ],
+    "taught_in": {
+     "そんな": 950,
+     "つまる": null,
+     "マネーゲーム": null,
+     "大いに": 2,
+     "発揮": 3
+    },
+    "key": "d23c0ec71d74"
+   },
+   {
+    "id": "5:329",
+    "word": "歓楽街",
+    "reading": "かんらくがい",
+    "line": "東洋一の歓楽街・神室町の物件は、特にね。",
+    "target": "歓楽街",
+    "untaught": [
+     "そんな",
+     "つまる",
+     "マネーゲーム",
+     "大いに",
+     "発揮"
+    ],
+    "taught_in": {
+     "そんな": 949,
+     "つまる": null,
+     "マネーゲーム": null,
+     "大いに": 1,
+     "発揮": 2
+    },
+    "key": "090c4aee226f"
+   }
+  ]
+ }
+]

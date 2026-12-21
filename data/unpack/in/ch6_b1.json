@@ -1,0 +1,1874 @@
+[
+ {
+  "box": "0133124d#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺からもお前を説得しろって言われたよ。立華を渡すことが、お前が死なずに済む唯一の道だと……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺からもお前を説得しろって言われたよ。"
+     },
+     {
+      "line": "立華を渡すことが、お前が死なずに済む"
+     },
+     {
+      "line": "唯一の道だと……",
+      "literal": "That it's the only way...",
+      "official": "He wants to make sure you know, giving up Tachibana's the only way you get out of this alive."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よお……社長は今、お前の濡れ衣晴らすために街中の情報集めてんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よお……"
+     },
+     {
+      "line": "社長は今、お前の濡れ衣晴らすために"
+     },
+     {
+      "line": "街中の情報集めてんだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:0",
+    "word": "唯一",
+    "reading": "ゆいいつ",
+    "line": "唯一の道だと……",
+    "target": "唯一",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1a201a419fc5"
+   }
+  ]
+ },
+ {
+  "box": "0133124d#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "よせ。相手は怪我人だ、錦。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よせ。相手は怪我人だ、錦。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それに、いずれ堂島組を敵に回すのは俺も承知の上だった。……思ったよりそのタイミングが早かっただけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに、いずれ堂島組を敵に回すのは"
+     },
+     {
+      "line": "俺も承知の上だった。"
+     },
+     {
+      "line": "……思ったよりそのタイミングが早かっただけだ。",
+      "literal": "...It just came sooner than I expected, that's all.",
+      "official": "Just happened sooner rather than later."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前、堂島組相手に正面切って喧嘩売るつもりか？馬鹿いってんじゃねえ！　まさか親っさんだってここまでヒドくなるとは思ってなかったはずだ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前、堂島組相手に正面切って喧嘩売るつもりか？"
+     },
+     {
+      "line": "馬鹿いってんじゃねえ！　まさか親っさんだって"
+     },
+     {
+      "line": "ここまでヒドくなるとは思ってなかったはずだ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:1",
+    "word": "タイミング",
+    "reading": "タイミング",
+    "line": "……思ったよりそのタイミングが早かっただけだ。",
+    "target": "タイミング",
+    "untaught": [
+     "正面切って"
+    ],
+    "taught_in": {
+     "正面切って": null
+    },
+    "key": "d0a2a1c7ec71"
+   }
+  ]
+ },
+ {
+  "box": "0133124d#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組にとってあの土地は、１０億じゃきかねえ価値があるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組にとってあの土地は、"
+     },
+     {
+      "line": "１０億じゃきかねえ価値があるんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それをうまく使えばウチも神室町の一角を担う組織になれる。堂島組でさえやすやすとはつぶせない組織に……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それをうまく使えばウチも"
+     },
+     {
+      "line": "神室町の一角を担う組織になれる。",
+      "literal": "We could become an organization that holds up a corner of Kamurocho.",
+      "official": "Play that trump card right, and we could buy control over a huge chunk of Kamurocho."
+     },
+     {
+      "line": "堂島組でさえやすやすとはつぶせない組織に……",
+      "literal": "An organization that even the Dojima Family couldn't crush so easily...",
+      "official": "We'd be a force even the Dojima Family couldn't shuffle out of the deck so easily."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ただ……　こうまで早く堂島組の幹部に目ぇつけられちまうとはな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ……　こうまで早く堂島組の幹部に"
+     },
+     {
+      "line": "目ぇつけられちまうとはな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:2",
+    "word": "やすやす",
+    "reading": "やすやす",
+    "line": "堂島組でさえやすやすとはつぶせない組織に……",
+    "target": "やすやす",
+    "untaught": [
+     "一角",
+     "担う"
+    ],
+    "taught_in": {
+     "一角": 44,
+     "担う": 45
+    },
+    "key": "edbaf2a66e4e"
+   },
+   {
+    "id": "6:47",
+    "word": "一角",
+    "reading": "いっかく",
+    "line": "神室町の一角を担う組織になれる。",
+    "target": "一角",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b5470ea26d62"
+   },
+   {
+    "id": "6:48",
+    "word": "担う",
+    "reading": "になう",
+    "line": "神室町の一角を担う組織になれる。",
+    "target": "担う",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e29a7fc0d9b7"
+   }
+  ]
+ },
+ {
+  "box": "0133124d#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい待て、桐生！お前、どうする気なんだよ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい待て、桐生！"
+     },
+     {
+      "line": "お前、どうする気なんだよ!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今さらジタバタしても始まんねえ。もともと組を抜けた時は１人でやるつもりだった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今さらジタバタしても始まんねえ。",
+      "literal": "There's no point flailing around now.",
+      "official": "Panicking now won't get me anywhere."
+     },
+     {
+      "line": "もともと組を抜けた時は１人でやるつもりだった。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……まずは久瀬を捕まえて、俺の濡れ衣を晴らす。振り出しに戻ったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まずは久瀬を捕まえて、俺の濡れ衣を晴らす。"
+     },
+     {
+      "line": "振り出しに戻ったな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:3",
+    "word": "ジタバタ",
+    "reading": "ジタバタ",
+    "line": "今さらジタバタしても始まんねえ。",
+    "target": "ジタバタ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "495ef26b3598"
+   }
+  ]
+ },
+ {
+  "box": "01331252#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "分かっている……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かっている……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ウチの情報網を使って、久瀬を洗いました。もし久瀬があなたをハメた黒幕であれば、ここでの殺しのために殺し屋を雇ったはずです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチの情報網を使って、久瀬を洗いました。"
+     },
+     {
+      "line": "もし久瀬があなたをハメた黒幕であれば、",
+      "literal": "If Kuze is the mastermind who set you up,",
+      "official": "If he is really the one who framed you,"
+     },
+     {
+      "line": "ここでの殺しのために殺し屋を雇ったはずです。",
+      "literal": "he must have hired a hit man for the killing here.",
+      "official": "he must have hired a killer to perform this hit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ですが……　久瀬のまわりにそういう動きはありませんでした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ですが……　久瀬のまわりにそういう動きは"
+     },
+     {
+      "line": "ありませんでした。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:4",
+    "word": "黒幕",
+    "reading": "くろまく",
+    "line": "もし久瀬があなたをハメた黒幕であれば、",
+    "target": "黒幕",
+    "untaught": [
+     "殺し屋"
+    ],
+    "taught_in": {
+     "殺し屋": 1
+    },
+    "key": "bd21349d8322"
+   },
+   {
+    "id": "6:5",
+    "word": "殺し屋",
+    "reading": "ころしや",
+    "line": "ここでの殺しのために殺し屋を雇ったはずです。",
+    "target": "殺し屋",
+    "untaught": [],
+    "taught_in": {},
+    "key": "74b3648d1e6a"
+   }
+  ]
+ },
+ {
+  "box": "01331252#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組がウチの動きに気づくまでもう少し時間がかかると思っていましたが……それでも想定の範囲内です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組がウチの動きに気づくまで"
+     },
+     {
+      "line": "もう少し時間がかかると思っていましたが……"
+     },
+     {
+      "line": "それでも想定の範囲内です。",
+      "literal": "Even so, it is within the range of what I anticipated.",
+      "official": "but the situation is still well within expected tolerances."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そのわりに、尾田は泡食ってたがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのわりに、尾田は泡食ってたがな。",
+      "literal": "For all that, Oda sure was flustered.",
+      "official": "Oda sure didn't seem to think so."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "尾田さんにもまだ伝えてないことですが、実は……この「カラの一坪」の所有者を見つけました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田さんにもまだ伝えてないことですが、実は……"
+     },
+     {
+      "line": "この「カラの一坪」の所有者を見つけました。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:6",
+    "word": "泡食う",
+    "reading": "あわくう",
+    "line": "そのわりに、尾田は泡食ってたがな。",
+    "target": "泡食ってた",
+    "untaught": [
+     "想定",
+     "範囲内"
+    ],
+    "taught_in": {
+     "想定": 44,
+     "範囲内": 45
+    },
+    "key": "a5d7a1a3b4f3"
+   }
+  ]
+ },
+ {
+  "box": "01331252#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ワケあってまだ接触はできていません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワケあってまだ接触はできていません。",
+      "literal": "For certain reasons, I have not yet been able to make contact.",
+      "official": "Though for various reasons, I have yet to make contact."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ですが、その人物をウチが押さえ「カラの一坪」を手に入れれば……　堂島組は、我々に土地を売ってほしいと頭を下げることになる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ですが、その人物をウチが押さえ「カラの一坪」を"
+     },
+     {
+      "line": "手に入れれば……　堂島組は、我々に土地を売って"
+     },
+     {
+      "line": "ほしいと頭を下げることになる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:7",
+    "word": "接触",
+    "reading": "せっしょく",
+    "line": "ワケあってまだ接触はできていません。",
+    "target": "接触",
+    "untaught": [],
+    "taught_in": {},
+    "key": "199ceaf5f334"
+   }
+  ]
+ },
+ {
+  "box": "01331252#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……１日ください。ただし、他言無用です。たとえ相手が、錦山さんや柏木さんであっても。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……１日ください。ただし、他言無用です。",
+      "literal": "...Give me one day. However, you must not tell anyone.",
+      "official": "Give me one day. I must ask, however, that you tell no one."
+     },
+     {
+      "line": "たとえ相手が、錦山さんや柏木さんであっても。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたを今阿波野に売り渡せば……俺は堂島組に狙われずに済むんだがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたを今阿波野に売り渡せば……",
+      "literal": "If I sold you out to Awano right now...",
+      "official": "You realize I could just sell you out to Awano, and get taken off the Dojima hit list altogether."
+     },
+     {
+      "line": "俺は堂島組に狙われずに済むんだがな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あなたがそういう人なら、私はこんなところにのこのこ顔を出したりしませんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたがそういう人なら、私はこんなところに"
+     },
+     {
+      "line": "のこのこ顔を出したりしませんよ。",
+      "literal": "I would not come brazenly showing my face here.",
+      "official": "If you were the sort of man to do that, I certainly would not be visiting you in such a place as this."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:8",
+    "word": "売り渡す",
+    "reading": "うりわたす",
+    "line": "あんたを今阿波野に売り渡せば……",
+    "target": "売り渡せば",
+    "untaught": [
+     "ください",
+     "のこのこ",
+     "他言無用"
+    ],
+    "taught_in": {
+     "ください": null,
+     "のこのこ": 1,
+     "他言無用": 44
+    },
+    "key": "bdc5803f83ca"
+   }
+  ]
+ },
+ {
+  "box": "01331252#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんたを今阿波野に売り渡せば……俺は堂島組に狙われずに済むんだがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたを今阿波野に売り渡せば……",
+      "literal": "If I sold you out to Awano right now...",
+      "official": "You realize I could just sell you out to Awano, and get taken off the Dojima hit list altogether."
+     },
+     {
+      "line": "俺は堂島組に狙われずに済むんだがな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あなたがそういう人なら、私はこんなところにのこのこ顔を出したりしませんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたがそういう人なら、私はこんなところに"
+     },
+     {
+      "line": "のこのこ顔を出したりしませんよ。",
+      "literal": "I would not come brazenly showing my face here.",
+      "official": "If you were the sort of man to do that, I certainly would not be visiting you in such a place as this."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "明日連絡します。どうかそれまで、堂島組から生き延びてください。……桐生さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "明日連絡します。どうかそれまで、"
+     },
+     {
+      "line": "堂島組から生き延びてください。……桐生さん。",
+      "literal": "Please survive the Dojima Family... Kiryu-san.",
+      "official": "Until then, please stay safe and out of the Dojima Family's hands, Kiryu-san."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:9",
+    "word": "のこのこ",
+    "reading": "のこのこ",
+    "line": "のこのこ顔を出したりしませんよ。",
+    "target": "のこのこ",
+    "untaught": [
+     "生き延び"
+    ],
+    "taught_in": {
+     "生き延び": 1
+    },
+    "key": "24faf8efdeb8"
+   }
+  ]
+ },
+ {
+  "box": "01331252#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あなたがそういう人なら、私はこんなところにのこのこ顔を出したりしませんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたがそういう人なら、私はこんなところに"
+     },
+     {
+      "line": "のこのこ顔を出したりしませんよ。",
+      "literal": "I would not come brazenly showing my face here.",
+      "official": "If you were the sort of man to do that, I certainly would not be visiting you in such a place as this."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "明日連絡します。どうかそれまで、堂島組から生き延びてください。……桐生さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "明日連絡します。どうかそれまで、"
+     },
+     {
+      "line": "堂島組から生き延びてください。……桐生さん。",
+      "literal": "Please survive the Dojima Family... Kiryu-san.",
+      "official": "Until then, please stay safe and out of the Dojima Family's hands, Kiryu-san."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "キャットファイトか……ハイリスク・ハイリターンだが、相当な荒稼ぎが出来るみたいだな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（キャットファイトか……",
+      "literal": "Catfights, huh...",
+      "official": null
+     },
+     {
+      "line": "ハイリスク・ハイリターンだが、",
+      "literal": "It's high-risk, high-return, but",
+      "official": "The catfights are high-risk, high-return, but"
+     },
+     {
+      "line": "相当な荒稼ぎが出来るみたいだな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:10",
+    "word": "生き延びる",
+    "reading": "いきのびる",
+    "line": "堂島組から生き延びてください。……桐生さん。",
+    "target": "生き延びてください",
+    "untaught": [
+     "キャットファイト",
+     "ハイリスク",
+     "ハイリターン"
+    ],
+    "taught_in": {
+     "キャットファイト": 1,
+     "ハイリスク": 43,
+     "ハイリターン": 44
+    },
+    "key": "5397bc4f46be"
+   }
+  ]
+ },
+ {
+  "box": "01331252#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "明日連絡します。どうかそれまで、堂島組から生き延びてください。……桐生さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "明日連絡します。どうかそれまで、"
+     },
+     {
+      "line": "堂島組から生き延びてください。……桐生さん。",
+      "literal": "Please survive the Dojima Family... Kiryu-san.",
+      "official": "Until then, please stay safe and out of the Dojima Family's hands, Kiryu-san."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "キャットファイトか……ハイリスク・ハイリターンだが、相当な荒稼ぎが出来るみたいだな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（キャットファイトか……",
+      "literal": "Catfights, huh...",
+      "official": null
+     },
+     {
+      "line": "ハイリスク・ハイリターンだが、",
+      "literal": "It's high-risk, high-return, but",
+      "official": "The catfights are high-risk, high-return, but"
+     },
+     {
+      "line": "相当な荒稼ぎが出来るみたいだな）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "とりあえず大金を稼ぐ方法はわかった。明日に備え、そろそろ家に戻るとするか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（とりあえず大金を稼ぐ方法はわかった。"
+     },
+     {
+      "line": "明日に備え、そろそろ家に戻るとするか……）",
+      "literal": "I'd better head home soon to get ready for tomorrow...",
+      "official": "Time to rest up for tomorrow."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:11",
+    "word": "キャットファイト",
+    "reading": "キャットファイト",
+    "line": "キャットファイトか……",
+    "target": "キャットファイト",
+    "untaught": [
+     "ハイリスク",
+     "ハイリターン",
+     "備え"
+    ],
+    "taught_in": {
+     "ハイリスク": 42,
+     "ハイリターン": 43,
+     "備え": 1
+    },
+    "key": "678f5800c308"
+   },
+   {
+    "id": "6:55",
+    "word": "ハイリスク",
+    "reading": "ハイリスク",
+    "line": "ハイリスク・ハイリターンだが、",
+    "target": "ハイリスク",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3f0b358cb5f3"
+   },
+   {
+    "id": "6:56",
+    "word": "ハイリターン",
+    "reading": "ハイリターン",
+    "line": "ハイリスク・ハイリターンだが、",
+    "target": "ハイリターン",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5d4c637659c7"
+   }
+  ]
+ },
+ {
+  "box": "01331252#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "キャットファイトか……ハイリスク・ハイリターンだが、相当な荒稼ぎが出来るみたいだな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（キャットファイトか……",
+      "literal": "Catfights, huh...",
+      "official": null
+     },
+     {
+      "line": "ハイリスク・ハイリターンだが、",
+      "literal": "It's high-risk, high-return, but",
+      "official": "The catfights are high-risk, high-return, but"
+     },
+     {
+      "line": "相当な荒稼ぎが出来るみたいだな）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "とりあえず大金を稼ぐ方法はわかった。明日に備え、そろそろ家に戻るとするか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（とりあえず大金を稼ぐ方法はわかった。"
+     },
+     {
+      "line": "明日に備え、そろそろ家に戻るとするか……）",
+      "literal": "I'd better head home soon to get ready for tomorrow...",
+      "official": "Time to rest up for tomorrow."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今は立華からの連絡を待つしかない。家に帰って大人しくしているか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（今は立華からの連絡を待つしかない。"
+     },
+     {
+      "line": "家に帰って大人しくしているか……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:12",
+    "word": "備える",
+    "reading": "そなえる",
+    "line": "明日に備え、そろそろ家に戻るとするか……",
+    "target": "備え",
+    "untaught": [
+     "ハイリスク",
+     "ハイリターン"
+    ],
+    "taught_in": {
+     "ハイリスク": 41,
+     "ハイリターン": 42
+    },
+    "key": "f06514869ada"
+   }
+  ]
+ },
+ {
+  "box": "01331252#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今は立華からの連絡を待つしかない。家に帰って大人しくしているか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（今は立華からの連絡を待つしかない。"
+     },
+     {
+      "line": "家に帰って大人しくしているか……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……立華から連絡が来るまで、なるべく人気のない場所に潜みながら事件の手がかりを探すか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……立華から連絡が来るまで、"
+     },
+     {
+      "line": "なるべく人気のない場所に潜みながら",
+      "literal": "While lying low in places with as few people around as possible,",
+      "official": "I should stick to places without a lot of people around."
+     },
+     {
+      "line": "事件の手がかりを探すか……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いつ堂島組に見つかってもいいよう、覚悟だけは決めておくか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（いつ堂島組に見つかってもいいよう、"
+     },
+     {
+      "line": "覚悟だけは決めておくか……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:13",
+    "word": "潜む",
+    "reading": "ひそむ",
+    "line": "なるべく人気のない場所に潜みながら",
+    "target": "潜み",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ccfc4e0b10ed"
+   }
+  ]
+ },
+ {
+  "box": "01331252#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "へい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……街中、逃げ場はねえってわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……街中、逃げ場はねえってわけか。",
+      "literal": "...So there's nowhere to run anywhere in town, huh.",
+      "official": "Guess nowhere's safe in the city now..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい！　わかってんな、桐生！抵抗したって無駄だ。おっつけここは堂島組でごったがえす。逃げれやしねえぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい！　わかってんな、桐生！"
+     },
+     {
+      "line": "抵抗したって無駄だ。おっつけここは堂島組で",
+      "literal": "Resisting is pointless. Before long this place'll be",
+      "official": "Struggling's only gonna make it hurt worse. This place'll be swarming with Dojima crew in a minute."
+     },
+     {
+      "line": "ごったがえす。逃げれやしねえぞ。",
+      "literal": "swarming with Dojima Family guys. You ain't getting away.",
+      "official": "This place'll be swarming with Dojima crew in a minute. You're not going anywhere."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:14",
+    "word": "逃げ場",
+    "reading": "にげば",
+    "line": "……街中、逃げ場はねえってわけか。",
+    "target": "逃げ場",
+    "untaught": [
+     "おっつけ",
+     "ごったがえす"
+    ],
+    "taught_in": {
+     "おっつけ": 1,
+     "ごったがえす": 2
+    },
+    "key": "b36ec5c7a8c3"
+   }
+  ]
+ },
+ {
+  "box": "01331252#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……街中、逃げ場はねえってわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……街中、逃げ場はねえってわけか。",
+      "literal": "...So there's nowhere to run anywhere in town, huh.",
+      "official": "Guess nowhere's safe in the city now..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おい！　わかってんな、桐生！抵抗したって無駄だ。おっつけここは堂島組でごったがえす。逃げれやしねえぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい！　わかってんな、桐生！"
+     },
+     {
+      "line": "抵抗したって無駄だ。おっつけここは堂島組で",
+      "literal": "Resisting is pointless. Before long this place'll be",
+      "official": "Struggling's only gonna make it hurt worse. This place'll be swarming with Dojima crew in a minute."
+     },
+     {
+      "line": "ごったがえす。逃げれやしねえぞ。",
+      "literal": "swarming with Dojima Family guys. You ain't getting away.",
+      "official": "This place'll be swarming with Dojima crew in a minute. You're not going anywhere."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……こっちはひとりだ。遠慮する気はねえ。好きに暴れさせてもらうぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……こっちはひとりだ。遠慮する気はねえ。"
+     },
+     {
+      "line": "好きに暴れさせてもらうぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:15",
+    "word": "おっつけ",
+    "reading": "おっつけ",
+    "line": "抵抗したって無駄だ。おっつけここは堂島組で",
+    "target": "おっつけ",
+    "untaught": [
+     "ごったがえす"
+    ],
+    "taught_in": {
+     "ごったがえす": 1
+    },
+    "key": "b7db5337d34e"
+   },
+   {
+    "id": "6:16",
+    "word": "ごったがえす",
+    "reading": "ごったがえす",
+    "line": "ごったがえす。逃げれやしねえぞ。",
+    "target": "ごったがえす",
+    "untaught": [],
+    "taught_in": {},
+    "key": "13cdbfdbeb65"
+   }
+  ]
+ },
+ {
+  "box": "01331252#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……こっちはひとりだ。遠慮する気はねえ。好きに暴れさせてもらうぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……こっちはひとりだ。遠慮する気はねえ。"
+     },
+     {
+      "line": "好きに暴れさせてもらうぜ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうまでして死にたかねえか、みっともねえ。……裏切りモンが身の程わきまえろや!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうまでして死にたかねえか、みっともねえ。",
+      "literal": "You don't wanna die that bad, huh? Pathetic.",
+      "official": "You that desperate to delay your execution? Pathetic."
+     },
+     {
+      "line": "……裏切りモンが身の程わきまえろや!!",
+      "literal": "...A traitor like you should know his place!!",
+      "official": "A traitor like you should shut up and swallow his medicine!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……追手はまけたか？だがこれじゃキリがねえ……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……追手はまけたか？"
+     },
+     {
+      "line": "だがこれじゃキリがねえ……）",
+      "literal": "But at this rate, there's no end to it...",
+      "official": "I can't keep this up forever."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:17",
+    "word": "みっともない",
+    "reading": "みっともない",
+    "line": "そうまでして死にたかねえか、みっともねえ。",
+    "target": "みっともねえ",
+    "untaught": [
+     "キリ",
+     "身の程"
+    ],
+    "taught_in": {
+     "キリ": 2,
+     "身の程": 1
+    },
+    "key": "7d327c0a1b61"
+   },
+   {
+    "id": "6:18",
+    "word": "身の程",
+    "reading": "みのほど",
+    "line": "……裏切りモンが身の程わきまえろや!!",
+    "target": "身の程",
+    "untaught": [
+     "キリ"
+    ],
+    "taught_in": {
+     "キリ": 1
+    },
+    "key": "a1675ab4a5cd"
+   }
+  ]
+ },
+ {
+  "box": "01331252#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうまでして死にたかねえか、みっともねえ。……裏切りモンが身の程わきまえろや!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうまでして死にたかねえか、みっともねえ。",
+      "literal": "You don't wanna die that bad, huh? Pathetic.",
+      "official": "You that desperate to delay your execution? Pathetic."
+     },
+     {
+      "line": "……裏切りモンが身の程わきまえろや!!",
+      "literal": "...A traitor like you should know his place!!",
+      "official": "A traitor like you should shut up and swallow his medicine!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……追手はまけたか？だがこれじゃキリがねえ……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……追手はまけたか？"
+     },
+     {
+      "line": "だがこれじゃキリがねえ……）",
+      "literal": "But at this rate, there's no end to it...",
+      "official": "I can't keep this up forever."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:19",
+    "word": "キリ",
+    "reading": "きり",
+    "line": "だがこれじゃキリがねえ……",
+    "target": "キリ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "db3192d807f0"
+   }
+  ]
+ },
+ {
+  "box": "01331252#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ヤクザに追われてるんでしょ、あんた？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ヤクザに追われてるんでしょ、あんた？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そんな風に街歩き回ってたらまたすぐ見つかっちゃうよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな風に街歩き回ってたら",
+      "literal": "If you go wandering around town like that,",
+      "official": "You stay out on the streets like that and they'll find you in no time."
+     },
+     {
+      "line": "またすぐ見つかっちゃうよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんたさえよかったら……ちょっとウチの店に寄ってかない？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたさえよかったら……"
+     },
+     {
+      "line": "ちょっとウチの店に寄ってかない？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:20",
+    "word": "歩き回る",
+    "reading": "あるきまわる",
+    "line": "そんな風に街歩き回ってたら",
+    "target": "歩き回ってたら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "985235f89097"
+   }
+  ]
+ },
+ {
+  "box": "01331252#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ウチの店、ちょっと作りが特殊でさ。裏から下水道に降りて行けるの。誰にも見られずにこのあたりから離れられる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチの店、ちょっと作りが特殊でさ。",
+      "literal": "Our club's built a little unusually, see.",
+      "official": "The floorplan's a little unconventional."
+     },
+     {
+      "line": "裏から下水道に降りて行けるの。",
+      "literal": "You can go down into the sewers from the back.",
+      "official": "Back door leads right into the sewers."
+     },
+     {
+      "line": "誰にも見られずにこのあたりから離れられる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……なんで、俺を助ける？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なんで、俺を助ける？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:21",
+    "word": "下水道",
+    "reading": "げすいどう",
+    "line": "裏から下水道に降りて行けるの。",
+    "target": "下水道",
+    "untaught": [
+     "作り",
+     "特殊"
+    ],
+    "taught_in": {
+     "作り": 34,
+     "特殊": 35
+    },
+    "key": "0bca730686fc"
+   },
+   {
+    "id": "6:57",
+    "word": "作り",
+    "reading": "つくり",
+    "line": "ウチの店、ちょっと作りが特殊でさ。",
+    "target": "作り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "eec5eaed616f"
+   },
+   {
+    "id": "6:58",
+    "word": "特殊",
+    "reading": "とくしゅ",
+    "line": "ウチの店、ちょっと作りが特殊でさ。",
+    "target": "特殊",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d4d810a9f35d"
+   }
+  ]
+ },
+ {
+  "box": "01331252#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それに、若いイイ男がヤクザに消されるなんてもったいないし。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに、若いイイ男がヤクザに消されるなんて"
+     },
+     {
+      "line": "もったいないし。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ま、他にアテがあるならいいけど？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ま、他にアテがあるならいいけど？",
+      "literal": "Well, if you've got somewhere else to go, that's fine, though?",
+      "official": "But hey, if you've got a better offer, by all means."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……下水道を使って移動できるってことか。だがこの女、信用していいのか……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……下水道を使って移動できるってことか。"
+     },
+     {
+      "line": "だがこの女、信用していいのか……？）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:23",
+    "word": "アテ",
+    "reading": "あて",
+    "line": "ま、他にアテがあるならいいけど？",
+    "target": "アテ",
+    "untaught": [
+     "もったいない"
+    ],
+    "taught_in": {
+     "もったいない": null
+    },
+    "key": "1bb510804a40"
+   }
+  ]
+ },
+ {
+  "box": "01331252#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……下水道を使って移動できるってことか。だがこの女、信用していいのか……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……下水道を使って移動できるってことか。"
+     },
+     {
+      "line": "だがこの女、信用していいのか……？）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "罠かもしれねえが、他に行くアテもない……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（罠かもしれねえが、他に行くアテもない……）",
+      "literal": "(It might be a trap, but I've got nowhere else to go...)",
+      "official": "(This could be a trap, but I don't have many options.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "わかった、頼む。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかった、頼む。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:24",
+    "word": "罠",
+    "reading": "わな",
+    "line": "（罠かもしれねえが、他に行くアテもない……）",
+    "target": "罠",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a6e95fd5a6a0"
+   }
+  ]
+ },
+ {
+  "box": "01331258#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "明日、立華から連絡が来るはずだ。だが、それまでここでじっと待っているしかないのか……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（明日、立華から連絡が来るはずだ。"
+     },
+     {
+      "line": "だが、それまでここでじっと待っているしか"
+     },
+     {
+      "line": "ないのか……？）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……俺にできることがまだ何かあるかも知れない。夜が明けたら、街で情報を探ってみよう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……俺にできることがまだ何かあるかも知れない。"
+     },
+     {
+      "line": "夜が明けたら、街で情報を探ってみよう）",
+      "literal": "Once the night's over, I'll try digging for information around town.",
+      "official": "I'll hit the streets for info in the morning."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島組も俺を探しに動き出すだろうな。見つかったら闘いは避けられない……連中も本気でかかってくるはずだ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（堂島組も俺を探しに動き出すだろうな。"
+     },
+     {
+      "line": "見つかったら闘いは避けられない……",
+      "literal": "If they find me, a fight is unavoidable...",
+      "official": "if they find me, there's no getting around a fight."
+     },
+     {
+      "line": "連中も本気でかかってくるはずだ）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:26",
+    "word": "明ける",
+    "reading": "あける",
+    "line": "夜が明けたら、街で情報を探ってみよう",
+    "target": "明けたら",
+    "untaught": [
+     "闘い"
+    ],
+    "taught_in": {
+     "闘い": 1
+    },
+    "key": "c8b947d05ea0"
+   }
+  ]
+ },
+ {
+  "box": "01331258#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……俺にできることがまだ何かあるかも知れない。夜が明けたら、街で情報を探ってみよう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……俺にできることがまだ何かあるかも知れない。"
+     },
+     {
+      "line": "夜が明けたら、街で情報を探ってみよう）",
+      "literal": "Once the night's over, I'll try digging for information around town.",
+      "official": "I'll hit the streets for info in the morning."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島組も俺を探しに動き出すだろうな。見つかったら闘いは避けられない……連中も本気でかかってくるはずだ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（堂島組も俺を探しに動き出すだろうな。"
+     },
+     {
+      "line": "見つかったら闘いは避けられない……",
+      "literal": "If they find me, a fight is unavoidable...",
+      "official": "if they find me, there's no getting around a fight."
+     },
+     {
+      "line": "連中も本気でかかってくるはずだ）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "準備をするなら今の内だが…………どうする、もう休むか？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（準備をするなら今の内だが……"
+     },
+     {
+      "line": "……どうする、もう休むか？）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:27",
+    "word": "闘い",
+    "reading": "たたかい",
+    "line": "見つかったら闘いは避けられない……",
+    "target": "闘い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9ae924b09141"
+   }
+  ]
+ },
+ {
+  "box": "01331264#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "劇場広場の方につながってるみたい。わざわざ確かめたことはないの。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "劇場広場の方につながってるみたい。"
+     },
+     {
+      "line": "わざわざ確かめたことはないの。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でもどこかしら上にあがれる場所があるんだと思う。でなきゃ抜け道に使えないものね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもどこかしら上にあがれる場所があるんだと思う。"
+     },
+     {
+      "line": "でなきゃ抜け道に使えないものね。",
+      "literal": "Otherwise it'd be no use as a secret passage, right?",
+      "official": "Not much use as a secret passage otherwise."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……今頃堂島組はウチの店のまわりに集まってきてるだろうから、この道使ってうまくやればどこかに逃げ込めるんじゃない？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……今頃堂島組はウチの店のまわりに集まってきてる"
+     },
+     {
+      "line": "だろうから、この道使ってうまくやればどこかに"
+     },
+     {
+      "line": "逃げ込めるんじゃない？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:28",
+    "word": "抜け道",
+    "reading": "ぬけみち",
+    "line": "でなきゃ抜け道に使えないものね。",
+    "target": "抜け道",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cdd7810eb25c"
+   }
+  ]
+ },
+ {
+  "box": "01331267#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "話ってのはなんなんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "話ってのはなんなんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いやぁよ、ついこの前、お前が久瀬の兄貴と揉めた後くらいによ、ゴルフ行って来てなぁ。甲州カントリークラブ。すげぇ良いコースだったよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやぁよ、ついこの前、お前が久瀬の兄貴と",
+      "literal": "Y'know, just the other day, around when you and my brother Kuze",
+      "official": "You know, I was thinkin' about a little while back, maybe just after you and Kuze threw down the first time?"
+     },
+     {
+      "line": "揉めた後くらいによ、ゴルフ行って来てなぁ。"
+     },
+     {
+      "line": "甲州カントリークラブ。すげぇ良いコースだったよ。",
+      "literal": "Koshu Country Club. It was a damn great course.",
+      "official": "Koshu Country Club. Friggin' gorgeous course."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何の話だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何の話だ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:29",
+    "word": "つい",
+    "reading": "つい",
+    "line": "いやぁよ、ついこの前、お前が久瀬の兄貴と",
+    "target": "つい",
+    "untaught": [
+     "カントリークラブ"
+    ],
+    "taught_in": {
+     "カントリークラブ": 29
+    },
+    "key": "98eb191d0fdc"
+   },
+   {
+    "id": "6:59",
+    "word": "カントリークラブ",
+    "reading": "カントリークラブ",
+    "line": "甲州カントリークラブ。すげぇ良いコースだったよ。",
+    "target": "カントリークラブ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5552d4e83a87"
+   }
+  ]
+ },
+ {
+  "box": "01331267#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やっぱりお前さんは青いなぁ。世の中、関係ねぇと思えるようなことが、実は重要なことだったりするもんなのによ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっぱりお前さんは青いなぁ。"
+     },
+     {
+      "line": "世の中、関係ねぇと思えるようなことが、"
+     },
+     {
+      "line": "実は重要なことだったりするもんなのによ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まあ、いい……　そのゴルフの帰り、寄ってきたよ。……お前と錦山の“実家”に。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあ、いい……　そのゴルフの帰り、寄ってきたよ。"
+     },
+     {
+      "line": "……お前と錦山の“実家”に。",
+      "literal": "...to you and Nishikiyama's \"family home.\"",
+      "official": "Visited you 'n Nishikiyama's old place."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まさか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさか……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:30",
+    "word": "実家",
+    "reading": "じっか",
+    "line": "……お前と錦山の“実家”に。",
+    "target": "実家",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e69f95998017"
+   }
+  ]
+ },
+ {
+  "box": "01331267#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まさか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさか……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "風間のカシラが面倒見てるってハナシだったから、さぞかし豪華なトコだと思っていたが、ありゃ犬小屋だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間のカシラが面倒見てるってハナシだったから、",
+      "literal": "I heard Kazama, the captain, was looking after the place, so",
+      "official": "After hearin' Kazama was lookin' after the joint,"
+     },
+     {
+      "line": "さぞかし豪華なトコだと思っていたが、",
+      "literal": "I figured it must be a really luxurious place, but",
+      "official": "I figured it'd be nigh palatial, but nope."
+     },
+     {
+      "line": "ありゃ犬小屋だな。",
+      "literal": "That's a doghouse.",
+      "official": "Was more like a kennel."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……「ヒマワリ」だったか。初老の園長さん……　お元気だったよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……「ヒマワリ」だったか。"
+     },
+     {
+      "line": "初老の園長さん……　お元気だったよ。",
+      "literal": "The elderly director... he was doing just fine.",
+      "official": "The geezer runnin' it seemed lively, for his age."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "6:31",
+    "word": "面倒",
+    "reading": "めんどう",
+    "line": "風間のカシラが面倒見てるってハナシだったから、",
+    "target": "面倒",
+    "untaught": [
+     "さぞかし",
+     "園長",
+     "犬小屋",
+     "豪華"
+    ],
+    "taught_in": {
+     "さぞかし": 30,
+     "園長": 2,
+     "犬小屋": 1,
+     "豪華": 31
+    },
+    "key": "ebfb2e852716"
+   },
+   {
+    "id": "6:32",
+    "word": "犬小屋",
+    "reading": "いぬごや",
+    "line": "ありゃ犬小屋だな。",
+    "target": "犬小屋",
+    "untaught": [
+     "さぞかし",
+     "園長",
+     "豪華"
+    ],
+    "taught_in": {
+     "さぞかし": 29,
+     "園長": 1,
+     "豪華": 30
+    },
+    "key": "c8ab5af67845"
+   },
+   {
+    "id": "6:63",
+    "word": "さぞかし",
+    "reading": "さぞかし",
+    "line": "さぞかし豪華なトコだと思っていたが、",
+    "target": "さぞかし",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4da2f450e171"
+   },
+   {
+    "id": "6:64",
+    "word": "豪華",
+    "reading": "ごうか",
+    "line": "さぞかし豪華なトコだと思っていたが、",
+    "target": "豪華",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4c4cc5298d88"
+   }
+  ]
+ }
+]

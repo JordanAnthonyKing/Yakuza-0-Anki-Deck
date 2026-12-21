@@ -1,0 +1,1897 @@
+[
+ {
+  "box": "01331278#117",
+  "context": [
+   {
+    "pos": -1,
+    "text": "知らない。……あなたに見てもらえって、李さんが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "知らない。……あなたに見てもらえって、李さんが。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ほんとのこと言えや。お前は……　何モンや。ただの鍼師とちゃうやろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんとのこと言えや。お前は……　何モンや。"
+     },
+     {
+      "line": "ただの鍼師とちゃうやろ？",
+      "literal": "You're no ordinary acupuncturist, are ya?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんとか言わんかい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんとか言わんかい！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:265",
+    "word": "鍼師",
+    "reading": "はりし",
+    "line": "ただの鍼師とちゃうやろ？",
+    "target": "鍼師",
+    "untaught": [],
+    "taught_in": {},
+    "key": "efd9def201e3"
+   }
+  ]
+ },
+ {
+  "box": "01331282#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "住み込みのホステスやったりいろんな職を転々としとったらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "住み込みのホステスやったり",
+      "literal": "Working as a live-in hostess and such,",
+      "official": "She got gigs as a live-in hostess or whatever else."
+     },
+     {
+      "line": "いろんな職を転々としとったらしい。",
+      "literal": "Apparently she drifted from one job to another.",
+      "official": "Bounced around a lot."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやけどそれは……　蒼天堀の裏社会にとっては格好の餌食やった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけどそれは……　蒼天堀の裏社会にとっては",
+      "literal": "But that's... for Sotenbori's underworld...",
+      "official": null
+     },
+     {
+      "line": "格好の餌食やった。",
+      "literal": "She was easy prey.",
+      "official": "that made her the perfect prey for Sotenbori's less-than-savory crowd."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "格好の餌食……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "格好の餌食……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:264",
+    "word": "裏社会",
+    "reading": "うらしゃかい",
+    "line": "せやけどそれは……　蒼天堀の裏社会にとっては",
+    "target": "裏社会",
+    "untaught": [
+     "住み込み",
+     "職",
+     "転々",
+     "餌食"
+    ],
+    "taught_in": {
+     "住み込み": 113,
+     "職": 229,
+     "転々": 230,
+     "餌食": 232
+    },
+    "key": "c95700a8cffc"
+   },
+   {
+    "id": "7:236",
+    "word": "格好",
+    "reading": "かっこう",
+    "line": "格好の餌食やった。",
+    "target": "格好",
+    "untaught": [],
+    "taught_in": {},
+    "key": "693061cd4afb"
+   },
+   {
+    "id": "7:237",
+    "word": "餌食",
+    "reading": "えじき",
+    "line": "格好の餌食やった。",
+    "target": "餌食",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2c27e16fdabd"
+   }
+  ]
+ },
+ {
+  "box": "01331278#62",
+  "context": [
+   {
+    "pos": -1,
+    "text": "でも、あなたの目は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、あなたの目は……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もう慣れとる。そない不自由しとらんわ。せいぜい男前が台無しになっただけや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もう慣れとる。そない不自由しとらんわ。",
+      "literal": "I'm used to it by now. I'm not havin' that hard a time.",
+      "official": null
+     },
+     {
+      "line": "せいぜい男前が台無しになっただけや。",
+      "literal": "At most, it just ruined my good looks.",
+      "official": "My only complaint's that it ruined such a handsome face."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "男前なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "男前なんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:263",
+    "word": "不自由",
+    "reading": "ふじゆう",
+    "line": "もう慣れとる。そない不自由しとらんわ。",
+    "target": "不自由",
+    "untaught": [
+     "台無し"
+    ],
+    "taught_in": {
+     "台無し": 33
+    },
+    "key": "870c620327b5"
+   },
+   {
+    "id": "7:34",
+    "word": "台無し",
+    "reading": "だいなし",
+    "line": "せいぜい男前が台無しになっただけや。",
+    "target": "台無し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "229acfe9bc11"
+   }
+  ]
+ },
+ {
+  "box": "00331304#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ん？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私、この店の店長の陽田と申します。今なら、当店Ｎｏ．１の女の子をお付けできますよ。……いかがです？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私、この店の店長の陽田と申します。",
+      "literal": "I am Youda, the manager of this establishment.",
+      "official": "My name is Youda, and I'm the manager here."
+     },
+     {
+      "line": "今なら、当店Ｎｏ．１の女の子をお付けできますよ。"
+     },
+     {
+      "line": "……いかがです？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "サンシャイン、か……こんなところにこんな店、あったんやな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（サンシャイン、か……",
+      "literal": "Sunshine, huh...",
+      "official": "Sunshine, huh?"
+     },
+     {
+      "line": "こんなところにこんな店、あったんやな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:0",
+    "word": "申す",
+    "reading": "もうす",
+    "line": "私、この店の店長の陽田と申します。",
+    "target": "申します",
+    "untaught": [
+     "サンシャイン"
+    ],
+    "taught_in": {
+     "サンシャイン": 1
+    },
+    "key": "c9e7a7ed1fdd"
+   }
+  ]
+ },
+ {
+  "box": "00331304#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "私、この店の店長の陽田と申します。今なら、当店Ｎｏ．１の女の子をお付けできますよ。……いかがです？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私、この店の店長の陽田と申します。",
+      "literal": "I am Youda, the manager of this establishment.",
+      "official": "My name is Youda, and I'm the manager here."
+     },
+     {
+      "line": "今なら、当店Ｎｏ．１の女の子をお付けできますよ。"
+     },
+     {
+      "line": "……いかがです？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "サンシャイン、か……こんなところにこんな店、あったんやな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（サンシャイン、か……",
+      "literal": "Sunshine, huh...",
+      "official": "Sunshine, huh?"
+     },
+     {
+      "line": "こんなところにこんな店、あったんやな）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……この店は、キャバレーか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……この店は、キャバレーか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:1",
+    "word": "サンシャイン",
+    "reading": "サンシャイン",
+    "line": "サンシャイン、か……",
+    "target": "サンシャイン",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4e16446a63ff"
+   }
+  ]
+ },
+ {
+  "box": "00331308#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、真島さん。キャバクラ運営に関して説明させていただこうと思うのですが、ご準備はよろしいですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、真島さん。"
+     },
+     {
+      "line": "キャバクラ運営に関して説明させていただこうと"
+     },
+     {
+      "line": "思うのですが、ご準備はよろしいですか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いいや。もうちょい待ってくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいや。もうちょい待ってくれ。",
+      "literal": "Nah. Wait a little longer for me.",
+      "official": "Sorry, no. Can you gimme just a minute?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "分かりました。ご都合がつきましたら、声をかけてください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かりました。"
+     },
+     {
+      "line": "ご都合がつきましたら、声をかけてください。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:2",
+    "word": "もうちょい",
+    "reading": "もうちょい",
+    "line": "いいや。もうちょい待ってくれ。",
+    "target": "もうちょい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a5b63e2836eb"
+   }
+  ]
+ },
+ {
+  "box": "00331308#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はい！　それでは、説明をはじめますね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい！　それでは、説明をはじめますね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "蒼天堀 水商売アイランドでは、キャバクラの運営を行ってお金や客を増やしてライバル店を撃破し、キャバクラ「サンシャイン」を地域ナンバーワン店舗にすることが目的となります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "蒼天堀 水商売アイランドでは、"
+     },
+     {
+      "line": "キャバクラの運営を行ってお金や客を増やしてライバル店を撃破し、"
+     },
+     {
+      "line": "キャバクラ「サンシャイン」を"
+     },
+     {
+      "line": "地域ナンバーワン店舗にすることが目的となります。",
+      "literal": "The goal is to make it the number one club in the area.",
+      "official": "Your final goal: to establish Sunshine as the undisputed top club in Sotenbori!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お店の営業や、営業に向けての出勤する女の子の編成などは、店内の陽田に話しかけることで表示されるメニューで行うことができます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お店の営業や、営業に向けての出勤する女の子の編成などは、",
+      "literal": "Running the club, and organizing the girls who come in to work for each business night,",
+      "official": "You can open the club as well as manage the girls who will form your active lineup"
+     },
+     {
+      "line": "店内の陽田に話しかけることで",
+      "literal": "By talking to Youda inside the club,",
+      "official": "by talking to Youda inside Sunshine."
+     },
+     {
+      "line": "表示されるメニューで行うことができます。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:3",
+    "word": "地域",
+    "reading": "ちいき",
+    "line": "地域ナンバーワン店舗にすることが目的となります。",
+    "target": "地域",
+    "untaught": [
+     "向け",
+     "編成",
+     "話しかける"
+    ],
+    "taught_in": {
+     "向け": 208,
+     "編成": 209,
+     "話しかける": 1
+    },
+    "key": "92203d11d971"
+   }
+  ]
+ },
+ {
+  "box": "00331308#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "蒼天堀 水商売アイランドでは、キャバクラの運営を行ってお金や客を増やしてライバル店を撃破し、キャバクラ「サンシャイン」を地域ナンバーワン店舗にすることが目的となります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "蒼天堀 水商売アイランドでは、"
+     },
+     {
+      "line": "キャバクラの運営を行ってお金や客を増やしてライバル店を撃破し、"
+     },
+     {
+      "line": "キャバクラ「サンシャイン」を"
+     },
+     {
+      "line": "地域ナンバーワン店舗にすることが目的となります。",
+      "literal": "The goal is to make it the number one club in the area.",
+      "official": "Your final goal: to establish Sunshine as the undisputed top club in Sotenbori!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お店の営業や、営業に向けての出勤する女の子の編成などは、店内の陽田に話しかけることで表示されるメニューで行うことができます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お店の営業や、営業に向けての出勤する女の子の編成などは、",
+      "literal": "Running the club, and organizing the girls who come in to work for each business night,",
+      "official": "You can open the club as well as manage the girls who will form your active lineup"
+     },
+     {
+      "line": "店内の陽田に話しかけることで",
+      "literal": "By talking to Youda inside the club,",
+      "official": "by talking to Youda inside Sunshine."
+     },
+     {
+      "line": "表示されるメニューで行うことができます。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "サンシャインの人気が上がっていくと、ライバル店との勝負やドラマが次々に展開されていきます。\nライバル店を撃破すれば、バトルで使える新しい技を習得できるようになり、真島をより強くすることが可能ですので、積極的にドラマや勝負を進めていきましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "サンシャインの人気が上がっていくと、"
+     },
+     {
+      "line": "ライバル店との勝負やドラマが次々に展開されていきます。",
+      "literal": "Showdowns with rival clubs and drama will unfold one after another.",
+      "official": "As Sunshine's popularity increases and the clash with your rivals' clubs heats up, the drama will unfold."
+     },
+     {
+      "line": "ライバル店を撃破すれば、"
+     },
+     {
+      "line": "バトルで使える新しい技を習得できるようになり、",
+      "literal": "you'll become able to learn new techniques you can use in battle,",
+      "official": "you'll unlock new combat techniques Majima can learn to become even stronger"
+     },
+     {
+      "line": "真島をより強くすることが可能ですので、"
+     },
+     {
+      "line": "積極的にドラマや勝負を進めていきましょう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:4",
+    "word": "話しかける",
+    "reading": "はなしかける",
+    "line": "店内の陽田に話しかけることで",
+    "target": "話しかける",
+    "untaught": [
+     "ナンバーワン",
+     "向け",
+     "展開",
+     "編成",
+     "習得"
+    ],
+    "taught_in": {
+     "ナンバーワン": null,
+     "向け": 207,
+     "展開": 1,
+     "編成": 208,
+     "習得": 2
+    },
+    "key": "672c7c7be3c1"
+   },
+   {
+    "id": "7:214",
+    "word": "向ける",
+    "reading": "むける",
+    "line": "お店の営業や、営業に向けての出勤する女の子の編成などは、",
+    "target": "向けて",
+    "untaught": [
+     "ナンバーワン"
+    ],
+    "taught_in": {
+     "ナンバーワン": null
+    },
+    "key": "7ac22445246b"
+   },
+   {
+    "id": "7:215",
+    "word": "編成",
+    "reading": "へんせい",
+    "line": "お店の営業や、営業に向けての出勤する女の子の編成などは、",
+    "target": "編成",
+    "untaught": [
+     "ナンバーワン"
+    ],
+    "taught_in": {
+     "ナンバーワン": null
+    },
+    "key": "2cb97e2d79c2"
+   }
+  ]
+ },
+ {
+  "box": "00331308#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お店の営業や、営業に向けての出勤する女の子の編成などは、店内の陽田に話しかけることで表示されるメニューで行うことができます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お店の営業や、営業に向けての出勤する女の子の編成などは、",
+      "literal": "Running the club, and organizing the girls who come in to work for each business night,",
+      "official": "You can open the club as well as manage the girls who will form your active lineup"
+     },
+     {
+      "line": "店内の陽田に話しかけることで",
+      "literal": "By talking to Youda inside the club,",
+      "official": "by talking to Youda inside Sunshine."
+     },
+     {
+      "line": "表示されるメニューで行うことができます。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "サンシャインの人気が上がっていくと、ライバル店との勝負やドラマが次々に展開されていきます。\nライバル店を撃破すれば、バトルで使える新しい技を習得できるようになり、真島をより強くすることが可能ですので、積極的にドラマや勝負を進めていきましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "サンシャインの人気が上がっていくと、"
+     },
+     {
+      "line": "ライバル店との勝負やドラマが次々に展開されていきます。",
+      "literal": "Showdowns with rival clubs and drama will unfold one after another.",
+      "official": "As Sunshine's popularity increases and the clash with your rivals' clubs heats up, the drama will unfold."
+     },
+     {
+      "line": "ライバル店を撃破すれば、"
+     },
+     {
+      "line": "バトルで使える新しい技を習得できるようになり、",
+      "literal": "you'll become able to learn new techniques you can use in battle,",
+      "official": "you'll unlock new combat techniques Majima can learn to become even stronger"
+     },
+     {
+      "line": "真島をより強くすることが可能ですので、"
+     },
+     {
+      "line": "積極的にドラマや勝負を進めていきましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お店を人気店に育て上げれば、非常に大きな額のお金を効率的に稼げるようになります。稼いだお金は、もちろん全て自由に使うことができます。\n頑張って店を大きくしてライバル店を撃破し、最強の経営者、そして億万長者を目指しましょう！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お店を人気店に育て上げれば、非常に大きな額の",
+      "literal": "If you build the club up into a popular spot, an extremely large amount of",
+      "official": "By driving Sunshine's popularity up, you can transform it into a source of tremendous profit,"
+     },
+     {
+      "line": "お金を効率的に稼げるようになります。",
+      "literal": "and you'll be able to earn money efficiently.",
+      "official": "By driving Sunshine's popularity up, you can transform it into a source of tremendous profit"
+     },
+     {
+      "line": "稼いだお金は、もちろん全て自由に使うことができます。"
+     },
+     {
+      "line": "頑張って店を大きくしてライバル店を撃破し、"
+     },
+     {
+      "line": "最強の経営者、そして億万長者を目指しましょう！",
+      "literal": "Aim to become the strongest manager, and a billionaire!",
+      "official": "Grow the club, smash the competition, and become the true Cabaret Club Czar (and get filthy rich in the process)!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:5",
+    "word": "展開",
+    "reading": "てんかい",
+    "line": "ライバル店との勝負やドラマが次々に展開されていきます。",
+    "target": "展開",
+    "untaught": [
+     "効率的",
+     "向け",
+     "最強",
+     "稼げる",
+     "編成",
+     "習得",
+     "育て上げれ",
+     "非常",
+     "額"
+    ],
+    "taught_in": {
+     "効率的": 2,
+     "向け": 206,
+     "最強": 3,
+     "稼げる": null,
+     "編成": 207,
+     "習得": 1,
+     "育て上げれ": 208,
+     "非常": 209,
+     "額": 210
+    },
+    "key": "6f0f6d1049aa"
+   },
+   {
+    "id": "7:6",
+    "word": "習得",
+    "reading": "しゅうとく",
+    "line": "バトルで使える新しい技を習得できるようになり、",
+    "target": "習得",
+    "untaught": [
+     "効率的",
+     "向け",
+     "最強",
+     "稼げる",
+     "編成",
+     "育て上げれ",
+     "非常",
+     "額"
+    ],
+    "taught_in": {
+     "効率的": 1,
+     "向け": 205,
+     "最強": 2,
+     "稼げる": null,
+     "編成": 206,
+     "育て上げれ": 207,
+     "非常": 208,
+     "額": 209
+    },
+    "key": "599bce87fd36"
+   }
+  ]
+ },
+ {
+  "box": "00331308#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "サンシャインの人気が上がっていくと、ライバル店との勝負やドラマが次々に展開されていきます。\nライバル店を撃破すれば、バトルで使える新しい技を習得できるようになり、真島をより強くすることが可能ですので、積極的にドラマや勝負を進めていきましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "サンシャインの人気が上がっていくと、"
+     },
+     {
+      "line": "ライバル店との勝負やドラマが次々に展開されていきます。",
+      "literal": "Showdowns with rival clubs and drama will unfold one after another.",
+      "official": "As Sunshine's popularity increases and the clash with your rivals' clubs heats up, the drama will unfold."
+     },
+     {
+      "line": "ライバル店を撃破すれば、"
+     },
+     {
+      "line": "バトルで使える新しい技を習得できるようになり、",
+      "literal": "you'll become able to learn new techniques you can use in battle,",
+      "official": "you'll unlock new combat techniques Majima can learn to become even stronger"
+     },
+     {
+      "line": "真島をより強くすることが可能ですので、"
+     },
+     {
+      "line": "積極的にドラマや勝負を進めていきましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お店を人気店に育て上げれば、非常に大きな額のお金を効率的に稼げるようになります。稼いだお金は、もちろん全て自由に使うことができます。\n頑張って店を大きくしてライバル店を撃破し、最強の経営者、そして億万長者を目指しましょう！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お店を人気店に育て上げれば、非常に大きな額の",
+      "literal": "If you build the club up into a popular spot, an extremely large amount of",
+      "official": "By driving Sunshine's popularity up, you can transform it into a source of tremendous profit,"
+     },
+     {
+      "line": "お金を効率的に稼げるようになります。",
+      "literal": "and you'll be able to earn money efficiently.",
+      "official": "By driving Sunshine's popularity up, you can transform it into a source of tremendous profit"
+     },
+     {
+      "line": "稼いだお金は、もちろん全て自由に使うことができます。"
+     },
+     {
+      "line": "頑張って店を大きくしてライバル店を撃破し、"
+     },
+     {
+      "line": "最強の経営者、そして億万長者を目指しましょう！",
+      "literal": "Aim to become the strongest manager, and a billionaire!",
+      "official": "Grow the club, smash the competition, and become the true Cabaret Club Czar (and get filthy rich in the process)!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……とまぁ、概要はこんなところですかね。もう一度説明しましょうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……とまぁ、概要はこんなところですかね。",
+      "literal": "...So, well, I guess that's about it for the overview.",
+      "official": "...I'd say that about covers the basics, anyway."
+     },
+     {
+      "line": "もう一度説明しましょうか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:7",
+    "word": "効率的",
+    "reading": "こうりつてき",
+    "line": "お金を効率的に稼げるようになります。",
+    "target": "効率的",
+    "untaught": [
+     "まぁ",
+     "最強",
+     "概要",
+     "育て上げれ",
+     "非常",
+     "額"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "最強": 1,
+     "概要": 2,
+     "育て上げれ": 206,
+     "非常": 207,
+     "額": 208
+    },
+    "key": "d0b14eb44b63"
+   },
+   {
+    "id": "7:8",
+    "word": "最強",
+    "reading": "さいきょう",
+    "line": "最強の経営者、そして億万長者を目指しましょう！",
+    "target": "最強",
+    "untaught": [
+     "まぁ",
+     "概要",
+     "稼げる",
+     "育て上げれ",
+     "非常",
+     "額"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "概要": 1,
+     "稼げる": null,
+     "育て上げれ": 205,
+     "非常": 206,
+     "額": 207
+    },
+    "key": "faf0842818b7"
+   },
+   {
+    "id": "7:216",
+    "word": "育て上げる",
+    "reading": "そだてあげる",
+    "line": "お店を人気店に育て上げれば、非常に大きな額の",
+    "target": "育て上げれば",
+    "untaught": [
+     "まぁ",
+     "稼げる"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "稼げる": null
+    },
+    "key": "1750685d5d53"
+   },
+   {
+    "id": "7:217",
+    "word": "非常",
+    "reading": "ひじょう",
+    "line": "お店を人気店に育て上げれば、非常に大きな額の",
+    "target": "非常",
+    "untaught": [
+     "まぁ",
+     "稼げる"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "稼げる": null
+    },
+    "key": "f3a010481607"
+   },
+   {
+    "id": "7:218",
+    "word": "額",
+    "reading": "がく",
+    "line": "お店を人気店に育て上げれば、非常に大きな額の",
+    "target": "額",
+    "untaught": [
+     "まぁ",
+     "稼げる"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "稼げる": null
+    },
+    "key": "7e340b9869dc"
+   }
+  ]
+ },
+ {
+  "box": "00331308#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お店を人気店に育て上げれば、非常に大きな額のお金を効率的に稼げるようになります。稼いだお金は、もちろん全て自由に使うことができます。\n頑張って店を大きくしてライバル店を撃破し、最強の経営者、そして億万長者を目指しましょう！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お店を人気店に育て上げれば、非常に大きな額の",
+      "literal": "If you build the club up into a popular spot, an extremely large amount of",
+      "official": "By driving Sunshine's popularity up, you can transform it into a source of tremendous profit,"
+     },
+     {
+      "line": "お金を効率的に稼げるようになります。",
+      "literal": "and you'll be able to earn money efficiently.",
+      "official": "By driving Sunshine's popularity up, you can transform it into a source of tremendous profit"
+     },
+     {
+      "line": "稼いだお金は、もちろん全て自由に使うことができます。"
+     },
+     {
+      "line": "頑張って店を大きくしてライバル店を撃破し、"
+     },
+     {
+      "line": "最強の経営者、そして億万長者を目指しましょう！",
+      "literal": "Aim to become the strongest manager, and a billionaire!",
+      "official": "Grow the club, smash the competition, and become the true Cabaret Club Czar (and get filthy rich in the process)!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……とまぁ、概要はこんなところですかね。もう一度説明しましょうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……とまぁ、概要はこんなところですかね。",
+      "literal": "...So, well, I guess that's about it for the overview.",
+      "official": "...I'd say that about covers the basics, anyway."
+     },
+     {
+      "line": "もう一度説明しましょうか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや。大丈夫や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや。大丈夫や。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:9",
+    "word": "概要",
+    "reading": "がいよう",
+    "line": "……とまぁ、概要はこんなところですかね。",
+    "target": "概要",
+    "untaught": [
+     "稼げる",
+     "育て上げれ",
+     "非常",
+     "額"
+    ],
+    "taught_in": {
+     "稼げる": null,
+     "育て上げれ": 204,
+     "非常": 205,
+     "額": 206
+    },
+    "key": "85aa52b1125d"
+   }
+  ]
+ },
+ {
+  "box": "00331308#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "了解です。では、次は……実際に営業と、営業の準備をやってみましょうかね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "了解です。では、次は……"
+     },
+     {
+      "line": "実際に営業と、営業の準備をやってみましょうかね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "こういうのは実際にご自身でやられるのが一番覚えると思うので……　早速やってみましょう！細かいフォローは入れさせていただきますんで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こういうのは実際にご自身でやられるのが"
+     },
+     {
+      "line": "一番覚えると思うので……　早速やってみましょう！"
+     },
+     {
+      "line": "細かいフォローは入れさせていただきますんで！",
+      "literal": "I'll be there to back you up on the details!",
+      "official": "I'll chime in with advice as we go."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "分かった。じゃあいっちょ、やったるか！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かった。じゃあいっちょ、やったるか！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:10",
+    "word": "フォロー",
+    "reading": "フォロー",
+    "line": "細かいフォローは入れさせていただきますんで！",
+    "target": "フォロー",
+    "untaught": [],
+    "taught_in": {},
+    "key": "22191c0afb40"
+   }
+  ]
+ },
+ {
+  "box": "0102229e#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "アレも佐川の手下やな……俺の行動範囲は全部マーク済みってことか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（アレも佐川の手下やな……",
+      "literal": "Those guys are Sagawa's underlings too...",
+      "official": "(Looks like more of Sagawa's clowns.)"
+     },
+     {
+      "line": "俺の行動範囲は全部マーク済みってことか）",
+      "literal": "So everywhere I move around is already being watched, huh.",
+      "official": "Guess the bastards got everywhere I might wanna go on lockdown."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ～、今日もえらい疲れたのう！早いとこマッサージしてもろて、バキバキになった身体をほぐしてもらいたいわ～！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ～、今日もえらい疲れたのう！"
+     },
+     {
+      "line": "早いとこマッサージしてもろて、",
+      "literal": "I wanna get a massage quick,",
+      "official": "I'm ready for a nice massage"
+     },
+     {
+      "line": "バキバキになった身体をほぐしてもらいたいわ～！",
+      "literal": "and have someone loosen up this stiff, creaky body of mine!",
+      "official": "to beat my busted-up body back into some kinda shape!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:11",
+    "word": "手下",
+    "reading": "てした",
+    "line": "アレも佐川の手下やな……",
+    "target": "手下",
+    "untaught": [
+     "バキバキ",
+     "マッサージ",
+     "マーク",
+     "行動範囲"
+    ],
+    "taught_in": {
+     "バキバキ": 2,
+     "マッサージ": 1,
+     "マーク": 206,
+     "行動範囲": 205
+    },
+    "key": "18cb32ebf3d0"
+   },
+   {
+    "id": "7:219",
+    "word": "行動範囲",
+    "reading": "こうどうはんい",
+    "line": "俺の行動範囲は全部マーク済みってことか",
+    "target": "行動範囲",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3b8996e645c4"
+   },
+   {
+    "id": "7:220",
+    "word": "マーク",
+    "reading": "マーク",
+    "line": "俺の行動範囲は全部マーク済みってことか",
+    "target": "マーク",
+    "untaught": [],
+    "taught_in": {},
+    "key": "99df50546907"
+   }
+  ]
+ },
+ {
+  "box": "0102229e#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アレも佐川の手下やな……俺の行動範囲は全部マーク済みってことか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（アレも佐川の手下やな……",
+      "literal": "Those guys are Sagawa's underlings too...",
+      "official": "(Looks like more of Sagawa's clowns.)"
+     },
+     {
+      "line": "俺の行動範囲は全部マーク済みってことか）",
+      "literal": "So everywhere I move around is already being watched, huh.",
+      "official": "Guess the bastards got everywhere I might wanna go on lockdown."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ～、今日もえらい疲れたのう！早いとこマッサージしてもろて、バキバキになった身体をほぐしてもらいたいわ～！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ～、今日もえらい疲れたのう！"
+     },
+     {
+      "line": "早いとこマッサージしてもろて、",
+      "literal": "I wanna get a massage quick,",
+      "official": "I'm ready for a nice massage"
+     },
+     {
+      "line": "バキバキになった身体をほぐしてもらいたいわ～！",
+      "literal": "and have someone loosen up this stiff, creaky body of mine!",
+      "official": "to beat my busted-up body back into some kinda shape!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "こう言うときゃ、しばらく店から出て来んように思わせることができるやろか。その間に隠し戸を探さんと……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（こう言うときゃ、しばらく店から出て来んように"
+     },
+     {
+      "line": "思わせることができるやろか。"
+     },
+     {
+      "line": "その間に隠し戸を探さんと……！）",
+      "literal": "Meanwhile, I gotta find the hidden door...!",
+      "official": "(Hopefully that'll keep 'em thinkin' I'm still inside a while. Long enough to find this door and get gone, anyway.)"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:12",
+    "word": "マッサージ",
+    "reading": "マッサージ",
+    "line": "早いとこマッサージしてもろて、",
+    "target": "マッサージ",
+    "untaught": [
+     "バキバキ",
+     "マーク",
+     "行動範囲",
+     "隠し戸"
+    ],
+    "taught_in": {
+     "バキバキ": 1,
+     "マーク": 205,
+     "行動範囲": 204,
+     "隠し戸": 2
+    },
+    "key": "fdbb7fe06b59"
+   },
+   {
+    "id": "7:13",
+    "word": "バキバキ",
+    "reading": "バキバキ",
+    "line": "バキバキになった身体をほぐしてもらいたいわ～！",
+    "target": "バキバキ",
+    "untaught": [
+     "マーク",
+     "行動範囲",
+     "隠し戸"
+    ],
+    "taught_in": {
+     "マーク": 204,
+     "行動範囲": 203,
+     "隠し戸": 1
+    },
+    "key": "bdf8d6b203be"
+   }
+  ]
+ },
+ {
+  "box": "0102229e#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ～、今日もえらい疲れたのう！早いとこマッサージしてもろて、バキバキになった身体をほぐしてもらいたいわ～！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ～、今日もえらい疲れたのう！"
+     },
+     {
+      "line": "早いとこマッサージしてもろて、",
+      "literal": "I wanna get a massage quick,",
+      "official": "I'm ready for a nice massage"
+     },
+     {
+      "line": "バキバキになった身体をほぐしてもらいたいわ～！",
+      "literal": "and have someone loosen up this stiff, creaky body of mine!",
+      "official": "to beat my busted-up body back into some kinda shape!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "こう言うときゃ、しばらく店から出て来んように思わせることができるやろか。その間に隠し戸を探さんと……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（こう言うときゃ、しばらく店から出て来んように"
+     },
+     {
+      "line": "思わせることができるやろか。"
+     },
+     {
+      "line": "その間に隠し戸を探さんと……！）",
+      "literal": "Meanwhile, I gotta find the hidden door...!",
+      "official": "(Hopefully that'll keep 'em thinkin' I'm still inside a while. Long enough to find this door and get gone, anyway.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今は用はないな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（今は用はないな……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:14",
+    "word": "隠し戸",
+    "reading": "かくしど",
+    "line": "その間に隠し戸を探さんと……！",
+    "target": "隠し戸",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9500df3c0944"
+   }
+  ]
+ },
+ {
+  "box": "0102229e#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほぐし快館……　ここや。ここに例の「マキムラマコト」がおる。そいつを殺れば、俺は極道に戻れる……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ほぐし快館……　ここや。"
+     },
+     {
+      "line": "ここに例の「マキムラマコト」がおる。"
+     },
+     {
+      "line": "そいつを殺れば、俺は極道に戻れる……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ためらう必要はない。この日のために今まで耐え忍んできたんやないか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ためらう必要はない。この日のために",
+      "literal": "No need to hesitate. For this very day,",
+      "official": "No reason to hesitate."
+     },
+     {
+      "line": "今まで耐え忍んできたんやないか）",
+      "literal": "haven't I been enduring it all this time?",
+      "official": "I been playin' lap dog this whole time for a chance like this."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あん時のような惨めな思いはもうしとうない。今度こそ、やったるんや……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あん時のような惨めな思いはもうしとうない。",
+      "literal": "I don't wanna feel as miserable as I did back then ever again.",
+      "official": "(I ain't goin' through that humiliation again.)"
+     },
+     {
+      "line": "今度こそ、やったるんや……！）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:15",
+    "word": "ためらう",
+    "reading": "ためらう",
+    "line": "ためらう必要はない。この日のために",
+    "target": "ためらう",
+    "untaught": [
+     "しとう",
+     "耐え忍ん"
+    ],
+    "taught_in": {
+     "しとう": null,
+     "耐え忍ん": 1
+    },
+    "key": "d31f1fd47642"
+   },
+   {
+    "id": "7:16",
+    "word": "耐え忍ぶ",
+    "reading": "たえしのぶ",
+    "line": "今まで耐え忍んできたんやないか",
+    "target": "耐え忍んできた",
+    "untaught": [
+     "しとう"
+    ],
+    "taught_in": {
+     "しとう": null
+    },
+    "key": "2210032d3d12"
+   }
+  ]
+ },
+ {
+  "box": "0102229e#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あん時のような惨めな思いはもうしとうない。今度こそ、やったるんや……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あん時のような惨めな思いはもうしとうない。",
+      "literal": "I don't wanna feel as miserable as I did back then ever again.",
+      "official": "(I ain't goin' through that humiliation again.)"
+     },
+     {
+      "line": "今度こそ、やったるんや……！）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "このまま突っ込むか？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（このまま突っ込むか？）",
+      "literal": "(Should I just charge straight in?)",
+      "official": "(Ready to bust in?)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや、焦ったらアカン。ここでしくじったらすべてが水の泡や。しっかり準備してからにしとこう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（いや、焦ったらアカン。"
+     },
+     {
+      "line": "ここでしくじったらすべてが水の泡や。",
+      "literal": "If I screw up here, everything goes down the drain.",
+      "official": "I screw this up, and it's all over."
+     },
+     {
+      "line": "しっかり準備してからにしとこう……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:18",
+    "word": "突っ込む",
+    "reading": "つっこむ",
+    "line": "（このまま突っ込むか？）",
+    "target": "突っ込む",
+    "untaught": [
+     "しくじっ",
+     "しとう",
+     "水の泡"
+    ],
+    "taught_in": {
+     "しくじっ": 201,
+     "しとう": null,
+     "水の泡": 202
+    },
+    "key": "6871d99d9dcf"
+   }
+  ]
+ },
+ {
+  "box": "01331278#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前は……　殺されたいんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は……　殺されたいんか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どのみち、お前生かしとることがバレたら、お前も俺も、俺の雇い主に消される。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どのみち、お前生かしとることがバレたら、"
+     },
+     {
+      "line": "お前も俺も、俺の雇い主に消される。",
+      "literal": "You and me both will get wiped out by my employer.",
+      "official": "Soon as the guy who hired me to do it finds out I'm keepin' you alive, he's gonna kill us both."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "え……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:19",
+    "word": "雇い主",
+    "reading": "やといぬし",
+    "line": "お前も俺も、俺の雇い主に消される。",
+    "target": "雇い主",
+    "untaught": [],
+    "taught_in": {},
+    "key": "650e0369860b"
+   }
+  ]
+ },
+ {
+  "box": "01331278#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あなた……　さっき大丈夫って……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなた……　さっき大丈夫って……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "嘘も方便っちゅうやつや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "嘘も方便っちゅうやつや！",
+      "literal": "It's what they call 'lying is sometimes a means to an end'!",
+      "official": "Sometimes ya gotta tell a white lie!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ええか。死にたなかったらこっから出るんやない。絶対やぞ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええか。死にたなかったらこっから出るんやない。"
+     },
+     {
+      "line": "絶対やぞ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:20",
+    "word": "方便",
+    "reading": "ほうべん",
+    "line": "嘘も方便っちゅうやつや！",
+    "target": "方便",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1b33c866c96f"
+   }
+  ]
+ },
+ {
+  "box": "01331278#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "少しやけど、俺もお前に似たとこがあるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "少しやけど、俺もお前に似たとこがあるんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺は……　片っぽだけやが目が見えん。それだけやない。いつ死んでもおかしない場所で俺も、長いこと監禁されとった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺は……　片っぽだけやが目が見えん。",
+      "literal": "I'm... blind too, though only in one eye.",
+      "official": "I'm... It's just one eye, but I was blinded, too."
+     },
+     {
+      "line": "それだけやない。いつ死んでもおかしない場所で"
+     },
+     {
+      "line": "俺も、長いこと監禁されとった……",
+      "literal": "I was locked up for a long time too...",
+      "official": "And I got locked up, for a long time, in a place where any day coulda been my last."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "え……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:21",
+    "word": "片っぽ",
+    "reading": "かたっぽ",
+    "line": "俺は……　片っぽだけやが目が見えん。",
+    "target": "片っぽ",
+    "untaught": [
+     "監禁"
+    ],
+    "taught_in": {
+     "監禁": 1
+    },
+    "key": "040f41cd5626"
+   },
+   {
+    "id": "7:22",
+    "word": "監禁",
+    "reading": "かんきん",
+    "line": "俺も、長いこと監禁されとった……",
+    "target": "監禁",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c85e1d472850"
+   }
+  ]
+ },
+ {
+  "box": "01331278#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前に比べたら天国みたいなもんやろけどな。俺には片目残っとった。お前よりだいぶマシや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前に比べたら天国みたいなもんやろけどな。",
+      "literal": "Though compared to you, it was probably like paradise.",
+      "official": "Was probably heaven compared to what you went through."
+     },
+     {
+      "line": "俺には片目残っとった。お前よりだいぶマシや。",
+      "literal": "I still had one eye left. I'm a lot better off than you.",
+      "official": "I still got one good eye, too. Next to you, I'm a lucky guy."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "こんなん言うても、慰めにならんか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こんなん言うても、慰めにならんか。",
+      "literal": "Saying stuff like this ain't much comfort, huh.",
+      "official": "Sorry, not doin' a very good job at cheerin' you up here."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:23",
+    "word": "天国",
+    "reading": "てんごく",
+    "line": "お前に比べたら天国みたいなもんやろけどな。",
+    "target": "天国",
+    "untaught": [
+     "慰め",
+     "片目"
+    ],
+    "taught_in": {
+     "慰め": 2,
+     "片目": 1
+    },
+    "key": "9b0c3bf79405"
+   },
+   {
+    "id": "7:24",
+    "word": "片目",
+    "reading": "かため",
+    "line": "俺には片目残っとった。お前よりだいぶマシや。",
+    "target": "片目",
+    "untaught": [
+     "慰め"
+    ],
+    "taught_in": {
+     "慰め": 1
+    },
+    "key": "8a00eb330a09"
+   }
+  ]
+ },
+ {
+  "box": "01331278#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前に比べたら天国みたいなもんやろけどな。俺には片目残っとった。お前よりだいぶマシや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前に比べたら天国みたいなもんやろけどな。",
+      "literal": "Though compared to you, it was probably like paradise.",
+      "official": "Was probably heaven compared to what you went through."
+     },
+     {
+      "line": "俺には片目残っとった。お前よりだいぶマシや。",
+      "literal": "I still had one eye left. I'm a lot better off than you.",
+      "official": "I still got one good eye, too. Next to you, I'm a lucky guy."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "こんなん言うても、慰めにならんか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こんなん言うても、慰めにならんか。",
+      "literal": "Saying stuff like this ain't much comfort, huh.",
+      "official": "Sorry, not doin' a very good job at cheerin' you up here."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あぁ……　その、なんや……かえって余計なこと言うたなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あぁ……　その、なんや……"
+     },
+     {
+      "line": "かえって余計なこと言うたなぁ。",
+      "literal": "If anything, I just said somethin' I shouldn't have.",
+      "official": "Ahh... Look, sorry. I went and made ya feel worse."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:25",
+    "word": "慰め",
+    "reading": "なぐさめ",
+    "line": "こんなん言うても、慰めにならんか。",
+    "target": "慰め",
+    "untaught": [
+     "かえって"
+    ],
+    "taught_in": {
+     "かえって": 1
+    },
+    "key": "043de79d9b55"
+   }
+  ]
+ },
+ {
+  "box": "01331278#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "こんなん言うても、慰めにならんか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こんなん言うても、慰めにならんか。",
+      "literal": "Saying stuff like this ain't much comfort, huh.",
+      "official": "Sorry, not doin' a very good job at cheerin' you up here."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あぁ……　その、なんや……かえって余計なこと言うたなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あぁ……　その、なんや……"
+     },
+     {
+      "line": "かえって余計なこと言うたなぁ。",
+      "literal": "If anything, I just said somethin' I shouldn't have.",
+      "official": "Ahh... Look, sorry. I went and made ya feel worse."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……お、せや！　腹減ったんとちゃうか？　なあ？ゆうべから何も食うとらんもんな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お、せや！　腹減ったんとちゃうか？　なあ？",
+      "literal": "...Oh, I know! Ain't you hungry? Huh?",
+      "official": "Ooh, I know! You hungry? Eh?"
+     },
+     {
+      "line": "ゆうべから何も食うとらんもんな？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:26",
+    "word": "かえって",
+    "reading": "かえって",
+    "line": "かえって余計なこと言うたなぁ。",
+    "target": "かえって",
+    "untaught": [
+     "らん"
+    ],
+    "taught_in": {
+     "らん": null
+    },
+    "key": "c97049c2c9f4"
+   }
+  ]
+ },
+ {
+  "box": "01331278#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あぁ……　その、なんや……かえって余計なこと言うたなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あぁ……　その、なんや……"
+     },
+     {
+      "line": "かえって余計なこと言うたなぁ。",
+      "literal": "If anything, I just said somethin' I shouldn't have.",
+      "official": "Ahh... Look, sorry. I went and made ya feel worse."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……お、せや！　腹減ったんとちゃうか？　なあ？ゆうべから何も食うとらんもんな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お、せや！　腹減ったんとちゃうか？　なあ？",
+      "literal": "...Oh, I know! Ain't you hungry? Huh?",
+      "official": "Ooh, I know! You hungry? Eh?"
+     },
+     {
+      "line": "ゆうべから何も食うとらんもんな？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……大丈夫。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……大丈夫。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:27",
+    "word": "腹",
+    "reading": "はら",
+    "line": "……お、せや！　腹減ったんとちゃうか？　なあ？",
+    "target": "腹",
+    "untaught": [
+     "らん"
+    ],
+    "taught_in": {
+     "らん": null
+    },
+    "key": "1b64eea9b9bc"
+   }
+  ]
+ }
+]

@@ -1,0 +1,305 @@
+[
+ {
+  "box": "01331234#51",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それに、この任務は……不動産のイロハを学ぶ上でも、きっと良い経験になると思いますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに、この任務は……",
+      "literal": "Besides, this mission...",
+      "official": "Besides... This endeavor is sure to be an invaluable experience."
+     },
+     {
+      "line": "不動産のイロハを学ぶ上でも、",
+      "literal": "even in terms of learning the ABCs of real estate,",
+      "official": "Besides, you're looking to learn about real estate, aren't you?"
+     },
+     {
+      "line": "きっと良い経験になると思いますよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……別に失敗してもかまいません。どうせ遅かれ早かれ、このままいけばこの事務所は潰れてしまう運命だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……別に失敗してもかまいません。"
+     },
+     {
+      "line": "どうせ遅かれ早かれ、このままいけば"
+     },
+     {
+      "line": "この事務所は潰れてしまう運命だ。",
+      "literal": "This office is doomed to go under.",
+      "official": "As it stands now, it's simply a matter of time before this office folds."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "しかし……　別に俺じゃなくても、他に適任そうな奴がいるんじゃないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし……　別に俺じゃなくても、"
+     },
+     {
+      "line": "他に適任そうな奴がいるんじゃないか？",
+      "literal": "Isn't there someone else who'd be better suited for this?",
+      "official": "Still... There has to be somebody out there better qualified for the job than me."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:337",
+    "word": "潰れる",
+    "reading": "つぶれる",
+    "line": "この事務所は潰れてしまう運命だ。",
+    "target": "潰れてしまう",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "87f96fa41744"
+   },
+   {
+    "id": "5:338",
+    "word": "運命",
+    "reading": "うんめい",
+    "line": "この事務所は潰れてしまう運命だ。",
+    "target": "運命",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "d917582eb2a7"
+   }
+  ]
+ },
+ {
+  "box": "01331234#63",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ということはつまり……さっきの話は全部、立華も承知の上ってことか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ということはつまり……"
+     },
+     {
+      "line": "さっきの話は全部、立華も承知の上ってことか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ええ。立華さんも、あなたがこの仕事を継ぐにふさわしい人物だと思っているんでしょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。立華さんも、あなたがこの仕事を継ぐに"
+     },
+     {
+      "line": "ふさわしい人物だと思っているんでしょう。",
+      "literal": "He probably thinks you're the right person for it.",
+      "official": "I expect Tachibana-san also believes that you are the right man to take on this role."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "…………あんた、風間の親っさんのことを知っているような口ぶりだが、どういう関係なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…………あんた、風間の親っさんのことを"
+     },
+     {
+      "line": "知っているような口ぶりだが、どういう関係なんだ？",
+      "literal": "You talk like you know him. What's your relationship with him?",
+      "official": "You... From the way you're talking, it sounds like you know Kazama personally. What's your connection to him?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:339",
+    "word": "ふさわしい",
+    "reading": "ふさわしい",
+    "line": "ふさわしい人物だと思っているんでしょう。",
+    "target": "ふさわしい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d9f1108af28f"
+   },
+   {
+    "id": "5:340",
+    "word": "人物",
+    "reading": "じんぶつ",
+    "line": "ふさわしい人物だと思っているんでしょう。",
+    "target": "人物",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b74d555717ec"
+   }
+  ]
+ },
+ {
+  "box": "01331237#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もし錦山がマコトの件を知っとったら、相当警戒しとるはずや。しっかり準備しとかな、痛い目見るかも知れへん……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（もし錦山がマコトの件を知っとったら、"
+     },
+     {
+      "line": "相当警戒しとるはずや。しっかり準備しとかな、"
+     },
+     {
+      "line": "痛い目見るかも知れへん……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "裏口から入れと言われてたな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（裏口から入れと言われてたな……）",
+      "literal": "(I was told to come in through the back door...)",
+      "official": "(She asked me to use the back door...)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "セレナ、か……　ここのママなら俺を匿ってくれるかもしれない……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（セレナ、か……　ここのママなら"
+     },
+     {
+      "line": "俺を匿ってくれるかもしれない……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:341",
+    "word": "裏口",
+    "reading": "うらぐち",
+    "line": "（裏口から入れと言われてたな……）",
+    "target": "裏口",
+    "untaught": [
+     "ママ"
+    ],
+    "taught_in": {
+     "ママ": null
+    },
+    "key": "43b0faaefd23"
+   }
+  ]
+ },
+ {
+  "box": "0133164d#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "多分な。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "多分な。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "早速ですけど、現在保有している店舗の利益の回収を始める指示を出してみてください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "早速ですけど、現在保有している店舗の",
+      "literal": "Let's get right to it: for the stores we currently own,",
+      "official": "Then let's get to it. Please give the order to begin collections for our current property holdings."
+     },
+     {
+      "line": "利益の回収を始める指示を出してみてください。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "オフィスのテーブルから神室町 マネーアイランドのメニューを開き「マネーアイランド管理」から「娯楽王エリア」を選択し、で回収開始を指示してください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オフィスのテーブルから"
+     },
+     {
+      "line": "神室町 マネーアイランドのメニューを開き",
+      "literal": "Open the Kamurocho Money Island menu,",
+      "official": "Use the office table to access the Real Estate Royale menu"
+     },
+     {
+      "line": "「マネーアイランド管理」から「娯楽王エリア」を",
+      "literal": "and from \"Money Island Management,\" select \"Leisure King Area\"",
+      "official": "choose \"Real Estate Royale Management,\" then select \"Leisure King Area\""
+     },
+     {
+      "line": "選択し、で回収開始を指示してください。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:350",
+    "word": "保有",
+    "reading": "ほゆう",
+    "line": "早速ですけど、現在保有している店舗の",
+    "target": "保有",
+    "untaught": [
+     "王"
+    ],
+    "taught_in": {
+     "王": null
+    },
+    "key": "89e02bdda5db"
+   },
+   {
+    "id": "5:351",
+    "word": "店舗",
+    "reading": "てんぽ",
+    "line": "早速ですけど、現在保有している店舗の",
+    "target": "店舗",
+    "untaught": [
+     "王"
+    ],
+    "taught_in": {
+     "王": null
+    },
+    "key": "58b67afbb767"
+   }
+  ]
+ }
+]

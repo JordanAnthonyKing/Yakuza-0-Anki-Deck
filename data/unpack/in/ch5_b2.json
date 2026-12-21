@@ -1,0 +1,1899 @@
+[
+ {
+  "box": "01331210#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "無難な線だと……　こんなところか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "無難な線だと……　こんなところか。",
+      "literal": "If we're playing it safe... something like these, I guess.",
+      "official": "Playing it safe... you're probably looking at one of these."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんか、パッとしねぇな……　地味だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんか、パッとしねぇな……　地味だな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:32",
+    "word": "無難",
+    "reading": "ぶなん",
+    "line": "無難な線だと……　こんなところか。",
+    "target": "無難",
+    "untaught": [
+     "パッとしねぇ"
+    ],
+    "taught_in": {
+     "パッとしねぇ": null
+    },
+    "key": "f9eee5b40ad4"
+   }
+  ]
+ },
+ {
+  "box": "01331210#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ただこれじゃなんていうか……貧乏人っぽく見えるんじゃねぇか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただこれじゃなんていうか……"
+     },
+     {
+      "line": "貧乏人っぽく見えるんじゃねぇか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なら、お前にピッタリだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なら、お前にピッタリだな。",
+      "literal": "Then it's perfect for you.",
+      "official": "Fits you like a glove, then."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "うるせぇな……お、これなんかどうだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うるせぇな……"
+     },
+     {
+      "line": "お、これなんかどうだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:33",
+    "word": "ピッタリ",
+    "reading": "ぴったり",
+    "line": "なら、お前にピッタリだな。",
+    "target": "ピッタリ",
+    "untaught": [
+     "貧乏人"
+    ],
+    "taught_in": {
+     "貧乏人": null
+    },
+    "key": "33389ab97d56"
+   }
+  ]
+ },
+ {
+  "box": "01331210#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんでダメなんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでダメなんだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これじゃスーツの自己主張が激しすぎて、アクセサリーや髪型、靴、腕時計……全身コーディネイトしないと浮いちまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これじゃスーツの自己主張が激しすぎて、",
+      "literal": "With this one, the suit makes way too loud a statement, and...",
+      "official": "That suit's so loud it's practically screaming."
+     },
+     {
+      "line": "アクセサリーや髪型、靴、腕時計……"
+     },
+     {
+      "line": "全身コーディネイトしないと浮いちまう。",
+      "literal": "If you don't coordinate your whole outfit, you'll stick out.",
+      "official": "It'd be hell to coordinate the watch, shoes, hair, accessories... Pair it with the wrong stuff and you'd look like a clown."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "着こなすにはセンスだけじゃなくて手間も必要だ。お前みてえに無頓着なヤツだと、服に着られるのがオチだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着こなすにはセンスだけじゃなくて手間も必要だ。",
+      "literal": "To wear it well, you need not just taste, but effort too.",
+      "official": "Fashion aside, it takes effort to work a look like that."
+     },
+     {
+      "line": "お前みてえに無頓着なヤツだと、",
+      "literal": "For a guy as careless about this stuff as you,",
+      "official": "An oblivious guy like you"
+     },
+     {
+      "line": "服に着られるのがオチだ。",
+      "literal": "you'd just end up being worn by the clothes.",
+      "official": "would wind up looking like it was the suit wearing you, not the other way around."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:34",
+    "word": "自己主張",
+    "reading": "じこしゅちょう",
+    "line": "これじゃスーツの自己主張が激しすぎて、",
+    "target": "自己主張",
+    "untaught": [
+     "オチ",
+     "コーディネイト",
+     "センス",
+     "全身",
+     "浮い",
+     "無頓着"
+    ],
+    "taught_in": {
+     "オチ": 3,
+     "コーディネイト": 251,
+     "センス": 1,
+     "全身": null,
+     "浮い": 252,
+     "無頓着": 2
+    },
+    "key": "8485f083d097"
+   },
+   {
+    "id": "5:284",
+    "word": "コーディネイト",
+    "reading": "コーディネート",
+    "line": "全身コーディネイトしないと浮いちまう。",
+    "target": "コーディネイト",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7a9c77f4106d"
+   },
+   {
+    "id": "5:285",
+    "word": "浮く",
+    "reading": "うく",
+    "line": "全身コーディネイトしないと浮いちまう。",
+    "target": "浮いちまう",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e49e09f3c79a"
+   }
+  ]
+ },
+ {
+  "box": "01331210#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "これじゃスーツの自己主張が激しすぎて、アクセサリーや髪型、靴、腕時計……全身コーディネイトしないと浮いちまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これじゃスーツの自己主張が激しすぎて、",
+      "literal": "With this one, the suit makes way too loud a statement, and...",
+      "official": "That suit's so loud it's practically screaming."
+     },
+     {
+      "line": "アクセサリーや髪型、靴、腕時計……"
+     },
+     {
+      "line": "全身コーディネイトしないと浮いちまう。",
+      "literal": "If you don't coordinate your whole outfit, you'll stick out.",
+      "official": "It'd be hell to coordinate the watch, shoes, hair, accessories... Pair it with the wrong stuff and you'd look like a clown."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "着こなすにはセンスだけじゃなくて手間も必要だ。お前みてえに無頓着なヤツだと、服に着られるのがオチだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着こなすにはセンスだけじゃなくて手間も必要だ。",
+      "literal": "To wear it well, you need not just taste, but effort too.",
+      "official": "Fashion aside, it takes effort to work a look like that."
+     },
+     {
+      "line": "お前みてえに無頓着なヤツだと、",
+      "literal": "For a guy as careless about this stuff as you,",
+      "official": "An oblivious guy like you"
+     },
+     {
+      "line": "服に着られるのがオチだ。",
+      "literal": "you'd just end up being worn by the clothes.",
+      "official": "would wind up looking like it was the suit wearing you, not the other way around."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ったく、めんどくせぇ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ったく、めんどくせぇ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:35",
+    "word": "センス",
+    "reading": "センス",
+    "line": "着こなすにはセンスだけじゃなくて手間も必要だ。",
+    "target": "センス",
+    "untaught": [
+     "オチ",
+     "コーディネイト",
+     "全身",
+     "浮い",
+     "無頓着"
+    ],
+    "taught_in": {
+     "オチ": 2,
+     "コーディネイト": 250,
+     "全身": null,
+     "浮い": 251,
+     "無頓着": 1
+    },
+    "key": "7ec9d8f0d137"
+   },
+   {
+    "id": "5:36",
+    "word": "無頓着",
+    "reading": "むとんちゃく",
+    "line": "お前みてえに無頓着なヤツだと、",
+    "target": "無頓着",
+    "untaught": [
+     "オチ",
+     "コーディネイト",
+     "全身",
+     "浮い"
+    ],
+    "taught_in": {
+     "オチ": 1,
+     "コーディネイト": 249,
+     "全身": null,
+     "浮い": 250
+    },
+    "key": "e7a7d5e9e3ff"
+   },
+   {
+    "id": "5:37",
+    "word": "オチ",
+    "reading": "おち",
+    "line": "服に着られるのがオチだ。",
+    "target": "オチ",
+    "untaught": [
+     "コーディネイト",
+     "全身",
+     "浮い"
+    ],
+    "taught_in": {
+     "コーディネイト": 248,
+     "全身": null,
+     "浮い": 249
+    },
+    "key": "ee5aa7e32e15"
+   }
+  ]
+ },
+ {
+  "box": "01331210#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ったく、めんどくせぇ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ったく、めんどくせぇ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それじゃ、これはどうだ？色は落ち着いてるが、ラペルがピークドで、意外と派手に見えると思うぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ、これはどうだ？"
+     },
+     {
+      "line": "色は落ち着いてるが、ラペルがピークドで、",
+      "literal": "The color's subdued, but the lapels are peaked, so...",
+      "official": "The color's muted, but with the peaked lapel, it's gonna look flashier than you'd think."
+     },
+     {
+      "line": "意外と派手に見えると思うぞ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "白か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "白か……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:38",
+    "word": "ラペル",
+    "reading": "ラペル",
+    "line": "色は落ち着いてるが、ラペルがピークドで、",
+    "target": "ラペル",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3cf02ee07991"
+   }
+  ]
+ },
+ {
+  "box": "01331210#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "白か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "白か……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さっきの柄物に比べりゃ、マシな方だろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっきの柄物に比べりゃ、マシな方だろ。",
+      "literal": "Compared to that patterned one earlier, it's the better choice.",
+      "official": "It's a lot less crazy than that print monster, at least."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よし、これ試着してみろよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よし、これ試着してみろよ。",
+      "literal": "All right, try this on.",
+      "official": "Well, go ahead and try it on."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:39",
+    "word": "柄物",
+    "reading": "がらもの",
+    "line": "さっきの柄物に比べりゃ、マシな方だろ。",
+    "target": "柄物",
+    "untaught": [
+     "試着"
+    ],
+    "taught_in": {
+     "試着": 1
+    },
+    "key": "2e384994e316"
+   }
+  ]
+ },
+ {
+  "box": "01331210#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さっきの柄物に比べりゃ、マシな方だろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっきの柄物に比べりゃ、マシな方だろ。",
+      "literal": "Compared to that patterned one earlier, it's the better choice.",
+      "official": "It's a lot less crazy than that print monster, at least."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よし、これ試着してみろよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よし、これ試着してみろよ。",
+      "literal": "All right, try this on.",
+      "official": "Well, go ahead and try it on."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よお。……これでどうだ、錦。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よお。……これでどうだ、錦。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:40",
+    "word": "試着",
+    "reading": "しちゃく",
+    "line": "よし、これ試着してみろよ。",
+    "target": "試着",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ff8967638cf7"
+   }
+  ]
+ },
+ {
+  "box": "01331210#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前がどう言おうが……　俺はこの服が気に入った。これでいい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前がどう言おうが……　俺はこの服が気に入った。"
+     },
+     {
+      "line": "これでいい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "え？　おい、いいのか？全然リーマンぽくなってねえぞ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　おい、いいのか？"
+     },
+     {
+      "line": "全然リーマンぽくなってねえぞ？",
+      "literal": "You don't look like a salaryman at all, you know?",
+      "official": "You don't look like an office type like, at all."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "尾田には服をなんとかしろと言われただけだ。……やることはやった。文句言われる筋合いはねえさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田には服をなんとかしろと言われただけだ。"
+     },
+     {
+      "line": "……やることはやった。"
+     },
+     {
+      "line": "文句言われる筋合いはねえさ。",
+      "literal": "He's got no grounds to complain.",
+      "official": "If he's got complaints, that's his problem."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:41",
+    "word": "リーマン",
+    "reading": "リーマン",
+    "line": "全然リーマンぽくなってねえぞ？",
+    "target": "リーマン",
+    "untaught": [
+     "気に入っ",
+     "筋合い"
+    ],
+    "taught_in": {
+     "気に入っ": null,
+     "筋合い": 1
+    },
+    "key": "8e72bf283ae8"
+   }
+  ]
+ },
+ {
+  "box": "01331210#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？　おい、いいのか？全然リーマンぽくなってねえぞ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　おい、いいのか？"
+     },
+     {
+      "line": "全然リーマンぽくなってねえぞ？",
+      "literal": "You don't look like a salaryman at all, you know?",
+      "official": "You don't look like an office type like, at all."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "尾田には服をなんとかしろと言われただけだ。……やることはやった。文句言われる筋合いはねえさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田には服をなんとかしろと言われただけだ。"
+     },
+     {
+      "line": "……やることはやった。"
+     },
+     {
+      "line": "文句言われる筋合いはねえさ。",
+      "literal": "He's got no grounds to complain.",
+      "official": "If he's got complaints, that's his problem."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そっか。……よし、わかった！そこまで言うならそいつは俺のおごりだ。兄弟の新しい門出だしな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっか。……よし、わかった！"
+     },
+     {
+      "line": "そこまで言うならそいつは俺のおごりだ。"
+     },
+     {
+      "line": "兄弟の新しい門出だしな。",
+      "literal": "It's my brother's fresh start, after all.",
+      "official": "Gotta celebrate my bro's fresh start!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:42",
+    "word": "筋合い",
+    "reading": "すじあい",
+    "line": "文句言われる筋合いはねえさ。",
+    "target": "筋合い",
+    "untaught": [
+     "門出"
+    ],
+    "taught_in": {
+     "門出": 1
+    },
+    "key": "d771ad8a165d"
+   }
+  ]
+ },
+ {
+  "box": "01331210#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "尾田には服をなんとかしろと言われただけだ。……やることはやった。文句言われる筋合いはねえさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田には服をなんとかしろと言われただけだ。"
+     },
+     {
+      "line": "……やることはやった。"
+     },
+     {
+      "line": "文句言われる筋合いはねえさ。",
+      "literal": "He's got no grounds to complain.",
+      "official": "If he's got complaints, that's his problem."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そっか。……よし、わかった！そこまで言うならそいつは俺のおごりだ。兄弟の新しい門出だしな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっか。……よし、わかった！"
+     },
+     {
+      "line": "そこまで言うならそいつは俺のおごりだ。"
+     },
+     {
+      "line": "兄弟の新しい門出だしな。",
+      "literal": "It's my brother's fresh start, after all.",
+      "official": "Gotta celebrate my bro's fresh start!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何言ってんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何言ってんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:43",
+    "word": "門出",
+    "reading": "かどで",
+    "line": "兄弟の新しい門出だしな。",
+    "target": "門出",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dcc44177f8c2"
+   }
+  ]
+ },
+ {
+  "box": "01331210#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "尾田だ。喫茶アルプスで会うことになっている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田だ。喫茶アルプスで会うことになっている。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうだったな。……ところで気をつけろよ、桐生。久瀬がお前をぶっ殺すって息巻いてるらしいぜ。例の一件で指落としてから相当キテる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだったな。……ところで気をつけろよ、桐生。"
+     },
+     {
+      "line": "久瀬がお前をぶっ殺すって息巻いてるらしいぜ。",
+      "literal": "Apparently Kuze is raging that he's gonna kill you.",
+      "official": "Word is that Kuze's on the warpath, and he's dead set on ending you."
+     },
+     {
+      "line": "例の一件で指落としてから相当キテる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だろうな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だろうな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:45",
+    "word": "息巻く",
+    "reading": "いきまく",
+    "line": "久瀬がお前をぶっ殺すって息巻いてるらしいぜ。",
+    "target": "息巻いてる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "370f5b92a126"
+   }
+  ]
+ },
+ {
+  "box": "01331210#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "よし、そろそろ待ち合わせの時間だな。喫茶アルプスは中道通りにあったはずだ。すぐに向かおう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（よし、そろそろ待ち合わせの時間だな。"
+     },
+     {
+      "line": "喫茶アルプスは中道通りにあったはずだ。"
+     },
+     {
+      "line": "すぐに向かおう）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よお、来たか。待ちくたびれたぜ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よお、来たか。待ちくたびれたぜ？",
+      "literal": "Hey, you made it. I was getting tired of waiting, you know?",
+      "official": "Hey, you're here. I was getting tired of waiting."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……尾田。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……尾田。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:46",
+    "word": "待ちくたびれる",
+    "reading": "まちくたびれる",
+    "line": "よお、来たか。待ちくたびれたぜ？",
+    "target": "待ちくたびれた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9f69027b7449"
+   }
+  ]
+ },
+ {
+  "box": "01331210#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……尾田。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……尾田。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「さん」が抜けてるぞ、おい。上司呼び捨てにするやつがどこにいんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「さん」が抜けてるぞ、おい。"
+     },
+     {
+      "line": "上司呼び捨てにするやつがどこにいんだ。",
+      "literal": "Who calls their boss by name without an honorific?",
+      "official": "You're forgetting a \"-san\" there, junior. What kinda employee talks to his boss that way?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だいたいお前、その服なんだよ？ちゃんとしろっつったろ？全然カタギに見えねえじゃねえか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だいたいお前、その服なんだよ？"
+     },
+     {
+      "line": "ちゃんとしろっつったろ？"
+     },
+     {
+      "line": "全然カタギに見えねえじゃねえか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:47",
+    "word": "呼び捨て",
+    "reading": "よびすて",
+    "line": "上司呼び捨てにするやつがどこにいんだ。",
+    "target": "呼び捨て",
+    "untaught": [],
+    "taught_in": {},
+    "key": "eefb2d7fe49e"
+   }
+  ]
+ },
+ {
+  "box": "01331210#54",
+  "context": [
+   {
+    "pos": -1,
+    "text": "他にもっとマシな教育係はいねえのか？立華不動産には。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "他にもっとマシな教育係はいねえのか？"
+     },
+     {
+      "line": "立華不動産には。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、馬鹿言うなって。俺以外の誰がお前の手綱握れるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、馬鹿言うなって。"
+     },
+     {
+      "line": "俺以外の誰がお前の手綱握れるんだ。",
+      "literal": "Who besides me could hold your reins?",
+      "official": "You think anybody but me can keep you in check?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "覚悟しときな。俺の教育は厳しいよ？……「桐生君」。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "覚悟しときな。俺の教育は厳しいよ？"
+     },
+     {
+      "line": "……「桐生君」。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:48",
+    "word": "手綱",
+    "reading": "たづな",
+    "line": "俺以外の誰がお前の手綱握れるんだ。",
+    "target": "手綱",
+    "untaught": [],
+    "taught_in": {},
+    "key": "99e8c5ef83dc"
+   }
+  ]
+ },
+ {
+  "box": "01331210#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺にこんなもんつけろってのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺にこんなもんつけろってのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いちいちダダこねんなよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いちいちダダこねんなよ。",
+      "literal": "Quit throwing a tantrum over every little thing.",
+      "official": "Quit your whining already."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "うーん……　ま、何もしないよりマシだわな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うーん……　ま、何もしないよりマシだわな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:49",
+    "word": "こねる",
+    "reading": "こねる",
+    "line": "いちいちダダこねんなよ。",
+    "target": "こねん",
+    "untaught": [
+     "ま"
+    ],
+    "taught_in": {
+     "ま": null
+    },
+    "key": "91a6d815c316"
+   }
+  ]
+ },
+ {
+  "box": "01331210#61",
+  "context": [
+   {
+    "pos": -1,
+    "text": "うーん……　ま、何もしないよりマシだわな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うーん……　ま、何もしないよりマシだわな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さてと……　それじゃ早速始めっか。まず、今からこの店で得意先のジイさんと待ち合わせてる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さてと……　それじゃ早速始めっか。"
+     },
+     {
+      "line": "まず、今からこの店で得意先のジイさんと",
+      "literal": "First, we're meeting an old man who's a client of ours here at this shop...",
+      "official": "First off, we're meeting a regular of ours here. Older gentleman."
+     },
+     {
+      "line": "待ち合わせてる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そいつが年のわりに世間知らずの資産家でね。どうもタチのわりい「占有屋」に目ぇつけられたらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そいつが年のわりに世間知らずの資産家でね。",
+      "literal": "He's a wealthy man who's naive about the world for his age.",
+      "official": "Naive for his age, though, and too rich for his own good."
+     },
+     {
+      "line": "どうもタチのわりい「占有屋」に"
+     },
+     {
+      "line": "目ぇつけられたらしい。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:50",
+    "word": "得意",
+    "reading": "とくい",
+    "line": "まず、今からこの店で得意先のジイさんと",
+    "target": "得意",
+    "untaught": [
+     "さて",
+     "世間",
+     "資産家"
+    ],
+    "taught_in": {
+     "さて": null,
+     "世間": 238,
+     "資産家": 239
+    },
+    "key": "f1c5fb75a448"
+   }
+  ]
+ },
+ {
+  "box": "01331210#65",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あん？　……ヤクザのくせに占有屋を知らねえのか？しょうがねえなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あん？　……ヤクザのくせに占有屋を知らねえのか？"
+     },
+     {
+      "line": "しょうがねえなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "占有屋っつーのは……ひらたく言や、立ち退き料目当てに建物を占拠しちまうやつらのことだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "占有屋っつーのは……"
+     },
+     {
+      "line": "ひらたく言や、立ち退き料目当てに",
+      "literal": "To put it simply, they're after the eviction money...",
+      "official": "Basically, they take over properties in order to extort a sizable relocation fee from the owner."
+     },
+     {
+      "line": "建物を占拠しちまうやつらのことだ。",
+      "literal": "...they're guys who take over buildings.",
+      "official": "Basically, they take over properties in order to extort a sizable relocation fee from the owner."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "建物を占拠？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "建物を占拠？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:51",
+    "word": "ひらたい",
+    "reading": "ひらたい",
+    "line": "ひらたく言や、立ち退き料目当てに",
+    "target": "ひらたく",
+    "untaught": [
+     "あん",
+     "占拠"
+    ],
+    "taught_in": {
+     "あん": null,
+     "占拠": 1
+    },
+    "key": "b82cb457e5e6"
+   },
+   {
+    "id": "5:52",
+    "word": "占拠",
+    "reading": "せんきょ",
+    "line": "建物を占拠しちまうやつらのことだ。",
+    "target": "占拠",
+    "untaught": [
+     "あん"
+    ],
+    "taught_in": {
+     "あん": null
+    },
+    "key": "cbcc865a0ec0"
+   }
+  ]
+ },
+ {
+  "box": "01331210#67",
+  "context": [
+   {
+    "pos": -1,
+    "text": "建物を占拠？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "建物を占拠？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。よく借金のかたに裁判所で売りに出されるビルがあるんだが、これを競売物件という。普通の出物より相当安い。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。よく借金のかたに裁判所で",
+      "literal": "Yeah. Often, to cover debts, through the courts...",
+      "official": "Okay, so if a mortgage owner defaults, a lot of times the court puts the building up for auction."
+     },
+     {
+      "line": "売りに出されるビルがあるんだが、",
+      "literal": "...there are buildings that get put up for sale, but",
+      "official": "a lot of times the court puts the building up for auction."
+     },
+     {
+      "line": "これを競売物件という。普通の出物より相当安い。",
+      "literal": "That's called an auction property. It's a lot cheaper than a normal listing.",
+      "official": "Properties like that tend to go for a lot less than market value."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けど、こいつを競り落とすとその占有屋がどっからか湧いてくるんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、こいつを競り落とすと",
+      "literal": "but when you win one of these at auction,",
+      "official": null
+     },
+     {
+      "line": "その占有屋がどっからか湧いてくるんだよ。",
+      "literal": "these squatters spring up out of nowhere.",
+      "official": "they also have a tendency of bringing squatters out of the woodwork who slide in while it's vacant."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:53",
+    "word": "裁判所",
+    "reading": "さいばんしょ",
+    "line": "ああ。よく借金のかたに裁判所で",
+    "target": "裁判所",
+    "untaught": [
+     "出物",
+     "湧い",
+     "競り落とす",
+     "競売"
+    ],
+    "taught_in": {
+     "出物": 238,
+     "湧い": 3,
+     "競り落とす": 2,
+     "競売": 237
+    },
+    "key": "106dad07d7a6"
+   },
+   {
+    "id": "5:54",
+    "word": "売り",
+    "reading": "うり",
+    "line": "売りに出されるビルがあるんだが、",
+    "target": "売り",
+    "untaught": [
+     "出物",
+     "湧い",
+     "競り落とす",
+     "競売"
+    ],
+    "taught_in": {
+     "出物": 237,
+     "湧い": 2,
+     "競り落とす": 1,
+     "競売": 236
+    },
+    "key": "27c4c7c82376"
+   },
+   {
+    "id": "5:288",
+    "word": "競売",
+    "reading": "きょうばい",
+    "line": "これを競売物件という。普通の出物より相当安い。",
+    "target": "競売",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c4ac3f332470"
+   },
+   {
+    "id": "5:289",
+    "word": "出物",
+    "reading": "でもの",
+    "line": "これを競売物件という。普通の出物より相当安い。",
+    "target": "出物",
+    "untaught": [],
+    "taught_in": {},
+    "key": "32647b8be7eb"
+   }
+  ]
+ },
+ {
+  "box": "01331210#68",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。よく借金のかたに裁判所で売りに出されるビルがあるんだが、これを競売物件という。普通の出物より相当安い。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。よく借金のかたに裁判所で",
+      "literal": "Yeah. Often, to cover debts, through the courts...",
+      "official": "Okay, so if a mortgage owner defaults, a lot of times the court puts the building up for auction."
+     },
+     {
+      "line": "売りに出されるビルがあるんだが、",
+      "literal": "...there are buildings that get put up for sale, but",
+      "official": "a lot of times the court puts the building up for auction."
+     },
+     {
+      "line": "これを競売物件という。普通の出物より相当安い。",
+      "literal": "That's called an auction property. It's a lot cheaper than a normal listing.",
+      "official": "Properties like that tend to go for a lot less than market value."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けど、こいつを競り落とすとその占有屋がどっからか湧いてくるんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、こいつを競り落とすと",
+      "literal": "but when you win one of these at auction,",
+      "official": null
+     },
+     {
+      "line": "その占有屋がどっからか湧いてくるんだよ。",
+      "literal": "these squatters spring up out of nowhere.",
+      "official": "they also have a tendency of bringing squatters out of the woodwork who slide in while it's vacant."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "で、自分たちはこの建物から出ていかないぞと居座る。連中の狙いはビルの買い手にでたらめな立ち退き料をふっかけることだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、自分たちはこの建物から出ていかないぞ"
+     },
+     {
+      "line": "と居座る。連中の狙いはビルの買い手に",
+      "literal": "...and they plant themselves there. What they're after is getting the building's buyer to...",
+      "official": "These guys dig their heels in and say they refuse to leave. Whole point being to get the property buyer to pay some insane amount to get them to clear out."
+     },
+     {
+      "line": "でたらめな立ち退き料をふっかけることだ。",
+      "literal": "...is to demand an outrageous relocation fee.",
+      "official": "Whole point being to get the property buyer to pay some insane amount to get them to clear out."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:55",
+    "word": "競り落とす",
+    "reading": "せりおとす",
+    "line": "けど、こいつを競り落とすと",
+    "target": "競り落とす",
+    "untaught": [
+     "でたらめ",
+     "ふっかける",
+     "出物",
+     "湧い",
+     "競売",
+     "買い手"
+    ],
+    "taught_in": {
+     "でたらめ": 237,
+     "ふっかける": 238,
+     "出物": 236,
+     "湧い": 1,
+     "競売": 235,
+     "買い手": 2
+    },
+    "key": "8b9e99dcc546"
+   },
+   {
+    "id": "5:56",
+    "word": "湧く",
+    "reading": "わく",
+    "line": "その占有屋がどっからか湧いてくるんだよ。",
+    "target": "湧いてくる",
+    "untaught": [
+     "でたらめ",
+     "ふっかける",
+     "出物",
+     "競売",
+     "買い手"
+    ],
+    "taught_in": {
+     "でたらめ": 236,
+     "ふっかける": 237,
+     "出物": 235,
+     "競売": 234,
+     "買い手": 1
+    },
+    "key": "76cb96617904"
+   }
+  ]
+ },
+ {
+  "box": "01331210#69",
+  "context": [
+   {
+    "pos": -1,
+    "text": "けど、こいつを競り落とすとその占有屋がどっからか湧いてくるんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、こいつを競り落とすと",
+      "literal": "but when you win one of these at auction,",
+      "official": null
+     },
+     {
+      "line": "その占有屋がどっからか湧いてくるんだよ。",
+      "literal": "these squatters spring up out of nowhere.",
+      "official": "they also have a tendency of bringing squatters out of the woodwork who slide in while it's vacant."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "で、自分たちはこの建物から出ていかないぞと居座る。連中の狙いはビルの買い手にでたらめな立ち退き料をふっかけることだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、自分たちはこの建物から出ていかないぞ"
+     },
+     {
+      "line": "と居座る。連中の狙いはビルの買い手に",
+      "literal": "...and they plant themselves there. What they're after is getting the building's buyer to...",
+      "official": "These guys dig their heels in and say they refuse to leave. Whole point being to get the property buyer to pay some insane amount to get them to clear out."
+     },
+     {
+      "line": "でたらめな立ち退き料をふっかけることだ。",
+      "literal": "...is to demand an outrageous relocation fee.",
+      "official": "Whole point being to get the property buyer to pay some insane amount to get them to clear out."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "本当はそこの住人じゃないのにってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本当はそこの住人じゃないのにってことか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:57",
+    "word": "買い手",
+    "reading": "かいて",
+    "line": "と居座る。連中の狙いはビルの買い手に",
+    "target": "買い手",
+    "untaught": [
+     "でたらめ",
+     "ふっかける"
+    ],
+    "taught_in": {
+     "でたらめ": 235,
+     "ふっかける": 236
+    },
+    "key": "110fad697edb"
+   },
+   {
+    "id": "5:290",
+    "word": "でたらめ",
+    "reading": "でたらめ",
+    "line": "でたらめな立ち退き料をふっかけることだ。",
+    "target": "でたらめ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ef00c5bba2a6"
+   },
+   {
+    "id": "5:291",
+    "word": "ふっかける",
+    "reading": "ふっかける",
+    "line": "でたらめな立ち退き料をふっかけることだ。",
+    "target": "ふっかける",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0d96a7703b51"
+   }
+  ]
+ },
+ {
+  "box": "01331210#71",
+  "context": [
+   {
+    "pos": -1,
+    "text": "本当はそこの住人じゃないのにってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本当はそこの住人じゃないのにってことか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そういうこと。もっとも、占有屋はたいていビルの元の持ち主とグルだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういうこと。もっとも、占有屋は"
+     },
+     {
+      "line": "たいていビルの元の持ち主とグルだ。",
+      "literal": "They're usually in cahoots with the building's original owner.",
+      "official": "Though most of the time, the squatters are in cahoots with the previous owner."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "占有屋はせしめた立ち退き料から元の持ち主に分け前を払うって仕組みになっている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "占有屋はせしめた立ち退き料から元の持ち主に"
+     },
+     {
+      "line": "分け前を払うって仕組みになっている。",
+      "literal": "...and it's set up so they pay them a share.",
+      "official": "in exchange for a cut of whatever they extort."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:58",
+    "word": "グル",
+    "reading": "グル",
+    "line": "たいていビルの元の持ち主とグルだ。",
+    "target": "グル",
+    "untaught": [
+     "もっとも",
+     "仕組み",
+     "分け前"
+    ],
+    "taught_in": {
+     "もっとも": null,
+     "仕組み": 237,
+     "分け前": 236
+    },
+    "key": "58170a3fef02"
+   }
+  ]
+ },
+ {
+  "box": "01331210#74",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それじゃ……　その占有屋を力ずくで追い出すのが俺らの仕事ってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ……　その占有屋を力ずくで"
+     },
+     {
+      "line": "追い出すのが俺らの仕事ってことか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや、そうはいかないんだ。か弱いビルの住人たちは、法律で守られているんでね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、そうはいかないんだ。"
+     },
+     {
+      "line": "か弱いビルの住人たちは、",
+      "literal": "The poor, helpless residents of the building...",
+      "official": "Poor, vulnerable residents like them are protected to hell and back by the law."
+     },
+     {
+      "line": "法律で守られているんでね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "力ずくで行けば警察沙汰になる。そん時捕まるのはもちろんこっちだけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "力ずくで行けば警察沙汰になる。",
+      "literal": "If we go in by force, it'll turn into a police matter.",
+      "official": "We use force, and it becomes a police matter."
+     },
+     {
+      "line": "そん時捕まるのはもちろんこっちだけだ。",
+      "literal": "And of course, when that happens, we're the only ones who get arrested.",
+      "official": "And it goes without saying we'd be the ones the cops put in cuffs."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:59",
+    "word": "か弱い",
+    "reading": "かよわい",
+    "line": "か弱いビルの住人たちは、",
+    "target": "か弱い",
+    "untaught": [
+     "警察沙汰"
+    ],
+    "taught_in": {
+     "警察沙汰": 197
+    },
+    "key": "64c18da9f4d7"
+   }
+  ]
+ },
+ {
+  "box": "01331210#75",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや、そうはいかないんだ。か弱いビルの住人たちは、法律で守られているんでね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、そうはいかないんだ。"
+     },
+     {
+      "line": "か弱いビルの住人たちは、",
+      "literal": "The poor, helpless residents of the building...",
+      "official": "Poor, vulnerable residents like them are protected to hell and back by the law."
+     },
+     {
+      "line": "法律で守られているんでね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "力ずくで行けば警察沙汰になる。そん時捕まるのはもちろんこっちだけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "力ずくで行けば警察沙汰になる。",
+      "literal": "If we go in by force, it'll turn into a police matter.",
+      "official": "We use force, and it becomes a police matter."
+     },
+     {
+      "line": "そん時捕まるのはもちろんこっちだけだ。",
+      "literal": "And of course, when that happens, we're the only ones who get arrested.",
+      "official": "And it goes without saying we'd be the ones the cops put in cuffs."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……おかしな話だろ？　結局ビルの買い手は理不尽な金を払わねえと占有屋を追い出せねんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……おかしな話だろ？　結局ビルの買い手は",
+      "literal": "...Strange story, right? In the end, the building's buyer",
+      "official": null
+     },
+     {
+      "line": "理不尽な金を払わねえと占有屋を追い出せねんだ。",
+      "literal": "You can't kick the squatters out without paying an unreasonable amount of money.",
+      "official": "At the end of the day, the buyer's got to suck it up and pay some big bucks to get rid of them."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:60",
+    "word": "捕まる",
+    "reading": "つかまる",
+    "line": "そん時捕まるのはもちろんこっちだけだ。",
+    "target": "捕まる",
+    "untaught": [
+     "おかしな",
+     "理不尽",
+     "警察沙汰"
+    ],
+    "taught_in": {
+     "おかしな": 1,
+     "理不尽": 236,
+     "警察沙汰": 196
+    },
+    "key": "9397df775de6"
+   },
+   {
+    "id": "5:252",
+    "word": "警察沙汰",
+    "reading": "けいさつざた",
+    "line": "力ずくで行けば警察沙汰になる。",
+    "target": "警察沙汰",
+    "untaught": [
+     "理不尽"
+    ],
+    "taught_in": {
+     "理不尽": 40
+    },
+    "key": "31782a70588a"
+   }
+  ]
+ },
+ {
+  "box": "01331210#76",
+  "context": [
+   {
+    "pos": -1,
+    "text": "力ずくで行けば警察沙汰になる。そん時捕まるのはもちろんこっちだけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "力ずくで行けば警察沙汰になる。",
+      "literal": "If we go in by force, it'll turn into a police matter.",
+      "official": "We use force, and it becomes a police matter."
+     },
+     {
+      "line": "そん時捕まるのはもちろんこっちだけだ。",
+      "literal": "And of course, when that happens, we're the only ones who get arrested.",
+      "official": "And it goes without saying we'd be the ones the cops put in cuffs."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……おかしな話だろ？　結局ビルの買い手は理不尽な金を払わねえと占有屋を追い出せねんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……おかしな話だろ？　結局ビルの買い手は",
+      "literal": "...Strange story, right? In the end, the building's buyer",
+      "official": null
+     },
+     {
+      "line": "理不尽な金を払わねえと占有屋を追い出せねんだ。",
+      "literal": "You can't kick the squatters out without paying an unreasonable amount of money.",
+      "official": "At the end of the day, the buyer's got to suck it up and pay some big bucks to get rid of them."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "たしかにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たしかにな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:1369",
+    "word": "おかしな",
+    "reading": "おかしな",
+    "line": "……おかしな話だろ？　結局ビルの買い手は",
+    "target": "おかしな",
+    "untaught": [
+     "理不尽",
+     "警察沙汰"
+    ],
+    "taught_in": {
+     "理不尽": 235,
+     "警察沙汰": 195
+    },
+    "key": "bc923014c27d"
+   },
+   {
+    "id": "5:294",
+    "word": "理不尽",
+    "reading": "りふじん",
+    "line": "理不尽な金を払わねえと占有屋を追い出せねんだ。",
+    "target": "理不尽",
+    "untaught": [],
+    "taught_in": {},
+    "key": "58260d621f1f"
+   }
+  ]
+ },
+ {
+  "box": "01331210#78",
+  "context": [
+   {
+    "pos": -1,
+    "text": "たしかにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たしかにな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けど、その金をなるべく払わずに済ませたいってのが、今回の俺たちへのオーダーだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、その金をなるべく払わずに済ませたい",
+      "literal": "But he wants to settle it while paying as little of that money as possible...",
+      "official": "Which is why our client here is coming to ask us to resolve the matter for as little cash as possible."
+     },
+     {
+      "line": "ってのが、今回の俺たちへのオーダーだ。",
+      "literal": "...and that's our order this time.",
+      "official": "Which is why our client here is coming to ask us to resolve the matter for as little cash as possible."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ジイさん、そろそろ来ると思うんだが……先に店に入ってるか。……おっと、その前にこれ渡すの忘れてた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ジイさん、そろそろ来ると思うんだが……"
+     },
+     {
+      "line": "先に店に入ってるか。"
+     },
+     {
+      "line": "……おっと、その前にこれ渡すの忘れてた。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:61",
+    "word": "なるべく",
+    "reading": "なるべく",
+    "line": "けど、その金をなるべく払わずに済ませたい",
+    "target": "なるべく",
+    "untaught": [
+     "オーダー"
+    ],
+    "taught_in": {
+     "オーダー": 1
+    },
+    "key": "277e18ae2f0d"
+   },
+   {
+    "id": "5:62",
+    "word": "オーダー",
+    "reading": "オーダー",
+    "line": "ってのが、今回の俺たちへのオーダーだ。",
+    "target": "オーダー",
+    "untaught": [],
+    "taught_in": {},
+    "key": "24d63b89fe03"
+   }
+  ]
+ },
+ {
+  "box": "01331210#81",
+  "context": [
+   {
+    "pos": -1,
+    "text": "桐生君の名刺だよ。これであんたも立派な立華不動産の社員だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生君の名刺だよ。"
+     },
+     {
+      "line": "これであんたも立派な立華不動産の社員だな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いいか、今日はお前のサラリーマンとしての適性を測る。あんまりナメた真似するようなら、きちんと社長に報告するからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいか、今日はお前のサラリーマンとしての"
+     },
+     {
+      "line": "適性を測る。あんまりナメた真似するようなら、",
+      "literal": "...to gauge your aptitude. If you pull anything that makes a fool of me,",
+      "official": "I'm using today to gauge your business skills. You pull some slacker bullshit on me,"
+     },
+     {
+      "line": "きちんと社長に報告するからな。",
+      "literal": "I'm gonna report back to the boss properly, you know.",
+      "official": "You pull some slacker bullshit on me, you can bet your leisure-suited ass the boss is gonna hear about it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……わかった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:63",
+    "word": "適性",
+    "reading": "てきせい",
+    "line": "適性を測る。あんまりナメた真似するようなら、",
+    "target": "適性",
+    "untaught": [
+     "報告"
+    ],
+    "taught_in": {
+     "報告": 1
+    },
+    "key": "297644681f6c"
+   },
+   {
+    "id": "5:64",
+    "word": "報告",
+    "reading": "ほうこく",
+    "line": "きちんと社長に報告するからな。",
+    "target": "報告",
+    "untaught": [],
+    "taught_in": {},
+    "key": "96bcf246fa1e"
+   }
+  ]
+ }
+]

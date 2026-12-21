@@ -1,0 +1,1621 @@
+[
+ {
+  "box": "01331210#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんなにはないな。できれば神室町で買い物を済ませたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなにはないな。"
+     },
+     {
+      "line": "できれば神室町で買い物を済ませたい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それじゃ、あんまり選択肢はないな。この近くでビジネス用の服売ってる店っつったら……中道通り裏の「メンズ・スーツ」か。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ、あんまり選択肢はないな。",
+      "literal": "Then we don't have many options.",
+      "official": null
+     },
+     {
+      "line": "この近くでビジネス用の服売ってる店っつったら……",
+      "literal": "If we're talking shops around here that sell business clothes...",
+      "official": "Places around here that sell business clothes... Guess you're looking at Men's Suits in Nakamichi Alley."
+     },
+     {
+      "line": "中道通り裏の「メンズ・スーツ」か。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "中道通り裏？　そんなところに服売ってる店なんてあったか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "中道通り裏？　そんなところに"
+     },
+     {
+      "line": "服売ってる店なんてあったか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:363",
+    "word": "選択肢",
+    "reading": "せんたくし",
+    "line": "それじゃ、あんまり選択肢はないな。",
+    "target": "選択肢",
+    "untaught": [
+     "そんな",
+     "ビジネス"
+    ],
+    "taught_in": {
+     "そんな": 1280,
+     "ビジネス": 33
+    },
+    "key": "f922ef00ace5"
+   },
+   {
+    "id": "5:30",
+    "word": "ビジネス",
+    "reading": "ビジネス",
+    "line": "この近くでビジネス用の服売ってる店っつったら……",
+    "target": "ビジネス",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1247
+    },
+    "key": "8bc5eb3afaa2"
+   }
+  ]
+ },
+ {
+  "box": "01331210#112",
+  "context": [
+   {
+    "pos": -1,
+    "text": "話が早いね、さすが神室町の不動産屋だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "話が早いね、さすが神室町の不動産屋だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうだなぁ……　７００万ってところか。あのビル転売したら億は儲けが出るでしょ？７００なんて良心的だと思わない？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだなぁ……　７００万ってところか。"
+     },
+     {
+      "line": "あのビル転売したら億は儲けが出るでしょ？",
+      "literal": "If you resell that building, you'll make a hundred million in profit, right?",
+      "official": "Sell a building that size, you're looking at 100 million yen in profit."
+     },
+     {
+      "line": "７００なんて良心的だと思わない？",
+      "literal": "Don't you think 700 is a fair price?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほんの少し部屋に居座っただけで７００万？あんたらラクして儲けすぎでしょ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんの少し部屋に居座っただけで７００万？"
+     },
+     {
+      "line": "あんたらラクして儲けすぎでしょ。",
+      "literal": "You guys are making way too much money way too easily.",
+      "official": "Seems like a lot of easy money."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:362",
+    "word": "良心的",
+    "reading": "りょうしんてき",
+    "line": "７００なんて良心的だと思わない？",
+    "target": "良心的",
+    "untaught": [
+     "ラク",
+     "儲け"
+    ],
+    "taught_in": {
+     "ラク": 110,
+     "儲け": 260
+    },
+    "key": "5d4aaea775e2"
+   },
+   {
+    "id": "5:77",
+    "word": "儲け",
+    "reading": "もうけ",
+    "line": "あのビル転売したら億は儲けが出るでしょ？",
+    "target": "儲け",
+    "untaught": [
+     "ラク"
+    ],
+    "taught_in": {
+     "ラク": 31
+    },
+    "key": "6a135f45e11b"
+   }
+  ]
+ },
+ {
+  "box": "0133121e#79",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ、そうだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、そうだな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まあ、立ち退き料はできるだけ安く済ませますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあ、立ち退き料はできるだけ安く済ませますよ。",
+      "literal": "Well, we'll keep the eviction compensation as low as we can.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それじゃ頼めますか？もちろんあなた方への謝礼は別に用意しますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ頼めますか？"
+     },
+     {
+      "line": "もちろんあなた方への謝礼は別に用意しますから。",
+      "literal": "Of course, I'll prepare a separate reward for you all.",
+      "official": "Needless to say, I've also set aside funds to thank you for your services."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:361",
+    "word": "立ち退き料",
+    "reading": "たちのきりょう",
+    "line": "まあ、立ち退き料はできるだけ安く済ませますよ。",
+    "target": "立ち退き料",
+    "untaught": [
+     "謝礼"
+    ],
+    "taught_in": {
+     "謝礼": 148
+    },
+    "key": "f2249a4a546d"
+   }
+  ]
+ },
+ {
+  "box": "00331217#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おいおい、お前ホントに元ヤクザか？使いっ走りくらい確実にこなしてくれよな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おいおい、お前ホントに元ヤクザか？"
+     },
+     {
+      "line": "使いっ走りくらい確実にこなしてくれよな……",
+      "literal": "You could at least handle running errands reliably for me...",
+      "official": "I at least expect you to be able to handle simple errands."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "すまん……　すぐに買ってくる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すまん……　すぐに買ってくる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:0",
+    "word": "使いっ走り",
+    "reading": "つかいっぱしり",
+    "line": "使いっ走りくらい確実にこなしてくれよな……",
+    "target": "使いっ走り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bde31656862b"
+   }
+  ]
+ },
+ {
+  "box": "00331217#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ、これでいいんだろう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、これでいいんだろう？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よし、さすがにこれくらいはやってくれなきゃな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よし、さすがにこれくらいはやってくれなきゃな。",
+      "literal": "Good. You've gotta be able to manage at least this much.",
+      "official": "Nice. Gotta be able to handle errands this simple, right?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "で、ここが問題の杉田ビルだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、ここが問題の杉田ビルだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:1",
+    "word": "はやる",
+    "reading": "はやる",
+    "line": "よし、さすがにこれくらいはやってくれなきゃな。",
+    "target": "はやってくれなきゃ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f546868963f1"
+   }
+  ]
+ },
+ {
+  "box": "00331217#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "で、ここが問題の杉田ビルだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で、ここが問題の杉田ビルだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ここに占有屋が居座っているわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ここに占有屋が居座っているわけか。",
+      "literal": "So this is where the squatter has dug himself in.",
+      "official": "So our squatter's holed up in here?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。それじゃいくぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。それじゃいくぞ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:2",
+    "word": "占有屋",
+    "reading": "せんゆうや",
+    "line": "ここに占有屋が居座っているわけか。",
+    "target": "占有屋",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2d81b1370abe"
+   }
+  ]
+ },
+ {
+  "box": "0033124e#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "桐生さん……詳しい事情は分からないけど、とにかく無茶だけはしちゃダメよ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さん……"
+     },
+     {
+      "line": "詳しい事情は分からないけど、"
+     },
+     {
+      "line": "とにかく無茶だけはしちゃダメよ……",
+      "literal": "Anyway, whatever you do, don't do anything reckless...",
+      "official": "...just don't do anything too dangerous."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何が起きてるのかよく分からないけど、私にできることがあれば言ってね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何が起きてるのかよく分からないけど、"
+     },
+     {
+      "line": "私にできることがあれば言ってね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:3",
+    "word": "無茶",
+    "reading": "むちゃ",
+    "line": "とにかく無茶だけはしちゃダメよ……",
+    "target": "無茶",
+    "untaught": [],
+    "taught_in": {},
+    "key": "40c7fca33862"
+   }
+  ]
+ },
+ {
+  "box": "0033126c#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "場所を変えようにも、表通りの店はどこもそんな感じで近寄れないし……裏道の方なら安全に食事できるかなぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "場所を変えようにも、表通りの店はどこも",
+      "literal": "Even if I tried going somewhere else, every shop on the main street is...",
+      "official": "Even if I gave up on my favorite spot, the whole main drag is full of 'em..."
+     },
+     {
+      "line": "そんな感じで近寄れないし……",
+      "literal": "...like that, so I can't get anywhere near them...",
+      "official": "the whole main drag is full of 'em..."
+     },
+     {
+      "line": "裏道の方なら安全に食事できるかなぁ？",
+      "literal": "Maybe I could eat safely over on the back streets?",
+      "official": "Maybe I can sneak in if I take the back alleys instead?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:4",
+    "word": "表通り",
+    "reading": "おもてどおり",
+    "line": "場所を変えようにも、表通りの店はどこも",
+    "target": "表通り",
+    "untaught": [
+     "そんな",
+     "裏道",
+     "近寄れ"
+    ],
+    "taught_in": {
+     "そんな": 1273,
+     "裏道": 2,
+     "近寄れ": 1
+    },
+    "key": "de4f4ce3732f"
+   },
+   {
+    "id": "5:5",
+    "word": "近寄る",
+    "reading": "ちかよる",
+    "line": "そんな感じで近寄れないし……",
+    "target": "近寄れない",
+    "untaught": [
+     "裏道"
+    ],
+    "taught_in": {
+     "裏道": 1
+    },
+    "key": "29d9f279600a"
+   },
+   {
+    "id": "5:6",
+    "word": "裏道",
+    "reading": "うらみち",
+    "line": "裏道の方なら安全に食事できるかなぁ？",
+    "target": "裏道",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1271
+    },
+    "key": "6b9df2a40eb7"
+   }
+  ]
+ },
+ {
+  "box": "0033126d#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "誰か捜してるみたいよ。えらく殺気立ってさ。……追われてるヤツはご愁傷様だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "誰か捜してるみたいよ。えらく殺気立ってさ。"
+     },
+     {
+      "line": "……追われてるヤツはご愁傷様だな。",
+      "literal": "...My condolences to whoever they're chasing.",
+      "official": "...Sucks to be the guy they're after."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:8",
+    "word": "愁傷",
+    "reading": "しゅうしょう",
+    "line": "……追われてるヤツはご愁傷様だな。",
+    "target": "愁傷",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2ae872104577"
+   }
+  ]
+ },
+ {
+  "box": "0033126f#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "ひょっとして、例の殺人犯が逃走中とか!?このあたりにいたらどうしよう!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひょっとして、例の殺人犯が逃走中とか!?",
+      "literal": "Could it be that that murderer is on the run!?",
+      "official": "Maybe they've got the guy from the last one on the run!"
+     },
+     {
+      "line": "このあたりにいたらどうしよう!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まさか。警察の現場検証も終わってるし。犯人が近寄るわけないから、誰も探さないでしょ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさか。警察の現場検証も終わってるし。",
+      "literal": "No way. The police have already finished inspecting the scene.",
+      "official": "Please. The cops are done with the scene and everything."
+     },
+     {
+      "line": "犯人が近寄るわけないから、誰も探さないでしょ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:11",
+    "word": "逃走中",
+    "reading": "とうそうちゅう",
+    "line": "ひょっとして、例の殺人犯が逃走中とか!?",
+    "target": "逃走中",
+    "untaught": [
+     "現場検証",
+     "警察"
+    ],
+    "taught_in": {
+     "現場検証": 243,
+     "警察": 238
+    },
+    "key": "72f010014d2e"
+   }
+  ]
+ },
+ {
+  "box": "00331274#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "なんでも、ヘマやらかしたガキ、追ってるそうです。下部組織の人間も総出の大捜索だとか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでも、ヘマやらかしたガキ、追ってるそうです。",
+      "literal": "Apparently they're chasing some kid who screwed up.",
+      "official": "Way I hear it, they're hunting down some kid who royally screwed up."
+     },
+     {
+      "line": "下部組織の人間も総出の大捜索だとか。",
+      "literal": "I hear it's a huge search, with even the guys from their subsidiary groups all out looking.",
+      "official": "They even got their subsidiaries searching!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "へっ、内輪でモメ起こすとは、堂島組も案外大したことねぇな。これはヤツらのシマを奪うチャンスかも知れねぇぞ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へっ、内輪でモメ起こすとは、堂島組も",
+      "literal": "Heh, stirring up trouble within their own ranks... the Dojima Family",
+      "official": "Heh. Infighting, huh? Guess the Dojima Family ain't all that impressive after all."
+     },
+     {
+      "line": "案外大したことねぇな。これはヤツらの"
+     },
+     {
+      "line": "シマを奪うチャンスかも知れねぇぞ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:14",
+    "word": "ヘマ",
+    "reading": "ヘマ",
+    "line": "なんでも、ヘマやらかしたガキ、追ってるそうです。",
+    "target": "ヘマ",
+    "untaught": [
+     "モメ",
+     "下部組織",
+     "内輪",
+     "捜索",
+     "総出"
+    ],
+    "taught_in": {
+     "モメ": 127,
+     "下部組織": 260,
+     "内輪": 241,
+     "捜索": 262,
+     "総出": 261
+    },
+    "key": "fd774f785167"
+   },
+   {
+    "id": "5:270",
+    "word": "下部組織",
+    "reading": "かぶそしき",
+    "line": "下部組織の人間も総出の大捜索だとか。",
+    "target": "下部組織",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7680f8ce2d25"
+   },
+   {
+    "id": "5:271",
+    "word": "総出",
+    "reading": "そうで",
+    "line": "下部組織の人間も総出の大捜索だとか。",
+    "target": "総出",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8b2df3b36107"
+   },
+   {
+    "id": "5:272",
+    "word": "捜索",
+    "reading": "そうさく",
+    "line": "下部組織の人間も総出の大捜索だとか。",
+    "target": "捜索",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9e2ba59aa3cd"
+   }
+  ]
+ },
+ {
+  "box": "00331297#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "前々から男前だと思ってたけど、心まで男前だったね。私が女だったら惚れてたね。嘘じゃないよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "前々から男前だと思ってたけど、心まで男前だったね。",
+      "literal": "I always thought you were a handsome man, but you're a real man at heart too.",
+      "official": "I knew Manager-san was big, strong man, but you got big heart too!"
+     },
+     {
+      "line": "私が女だったら惚れてたね。嘘じゃないよ。",
+      "literal": "If I were a woman, I'd have fallen for you. I'm not lying.",
+      "official": "If I was girl, I fall in love with you! No lie!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:15",
+    "word": "惚れる",
+    "reading": "ほれる",
+    "line": "私が女だったら惚れてたね。嘘じゃないよ。",
+    "target": "惚れてた",
+    "untaught": [
+     "前々",
+     "男前"
+    ],
+    "taught_in": {
+     "前々": 262,
+     "男前": 263
+    },
+    "key": "4d6512896c1c"
+   },
+   {
+    "id": "5:273",
+    "word": "前々",
+    "reading": "まえまえ",
+    "line": "前々から男前だと思ってたけど、心まで男前だったね。",
+    "target": "前々",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ef7fc36865e1"
+   },
+   {
+    "id": "5:274",
+    "word": "男前",
+    "reading": "おとこまえ",
+    "line": "前々から男前だと思ってたけど、心まで男前だったね。",
+    "target": "男前",
+    "untaught": [],
+    "taught_in": {},
+    "key": "56315df92dc2"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "となると、お前の殺しの濡れ衣晴らす件は、立華不動産が手ぇ貸してくれんのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "となると、お前の殺しの濡れ衣晴らす件は、"
+     },
+     {
+      "line": "立華不動産が手ぇ貸してくれんのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。立華はもう方々から情報を集め出してる。……立華不動産の情報網を使ってな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。立華はもう方々から情報を集め出してる。",
+      "literal": "Yeah. Tachibana's already started gathering information from all over.",
+      "official": "Yeah. Tachibana's already digging around for info, using the firm's information network."
+     },
+     {
+      "line": "……立華不動産の情報網を使ってな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "期待できそうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "期待できそうか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:16",
+    "word": "方々",
+    "reading": "かたがた",
+    "line": "ああ。立華はもう方々から情報を集め出してる。",
+    "target": "方々",
+    "untaught": [],
+    "taught_in": {},
+    "key": "de8ae8b9270a"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "期待できそうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "期待できそうか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "多分な。……ただ、立華がつかんだ話じゃサツの方でももう俺のこと嗅ぎつけてるらしい。カラの一坪の死体から俺の指紋が出てる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "多分な。……ただ、立華がつかんだ話じゃ"
+     },
+     {
+      "line": "サツの方でももう俺のこと嗅ぎつけてるらしい。",
+      "literal": "Apparently the cops have already gotten wind of me too.",
+      "official": "my name's already come up with the cops."
+     },
+     {
+      "line": "カラの一坪の死体から俺の指紋が出てる。",
+      "literal": "My fingerprints turned up on the body at the Empty Lot.",
+      "official": "My prints turned up on that body in the Empty Lot."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい……　それじゃお前、すぐサツに手配されちまうんじゃねえか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい……　それじゃお前、すぐサツに"
+     },
+     {
+      "line": "手配されちまうんじゃねえか？",
+      "literal": "Won't they put out a warrant for you?",
+      "official": "Whoa. So does that mean they're out there looking for you right now?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:17",
+    "word": "嗅ぎつける",
+    "reading": "かぎつける",
+    "line": "サツの方でももう俺のこと嗅ぎつけてるらしい。",
+    "target": "嗅ぎつけてる",
+    "untaught": [
+     "指紋"
+    ],
+    "taught_in": {
+     "指紋": 1
+    },
+    "key": "d84e794eae9b"
+   },
+   {
+    "id": "5:18",
+    "word": "指紋",
+    "reading": "しもん",
+    "line": "カラの一坪の死体から俺の指紋が出てる。",
+    "target": "指紋",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fa89e0ff10e9"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "多分な。……ただ、立華がつかんだ話じゃサツの方でももう俺のこと嗅ぎつけてるらしい。カラの一坪の死体から俺の指紋が出てる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "多分な。……ただ、立華がつかんだ話じゃ"
+     },
+     {
+      "line": "サツの方でももう俺のこと嗅ぎつけてるらしい。",
+      "literal": "Apparently the cops have already gotten wind of me too.",
+      "official": "my name's already come up with the cops."
+     },
+     {
+      "line": "カラの一坪の死体から俺の指紋が出てる。",
+      "literal": "My fingerprints turned up on the body at the Empty Lot.",
+      "official": "My prints turned up on that body in the Empty Lot."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おい……　それじゃお前、すぐサツに手配されちまうんじゃねえか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい……　それじゃお前、すぐサツに"
+     },
+     {
+      "line": "手配されちまうんじゃねえか？",
+      "literal": "Won't they put out a warrant for you?",
+      "official": "Whoa. So does that mean they're out there looking for you right now?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや。それについちゃ……　立華がサツに鼻薬きかせてる。完全に捜査止めんのは無理としても、いくらか遅らせることはできるって話だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや。それについちゃ……　立華がサツに鼻薬",
+      "literal": "No. On that front... Tachibana's been slipping the cops a little bribe,",
+      "official": "No. He's on that, too... Tachibana's been pulling strings around the force."
+     },
+     {
+      "line": "きかせてる。完全に捜査止めんのは無理としても、",
+      "literal": "He's using his influence. Even if stopping the investigation completely is impossible,",
+      "official": "Tachibana's been pulling strings around the force. He can't get them to drop it entirely,"
+     },
+     {
+      "line": "いくらか遅らせることはできるって話だ。",
+      "literal": "and he says he can delay things somewhat.",
+      "official": "but he says he can slow them down a little."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:19",
+    "word": "手配",
+    "reading": "てはい",
+    "line": "手配されちまうんじゃねえか？",
+    "target": "手配",
+    "untaught": [
+     "完全",
+     "遅らせる",
+     "鼻薬"
+    ],
+    "taught_in": {
+     "完全": 263,
+     "遅らせる": 2,
+     "鼻薬": 1
+    },
+    "key": "6ea1ae49cb43"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい……　それじゃお前、すぐサツに手配されちまうんじゃねえか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい……　それじゃお前、すぐサツに"
+     },
+     {
+      "line": "手配されちまうんじゃねえか？",
+      "literal": "Won't they put out a warrant for you?",
+      "official": "Whoa. So does that mean they're out there looking for you right now?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや。それについちゃ……　立華がサツに鼻薬きかせてる。完全に捜査止めんのは無理としても、いくらか遅らせることはできるって話だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや。それについちゃ……　立華がサツに鼻薬",
+      "literal": "No. On that front... Tachibana's been slipping the cops a little bribe,",
+      "official": "No. He's on that, too... Tachibana's been pulling strings around the force."
+     },
+     {
+      "line": "きかせてる。完全に捜査止めんのは無理としても、",
+      "literal": "He's using his influence. Even if stopping the investigation completely is impossible,",
+      "official": "Tachibana's been pulling strings around the force. He can't get them to drop it entirely,"
+     },
+     {
+      "line": "いくらか遅らせることはできるって話だ。",
+      "literal": "and he says he can delay things somewhat.",
+      "official": "but he says he can slow them down a little."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それでも真犯人を見つけない限りはいずれサツに追われる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それでも真犯人を見つけない限りは"
+     },
+     {
+      "line": "いずれサツに追われる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:20",
+    "word": "鼻薬",
+    "reading": "はなぐすり",
+    "line": "いや。それについちゃ……　立華がサツに鼻薬",
+    "target": "鼻薬",
+    "untaught": [
+     "完全",
+     "遅らせる"
+    ],
+    "taught_in": {
+     "完全": 262,
+     "遅らせる": 1
+    },
+    "key": "6cc85c72f85a"
+   },
+   {
+    "id": "5:21",
+    "word": "遅らせる",
+    "reading": "おくらせる",
+    "line": "いくらか遅らせることはできるって話だ。",
+    "target": "遅らせる",
+    "untaught": [
+     "完全"
+    ],
+    "taught_in": {
+     "完全": 261
+    },
+    "key": "a0610e131708"
+   },
+   {
+    "id": "5:280",
+    "word": "完全",
+    "reading": "かんぜん",
+    "line": "きかせてる。完全に捜査止めんのは無理としても、",
+    "target": "完全",
+    "untaught": [],
+    "taught_in": {},
+    "key": "599121731a41"
+   },
+   {
+    "id": "5:281",
+    "word": "捜査",
+    "reading": "そうさ",
+    "line": "きかせてる。完全に捜査止めんのは無理としても、",
+    "target": "捜査",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6245beb2ef10"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それでも真犯人を見つけない限りはいずれサツに追われる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それでも真犯人を見つけない限りは"
+     },
+     {
+      "line": "いずれサツに追われる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺が街を自由に動き回れんのは……もってあと３日ってとこだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺が街を自由に動き回れんのは……",
+      "literal": "The time I've got to move around the city freely is...",
+      "official": "I've got maybe two, three days left of being able to walk around the city without having to look over my shoulder."
+     },
+     {
+      "line": "もってあと３日ってとこだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほど……　でもやっぱり立華ってのは結構な力持ってんな。サツにも太いコネがあるってわけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど……　でもやっぱり立華ってのは"
+     },
+     {
+      "line": "結構な力持ってんな。"
+     },
+     {
+      "line": "サツにも太いコネがあるってわけだ。",
+      "literal": "So he's got solid connections with the cops too, huh.",
+      "official": "Tachibana's got to have some serious connections in the police to pull something like that off."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:22",
+    "word": "動き回る",
+    "reading": "うごきまわる",
+    "line": "俺が街を自由に動き回れんのは……",
+    "target": "動き回れん",
+    "untaught": [
+     "コネ"
+    ],
+    "taught_in": {
+     "コネ": 1
+    },
+    "key": "de7689b2ae68"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺が街を自由に動き回れんのは……もってあと３日ってとこだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺が街を自由に動き回れんのは……",
+      "literal": "The time I've got to move around the city freely is...",
+      "official": "I've got maybe two, three days left of being able to walk around the city without having to look over my shoulder."
+     },
+     {
+      "line": "もってあと３日ってとこだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なるほど……　でもやっぱり立華ってのは結構な力持ってんな。サツにも太いコネがあるってわけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど……　でもやっぱり立華ってのは"
+     },
+     {
+      "line": "結構な力持ってんな。"
+     },
+     {
+      "line": "サツにも太いコネがあるってわけだ。",
+      "literal": "So he's got solid connections with the cops too, huh.",
+      "official": "Tachibana's got to have some serious connections in the police to pull something like that off."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうらしいな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうらしいな……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:23",
+    "word": "コネ",
+    "reading": "コネ",
+    "line": "サツにも太いコネがあるってわけだ。",
+    "target": "コネ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ff1c979ed1ea"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "は？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「カラの一坪」の持ち主がはっきり見つかるまでの間だけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」の持ち主が",
+      "literal": "The owner of the \"Empty Lot\"...",
+      "official": "Just until we can pin down the owner of the Empty Lot."
+     },
+     {
+      "line": "はっきり見つかるまでの間だけどな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もうひと息ってとこまできてるらしいが……それまでは不動産屋の普段の仕事を手伝えって言われてんだ。……仕方ねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もうひと息ってとこまできてるらしいが……",
+      "literal": "Apparently they've gotten to where they're almost there...",
+      "official": "It sounds like they're just one step away at this point."
+     },
+     {
+      "line": "それまでは不動産屋の普段の仕事を手伝えって"
+     },
+     {
+      "line": "言われてんだ。……仕方ねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:24",
+    "word": "持ち主",
+    "reading": "もちぬし",
+    "line": "「カラの一坪」の持ち主が",
+    "target": "持ち主",
+    "untaught": [
+     "ひと息"
+    ],
+    "taught_in": {
+     "ひと息": 1
+    },
+    "key": "598915a70d1c"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「カラの一坪」の持ち主がはっきり見つかるまでの間だけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」の持ち主が",
+      "literal": "The owner of the \"Empty Lot\"...",
+      "official": "Just until we can pin down the owner of the Empty Lot."
+     },
+     {
+      "line": "はっきり見つかるまでの間だけどな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もうひと息ってとこまできてるらしいが……それまでは不動産屋の普段の仕事を手伝えって言われてんだ。……仕方ねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もうひと息ってとこまできてるらしいが……",
+      "literal": "Apparently they've gotten to where they're almost there...",
+      "official": "It sounds like they're just one step away at this point."
+     },
+     {
+      "line": "それまでは不動産屋の普段の仕事を手伝えって"
+     },
+     {
+      "line": "言われてんだ。……仕方ねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前が？　カタギの仕事するって？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が？　カタギの仕事するって？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:25",
+    "word": "ひと息",
+    "reading": "ひといき",
+    "line": "もうひと息ってとこまできてるらしいが……",
+    "target": "ひと息",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9e03042b92d3"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前が？　カタギの仕事するって？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が？　カタギの仕事するって？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ……　尾田っていう、立華不動産の幹部が俺の教育係にいてな。そいつとこのあと喫茶アルプスって店で待ち合わせてる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　尾田っていう、立華不動産の幹部が"
+     },
+     {
+      "line": "俺の教育係にいてな。そいつとこのあと",
+      "literal": "There's a guy assigned to train me. After this, I'm meeting him...",
+      "official": "One of Tachibana's top men, this guy called Oda, is showing me the ropes. I'm meeting him after this at Cafe Alps."
+     },
+     {
+      "line": "喫茶アルプスって店で待ち合わせてる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だが……　その前に俺のこの服をなんとかしなくちゃならなくてよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが……　その前に俺のこの服を"
+     },
+     {
+      "line": "なんとかしなくちゃならなくてよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:26",
+    "word": "係",
+    "reading": "かかり",
+    "line": "俺の教育係にいてな。そいつとこのあと",
+    "target": "係",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7cdd942b173a"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "服？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "服？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "極道丸出しじゃ仕事になんねんだと。まっとうなカタギに見える服を仕立ててこいとさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "極道丸出しじゃ仕事になんねんだと。",
+      "literal": "He says I can't do the job looking like an obvious yakuza.",
+      "official": "He told me I can't show up to work there looking like a yakuza."
+     },
+     {
+      "line": "まっとうなカタギに見える服を仕立ててこいとさ。",
+      "literal": "He told me to go get clothes made that make me look like a respectable civilian.",
+      "official": "Said I need to get a proper businessman's suit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ～……　お前、もしかしてそれで俺のこと呼び出したのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ～……　お前、もしかして"
+     },
+     {
+      "line": "それで俺のこと呼び出したのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:27",
+    "word": "丸出し",
+    "reading": "まるだし",
+    "line": "極道丸出しじゃ仕事になんねんだと。",
+    "target": "丸出し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "82dd18f9752b"
+   },
+   {
+    "id": "5:28",
+    "word": "仕立てる",
+    "reading": "したてる",
+    "line": "まっとうなカタギに見える服を仕立ててこいとさ。",
+    "target": "仕立ててこい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "83d5e3376ac7"
+   }
+  ]
+ },
+ {
+  "box": "0133120d#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ～……　お前、もしかしてそれで俺のこと呼び出したのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ～……　お前、もしかして"
+     },
+     {
+      "line": "それで俺のこと呼び出したのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "服についちゃお前に聞くのが一番だ。お前ならまっとうなカタギの服、見立ててくれるかと思ってな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "服についちゃお前に聞くのが一番だ。"
+     },
+     {
+      "line": "お前ならまっとうなカタギの服、"
+     },
+     {
+      "line": "見立ててくれるかと思ってな。",
+      "literal": "I figured you could pick something out for me.",
+      "official": "I was hoping you could help me find something classy that makes me look less like a criminal."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、人を見る目があるぜ、お前。……わかった！　任せとけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、人を見る目があるぜ、お前。"
+     },
+     {
+      "line": "……わかった！　任せとけ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:29",
+    "word": "見立てる",
+    "reading": "みたてる",
+    "line": "見立ててくれるかと思ってな。",
+    "target": "見立ててくれる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "babeb600d184"
+   }
+  ]
+ },
+ {
+  "box": "01331210#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "中道通り裏？　そんなところに服売ってる店なんてあったか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "中道通り裏？　そんなところに"
+     },
+     {
+      "line": "服売ってる店なんてあったか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "新米のホストがスーツ買いに行くような店だ。高級ブランドなんかは置いてねぇが、ま、とりあえずの間に合わせには丁度いいだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "新米のホストがスーツ買いに行くような店だ。",
+      "literal": "It's the kind of shop where rookie hosts go to buy their suits.",
+      "official": "It's where a lot of rookie hosts get their suits."
+     },
+     {
+      "line": "高級ブランドなんかは置いてねぇが、",
+      "literal": "They don't stock high-end brands or anything, but",
+      "official": null
+     },
+     {
+      "line": "ま、とりあえずの間に合わせには丁度いいだろう。",
+      "literal": "Well, it'll do just fine as a stopgap for now.",
+      "official": "they should get the job done at a decent price."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "贅沢は言わねぇさ。それじゃ行くか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "贅沢は言わねぇさ。"
+     },
+     {
+      "line": "それじゃ行くか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:1364",
+    "word": "高級",
+    "reading": "こうきゅう",
+    "line": "高級ブランドなんかは置いてねぇが、",
+    "target": "高級",
+    "untaught": [
+     "そんな",
+     "ま",
+     "ホスト",
+     "新米",
+     "間に合わせ"
+    ],
+    "taught_in": {
+     "そんな": 1246,
+     "ま": null,
+     "ホスト": 254,
+     "新米": 253,
+     "間に合わせ": 1
+    },
+    "key": "359c8ed85db8"
+   },
+   {
+    "id": "5:31",
+    "word": "間に合わせ",
+    "reading": "まにあわせ",
+    "line": "ま、とりあえずの間に合わせには丁度いいだろう。",
+    "target": "間に合わせ",
+    "untaught": [
+     "そんな",
+     "ホスト",
+     "新米"
+    ],
+    "taught_in": {
+     "そんな": 1245,
+     "ホスト": 253,
+     "新米": 252
+    },
+    "key": "e5f4eb8d3c9b"
+   },
+   {
+    "id": "5:282",
+    "word": "新米",
+    "reading": "しんまい",
+    "line": "新米のホストがスーツ買いに行くような店だ。",
+    "target": "新米",
+    "untaught": [
+     "そんな",
+     "ま"
+    ],
+    "taught_in": {
+     "そんな": 993,
+     "ま": null
+    },
+    "key": "94197fc973e7"
+   },
+   {
+    "id": "5:283",
+    "word": "ホスト",
+    "reading": "ホスト",
+    "line": "新米のホストがスーツ買いに行くような店だ。",
+    "target": "ホスト",
+    "untaught": [
+     "そんな",
+     "ま"
+    ],
+    "taught_in": {
+     "そんな": 992,
+     "ま": null
+    },
+    "key": "c0ab8240df38"
+   }
+  ]
+ }
+]

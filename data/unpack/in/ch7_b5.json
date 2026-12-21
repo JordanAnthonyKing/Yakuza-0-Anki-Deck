@@ -1,0 +1,2164 @@
+[
+ {
+  "box": "01331307#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あと、お客を増やすには、コツコツ営業するのもいいですが、街のお店と提携するのも良い、と聞きますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あと、お客を増やすには、"
+     },
+     {
+      "line": "コツコツ営業するのもいいですが、",
+      "literal": "Steadily plugging away at business is fine, but...",
+      "official": "And word-of-mouth from everyday business is one way to bring in new customers, but..."
+     },
+     {
+      "line": "街のお店と提携するのも良い、と聞きますよ。",
+      "literal": "I hear partnering with shops around town is good, too.",
+      "official": "I hear signing deals with other local businesses is also effective."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "蒼天堀には、お金を払うことで「提携関係」になってくれるお店が存在します。提携関係になったお店は客を紹介してくれます。それにより、一気にサンシャインの「ファン」を増やしてくれます。\n「ファン」が増えれば、来客が増え、売り上げが上がります。良いお店を見つけたら、積極的に提携を図りましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "蒼天堀には、お金を払うことで「提携関係」になってくれるお店が存在します。",
+      "literal": "In Sotenbori, there are shops that will enter into a partnership with you if you pay them.",
+      "official": "Some of Sotenbori's shops will sign partnership deals with you, for a price."
+     },
+     {
+      "line": "提携関係になったお店は客を紹介してくれます。"
+     },
+     {
+      "line": "それにより、一気にサンシャインの「ファン」を増やしてくれます。",
+      "literal": "In doing so, they'll rapidly increase Sunshine's \"fans.\"",
+      "official": "Partner businesses will send their clients your way, growing Sunshine's fanbase in a hurry."
+     },
+     {
+      "line": "「ファン」が増えれば、来客が増え、売り上げが上がります。",
+      "literal": "As your \"fans\" increase, more customers will visit, and sales will go up.",
+      "official": "More fans means more customers, which in turn means more profits,"
+     },
+     {
+      "line": "良いお店を見つけたら、積極的に提携を図りましょう。",
+      "literal": "When you find a good shop, actively try to form a partnership with it.",
+      "official": "Sign deals with any hot spots you find!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほどな。女の子のスカウトに、街の店との提携、か……営業以外にもやることは沢山あるんやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。女の子のスカウトに、"
+     },
+     {
+      "line": "街の店との提携、か……"
+     },
+     {
+      "line": "営業以外にもやることは沢山あるんやな。",
+      "literal": "So there's a lot to do besides running the club, huh.",
+      "official": "Looks like I'm gonna be busy outside the club, too."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:148",
+    "word": "存在",
+    "reading": "そんざい",
+    "line": "蒼天堀には、お金を払うことで「提携関係」になってくれるお店が存在します。",
+    "target": "存在",
+    "untaught": [
+     "もやる",
+     "ファン",
+     "一気",
+     "来客"
+    ],
+    "taught_in": {
+     "もやる": 2,
+     "ファン": 97,
+     "一気": 96,
+     "来客": 98
+    },
+    "key": "bdc747eb0efa"
+   },
+   {
+    "id": "7:149",
+    "word": "図る",
+    "reading": "はかる",
+    "line": "良いお店を見つけたら、積極的に提携を図りましょう。",
+    "target": "図りましょう",
+    "untaught": [
+     "もやる",
+     "ファン",
+     "一気",
+     "来客"
+    ],
+    "taught_in": {
+     "もやる": 1,
+     "ファン": 96,
+     "一気": 95,
+     "来客": 97
+    },
+    "key": "2f38294ae0d7"
+   },
+   {
+    "id": "7:245",
+    "word": "一気",
+    "reading": "いっき",
+    "line": "それにより、一気にサンシャインの「ファン」を増やしてくれます。",
+    "target": "一気",
+    "untaught": [
+     "来客"
+    ],
+    "taught_in": {
+     "来客": 2
+    },
+    "key": "581f02bae95c"
+   },
+   {
+    "id": "7:246",
+    "word": "ファン",
+    "reading": "ファン",
+    "line": "それにより、一気にサンシャインの「ファン」を増やしてくれます。",
+    "target": "ファン",
+    "untaught": [
+     "来客"
+    ],
+    "taught_in": {
+     "来客": 1
+    },
+    "key": "2ae1be0b5c60"
+   },
+   {
+    "id": "7:247",
+    "word": "来客",
+    "reading": "らいきゃく",
+    "line": "「ファン」が増えれば、来客が増え、売り上げが上がります。",
+    "target": "来客",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ce0f1fe85326"
+   }
+  ]
+ },
+ {
+  "box": "01331307#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "蒼天堀には、お金を払うことで「提携関係」になってくれるお店が存在します。提携関係になったお店は客を紹介してくれます。それにより、一気にサンシャインの「ファン」を増やしてくれます。\n「ファン」が増えれば、来客が増え、売り上げが上がります。良いお店を見つけたら、積極的に提携を図りましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "蒼天堀には、お金を払うことで「提携関係」になってくれるお店が存在します。",
+      "literal": "In Sotenbori, there are shops that will enter into a partnership with you if you pay them.",
+      "official": "Some of Sotenbori's shops will sign partnership deals with you, for a price."
+     },
+     {
+      "line": "提携関係になったお店は客を紹介してくれます。"
+     },
+     {
+      "line": "それにより、一気にサンシャインの「ファン」を増やしてくれます。",
+      "literal": "In doing so, they'll rapidly increase Sunshine's \"fans.\"",
+      "official": "Partner businesses will send their clients your way, growing Sunshine's fanbase in a hurry."
+     },
+     {
+      "line": "「ファン」が増えれば、来客が増え、売り上げが上がります。",
+      "literal": "As your \"fans\" increase, more customers will visit, and sales will go up.",
+      "official": "More fans means more customers, which in turn means more profits,"
+     },
+     {
+      "line": "良いお店を見つけたら、積極的に提携を図りましょう。",
+      "literal": "When you find a good shop, actively try to form a partnership with it.",
+      "official": "Sign deals with any hot spots you find!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なるほどな。女の子のスカウトに、街の店との提携、か……営業以外にもやることは沢山あるんやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。女の子のスカウトに、"
+     },
+     {
+      "line": "街の店との提携、か……"
+     },
+     {
+      "line": "営業以外にもやることは沢山あるんやな。",
+      "literal": "So there's a lot to do besides running the club, huh.",
+      "official": "Looks like I'm gonna be busy outside the club, too."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうですね。店の外も中も戦場です！色々と……　よろしくお願いしますね！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうですね。店の外も中も戦場です！",
+      "literal": "That's right. Outside the club and inside, it's a battlefield!",
+      "official": "Absolutely. The whole city's our battleground!"
+     },
+     {
+      "line": "色々と……　よろしくお願いしますね！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:150",
+    "word": "もやる",
+    "reading": "もやる",
+    "line": "営業以外にもやることは沢山あるんやな。",
+    "target": "もやる",
+    "untaught": [
+     "ファン",
+     "一気",
+     "戦場",
+     "来客"
+    ],
+    "taught_in": {
+     "ファン": 95,
+     "一気": 94,
+     "戦場": 1,
+     "来客": 96
+    },
+    "key": "8fb4560f9d2d"
+   }
+  ]
+ },
+ {
+  "box": "01331307#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なるほどな。女の子のスカウトに、街の店との提携、か……営業以外にもやることは沢山あるんやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。女の子のスカウトに、"
+     },
+     {
+      "line": "街の店との提携、か……"
+     },
+     {
+      "line": "営業以外にもやることは沢山あるんやな。",
+      "literal": "So there's a lot to do besides running the club, huh.",
+      "official": "Looks like I'm gonna be busy outside the club, too."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうですね。店の外も中も戦場です！色々と……　よろしくお願いしますね！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうですね。店の外も中も戦場です！",
+      "literal": "That's right. Outside the club and inside, it's a battlefield!",
+      "official": "Absolutely. The whole city's our battleground!"
+     },
+     {
+      "line": "色々と……　よろしくお願いしますね！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まぁ、やれるだけやってみるわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ、やれるだけやってみるわ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:151",
+    "word": "戦場",
+    "reading": "せんじょう",
+    "line": "そうですね。店の外も中も戦場です！",
+    "target": "戦場",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "cac09e5531c4"
+   }
+  ]
+ },
+ {
+  "box": "01331307#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まぁ、やれるだけやってみるわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ、やれるだけやってみるわ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "しかしホンマにキャストが少ない店やな。これでは営業もままならん。どうしたもんか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（しかしホンマにキャストが少ない店やな。",
+      "literal": "Man, this club really doesn't have many girls working, though.",
+      "official": "This place REALLY needs more girls."
+     },
+     {
+      "line": "これでは営業もままならん。どうしたもんか……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せや！　この前オデッセイとトレードしてグランドに入って来た子がおったわ！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（せや！　この前オデッセイとトレードして"
+     },
+     {
+      "line": "グランドに入って来た子がおったわ！）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:152",
+    "word": "キャスト",
+    "reading": "キャスト",
+    "line": "しかしホンマにキャストが少ない店やな。",
+    "target": "キャスト",
+    "untaught": [
+     "まぁ",
+     "ままならん",
+     "グランド"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "ままならん": null,
+     "グランド": null
+    },
+    "key": "513c6d2ada0e"
+   }
+  ]
+ },
+ {
+  "box": "01331307#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せや！　この前オデッセイとトレードしてグランドに入って来た子がおったわ！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（せや！　この前オデッセイとトレードして"
+     },
+     {
+      "line": "グランドに入って来た子がおったわ！）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ノゾミさえおればグランドはなんとかなる。他の子をこっちの店に引っ張ってきてもええやろ。早速手配しとこか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ノゾミさえおればグランドはなんとかなる。"
+     },
+     {
+      "line": "他の子をこっちの店に引っ張ってきてもええやろ。",
+      "literal": "It should be fine to bring the other girls over to this club.",
+      "official": "Should be fine if I bring the rest over here."
+     },
+     {
+      "line": "早速手配しとこか）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……でも真島さん、さすがですね。初めてとは思えませんでしたよ！　この調子でいけば、あいつらを倒すのも夢ではないかも……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……でも真島さん、さすがですね。初めてとは"
+     },
+     {
+      "line": "思えませんでしたよ！　この調子でいけば、"
+     },
+     {
+      "line": "あいつらを倒すのも夢ではないかも……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:153",
+    "word": "引っ張る",
+    "reading": "ひっぱる",
+    "line": "他の子をこっちの店に引っ張ってきてもええやろ。",
+    "target": "引っ張ってきて",
+    "untaught": [
+     "グランド"
+    ],
+    "taught_in": {
+     "グランド": null
+    },
+    "key": "873f0f297c8e"
+   }
+  ]
+ },
+ {
+  "box": "01331307#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "うっ！　火野……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うっ！　火野……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "早速だが、約束通り結論を聞きにきたよ。……どうだ？　この店を売る気になったか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "早速だが、約束通り結論を聞きにきたよ。",
+      "literal": "Getting right to it, I've come to hear your decision, as promised.",
+      "official": "I'm here for your answer, as promised."
+     },
+     {
+      "line": "……どうだ？　この店を売る気になったか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……答えは、ＮＯだ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……答えは、ＮＯだ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:154",
+    "word": "結論",
+    "reading": "けつろん",
+    "line": "早速だが、約束通り結論を聞きにきたよ。",
+    "target": "結論",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fbbee92ee6e3"
+   }
+  ]
+ },
+ {
+  "box": "01331307#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……答えは、ＮＯだ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……答えは、ＮＯだ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……そうか。穏便に済ませたかったのに、残念だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そうか。"
+     },
+     {
+      "line": "穏便に済ませたかったのに、残念だ。",
+      "literal": "I wanted to settle this peacefully. What a shame.",
+      "official": "...I see. And I was so hoping to do this amicably. Shame."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……おい、お前ら。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……おい、お前ら。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:155",
+    "word": "穏便",
+    "reading": "おんびん",
+    "line": "穏便に済ませたかったのに、残念だ。",
+    "target": "穏便",
+    "untaught": [],
+    "taught_in": {},
+    "key": "40e01668d276"
+   }
+  ]
+ },
+ {
+  "box": "01331307#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……この分からず屋に、世の中の厳しさを教えてやれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……この分からず屋に、"
+     },
+     {
+      "line": "世の中の厳しさを教えてやれ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "くっ！　……最後は暴力で解決か。この卑怯者……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くっ！　……最後は暴力で解決か。"
+     },
+     {
+      "line": "この卑怯者……！",
+      "literal": "You coward...!",
+      "official": "You're a coward, Hino!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何とでも言うがいい。ＹＥＳと言うのが早いか、死ぬのが早いか……楽しみだな。　……やれ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何とでも言うがいい。"
+     },
+     {
+      "line": "ＹＥＳと言うのが早いか、死ぬのが早いか……"
+     },
+     {
+      "line": "楽しみだな。　……やれ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:156",
+    "word": "卑怯者",
+    "reading": "ひきょうもの",
+    "line": "この卑怯者……！",
+    "target": "卑怯者",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d89256ae8552"
+   }
+  ]
+ },
+ {
+  "box": "01331307#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺の目が黒いうちは……うちの店で勝手なことはさせへんで……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺の目が黒いうちは……"
+     },
+     {
+      "line": "うちの店で勝手なことはさせへんで……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "支配人……？　フッ、なるほどね。確かに、無能な陽田が店を続けるより、他の誰かに託したほうが賢明かもしれないね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "支配人……？　フッ、なるほどね。"
+     },
+     {
+      "line": "確かに、無能な陽田が店を続けるより、",
+      "literal": "Certainly, rather than the incompetent Youda continuing to run the club...",
+      "official": "I'll grant you, it's a wiser choice than letting a dimwit like Youda keep running this dunghill into the ground."
+     },
+     {
+      "line": "他の誰かに託したほうが賢明かもしれないね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それに、なかなか喧嘩慣れしてそうな男だし……用心棒も兼ねてるってわけだね。馬鹿なりに考えたねぇ。感心感心。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに、なかなか喧嘩慣れしてそうな男だし……",
+      "literal": "Besides, he seems like a man who's quite used to fighting...",
+      "official": "And you seem like you know your way around a fight..."
+     },
+     {
+      "line": "用心棒も兼ねてるってわけだね。"
+     },
+     {
+      "line": "馬鹿なりに考えたねぇ。感心感心。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:157",
+    "word": "無能",
+    "reading": "むのう",
+    "line": "確かに、無能な陽田が店を続けるより、",
+    "target": "無能",
+    "untaught": [
+     "兼ね",
+     "慣れ"
+    ],
+    "taught_in": {
+     "兼ね": null,
+     "慣れ": 1
+    },
+    "key": "b7a1672f1237"
+   }
+  ]
+ },
+ {
+  "box": "01331307#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "支配人……？　フッ、なるほどね。確かに、無能な陽田が店を続けるより、他の誰かに託したほうが賢明かもしれないね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "支配人……？　フッ、なるほどね。"
+     },
+     {
+      "line": "確かに、無能な陽田が店を続けるより、",
+      "literal": "Certainly, rather than the incompetent Youda continuing to run the club...",
+      "official": "I'll grant you, it's a wiser choice than letting a dimwit like Youda keep running this dunghill into the ground."
+     },
+     {
+      "line": "他の誰かに託したほうが賢明かもしれないね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それに、なかなか喧嘩慣れしてそうな男だし……用心棒も兼ねてるってわけだね。馬鹿なりに考えたねぇ。感心感心。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに、なかなか喧嘩慣れしてそうな男だし……",
+      "literal": "Besides, he seems like a man who's quite used to fighting...",
+      "official": "And you seem like you know your way around a fight..."
+     },
+     {
+      "line": "用心棒も兼ねてるってわけだね。"
+     },
+     {
+      "line": "馬鹿なりに考えたねぇ。感心感心。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……どうします？　こいつも一緒に、殺っちまいますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……どうします？　こいつも一緒に、"
+     },
+     {
+      "line": "殺っちまいますか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:158",
+    "word": "慣れ",
+    "reading": "なれ",
+    "line": "それに、なかなか喧嘩慣れしてそうな男だし……",
+    "target": "慣れ",
+    "untaught": [
+     "兼ね"
+    ],
+    "taught_in": {
+     "兼ね": null
+    },
+    "key": "8e726d3c3b4c"
+   }
+  ]
+ },
+ {
+  "box": "01331307#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……どうします？　こいつも一緒に、殺っちまいますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……どうします？　こいつも一緒に、"
+     },
+     {
+      "line": "殺っちまいますか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや……　こいつらがどう足掻いていくのか、少し興味が湧いてきたよ。……潰すのはまた今度にしてやろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや……　こいつらがどう足掻いていくのか、",
+      "literal": "No... how these guys are going to struggle along...",
+      "official": "No... I find myself curious to see how they plan to claw their way out of this hole."
+     },
+     {
+      "line": "少し興味が湧いてきたよ。"
+     },
+     {
+      "line": "……潰すのはまた今度にしてやろう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ファイブスターを敵にまわして、どこまでやれるか……高みの見物といこうじゃないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ファイブスターを敵にまわして、",
+      "literal": "Having made enemies of the Five Stars...",
+      "official": "...just how far you manage to crawl after making enemies of the Five Stars."
+     },
+     {
+      "line": "どこまでやれるか……"
+     },
+     {
+      "line": "高みの見物といこうじゃないか。",
+      "literal": "Why don't I just sit back and watch from on high?",
+      "official": "I look forward to being entertained as I watch..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:159",
+    "word": "足掻く",
+    "reading": "あがく",
+    "line": "いや……　こいつらがどう足掻いていくのか、",
+    "target": "足掻いていく",
+    "untaught": [
+     "ファイブスター",
+     "高みの見物"
+    ],
+    "taught_in": {
+     "ファイブスター": 1,
+     "高みの見物": 2
+    },
+    "key": "651e925a4c9e"
+   }
+  ]
+ },
+ {
+  "box": "01331307#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや……　こいつらがどう足掻いていくのか、少し興味が湧いてきたよ。……潰すのはまた今度にしてやろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや……　こいつらがどう足掻いていくのか、",
+      "literal": "No... how these guys are going to struggle along...",
+      "official": "No... I find myself curious to see how they plan to claw their way out of this hole."
+     },
+     {
+      "line": "少し興味が湧いてきたよ。"
+     },
+     {
+      "line": "……潰すのはまた今度にしてやろう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ファイブスターを敵にまわして、どこまでやれるか……高みの見物といこうじゃないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ファイブスターを敵にまわして、",
+      "literal": "Having made enemies of the Five Stars...",
+      "official": "...just how far you manage to crawl after making enemies of the Five Stars."
+     },
+     {
+      "line": "どこまでやれるか……"
+     },
+     {
+      "line": "高みの見物といこうじゃないか。",
+      "literal": "Why don't I just sit back and watch from on high?",
+      "official": "I look forward to being entertained as I watch..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "命拾いしたね、陽田さん。そして真島さん。まぁ、せいぜい頑張ってくださいよ。気が向いたら……　ひねり潰しに来ますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "命拾いしたね、陽田さん。そして真島さん。",
+      "literal": "You got off with your lives, Youda-san. And you too, Majima-san.",
+      "official": "You were lucky today, Youda-san. And Majima-san?"
+     },
+     {
+      "line": "まぁ、せいぜい頑張ってくださいよ。"
+     },
+     {
+      "line": "気が向いたら……　ひねり潰しに来ますから。",
+      "literal": "Whenever I feel like it... I'll come and crush you.",
+      "official": "If I get bored, I'll drop by and swat you down like the flies you are."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:160",
+    "word": "ファイブスター",
+    "reading": "ファイブスター",
+    "line": "ファイブスターを敵にまわして、",
+    "target": "ファイブスター",
+    "untaught": [
+     "ひねり潰し",
+     "まぁ",
+     "命拾い",
+     "高みの見物"
+    ],
+    "taught_in": {
+     "ひねり潰し": 3,
+     "まぁ": null,
+     "命拾い": 2,
+     "高みの見物": 1
+    },
+    "key": "8beb75905d66"
+   },
+   {
+    "id": "7:161",
+    "word": "高みの見物",
+    "reading": "たかみのけんぶつ",
+    "line": "高みの見物といこうじゃないか。",
+    "target": "高みの見物",
+    "untaught": [
+     "ひねり潰し",
+     "まぁ",
+     "命拾い"
+    ],
+    "taught_in": {
+     "ひねり潰し": 2,
+     "まぁ": null,
+     "命拾い": 1
+    },
+    "key": "7fb0e9e2e4ac"
+   }
+  ]
+ },
+ {
+  "box": "01331307#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ファイブスターを敵にまわして、どこまでやれるか……高みの見物といこうじゃないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ファイブスターを敵にまわして、",
+      "literal": "Having made enemies of the Five Stars...",
+      "official": "...just how far you manage to crawl after making enemies of the Five Stars."
+     },
+     {
+      "line": "どこまでやれるか……"
+     },
+     {
+      "line": "高みの見物といこうじゃないか。",
+      "literal": "Why don't I just sit back and watch from on high?",
+      "official": "I look forward to being entertained as I watch..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "命拾いしたね、陽田さん。そして真島さん。まぁ、せいぜい頑張ってくださいよ。気が向いたら……　ひねり潰しに来ますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "命拾いしたね、陽田さん。そして真島さん。",
+      "literal": "You got off with your lives, Youda-san. And you too, Majima-san.",
+      "official": "You were lucky today, Youda-san. And Majima-san?"
+     },
+     {
+      "line": "まぁ、せいぜい頑張ってくださいよ。"
+     },
+     {
+      "line": "気が向いたら……　ひねり潰しに来ますから。",
+      "literal": "Whenever I feel like it... I'll come and crush you.",
+      "official": "If I get bored, I'll drop by and swat you down like the flies you are."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……上等や。お前らの汚い手を使った支配なんて、俺がぶち壊したるで。……そっちこそ、覚悟しいや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……上等や。"
+     },
+     {
+      "line": "お前らの汚い手を使った支配なんて、",
+      "literal": "Your rule, built on dirty tricks,",
+      "official": null
+     },
+     {
+      "line": "俺がぶち壊したるで。……そっちこそ、覚悟しいや。",
+      "literal": "I'm gonna smash it to pieces. ...You're the one who'd better brace yourself.",
+      "official": "Enjoy watchin' your wobbly little house of cards come crumbling down on top of ya. Hope yer ass is ready to get buried."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:162",
+    "word": "命拾い",
+    "reading": "いのちびろい",
+    "line": "命拾いしたね、陽田さん。そして真島さん。",
+    "target": "命拾い",
+    "untaught": [
+     "ひねり潰し",
+     "ぶち壊し",
+     "まぁ",
+     "支配"
+    ],
+    "taught_in": {
+     "ひねり潰し": 1,
+     "ぶち壊し": 3,
+     "まぁ": null,
+     "支配": 2
+    },
+    "key": "53df99d0c091"
+   },
+   {
+    "id": "7:163",
+    "word": "ひねり潰す",
+    "reading": "ひねりつぶす",
+    "line": "気が向いたら……　ひねり潰しに来ますから。",
+    "target": "ひねり潰し",
+    "untaught": [
+     "ぶち壊し",
+     "まぁ",
+     "支配"
+    ],
+    "taught_in": {
+     "ぶち壊し": 2,
+     "まぁ": null,
+     "支配": 1
+    },
+    "key": "0a4897718e93"
+   }
+  ]
+ },
+ {
+  "box": "01331307#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "命拾いしたね、陽田さん。そして真島さん。まぁ、せいぜい頑張ってくださいよ。気が向いたら……　ひねり潰しに来ますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "命拾いしたね、陽田さん。そして真島さん。",
+      "literal": "You got off with your lives, Youda-san. And you too, Majima-san.",
+      "official": "You were lucky today, Youda-san. And Majima-san?"
+     },
+     {
+      "line": "まぁ、せいぜい頑張ってくださいよ。"
+     },
+     {
+      "line": "気が向いたら……　ひねり潰しに来ますから。",
+      "literal": "Whenever I feel like it... I'll come and crush you.",
+      "official": "If I get bored, I'll drop by and swat you down like the flies you are."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……上等や。お前らの汚い手を使った支配なんて、俺がぶち壊したるで。……そっちこそ、覚悟しいや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……上等や。"
+     },
+     {
+      "line": "お前らの汚い手を使った支配なんて、",
+      "literal": "Your rule, built on dirty tricks,",
+      "official": null
+     },
+     {
+      "line": "俺がぶち壊したるで。……そっちこそ、覚悟しいや。",
+      "literal": "I'm gonna smash it to pieces. ...You're the one who'd better brace yourself.",
+      "official": "Enjoy watchin' your wobbly little house of cards come crumbling down on top of ya. Hope yer ass is ready to get buried."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フン……　粋がっていられるのも今のうちだ。……ファイブスターを、あまり舐めないことだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フン……　粋がっていられるのも今のうちだ。"
+     },
+     {
+      "line": "……ファイブスターを、あまり舐めないことだな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:1265",
+    "word": "支配",
+    "reading": "しはい",
+    "line": "お前らの汚い手を使った支配なんて、",
+    "target": "支配",
+    "untaught": [
+     "ぶち壊し",
+     "まぁ"
+    ],
+    "taught_in": {
+     "ぶち壊し": 1,
+     "まぁ": null
+    },
+    "key": "768685342d77"
+   },
+   {
+    "id": "7:164",
+    "word": "ぶち壊す",
+    "reading": "ぶちこわす",
+    "line": "俺がぶち壊したるで。……そっちこそ、覚悟しいや。",
+    "target": "ぶち壊し",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "b6bf8da89178"
+   }
+  ]
+ },
+ {
+  "box": "01331307#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ……！　頑張りましょう、真島さん！店の営業をしたい時は、私に声をかけてくださいね。お時間のある時でかまいませんので！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ……！　頑張りましょう、真島さん！"
+     },
+     {
+      "line": "店の営業をしたい時は、私に声をかけてくださいね。"
+     },
+     {
+      "line": "お時間のある時でかまいませんので！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "本業の方もあるから、つきっきりで面倒みれるわけやないけど、暇があったらちょくちょく来るようにするわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本業の方もあるから、",
+      "literal": "I've got my main job to deal with too, so...",
+      "official": "I've got my hands full with my own place too,"
+     },
+     {
+      "line": "つきっきりで面倒みれるわけやないけど、",
+      "literal": "I can't be here looking after things all the time, but...",
+      "official": "so I can't be here around the clock."
+     },
+     {
+      "line": "暇があったらちょくちょく来るようにするわ。",
+      "literal": "I'll try to drop by often whenever I've got free time.",
+      "official": "I'll make a point to drop by whenever I get a minute, though."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "蒼天堀ファイブスター、か……思ったよりも厄介な相手になりそうやな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（蒼天堀ファイブスター、か……"
+     },
+     {
+      "line": "思ったよりも厄介な相手になりそうやな……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:165",
+    "word": "本業",
+    "reading": "ほんぎょう",
+    "line": "本業の方もあるから、",
+    "target": "本業",
+    "untaught": [
+     "ちょくちょく",
+     "つきっきり"
+    ],
+    "taught_in": {
+     "ちょくちょく": 2,
+     "つきっきり": 1
+    },
+    "key": "60120448fd52"
+   },
+   {
+    "id": "7:166",
+    "word": "つきっきり",
+    "reading": "つきっきり",
+    "line": "つきっきりで面倒みれるわけやないけど、",
+    "target": "つきっきり",
+    "untaught": [
+     "ちょくちょく"
+    ],
+    "taught_in": {
+     "ちょくちょく": 1
+    },
+    "key": "f62c7bdc305d"
+   },
+   {
+    "id": "7:167",
+    "word": "ちょくちょく",
+    "reading": "ちょくちょく",
+    "line": "暇があったらちょくちょく来るようにするわ。",
+    "target": "ちょくちょく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3fcb3b2b7e97"
+   }
+  ]
+ },
+ {
+  "box": "01331307#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "蒼天堀ファイブスター、か……思ったよりも厄介な相手になりそうやな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（蒼天堀ファイブスター、か……"
+     },
+     {
+      "line": "思ったよりも厄介な相手になりそうやな……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ほう。ここがバックヤードかいな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほう。ここがバックヤードかいな。",
+      "literal": "Huh. So this is the backyard?",
+      "official": "Huh. This the back office?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はい。スタッフ控室みたいなものですね。店に関するあれこれや、女の子の管理などは、ここで行っていきます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい。スタッフ控室みたいなものですね。"
+     },
+     {
+      "line": "店に関するあれこれや、女の子の管理などは、",
+      "literal": "All sorts of things related to the club, managing the girls, and so on...",
+      "official": "I organize things back here, manage the girls, that sort of thing."
+     },
+     {
+      "line": "ここで行っていきます。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:168",
+    "word": "バックヤード",
+    "reading": "バックヤード",
+    "line": "ほう。ここがバックヤードかいな。",
+    "target": "バックヤード",
+    "untaught": [
+     "あれこれ"
+    ],
+    "taught_in": {
+     "あれこれ": 1
+    },
+    "key": "372885d16ee1"
+   }
+  ]
+ },
+ {
+  "box": "01331307#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほう。ここがバックヤードかいな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほう。ここがバックヤードかいな。",
+      "literal": "Huh. So this is the backyard?",
+      "official": "Huh. This the back office?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "はい。スタッフ控室みたいなものですね。店に関するあれこれや、女の子の管理などは、ここで行っていきます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい。スタッフ控室みたいなものですね。"
+     },
+     {
+      "line": "店に関するあれこれや、女の子の管理などは、",
+      "literal": "All sorts of things related to the club, managing the girls, and so on...",
+      "official": "I organize things back here, manage the girls, that sort of thing."
+     },
+     {
+      "line": "ここで行っていきます。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あと……　真島さんには、うちの支配人をお願いしたいんですがよろしいですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あと……　真島さんには、"
+     },
+     {
+      "line": "うちの支配人をお願いしたいんですが"
+     },
+     {
+      "line": "よろしいですか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:169",
+    "word": "あれこれ",
+    "reading": "あれこれ",
+    "line": "店に関するあれこれや、女の子の管理などは、",
+    "target": "あれこれ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "41faef98ef98"
+   }
+  ]
+ },
+ {
+  "box": "01331307#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "し、支配人？　い、いきなりかい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "し、支配人？　い、いきなりかい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "はい。実績もおありのようですし、私がトップにいても、この店はよくならないと思います。真島さんに、全権を託したいんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい。実績もおありのようですし、",
+      "literal": "Yes. You seem to have a proven track record, too...",
+      "official": "Yes, sir. You certainly have the experience,"
+     },
+     {
+      "line": "私がトップにいても、この店はよくならないと"
+     },
+     {
+      "line": "思います。真島さんに、全権を託したいんです。",
+      "literal": "...is what I think. I want to entrust you with full authority, Majima-san.",
+      "official": "I'd give you total authority."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……もちろん、そのかわりに私は店員として真島さんのサポートに徹しようと思います！　……お願いできますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もちろん、そのかわりに私は"
+     },
+     {
+      "line": "店員として真島さんのサポートに徹しようと",
+      "literal": "I intend to devote myself entirely to supporting you as staff, Majima-san,",
+      "official": "Of course, I'd still be here supporting you in any way I can as floor staff!"
+     },
+     {
+      "line": "思います！　……お願いできますか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:170",
+    "word": "実績",
+    "reading": "じっせき",
+    "line": "はい。実績もおありのようですし、",
+    "target": "実績",
+    "untaught": [
+     "サポート",
+     "全権",
+     "徹しよう"
+    ],
+    "taught_in": {
+     "サポート": 76,
+     "全権": 1,
+     "徹しよう": 77
+    },
+    "key": "76c6e0375038"
+   },
+   {
+    "id": "7:171",
+    "word": "全権",
+    "reading": "ぜんけん",
+    "line": "思います。真島さんに、全権を託したいんです。",
+    "target": "全権",
+    "untaught": [
+     "サポート",
+     "徹しよう"
+    ],
+    "taught_in": {
+     "サポート": 75,
+     "徹しよう": 76
+    },
+    "key": "229f54cd69cd"
+   }
+  ]
+ },
+ {
+  "box": "01331307#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……もちろん、そのかわりに私は店員として真島さんのサポートに徹しようと思います！　……お願いできますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もちろん、そのかわりに私は"
+     },
+     {
+      "line": "店員として真島さんのサポートに徹しようと",
+      "literal": "I intend to devote myself entirely to supporting you as staff, Majima-san,",
+      "official": "Of course, I'd still be here supporting you in any way I can as floor staff!"
+     },
+     {
+      "line": "思います！　……お願いできますか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……分かった。あんたがそこまで言うなら、俺も覚悟決めるわ。任しとき。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……分かった。"
+     },
+     {
+      "line": "あんたがそこまで言うなら、"
+     },
+     {
+      "line": "俺も覚悟決めるわ。任しとき。",
+      "literal": "I'll make up my mind, too. Leave it to me.",
+      "official": "...Yeah, alright. If you're that serious about this, I'll do my part, too. Leave it to me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ありがとうございます！よろしくお願いしますね、真島支配人！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ありがとうございます！"
+     },
+     {
+      "line": "よろしくお願いしますね、真島支配人！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:172",
+    "word": "任す",
+    "reading": "まかす",
+    "line": "俺も覚悟決めるわ。任しとき。",
+    "target": "任し",
+    "untaught": [
+     "サポート",
+     "徹しよう"
+    ],
+    "taught_in": {
+     "サポート": 74,
+     "徹しよう": 75
+    },
+    "key": "bb7208d62bd6"
+   }
+  ]
+ },
+ {
+  "box": "01331307#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ありがとうございます！よろしくお願いしますね、真島支配人！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ありがとうございます！"
+     },
+     {
+      "line": "よろしくお願いしますね、真島支配人！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フ……　なんか照れくさいのぅ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フ……　なんか照れくさいのぅ……",
+      "literal": "Heh... This is kinda embarrassing...",
+      "official": "Heh... Feels a little weird hearin' that from you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……さて、それでは早速、キャバクラの運営に関しての説明をさせていただこうと思います。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……さて、それでは早速、キャバクラの運営に"
+     },
+     {
+      "line": "関しての説明をさせていただこうと思います。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:173",
+    "word": "照れる",
+    "reading": "てれる",
+    "line": "フ……　なんか照れくさいのぅ……",
+    "target": "照れ",
+    "untaught": [
+     "さて"
+    ],
+    "taught_in": {
+     "さて": null
+    },
+    "key": "48588d97c8c7"
+   }
+  ]
+ },
+ {
+  "box": "01331307#66",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、ああ。いや、別にええけど。でも……　ほんまにあんたＮｏ．１なんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ああ。いや、別にええけど。"
+     },
+     {
+      "line": "でも……　ほんまにあんたＮｏ．１なんか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "え、ええ。一応。ただ……　この店に在籍してる女の子、私を含めて３人しかいないんですけどね……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え、ええ。一応。"
+     },
+     {
+      "line": "ただ……　この店に在籍してる女の子、"
+     },
+     {
+      "line": "私を含めて３人しかいないんですけどね……",
+      "literal": "Though there are only three of us, including me...",
+      "official": "See... there's only three of us working here, including me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "さ、さんにん!?……ちょっと少なすぎやろ。どうりで寂れてるわけやな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さ、さんにん!?"
+     },
+     {
+      "line": "……ちょっと少なすぎやろ。"
+     },
+     {
+      "line": "どうりで寂れてるわけやな……",
+      "literal": "No wonder the place is so dead...",
+      "official": "Explains why the place is a ghost town, though."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:174",
+    "word": "含める",
+    "reading": "ふくめる",
+    "line": "私を含めて３人しかいないんですけどね……",
+    "target": "含めて",
+    "untaught": [
+     "寂れ"
+    ],
+    "taught_in": {
+     "寂れ": 1
+    },
+    "key": "93062de2aaad"
+   }
+  ]
+ },
+ {
+  "box": "01331307#67",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え、ええ。一応。ただ……　この店に在籍してる女の子、私を含めて３人しかいないんですけどね……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え、ええ。一応。"
+     },
+     {
+      "line": "ただ……　この店に在籍してる女の子、"
+     },
+     {
+      "line": "私を含めて３人しかいないんですけどね……",
+      "literal": "Though there are only three of us, including me...",
+      "official": "See... there's only three of us working here, including me."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さ、さんにん!?……ちょっと少なすぎやろ。どうりで寂れてるわけやな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さ、さんにん!?"
+     },
+     {
+      "line": "……ちょっと少なすぎやろ。"
+     },
+     {
+      "line": "どうりで寂れてるわけやな……",
+      "literal": "No wonder the place is so dead...",
+      "official": "Explains why the place is a ghost town, though."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はい……　ちょっと前まではそれなりに繁盛してたみたいなんですけど、ファイブスターが現れてからは、ずっとこんな感じで……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい……　ちょっと前まではそれなりに"
+     },
+     {
+      "line": "繁盛してたみたいなんですけど、ファイブスターが"
+     },
+     {
+      "line": "現れてからは、ずっとこんな感じで……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:175",
+    "word": "寂れる",
+    "reading": "さびれる",
+    "line": "どうりで寂れてるわけやな……",
+    "target": "寂れてる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "55c9fa013756"
+   }
+  ]
+ },
+ {
+  "box": "01331307#70",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ファイブスター？　……なんやそれ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ファイブスター？　……なんやそれ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……蒼天堀ファイブスター。蒼天堀のキャバクラを牛耳っている人気キャバクラ店、５店舗のオーナーたちの総称です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……蒼天堀ファイブスター。"
+     },
+     {
+      "line": "蒼天堀のキャバクラを牛耳っている人気",
+      "literal": "The popular [clubs] that have Sotenbori's cabaret clubs under their thumb...",
+      "official": "There are five cabaret clubs in town that have muscled out all the rest."
+     },
+     {
+      "line": "キャバクラ店、５店舗のオーナーたちの総称です。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……彼らが蒼天堀に出店してから、この辺りにたくさんあったキャバクラはどんどん閉店においやられてしまって。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……彼らが蒼天堀に出店してから、",
+      "literal": "...Ever since they opened clubs in Sotenbori,",
+      "official": "But ever since those five set up shop here,"
+     },
+     {
+      "line": "この辺りにたくさんあったキャバクラは"
+     },
+     {
+      "line": "どんどん閉店においやられてしまって。",
+      "literal": "[the other clubs] have been driven out of business one after another.",
+      "official": "All the other clubs have had to shut down."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:176",
+    "word": "牛耳る",
+    "reading": "ぎゅうじる",
+    "line": "蒼天堀のキャバクラを牛耳っている人気",
+    "target": "牛耳っている",
+    "untaught": [
+     "おいやら",
+     "出店"
+    ],
+    "taught_in": {
+     "おいやら": 2,
+     "出店": 1
+    },
+    "key": "ae69846d1b3c"
+   }
+  ]
+ },
+ {
+  "box": "01331307#71",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……蒼天堀ファイブスター。蒼天堀のキャバクラを牛耳っている人気キャバクラ店、５店舗のオーナーたちの総称です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……蒼天堀ファイブスター。"
+     },
+     {
+      "line": "蒼天堀のキャバクラを牛耳っている人気",
+      "literal": "The popular [clubs] that have Sotenbori's cabaret clubs under their thumb...",
+      "official": "There are five cabaret clubs in town that have muscled out all the rest."
+     },
+     {
+      "line": "キャバクラ店、５店舗のオーナーたちの総称です。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……彼らが蒼天堀に出店してから、この辺りにたくさんあったキャバクラはどんどん閉店においやられてしまって。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……彼らが蒼天堀に出店してから、",
+      "literal": "...Ever since they opened clubs in Sotenbori,",
+      "official": "But ever since those five set up shop here,"
+     },
+     {
+      "line": "この辺りにたくさんあったキャバクラは"
+     },
+     {
+      "line": "どんどん閉店においやられてしまって。",
+      "literal": "[the other clubs] have been driven out of business one after another.",
+      "official": "All the other clubs have had to shut down."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "閉店って……どうしてや？　そんなに人気なんか、そのファイブスターっちゅう奴らの店は？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "閉店って……"
+     },
+     {
+      "line": "どうしてや？　そんなに人気なんか、"
+     },
+     {
+      "line": "そのファイブスターっちゅう奴らの店は？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:177",
+    "word": "出店",
+    "reading": "しゅってん",
+    "line": "……彼らが蒼天堀に出店してから、",
+    "target": "出店",
+    "untaught": [
+     "おいやら"
+    ],
+    "taught_in": {
+     "おいやら": 1
+    },
+    "key": "7e8c238feeec"
+   },
+   {
+    "id": "7:178",
+    "word": "おいやる",
+    "reading": "おいやる",
+    "line": "どんどん閉店においやられてしまって。",
+    "target": "おいやられてしまって",
+    "untaught": [],
+    "taught_in": {},
+    "key": "774c2d978ad1"
+   }
+  ]
+ },
+ {
+  "box": "01331307#77",
+  "context": [
+   {
+    "pos": -1,
+    "text": "嫌がらせ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "嫌がらせ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もう、嫌がらせするのもいい加減にしてくださいよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もう、嫌がらせするのもいい加減にしてくださいよ！",
+      "literal": "Please, enough with the harassment already!",
+      "official": "I've had all the harassment from you I can take!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ん？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:179",
+    "word": "加減",
+    "reading": "かげん",
+    "line": "もう、嫌がらせするのもいい加減にしてくださいよ！",
+    "target": "加減",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a16f32ad5d5a"
+   }
+  ]
+ },
+ {
+  "box": "01331307#79",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ん？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "毎日毎日、朝から晩までいたずら電話したり、営業中に騒いで邪魔をしたり……もううんざりですよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "毎日毎日、朝から晩までいたずら電話したり、",
+      "literal": "Making prank calls every single day, from morning till night,",
+      "official": "Crank calling us day in and day out,"
+     },
+     {
+      "line": "営業中に騒いで邪魔をしたり……"
+     },
+     {
+      "line": "もううんざりですよ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "健全な勝負で負けるなら納得しますけど、こんなやり方……　卑怯ですよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "健全な勝負で負けるなら納得しますけど、"
+     },
+     {
+      "line": "こんなやり方……　卑怯ですよ！",
+      "literal": "Doing it this way... That's cowardly!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:180",
+    "word": "いたずら電話",
+    "reading": "いたずらでんわ",
+    "line": "毎日毎日、朝から晩までいたずら電話したり、",
+    "target": "いたずら電話",
+    "untaught": [
+     "卑怯"
+    ],
+    "taught_in": {
+     "卑怯": 1
+    },
+    "key": "57a3fb14f019"
+   }
+  ]
+ },
+ {
+  "box": "01331307#80",
+  "context": [
+   {
+    "pos": -1,
+    "text": "毎日毎日、朝から晩までいたずら電話したり、営業中に騒いで邪魔をしたり……もううんざりですよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "毎日毎日、朝から晩までいたずら電話したり、",
+      "literal": "Making prank calls every single day, from morning till night,",
+      "official": "Crank calling us day in and day out,"
+     },
+     {
+      "line": "営業中に騒いで邪魔をしたり……"
+     },
+     {
+      "line": "もううんざりですよ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "健全な勝負で負けるなら納得しますけど、こんなやり方……　卑怯ですよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "健全な勝負で負けるなら納得しますけど、"
+     },
+     {
+      "line": "こんなやり方……　卑怯ですよ！",
+      "literal": "Doing it this way... That's cowardly!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フフフ……　失礼な人ですねぇ。その嫌がらせをやっているのが我々だという証拠は、どこにあるんです？　……ないでしょう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフフ……　失礼な人ですねぇ。"
+     },
+     {
+      "line": "その嫌がらせをやっているのが我々だという",
+      "literal": "[proof] that we're the ones carrying out this harassment...",
+      "official": "Just where is your proof that I'm behind any of this alleged harassment?"
+     },
+     {
+      "line": "証拠は、どこにあるんです？　……ないでしょう？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:1266",
+    "word": "卑怯",
+    "reading": "ひきょう",
+    "line": "こんなやり方……　卑怯ですよ！",
+    "target": "卑怯",
+    "untaught": [
+     "嫌がらせ",
+     "晩"
+    ],
+    "taught_in": {
+     "嫌がらせ": 1,
+     "晩": null
+    },
+    "key": "56f11e9565f4"
+   }
+  ]
+ },
+ {
+  "box": "01331307#81",
+  "context": [
+   {
+    "pos": -1,
+    "text": "健全な勝負で負けるなら納得しますけど、こんなやり方……　卑怯ですよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "健全な勝負で負けるなら納得しますけど、"
+     },
+     {
+      "line": "こんなやり方……　卑怯ですよ！",
+      "literal": "Doing it this way... That's cowardly!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフフ……　失礼な人ですねぇ。その嫌がらせをやっているのが我々だという証拠は、どこにあるんです？　……ないでしょう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフフ……　失礼な人ですねぇ。"
+     },
+     {
+      "line": "その嫌がらせをやっているのが我々だという",
+      "literal": "[proof] that we're the ones carrying out this harassment...",
+      "official": "Just where is your proof that I'm behind any of this alleged harassment?"
+     },
+     {
+      "line": "証拠は、どこにあるんです？　……ないでしょう？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……なんやあいつ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なんやあいつ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:181",
+    "word": "嫌がらせ",
+    "reading": "いやがらせ",
+    "line": "その嫌がらせをやっているのが我々だという",
+    "target": "嫌がらせ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4e39b029812b"
+   }
+  ]
+ },
+ {
+  "box": "01331307#86",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あいつは、蒼天堀ファイブスターのひとり……「CLUB MARS」店長の火野という男です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あいつは、蒼天堀ファイブスターのひとり……"
+     },
+     {
+      "line": "「CLUB MARS」店長の火野という男です。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「CLUB MARS」はこの辺りのお客さんをほぼ独占しているお店で、近所にあるうちの店に圧力をかけつづけているんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「CLUB MARS」はこの辺りのお客さんをほぼ"
+     },
+     {
+      "line": "独占しているお店で、近所にある",
+      "literal": "...it's a club that has a monopoly [on the customers], and it's nearby...",
+      "official": "Mars basically has a monopoly on the customers in this part of town."
+     },
+     {
+      "line": "うちの店に圧力をかけつづけているんです。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ほう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ほう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:182",
+    "word": "独占",
+    "reading": "どくせん",
+    "line": "独占しているお店で、近所にある",
+    "target": "独占",
+    "untaught": [],
+    "taught_in": {},
+    "key": "77b48eb604a6"
+   }
+  ]
+ }
+]

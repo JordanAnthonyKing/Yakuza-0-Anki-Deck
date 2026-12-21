@@ -1,0 +1,595 @@
+[
+ {
+  "box": "0133127b#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "女さらいにきた連中か。……フッ、なんや、そっちから顔出してくれたんか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "女さらいにきた連中か。"
+     },
+     {
+      "line": "……フッ、なんや、そっちから顔出してくれたんか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おんどれ……　余裕かましよって。何笑とんのや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おんどれ……　余裕かましよって。何笑とんのや？",
+      "literal": "You bastard... acting all cool and cocky. What're you grinning at?",
+      "official": "Smug bastard... You think this is funny? This amuse you?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……なんであの娘が狙われとんのか、これでやっとわかる思うてな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なんであの娘が狙われとんのか、"
+     },
+     {
+      "line": "これでやっとわかる思うてな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:227",
+    "word": "おんどれ",
+    "reading": "おんどれ",
+    "line": "おんどれ……　余裕かましよって。何笑とんのや？",
+    "target": "おんどれ",
+    "untaught": [
+     "さらい"
+    ],
+    "taught_in": {
+     "さらい": null
+    },
+    "key": "692f964c9f64"
+   },
+   {
+    "id": "7:228",
+    "word": "余裕",
+    "reading": "よゆう",
+    "line": "おんどれ……　余裕かましよって。何笑とんのや？",
+    "target": "余裕",
+    "untaught": [
+     "さらい"
+    ],
+    "taught_in": {
+     "さらい": null
+    },
+    "key": "295713552c2a"
+   }
+  ]
+ },
+ {
+  "box": "0133127b#107",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そもそも今、俺に監視がついとるんかどうか、確認するのが先やな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（そもそも今、俺に監視がついとるんかどうか、"
+     },
+     {
+      "line": "確認するのが先やな）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "適当にぶらついとるフリして、監視がどこにおるか、探ってみるか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（適当にぶらついとるフリして、",
+      "literal": "Pretending I'm just wandering around aimlessly,",
+      "official": "Time to play it cool like I'm just strollin' around"
+     },
+     {
+      "line": "監視がどこにおるか、探ってみるか）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まさかこないな抜け道があったとは……もし尾行がついとっても撒けたはずや。これで女んとこに行けるで……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（まさかこないな抜け道があったとは……"
+     },
+     {
+      "line": "もし尾行がついとっても撒けたはずや。"
+     },
+     {
+      "line": "これで女んとこに行けるで……！）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:230",
+    "word": "適当",
+    "reading": "てきとう",
+    "line": "適当にぶらついとるフリして、",
+    "target": "適当",
+    "untaught": [
+     "撒け"
+    ],
+    "taught_in": {
+     "撒け": null
+    },
+    "key": "26ebdb278748"
+   },
+   {
+    "id": "7:232",
+    "word": "フリ",
+    "reading": "ふり",
+    "line": "適当にぶらついとるフリして、",
+    "target": "フリ",
+    "untaught": [
+     "撒け"
+    ],
+    "taught_in": {
+     "撒け": null
+    },
+    "key": "c5be952ed563"
+   }
+  ]
+ },
+ {
+  "box": "01331282#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "マコトは自分と同じ目に遭うやつをほかに作りたないんやと。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マコトは自分と同じ目に遭うやつを"
+     },
+     {
+      "line": "ほかに作りたないんやと。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんやったらワシが……　確実に殺したるけどな。蝙蝠の刺青、皮ごと剥ぎ取ったる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやったらワシが……　確実に殺したるけどな。"
+     },
+     {
+      "line": "蝙蝠の刺青、皮ごと剥ぎ取ったる。",
+      "literal": "I'll rip that bat tattoo right off him, skin and all.",
+      "official": "Peel the goddamn bat right off his arm."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けど、これでわかったやろ？いうても「蝙蝠の刺青」は街で自分の顔さらして女さらう程度の小物や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、これでわかったやろ？"
+     },
+     {
+      "line": "いうても「蝙蝠の刺青」は街で自分の顔さらして"
+     },
+     {
+      "line": "女さらう程度の小物や。",
+      "literal": "He's a small fry who does nothing bigger than snatch women.",
+      "official": "The bat piece'a shit is small time, goes around town picking off innocent girls where he finds 'em, probably all by himself."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:238",
+    "word": "皮ご",
+    "reading": "かわご",
+    "line": "蝙蝠の刺青、皮ごと剥ぎ取ったる。",
+    "target": "皮ご",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c01b8158ae65"
+   },
+   {
+    "id": "7:239",
+    "word": "剥ぎ取る",
+    "reading": "はぎとる",
+    "line": "蝙蝠の刺青、皮ごと剥ぎ取ったる。",
+    "target": "剥ぎ取っ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "342d0f2b8885"
+   }
+  ]
+ },
+ {
+  "box": "01331282#72",
+  "context": [
+   {
+    "pos": -1,
+    "text": "顔見ただけで何がわかるっちゅうねん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "顔見ただけで何がわかるっちゅうねん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おんどれみたいな甘ちゃんがイキったとこで、だぁれもビビらんでぇ？ワシにはわかるんや。……なんでも。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おんどれみたいな甘ちゃんがイキったとこで、",
+      "literal": "Even if a soft kid like you tries acting tough,",
+      "official": "Green kid like you can play tough all he wants, you ain't scarin' anybody."
+     },
+     {
+      "line": "だぁれもビビらんでぇ？"
+     },
+     {
+      "line": "ワシにはわかるんや。……なんでも。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それ、ロンや。……悪いな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それ、ロンや。……悪いな。",
+      "literal": "That's ron. ...Sorry.",
+      "official": "That's ron. Sorry, pal."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:242",
+    "word": "イキる",
+    "reading": "いきる",
+    "line": "おんどれみたいな甘ちゃんがイキったとこで、",
+    "target": "イキった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2ddd02db0d46"
+   }
+  ]
+ },
+ {
+  "box": "01331307#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はい。実績もおありのようですし、私がトップにいても、この店はよくならないと思います。真島さんに、全権を託したいんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい。実績もおありのようですし、",
+      "literal": "Yes. You seem to have a proven track record, too...",
+      "official": "Yes, sir. You certainly have the experience,"
+     },
+     {
+      "line": "私がトップにいても、この店はよくならないと"
+     },
+     {
+      "line": "思います。真島さんに、全権を託したいんです。",
+      "literal": "...is what I think. I want to entrust you with full authority, Majima-san.",
+      "official": "I'd give you total authority."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……もちろん、そのかわりに私は店員として真島さんのサポートに徹しようと思います！　……お願いできますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もちろん、そのかわりに私は"
+     },
+     {
+      "line": "店員として真島さんのサポートに徹しようと",
+      "literal": "I intend to devote myself entirely to supporting you as staff, Majima-san,",
+      "official": "Of course, I'd still be here supporting you in any way I can as floor staff!"
+     },
+     {
+      "line": "思います！　……お願いできますか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……分かった。あんたがそこまで言うなら、俺も覚悟決めるわ。任しとき。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……分かった。"
+     },
+     {
+      "line": "あんたがそこまで言うなら、"
+     },
+     {
+      "line": "俺も覚悟決めるわ。任しとき。",
+      "literal": "I'll make up my mind, too. Leave it to me.",
+      "official": "...Yeah, alright. If you're that serious about this, I'll do my part, too. Leave it to me."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:248",
+    "word": "サポート",
+    "reading": "サポート",
+    "line": "店員として真島さんのサポートに徹しようと",
+    "target": "サポート",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dc55a158b519"
+   },
+   {
+    "id": "7:249",
+    "word": "徹する",
+    "reading": "てっする",
+    "line": "店員として真島さんのサポートに徹しようと",
+    "target": "徹しよう",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4a6f82bfc16c"
+   }
+  ]
+ },
+ {
+  "box": "01331307#104",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さぁ……　私は別に何も。ただ……　そういうことをする輩がいないとも限らないですよね。このご時世ですから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さぁ……　私は別に何も。"
+     },
+     {
+      "line": "ただ……　そういうことをする輩がいないとも",
+      "literal": "But... you can't say there aren't people out there who'd do that sort of thing...",
+      "official": "But that doesn't mean that the sort of brute who would hurt a child isn't out there."
+     },
+     {
+      "line": "限らないですよね。このご時世ですから。",
+      "literal": "...can you? Not in times like these.",
+      "official": "These are frightening times we're living in."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "くれぐれも、お気をつけて。……ではまた、お伺いしますゆえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くれぐれも、お気をつけて。"
+     },
+     {
+      "line": "……ではまた、お伺いしますゆえ。",
+      "literal": "...Well then, I shall call on you again.",
+      "official": "I'll be seeing you soon."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……くそっ。私はどうすればいいんだ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……くそっ。"
+     },
+     {
+      "line": "私はどうすればいいんだ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:250",
+    "word": "伺う",
+    "reading": "うかがう",
+    "line": "……ではまた、お伺いしますゆえ。",
+    "target": "伺い",
+    "untaught": [
+     "くれぐれ"
+    ],
+    "taught_in": {
+     "くれぐれ": null
+    },
+    "key": "380a4c80dca1"
+   }
+  ]
+ },
+ {
+  "box": "01331307#121",
+  "context": [
+   {
+    "pos": -1,
+    "text": "彼らはそのキャバレーを打ち破り、支配することで、そこに渦巻く金や利権、人脈などをごっそり手に入れたい……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼らはそのキャバレーを打ち破り、支配することで、",
+      "literal": "By defeating those cabarets and taking control of them, they...",
+      "official": "Their aim is to take those cabarets down, and claim that cash, influence, and personnel network for themselves."
+     },
+     {
+      "line": "そこに渦巻く金や利権、人脈などをごっそり",
+      "literal": "all the money, concessions, connections and such swirling around there, wholesale",
+      "official": "claim that cash, influence, and personnel network for themselves."
+     },
+     {
+      "line": "手に入れたい……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……だから、新興勢力であるキャバクラを完全独占することで、キャバレーに対抗する力を手に入れたいんだと思います。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……だから、新興勢力であるキャバクラを完全独占",
+      "literal": "...That's why completely monopolizing the cabaret clubs, the up-and-coming power,",
+      "official": "And apparently securing an airtight monopoly on the newly-minted cabaret club industry is essential to them getting the leverage to tackle the cabarets."
+     },
+     {
+      "line": "することで、キャバレーに対抗する力を"
+     },
+     {
+      "line": "手に入れたいんだと思います。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほどな。キャバクラだけでなく、キャバレーまで独占できれば、実質的に街全体を支配しコントロールすることも可能かもしれん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。キャバクラだけでなく、キャバレーまで"
+     },
+     {
+      "line": "独占できれば、実質的に街全体を支配し",
+      "literal": "If they can monopolize [both], they'd effectively control the entire city...",
+      "official": "If they can get the cabaret clubs AND the cabarets, they could have control of the whole city all to themselves."
+     },
+     {
+      "line": "コントロールすることも可能かもしれん……",
+      "literal": "They might even be able to take control of it all...",
+      "official": "If they can get the cabaret clubs AND the cabarets, they could have control of the whole city all to themselves."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:256",
+    "word": "新興",
+    "reading": "しんこう",
+    "line": "……だから、新興勢力であるキャバクラを完全独占",
+    "target": "新興",
+    "untaught": [],
+    "taught_in": {},
+    "key": "62f9f40df811"
+   },
+   {
+    "id": "7:257",
+    "word": "勢力",
+    "reading": "せいりょく",
+    "line": "……だから、新興勢力であるキャバクラを完全独占",
+    "target": "勢力",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1a208da76c5e"
+   }
+  ]
+ },
+ {
+  "box": "01331307#127",
+  "context": [
+   {
+    "pos": -1,
+    "text": "これでも少し前までは、この地域のキャバクラでは１、２を争う人気店だったんです……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これでも少し前までは、"
+     },
+     {
+      "line": "この地域のキャバクラでは１、２を争う"
+     },
+     {
+      "line": "人気店だったんです……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でも、あいつらによる店内での迷惑行為の連続で、お客さんも離れてしまいましたし、女の子もほとんど引き抜かれてしまいました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、あいつらによる店内での迷惑行為の連続で、",
+      "literal": "But with their string of disruptive acts inside the club,",
+      "official": "Then they started causing trouble here in the club. After a string of incidents,"
+     },
+     {
+      "line": "お客さんも離れてしまいましたし、女の子も"
+     },
+     {
+      "line": "ほとんど引き抜かれてしまいました。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……このままでは、いずれにしても近いうちに、うちの店はつぶれます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……このままでは、いずれにしても"
+     },
+     {
+      "line": "近いうちに、うちの店はつぶれます。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "7:258",
+    "word": "迷惑行為",
+    "reading": "めいわくこうい",
+    "line": "でも、あいつらによる店内での迷惑行為の連続で、",
+    "target": "迷惑行為",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d5b779e21ab9"
+   },
+   {
+    "id": "7:259",
+    "word": "連続",
+    "reading": "れんぞく",
+    "line": "でも、あいつらによる店内での迷惑行為の連続で、",
+    "target": "連続",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8634b277679c"
+   }
+  ]
+ }
+]
