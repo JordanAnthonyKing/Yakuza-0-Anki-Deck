@@ -147,7 +147,9 @@
   "kanji": "回る",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "舌"
+  ]
  },
  {
   "order": 0,
@@ -245,6 +247,29 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1306,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "こう寒くちゃ<b>舌</b>がまわんねえよ。",
+  "word": "舌",
+  "kanji": "",
+  "reading": "した",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 2,
+  "speaker": "髭のホームレス",
+  "uid": "003311e4",
+  "candidates": [
+   "(noun) tongue",
+   "(noun) tongue-like object; clapper (of a bell); talon (of a lock); reed (of a musical instrument)"
+  ],
+  "id": "2:1306",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 3,
@@ -2596,7 +2621,32 @@
   "kanji": "カツ上げ",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "要"
+  ]
+ },
+ {
+  "order": 1307,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "フッ、<b>要</b>はカツアゲか……",
+  "word": "要",
+  "kanji": "",
+  "reading": "よう",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 2,
+  "speaker": "桐生",
+  "uid": "013311b9",
+  "candidates": [
+   "(noun) main point; essential point; important thing",
+   "(noun) necessity; need; requirement"
+  ],
+  "id": "2:1307",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 87,
@@ -3638,6 +3688,30 @@
   "extra_new": []
  },
  {
+  "order": 1308,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "これが立華不動産の地上げの<b>痕</b>か……？",
+  "word": "痕",
+  "kanji": "",
+  "reading": "あと",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 2,
+  "speaker": "桐生",
+  "uid": "013311b9",
+  "candidates": [
+   "(noun) trace; tracks; mark; sign",
+   "(noun) site; remains; ruins",
+   "(noun) scar"
+  ],
+  "id": "2:1308",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 125,
   "kind": "i+1",
   "standalone": false,
@@ -4214,7 +4288,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "住人"
+  ]
+ },
+ {
+  "order": 1309,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "あそこの<b>住人</b>たちに煙たがられるよ。",
+  "word": "住人",
+  "kanji": "",
+  "reading": "じゅうにん",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 2,
+  "speaker": "帽子のホームレス",
+  "uid": "013311b9",
+  "candidates": [
+   "(noun) dweller; inhabitant; resident",
+   "(noun) user (of a website)"
+  ],
+  "id": "2:1309",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 147,
@@ -4316,6 +4415,28 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1310,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>嗅ぎ</b>まわっている？",
+  "word": "嗅ぐ",
+  "kanji": "",
+  "reading": "かぐ",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 2,
+  "speaker": "尾田",
+  "uid": "013311b9",
+  "candidates": [
+   "(verb) to sniff; to smell"
+  ],
+  "id": "2:1310",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 152,
@@ -4499,6 +4620,28 @@
    "(noun) feelings; emotions"
   ],
   "id": "2:1300",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
+  "order": 1311,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "思ってた以上に腹の<b>底</b>が見えねえ会社なんでな。",
+  "word": "底",
+  "kanji": "",
+  "reading": "そこ",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 2,
+  "speaker": "桐生",
+  "uid": "013311b9",
+  "candidates": [
+   "(noun) bottom; sole"
+  ],
+  "id": "2:1311",
   "status": "new",
   "why": "",
   "unit_kind": "word",
@@ -7426,6 +7569,7 @@
   "needs_gloss": false,
   "extra_new": [
    "ひしめき合う",
+   "空き",
    "しかも"
   ]
  },
@@ -7453,6 +7597,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "空き",
    "しかも"
   ]
  },

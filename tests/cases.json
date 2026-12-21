@@ -414,6 +414,15 @@
     "word": "ひょっとして",
     "gloss": "by any chance"
    }
+  },
+  {
+   "id": "52 欲 (よく) is new: the loose test must not pass it as よく 'well' (hidden_homophones.json)",
+   "text": "欲のかたまりみてえな連中がな。",
+   "unit": "欲",
+   "expect": {
+    "word": "欲",
+    "known_loose": false
+   }
   }
  ],
  "highlight": [

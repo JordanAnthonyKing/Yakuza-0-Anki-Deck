@@ -4086,7 +4086,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "開店"
+  ]
+ },
+ {
+  "order": 1251,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "毎日<b>開店</b>と同時に目当てのお客さんが",
+  "word": "開店",
+  "kanji": "",
+  "reading": "かいてん",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 3,
+  "speaker": "タカコ",
+  "uid": "0102220e",
+  "candidates": [
+   "(verb) opening a new shop",
+   "(verb) opening a shop (for the day)"
+  ],
+  "id": "3:1251",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 154,
@@ -4284,6 +4309,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "乳",
    "モチベーション",
    "ガタ落ち"
   ]
@@ -4312,6 +4338,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "乳",
    "ガタ落ち"
   ]
  },
@@ -4338,7 +4365,34 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "乳"
+  ]
+ },
+ {
+  "order": 1250,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>乳</b>揉まれて何もナシじゃモチベーションガタ落ちや。",
+  "word": "乳",
+  "kanji": "",
+  "reading": "ちち",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 3,
+  "speaker": "真島",
+  "uid": "010221ea",
+  "candidates": [
+   "(noun) milk",
+   "(noun) breast",
+   "(noun) loop",
+   "(noun) decorative bump (on a hanging bell)"
+  ],
+  "id": "3:1250",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 163,

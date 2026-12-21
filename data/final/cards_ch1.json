@@ -2309,7 +2309,31 @@
   "kanji": "塊",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "欲"
+  ]
+ },
+ {
+  "order": 1670,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>欲</b>のかたまりみてえな連中がな。",
+  "word": "欲",
+  "kanji": "",
+  "reading": "よく",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 1,
+  "speaker": "桐生",
+  "uid": "01331121",
+  "candidates": [
+   "(noun) greed; craving; desire; appetite"
+  ],
+  "id": "1:1670",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 79,
@@ -3060,7 +3084,31 @@
   "kanji": "詰まり",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "自信"
+  ]
+ },
+ {
+  "order": 1671,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "つまり、<b>自信</b>は無いんだネ？",
+  "word": "自信",
+  "kanji": "",
+  "reading": "じしん",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 1,
+  "speaker": "初老の外国人",
+  "uid": "01331121",
+  "candidates": [
+   "(noun) self-confidence; confidence (in oneself)"
+  ],
+  "id": "1:1671",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 105,
@@ -3775,6 +3823,31 @@
   "old_reading": "ちょうど"
  },
  {
+  "order": 1675,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "俺は東興クレジットの社長に<b>用</b>があるんだ。",
+  "word": "用",
+  "kanji": "",
+  "reading": "よう",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 1,
+  "speaker": "桐生",
+  "uid": "01331121",
+  "candidates": [
+   "(noun) business; task; errand; engagement",
+   "(noun) use; purpose",
+   "(noun) for the use of ...; used for ...; made for ...",
+   "(noun) call of nature; excretion"
+  ],
+  "id": "1:1675",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 132,
   "kind": "i+1",
   "standalone": false,
@@ -4225,6 +4298,33 @@
   ]
  },
  {
+  "order": 1672,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "……ま、<b>縁</b>があったらな。",
+  "word": "縁",
+  "kanji": "",
+  "reading": "えん",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 1,
+  "speaker": "桐生",
+  "uid": "01331121",
+  "candidates": [
+   "(noun) fate; destiny (esp. as a mysterious force that binds two people together)",
+   "(noun) relationship (e.g. between two people); bond; link; connection",
+   "(noun) family ties; affinity",
+   "(noun) opportunity; chance (to meet someone and start a relationship)",
+   "(noun) pratyaya (indirect conditions, as opposed to direct causes)",
+   "(noun) narrow open-air veranda"
+  ],
+  "id": "1:1672",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 150,
   "kind": "i+1",
   "standalone": false,
@@ -4477,7 +4577,33 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "件"
+  ]
+ },
+ {
+  "order": 1673,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "今のニュースの<b>件</b>で呼び出されてんだよな？",
+  "word": "件",
+  "kanji": "",
+  "reading": "けん",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 1,
+  "speaker": "錦山",
+  "uid": "01331132",
+  "candidates": [
+   "(noun) matter; affair; case; item",
+   "(ctr) counter for (received) emails, text messages, voicemail messages, etc.",
+   "(ctr) counter for accounts (on a website, email service, etc.)"
+  ],
+  "id": "1:1673",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 161,
@@ -6005,6 +6131,7 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
+   "銃",
    "こいつ"
   ]
  },
@@ -6026,6 +6153,28 @@
    "(pronoun) this; this one; this thing"
   ],
   "id": "1:1663",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
+  "order": 1676,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>銃</b>で殺されていた。もちろんこいつが",
+  "word": "銃",
+  "kanji": "",
+  "reading": "じゅう",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 1,
+  "speaker": "柏木",
+  "uid": "01331143",
+  "candidates": [
+   "(noun) gun; firearm; small arms (e.g. rifle, pistol, etc)"
+  ],
+  "id": "1:1676",
   "status": "new",
   "why": "",
   "unit_kind": "word",
@@ -6678,7 +6827,8 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
-   "俺"
+   "俺",
+   "銃"
   ]
  },
  {
@@ -6859,6 +7009,28 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1674,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "その<b>時点</b>で破門は確実になるな。",
+  "word": "時点",
+  "kanji": "",
+  "reading": "じてん",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 1,
+  "speaker": "柏木",
+  "uid": "01331143",
+  "candidates": [
+   "(noun) point in time; occasion"
+  ],
+  "id": "1:1674",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 247,
@@ -9302,7 +9474,36 @@
   "kanji": "全く",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "影"
+  ]
+ },
+ {
+  "order": 1669,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "すみません。まったく<b>影</b>みてえな連中で……",
+  "word": "影",
+  "kanji": "",
+  "reading": "かげ",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 1,
+  "speaker": "とある組織の末端組員",
+  "uid": "003311ce",
+  "candidates": [
+   "(noun) shadow; silhouette; figure; shape",
+   "(noun) reflection; image",
+   "(noun) ominous sign",
+   "(noun) light (stars, moon)",
+   "(noun) trace; shadow (of one's former self)",
+   "(noun) behind; background; other side"
+  ],
+  "id": "1:1669",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 333,

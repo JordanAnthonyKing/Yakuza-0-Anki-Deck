@@ -445,6 +445,28 @@
   "extra_new": []
  },
  {
+  "order": 1039,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "俺は<b>慎重</b>派でね。結論を出すには、",
+  "word": "慎重",
+  "kanji": "",
+  "reading": "しんちょう",
+  "meaning": "",
+  "pos": "na-adjective",
+  "chapter": 12,
+  "speaker": "世良",
+  "uid": "013313e9",
+  "candidates": [
+   "(na-adjective) careful; cautious; prudent; discreet"
+  ],
+  "id": "12:1039",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 1038,
   "kind": "i+1",
   "standalone": false,

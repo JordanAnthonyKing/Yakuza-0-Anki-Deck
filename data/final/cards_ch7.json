@@ -1524,6 +1524,28 @@
   ]
  },
  {
+  "order": 1267,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>最期</b>は……　よう目が見えんようなった。",
+  "word": "最期",
+  "kanji": "",
+  "reading": "さいご",
+  "meaning": "",
+  "pos": "adverb",
+  "chapter": 7,
+  "speaker": "李",
+  "uid": "01331278",
+  "candidates": [
+   "(adverb) one's last moment; one's death; one's end"
+  ],
+  "id": "7:1267",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 57,
   "kind": "i+1",
   "standalone": false,
@@ -1573,6 +1595,28 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1268,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "娘<b>逝か</b>せるわけにいかんのや。",
+  "word": "逝く",
+  "kanji": "",
+  "reading": "いく",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 7,
+  "speaker": "李",
+  "uid": "01331278",
+  "candidates": [
+   "(verb) to die; to pass away"
+  ],
+  "id": "7:1268",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 59,
@@ -3358,6 +3402,29 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1269,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "お前がここ来たんは、自分が生き残る<b>策</b>を探ろう",
+  "word": "策",
+  "kanji": "",
+  "reading": "さく",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 7,
+  "speaker": "李",
+  "uid": "01331282",
+  "candidates": [
+   "(noun) plan; policy; means; measure",
+   "(noun) fifth principle of the Eight Principles of Yong; right upward flick"
+  ],
+  "id": "7:1269",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 131,
@@ -5441,7 +5508,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "形態"
+  ]
+ },
+ {
+  "order": 1270,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "それに、俺もキャバクラっちゅう業務<b>形態</b>に",
+  "word": "形態",
+  "kanji": "",
+  "reading": "けいたい",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 7,
+  "speaker": "真島",
+  "uid": "01331307",
+  "candidates": [
+   "(noun) form; shape; figure",
+   "(noun) morph"
+  ],
+  "id": "7:1270",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 210,

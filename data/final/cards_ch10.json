@@ -528,6 +528,28 @@
   "extra_new": []
  },
  {
+  "order": 1220,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "いちいちカンに<b>障る</b>野郎だ……",
+  "word": "障る",
+  "kanji": "",
+  "reading": "さわる",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 10,
+  "speaker": "カブ",
+  "uid": "01261727",
+  "candidates": [
+   "(verb) to be harmful to; to hinder; to interfere with; to irritate"
+  ],
+  "id": "10:1220",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 19,
   "kind": "i+1",
   "standalone": false,
@@ -945,7 +967,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "位置"
+  ]
+ },
+ {
+  "order": 1221,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "敵と自分の<b>位置</b>を入れ替えるような回避技",
+  "word": "位置",
+  "kanji": "",
+  "reading": "いち",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 10,
+  "speaker": "",
+  "uid": "01261727",
+  "candidates": [
+   "(verb) place; position; location",
+   "(noun) position; standing; status; situation"
+  ],
+  "id": "10:1221",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 35,
@@ -2675,6 +2722,31 @@
   "extra_new": []
  },
  {
+  "order": 1222,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "ええ。……この<b>役</b>は、やはりあなた方にしか",
+  "word": "役",
+  "kanji": "",
+  "reading": "やく",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 10,
+  "speaker": "立華",
+  "uid": "01331384",
+  "candidates": [
+   "(noun) role; assignment; responsibility; duty",
+   "(noun) position (of responsibility); post; office",
+   "(noun) part (in a play, film, etc.); role; character",
+   "(noun) scoring combination; hand; yaku; meld"
+  ],
+  "id": "10:1222",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 100,
   "kind": "i+1",
   "standalone": false,
@@ -2749,7 +2821,34 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "占める"
+  ]
+ },
+ {
+  "order": 1223,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "大きなウェイトを<b>占め</b>ている。",
+  "word": "占める",
+  "kanji": "",
+  "reading": "しめる",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 10,
+  "speaker": "尾田",
+  "uid": "01331384",
+  "candidates": [
+   "(verb) to account for; to make up; to take up",
+   "(verb) to occupy (a place, position, etc.); to hold (a rank, seat, etc.)",
+   "(verb) to occupy (one's mind, heart, etc.); to weigh (on one's mind); to grip (e.g. one's heart)",
+   "(verb) to gain; to secure; to obtain; to win"
+  ],
+  "id": "10:1223",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 103,
@@ -3213,6 +3312,30 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1224,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "まだ日が<b>暮れる</b>まで時間もある。",
+  "word": "暮れる",
+  "kanji": "",
+  "reading": "くれる",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 10,
+  "speaker": "",
+  "uid": "01331392",
+  "candidates": [
+   "(verb) to get dark; to grow dark",
+   "(verb) to end (of a day, year, season, etc.); to come to an end; to close",
+   "(verb) to be sunk in (e.g. despair); to be lost in (e.g. thought); to be overcome with"
+  ],
+  "id": "10:1224",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 120,
@@ -4110,9 +4233,7 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": [
-   "安全策"
-  ]
+  "extra_new": []
  },
  {
   "order": 152,

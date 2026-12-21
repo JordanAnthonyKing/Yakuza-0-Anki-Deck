@@ -160,6 +160,14 @@ def curated():
 def phrase_rules():
     return _load("phrase_rules.json", {"reject": [], "accept": []})
 
+_HIDDEN = None
+def hidden_homophones():
+    """{(word, reading)} the loose known test must not pass (欲 よく is not よく 'well')."""
+    global _HIDDEN
+    if _HIDDEN is None:
+        _HIDDEN = {(w, norm_reading(r)) for w, r in _load("hidden_homophones.json", {}).get("words", {}).items()}
+    return _HIDDEN
+
 # kanji with what's said written after them in brackets: furigana (禍（わざわい）, 埠頭（ふとう）)
 # or, when the bracket isn't a reading of the kanji, the spoken word itself, the kanji glossing
 # it (拳銃（チャカ）, 小指（エンコ）, 標的（マト）)
@@ -683,7 +691,9 @@ def analyze(text, know=None, keep_known=True):
         # basic words it treated as known (気, 時, 者) don't suddenly flood the decks
         u["known_loose"] = u["known"] or (u["kind"] in ("word", "noise") and (
             norm_reading(u["reading"]) in know.readings or norm_reading(u["reading"]) in know.pre_readings
-            or u.get("lemma") in know.words))
+            or u.get("lemma") in know.words)
+            and not {(u["word"], norm_reading(u["reading"])), (u.get("kanji"), norm_reading(u["reading"]))}
+                    & hidden_homophones())
     units.sort(key=lambda u: u["start"])
     return units if keep_known else [u for u in units if not u["known"]]
 

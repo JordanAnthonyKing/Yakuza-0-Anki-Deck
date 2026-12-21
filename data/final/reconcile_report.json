@@ -8220,6 +8220,16 @@
    "after": 5
   },
   {
+   "id": "1:1669",
+   "status": "new",
+   "new": "影",
+   "new_reading": "かげ",
+   "line": "すみません。まったく影みてえな連中で……",
+   "unit_kind": "word",
+   "why": "",
+   "after": 331
+  },
+  {
    "id": "1:1655",
    "status": "new",
    "new": "てめえ",
@@ -8280,6 +8290,16 @@
    "after": 68
   },
   {
+   "id": "1:1670",
+   "status": "new",
+   "new": "欲",
+   "new_reading": "よく",
+   "line": "欲のかたまりみてえな連中がな。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 81
+  },
+  {
    "id": "1:1658",
    "status": "new",
    "new": "大した",
@@ -8298,6 +8318,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 92
+  },
+  {
+   "id": "1:1671",
+   "status": "new",
+   "new": "自信",
+   "new_reading": "じしん",
+   "line": "つまり、自信は無いんだネ？",
+   "unit_kind": "word",
+   "why": "",
+   "after": 107
   },
   {
    "id": "1:1649",
@@ -8330,6 +8360,26 @@
    "after": 133
   },
   {
+   "id": "1:1672",
+   "status": "new",
+   "new": "縁",
+   "new_reading": "えん",
+   "line": "……ま、縁があったらな。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 148
+  },
+  {
+   "id": "1:1673",
+   "status": "new",
+   "new": "件",
+   "new_reading": "けん",
+   "line": "今のニュースの件で呼び出されてんだよな？",
+   "unit_kind": "word",
+   "why": "",
+   "after": 158
+  },
+  {
    "id": "1:1663",
    "status": "new",
    "new": "こいつ",
@@ -8360,6 +8410,16 @@
    "after": 220
   },
   {
+   "id": "1:1674",
+   "status": "new",
+   "new": "時点",
+   "new_reading": "じてん",
+   "line": "その時点で破門は確実になるな。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 244
+  },
+  {
    "id": "1:1665",
    "status": "new",
    "new": "あっち",
@@ -8378,6 +8438,26 @@
    "unit_kind": "word",
    "why": "",
    "after": 315
+  },
+  {
+   "id": "1:1675",
+   "status": "new",
+   "new": "用",
+   "new_reading": "よう",
+   "line": "俺は東興クレジットの社長に用があるんだ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 132
+  },
+  {
+   "id": "1:1676",
+   "status": "new",
+   "new": "銃",
+   "new_reading": "じゅう",
+   "line": "銃で殺されていた。もちろんこいつが",
+   "unit_kind": "word",
+   "why": "",
+   "after": 215
   },
   {
    "id": "1:1651",
@@ -12162,6 +12242,16 @@
    "after": 8
   },
   {
+   "id": "2:1306",
+   "status": "new",
+   "new": "舌",
+   "new_reading": "した",
+   "line": "こう寒くちゃ舌がまわんねえよ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 9
+  },
+  {
    "id": "2:1296",
    "status": "new",
    "new": "権利",
@@ -12172,16 +12262,6 @@
    "after": 12
   },
   {
-   "id": "2:1301",
-   "status": "new",
-   "new": "我々",
-   "new_reading": "われわれ",
-   "line": "あなたが我々と手を結ぶことを、",
-   "unit_kind": "word",
-   "why": "",
-   "after": 36
-  },
-  {
    "id": "2:1297",
    "status": "new",
    "new": "承知",
@@ -12190,6 +12270,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 35
+  },
+  {
+   "id": "2:1301",
+   "status": "new",
+   "new": "我々",
+   "new_reading": "われわれ",
+   "line": "あなたが我々と手を結ぶことを、",
+   "unit_kind": "word",
+   "why": "",
+   "after": 36
   },
   {
    "id": "2:1298",
@@ -12212,6 +12302,16 @@
    "after": 66
   },
   {
+   "id": "2:1307",
+   "status": "new",
+   "new": "要",
+   "new_reading": "よう",
+   "line": "フッ、要はカツアゲか……",
+   "unit_kind": "word",
+   "why": "",
+   "after": 93
+  },
+  {
    "id": "2:1305",
    "status": "new",
    "new": "ひょっとして",
@@ -12220,6 +12320,46 @@
    "unit_kind": "phrase",
    "why": "phrase ひょっとして covers ひょっと",
    "after": 101
+  },
+  {
+   "id": "2:1303",
+   "status": "new",
+   "new": "あんな",
+   "new_reading": "あんな",
+   "line": "私はもうあんな連中、関わりたくないんだよ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 122
+  },
+  {
+   "id": "2:1308",
+   "status": "new",
+   "new": "痕",
+   "new_reading": "あと",
+   "line": "これが立華不動産の地上げの痕か……？",
+   "unit_kind": "word",
+   "why": "",
+   "after": 131
+  },
+  {
+   "id": "2:1309",
+   "status": "new",
+   "new": "住人",
+   "new_reading": "じゅうにん",
+   "line": "あそこの住人たちに煙たがられるよ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 153
+  },
+  {
+   "id": "2:1310",
+   "status": "new",
+   "new": "嗅ぐ",
+   "new_reading": "かぐ",
+   "line": "嗅ぎまわっている？",
+   "unit_kind": "word",
+   "why": "",
+   "after": 157
   },
   {
    "id": "2:1300",
@@ -12232,14 +12372,14 @@
    "after": 163
   },
   {
-   "id": "2:1303",
+   "id": "2:1311",
    "status": "new",
-   "new": "あんな",
-   "new_reading": "あんな",
-   "line": "私はもうあんな連中、関わりたくないんだよ。",
+   "new": "底",
+   "new_reading": "そこ",
+   "line": "思ってた以上に腹の底が見えねえ会社なんでな。",
    "unit_kind": "word",
    "why": "",
-   "after": 122
+   "after": 163
   }
  ],
  "3": [
@@ -15390,6 +15530,16 @@
    "unit_kind": ""
   },
   {
+   "id": "3:1250",
+   "status": "new",
+   "new": "乳",
+   "new_reading": "ちち",
+   "line": "乳揉まれて何もナシじゃモチベーションガタ落ちや。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 162
+  },
+  {
    "id": "3:1248",
    "status": "new",
    "new": "ボトル",
@@ -15408,6 +15558,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 63
+  },
+  {
+   "id": "3:1251",
+   "status": "new",
+   "new": "開店",
+   "new_reading": "かいてん",
+   "line": "毎日開店と同時に目当てのお客さんが",
+   "unit_kind": "word",
+   "why": "",
+   "after": 153
   }
  ],
  "4": [
@@ -19366,6 +19526,36 @@
    "unit_kind": "word",
    "why": "",
    "after": 97
+  },
+  {
+   "id": "4:1324",
+   "status": "new",
+   "new": "飢える",
+   "new_reading": "うえる",
+   "line": "……遠慮しとくわ。俺はそこまで飢えてへん。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 108
+  },
+  {
+   "id": "4:1325",
+   "status": "new",
+   "new": "意外",
+   "new_reading": "いがい",
+   "line": "そうなんか？　そら意外やなぁ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 166
+  },
+  {
+   "id": "4:1326",
+   "status": "new",
+   "new": "線",
+   "new_reading": "せん",
+   "line": "その点、姉ちゃんはいい線いっとると思うで。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 189
   }
  ],
  "5": [
@@ -24041,6 +24231,26 @@
    "after": 119
   },
   {
+   "id": "5:1371",
+   "status": "new",
+   "new": "オタク",
+   "new_reading": "オタク",
+   "line": "ちょっと気合の入ったヤクザオタクでしてね。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 144
+  },
+  {
+   "id": "5:1372",
+   "status": "new",
+   "new": "粋",
+   "new_reading": "いき",
+   "line": "やることが粋だねえ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 146
+  },
+  {
    "id": "5:1367",
    "status": "new",
    "new": "所有",
@@ -24049,6 +24259,46 @@
    "unit_kind": "word",
    "why": "",
    "after": 168
+  },
+  {
+   "id": "5:1373",
+   "status": "new",
+   "new": "自身",
+   "new_reading": "じしん",
+   "line": "なるほどな。奴らの狙いは、あんた自身ではなく、",
+   "unit_kind": "word",
+   "why": "",
+   "after": 168
+  },
+  {
+   "id": "5:1374",
+   "status": "new",
+   "new": "異常",
+   "new_reading": "いじょう",
+   "line": "……この異常な景気で、日本は豊かになったように",
+   "unit_kind": "word",
+   "why": "",
+   "after": 173
+  },
+  {
+   "id": "5:1375",
+   "status": "new",
+   "new": "一切",
+   "new_reading": "いっさい",
+   "line": "神室町という街のことを一切考えていない。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 170
+  },
+  {
+   "id": "5:1376",
+   "status": "new",
+   "new": "荷",
+   "new_reading": "に",
+   "line": "さすがに、この老体には荷が重すぎたようだ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 178
   },
   {
    "id": "5:1368",
@@ -28318,6 +28568,36 @@
    "unit_kind": "word"
   },
   {
+   "id": "7:1267",
+   "status": "new",
+   "new": "最期",
+   "new_reading": "さいご",
+   "line": "最期は……　よう目が見えんようなった。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 59
+  },
+  {
+   "id": "7:1268",
+   "status": "new",
+   "new": "逝く",
+   "new_reading": "いく",
+   "line": "娘逝かせるわけにいかんのや。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 61
+  },
+  {
+   "id": "7:1269",
+   "status": "new",
+   "new": "策",
+   "new_reading": "さく",
+   "line": "お前がここ来たんは、自分が生き残る策を探ろう",
+   "unit_kind": "word",
+   "why": "",
+   "after": 129
+  },
+  {
    "id": "7:1265",
    "status": "new",
    "new": "支配",
@@ -28336,6 +28616,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 178
+  },
+  {
+   "id": "7:1270",
+   "status": "new",
+   "new": "形態",
+   "new_reading": "けいたい",
+   "line": "それに、俺もキャバクラっちゅう業務形態に",
+   "unit_kind": "word",
+   "why": "",
+   "after": 207
   }
  ],
  "8": [
@@ -29209,6 +29499,16 @@
    "new": "たどる",
    "new_reading": "たどる",
    "unit_kind": "word"
+  },
+  {
+   "id": "8:1069",
+   "status": "new",
+   "new": "派",
+   "new_reading": "は",
+   "line": "どうやら近江ん中でもマキムラマコトをさらう派と",
+   "unit_kind": "word",
+   "why": "",
+   "after": 51
   }
  ],
  "9": [
@@ -32461,6 +32761,26 @@
    "unit_kind": "word"
   },
   {
+   "id": "10:1220",
+   "status": "new",
+   "new": "障る",
+   "new_reading": "さわる",
+   "line": "いちいちカンに障る野郎だ……",
+   "unit_kind": "word",
+   "why": "",
+   "after": 20
+  },
+  {
+   "id": "10:1221",
+   "status": "new",
+   "new": "位置",
+   "new_reading": "いち",
+   "line": "敵と自分の位置を入れ替えるような回避技",
+   "unit_kind": "word",
+   "why": "",
+   "after": 36
+  },
+  {
    "id": "10:1216",
    "status": "new",
    "new": "満足",
@@ -32489,6 +32809,36 @@
    "unit_kind": "word",
    "why": "",
    "after": 91
+  },
+  {
+   "id": "10:1222",
+   "status": "new",
+   "new": "役",
+   "new_reading": "やく",
+   "line": "ええ。……この役は、やはりあなた方にしか",
+   "unit_kind": "word",
+   "why": "",
+   "after": 100
+  },
+  {
+   "id": "10:1223",
+   "status": "new",
+   "new": "占める",
+   "new_reading": "しめる",
+   "line": "大きなウェイトを占めている。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 103
+  },
+  {
+   "id": "10:1224",
+   "status": "new",
+   "new": "暮れる",
+   "new_reading": "くれる",
+   "line": "まだ日が暮れるまで時間もある。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 121
   },
   {
    "id": "10:1219",
@@ -34142,6 +34492,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 33
+  },
+  {
+   "id": "11:1135",
+   "status": "new",
+   "new": "仲",
+   "new_reading": "なか",
+   "line": "違えば、ええ仲になっとったかも知れへんな……",
+   "unit_kind": "word",
+   "why": "",
+   "after": 57
   }
  ],
  "12": [
@@ -34638,6 +34998,16 @@
    "new": "分かれる",
    "new_reading": "わかれる",
    "unit_kind": "word"
+  },
+  {
+   "id": "12:1039",
+   "status": "new",
+   "new": "慎重",
+   "new_reading": "しんちょう",
+   "line": "俺は慎重派でね。結論を出すには、",
+   "unit_kind": "word",
+   "why": "",
+   "after": 17
   },
   {
    "id": "12:1038",
@@ -41056,9 +41426,6 @@
    "old_reading": "もじ",
    "line": "文字通り、自分自身に投資しなきゃダメネ。",
    "kind": "i+1",
-   "i+2": [
-    "自分自身"
-   ],
    "status": "repoint",
    "why": "",
    "flag": "",
@@ -42229,6 +42596,26 @@
    "after": 124
   },
   {
+   "id": "17:1300",
+   "status": "new",
+   "new": "隙",
+   "new_reading": "すき",
+   "line": "隙のない、いい動きをしておる……",
+   "unit_kind": "word",
+   "why": "",
+   "after": 126
+  },
+  {
+   "id": "17:1301",
+   "status": "new",
+   "new": "皮",
+   "new_reading": "かわ",
+   "line": "商売人の皮を被っても無駄じゃ。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 129
+  },
+  {
    "id": "17:1296",
    "status": "new",
    "new": "身分",
@@ -42247,6 +42634,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 186
+  },
+  {
+   "id": "17:1302",
+   "status": "new",
+   "new": "未知",
+   "new_reading": "みち",
+   "line": "お主はワシと手合せし、未知の強さを得る。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 124
   }
  ]
 }

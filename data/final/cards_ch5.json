@@ -3847,7 +3847,35 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "オタク"
+  ]
+ },
+ {
+  "order": 1371,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "ちょっと気合の入ったヤクザ<b>オタク</b>でしてね。",
+  "word": "オタク",
+  "kanji": "",
+  "reading": "オタク",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 5,
+  "speaker": "尾田",
+  "uid": "0133121e",
+  "candidates": [
+   "(noun, オタク) otaku; geek; nerd; enthusiast",
+   "(noun, お宅・おたく) your house; your home; your family",
+   "(noun, お宅・おたく) your husband",
+   "(noun, お宅・おたく) your organization",
+   "(pronoun, お宅・おたく) you"
+  ],
+  "id": "5:1371",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 146,
@@ -3898,6 +3926,30 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1372,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "やることが<b>粋</b>だねえ。",
+  "word": "粋",
+  "kanji": "",
+  "reading": "いき",
+  "meaning": "",
+  "pos": "na-adjective",
+  "chapter": 5,
+  "speaker": "山野井",
+  "uid": "0133121e",
+  "candidates": [
+   "(na-adjective) chic; smart; stylish; tasteful",
+   "(na-adjective) understanding; considerate; thoughtful; sensible",
+   "(na-adjective) familiar with worldly pleasures (esp. sexual relations, geisha districts and red-light districts)"
+  ],
+  "id": "5:1372",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 148,
@@ -4489,6 +4541,28 @@
   ]
  },
  {
+  "order": 1373,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "なるほどな。奴らの狙いは、あんた<b>自身</b>ではなく、",
+  "word": "自身",
+  "kanji": "",
+  "reading": "じしん",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 5,
+  "speaker": "桐生",
+  "uid": "01331234",
+  "candidates": [
+   "(noun) (one's) self; oneself; yourself; himself"
+  ],
+  "id": "5:1373",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 1367,
   "kind": "i+1",
   "standalone": false,
@@ -4575,6 +4649,29 @@
   "extra_new": []
  },
  {
+  "order": 1375,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "神室町という街のことを<b>一切</b>考えていない。",
+  "word": "一切",
+  "kanji": "",
+  "reading": "いっさい",
+  "meaning": "",
+  "pos": "adverb",
+  "chapter": 5,
+  "speaker": "山野井",
+  "uid": "01331234",
+  "candidates": [
+   "(noun) all; everything; entirety; the whole",
+   "(adverb) absolutely (not); (not) at all; (none) whatsoever; without exception"
+  ],
+  "id": "5:1375",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 173,
   "kind": "i+1",
   "standalone": false,
@@ -4651,7 +4748,31 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "異常"
+  ]
+ },
+ {
+  "order": 1374,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "……この<b>異常</b>な景気で、日本は豊かになったように",
+  "word": "異常",
+  "kanji": "",
+  "reading": "いじょう",
+  "meaning": "",
+  "pos": "na-adjective",
+  "chapter": 5,
+  "speaker": "山野井",
+  "uid": "01331234",
+  "candidates": [
+   "(na-adjective) abnormal; unusual; extraordinary; remarkable"
+  ],
+  "id": "5:1374",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 176,
@@ -4780,7 +4901,32 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "荷"
+  ]
+ },
+ {
+  "order": 1376,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "さすがに、この老体には<b>荷</b>が重すぎたようだ。",
+  "word": "荷",
+  "kanji": "",
+  "reading": "に",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 5,
+  "speaker": "山野井",
+  "uid": "01331234",
+  "candidates": [
+   "(noun) load; baggage; cargo; freight",
+   "(noun) burden; responsibility"
+  ],
+  "id": "5:1376",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 181,
@@ -5251,7 +5397,8 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
-   "くれぐれ"
+   "くれぐれ",
+   "念"
   ]
  },
  {
@@ -8624,7 +8771,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "異常"
+  ]
  },
  {
   "order": 325,
@@ -8652,7 +8801,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "異常"
+  ]
  },
  {
   "order": 326,

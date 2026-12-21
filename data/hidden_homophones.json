@@ -1,0 +1,13 @@
+{
+ "_doc": "Words the loose known-word test (analyze.py known_loose: any base-vocab word with the same reading) wrongly treats as known: 欲 よく passes as よく 'well'. Listed words always count as new, and reconcile.py inserts a card for each at its first line where it is the only new word, even on a line that already has a card. Reviewed 2026-12-21 from the 80 hidden words; left out on purpose: basics (気 者 時 別 感じ 思い 会), misparses (帰れ->返る, よりによって->よる, 〜ひん->ひる, 失礼しま～す->しま), names (ゴロー 快館 法眼寺) and suffixes/stems (撲殺数, 旧満州, 用地, 買いに).",
+ "words": {
+  "影": "かげ", "欲": "よく", "自信": "じしん", "縁": "えん", "件": "けん", "銃": "じゅう",
+  "時点": "じてん", "用": "よう", "舌": "した", "要": "よう", "痕": "あと", "住人": "じゅうにん",
+  "嗅ぐ": "かぐ", "底": "そこ", "空き": "あき", "乳": "ちち", "開店": "かいてん", "慎重": "しんちょう",
+  "飢える": "うえる", "意外": "いがい", "線": "せん", "オタク": "おたく", "粋": "いき",
+  "自身": "じしん", "異常": "いじょう", "一切": "いっさい", "荷": "に", "念": "ねん",
+  "最期": "さいご", "逝く": "いく", "策": "さく", "形態": "けいたい", "派": "は", "障る": "さわる",
+  "位置": "いち", "役": "やく", "暮れる": "くれる", "占める": "しめる", "仲": "なか", "墨": "すみ",
+  "未知": "みち", "隙": "すき", "皮": "かわ"
+ }
+}

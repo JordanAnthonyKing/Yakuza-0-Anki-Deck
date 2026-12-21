@@ -31,7 +31,7 @@ Usage: python reconcile.py            run, write outputs
        python reconcile.py --report   run, print summary only
 """
 import os, sys, re, json, glob, collections
-from analyze import Knowledge, analyze, norm_reading, hira
+from analyze import Knowledge, analyze, norm_reading, hira, hidden_homophones
 from build_deck import strip_orphan_brackets
 from cardkey import line_key
 
@@ -125,6 +125,7 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
     dia = load("dialogue_by_chapter.json", {})
     report, decks, taught_keys, taught_words, displaced = {}, {}, set(), set(), set()
     insert_only = set(overrides.get("_insert", []))        # matched on word or kanji (但し)
+    insert_only |= {w for w, _ in hidden_homophones()}     # 欲: the loose known test hid them
     wanted = insert_only | set(insert_words)                # displaced: written word only
     for ch in chapters():
         locked = json.load(open(os.path.join(DATA, f"cards_ch{ch}_{ch}.json"), encoding="utf-8"))
@@ -249,11 +250,26 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
             # in rounds: a word whose line also holds another word being (re)taught waits for
             # that word's new card and goes after it (身 on a line with 俺, once 俺 has a card)
             placed, inserts, rnd = {}, [], 0         # word key -> (slot, round) of its new card
+            # a word inserted before stays on its line (its note is in someone's Anki), even when
+            # a rule change gives that line another new word to wait for
+            pinned = collections.defaultdict(set)
+            for k in ids.ids:                         # "<ch>|<line key>|<word>"
+                c_, rest = k.split("|", 1)
+                if c_ == str(ch):
+                    lk_, w_ = rest.rsplit("|", 1)
+                    pinned[w_].add(lk_)
+            lines_with = collections.defaultdict(set)
+            for r, text, p_script, news in cands:
+                for u in news:
+                    lines_with[u["word"]].add(line_key(r["uid"], text))
             while True:
                 best = {}
                 for r, text, p_script, news in cands:
                     for u in news:
                         if ukey(u) in skip_keys or not (u["word"] in wanted or u.get("kanji") in insert_only):
+                            continue
+                        if pinned[u["word"]] & lines_with[u["word"]] and \
+                                line_key(r["uid"], text) not in pinned[u["word"]]:
                             continue
                         if text in carded and u.get("kanji") not in insert_only and u["word"] not in insert_only:
                             continue            # don't stack a re-teach onto a line that has a card
@@ -262,6 +278,9 @@ def run(insert, skip_keys, ids, terms, overrides, insert_words=()):
                         if k in placed:
                             continue
                         others = {ukey(x) for x in news} - {ukey(u)}
+                        if line_key(r["uid"], text) in pinned[u["word"]]:   # released before the list
+                            others -= {ukey(x) for x in news
+                                       if {x["word"], x.get("kanji")} & {w for w, _ in hidden_homophones()}}
                         if not all(o in pos_of or o in placed for o in others):
                             continue
                         p = max([pos_of[o] + 1 if o in pos_of else placed[o][0] for o in others] + [p_script])

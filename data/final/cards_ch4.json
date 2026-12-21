@@ -2943,6 +2943,29 @@
   "extra_new": []
  },
  {
+  "order": 1324,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "……遠慮しとくわ。俺はそこまで<b>飢え</b>てへん。",
+  "word": "飢える",
+  "kanji": "",
+  "reading": "うえる",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 4,
+  "speaker": "真島",
+  "uid": "0102227a",
+  "candidates": [
+   "(verb) to starve; to be famished; to be hungry",
+   "(verb) to be starved of (e.g. love); to be thirsty for (e.g. knowledge); to be hungry for"
+  ],
+  "id": "4:1324",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 113,
   "kind": "i+1",
   "standalone": false,
@@ -4484,6 +4507,28 @@
   "extra_new": []
  },
  {
+  "order": 1325,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "そうなんか？　そら<b>意外</b>やなぁ。",
+  "word": "意外",
+  "kanji": "",
+  "reading": "いがい",
+  "meaning": "",
+  "pos": "na-adjective",
+  "chapter": 4,
+  "speaker": "真島",
+  "uid": "0102228f",
+  "candidates": [
+   "(na-adjective) unexpected; surprising; unanticipated; strange"
+  ],
+  "id": "4:1325",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 176,
   "kind": "i+1",
   "standalone": false,
@@ -5086,6 +5131,33 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1326,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "その点、姉ちゃんはいい<b>線</b>いっとると思うで。",
+  "word": "線",
+  "kanji": "",
+  "reading": "せん",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 4,
+  "speaker": "真島",
+  "uid": "010222a1",
+  "candidates": [
+   "(noun) line; stripe; stria",
+   "(noun) line (e.g. telephone line); wire",
+   "(noun) ray (e.g. X-ray); beam",
+   "(noun) line (e.g. of a railroad); track; route; lane",
+   "(noun) outline; contours; form",
+   "(noun) level"
+  ],
+  "id": "4:1326",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 200,

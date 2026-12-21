@@ -30,8 +30,9 @@ def check_analyze(case, analyze):
     for k in ("word", "reading", "kind", "kanji"):
         if k in exp and u[k] != exp[k]:
             bad.append(f"{k}: {u[k]!r} != {exp[k]!r}")
-    if "known" in exp and u["known"] != exp["known"]:
-        bad.append(f"known: {u['known']} != {exp['known']}")
+    for k in ("known", "known_loose"):
+        if k in exp and u[k] != exp[k]:
+            bad.append(f"{k}: {u[k]} != {exp[k]}")
     if "gloss" in exp and exp["gloss"].lower() not in " | ".join(u["candidates"] + [u.get("meaning", "")]).lower():
         bad.append(f"gloss {exp['gloss']!r} not in {u['candidates'][:3]}")
     return bad

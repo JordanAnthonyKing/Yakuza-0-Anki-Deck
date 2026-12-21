@@ -2286,9 +2286,7 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": [
-   "自分自身"
-  ]
+  "extra_new": []
  },
  {
   "order": 83,
@@ -3437,6 +3435,28 @@
   "needs_gloss": true
  },
  {
+  "order": 1302,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "お主はワシと手合せし、<b>未知</b>の強さを得る。",
+  "word": "未知",
+  "kanji": "",
+  "reading": "みち",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 17,
+  "speaker": "米木",
+  "uid": "01331531",
+  "candidates": [
+   "(noun) not yet known; unknown; strange"
+  ],
+  "id": "17:1302",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 123,
   "kind": "i+1",
   "standalone": false,
@@ -3485,6 +3505,31 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": []
+ },
+ {
+  "order": 1300,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>隙</b>のない、いい動きをしておる……",
+  "word": "隙",
+  "kanji": "",
+  "reading": "すき",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 17,
+  "speaker": "謎の男",
+  "uid": "01331531",
+  "candidates": [
+   "(noun) gap; opening; room; space",
+   "(noun) break; interval; spare moment; spare time",
+   "(noun) unguarded moment; carelessness; weak spot; chink in one's armor",
+   "(noun) chance; opportunity"
+  ],
+  "id": "17:1300",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 125,
@@ -3563,6 +3608,31 @@
   "extra_new": [
    "まま"
   ]
+ },
+ {
+  "order": 1301,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "商売人の<b>皮</b>を被っても無駄じゃ。",
+  "word": "皮",
+  "kanji": "",
+  "reading": "かわ",
+  "meaning": "",
+  "pos": "noun",
+  "chapter": 17,
+  "speaker": "米木",
+  "uid": "01331531",
+  "candidates": [
+   "(noun) skin; hide; pelt; fur",
+   "(noun) rind; peel; husk; bark",
+   "(noun) shell; sheath; wrapping",
+   "(noun) mask (hiding one's true nature); seeming"
+  ],
+  "id": "17:1301",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
  },
  {
   "order": 128,
@@ -5416,9 +5486,7 @@
   "kanji": "",
   "unit_kind": "compound",
   "needs_gloss": true,
-  "extra_new": [
-   "自分自身"
-  ]
+  "extra_new": []
  },
  {
   "order": 197,
@@ -5908,7 +5976,8 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
-   "背負う"
+   "背負う",
+   "墨"
   ]
  },
  {
@@ -5938,7 +6007,8 @@
   "unit_kind": "word",
   "needs_gloss": false,
   "extra_new": [
-   "漁る"
+   "漁る",
+   "墨"
   ]
  },
  {
