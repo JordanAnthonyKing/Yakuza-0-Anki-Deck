@@ -1,0 +1,50 @@
+[
+ {
+  "id": "6:13",
+  "span": "立華から連絡が来るまで、なるべく人気のない場所に潜みながら事件の手がかりを探すか……",
+  "literal": "Until I hear from Tachibana, maybe I should look for clues to the case while lying low in places with as few people around as possible...",
+  "candidates": [
+   "I should stick to places without a lot of people around."
+  ]
+ },
+ {
+  "id": "6:15",
+  "span": "おっつけここは堂島組でごったがえす。",
+  "literal": "Before long this place will be swarming with Dojima Family guys.",
+  "candidates": [
+   "Struggling's only gonna make it hurt worse. This place'll be swarming with Dojima crew in a minute."
+  ]
+ },
+ {
+  "id": "6:16",
+  "span": "おっつけここは堂島組でごったがえす。",
+  "literal": "Before long this place will be swarming with Dojima Family guys.",
+  "candidates": [
+   "This place'll be swarming with Dojima crew in a minute. You're not going anywhere."
+  ]
+ },
+ {
+  "id": "6:29",
+  "span": "いやぁよ、ついこの前、お前が久瀬の兄貴と揉めた後くらいによ、ゴルフ行って来てなぁ。",
+  "literal": "Hey, just the other day, around after you got into it with my brother Kuze, I went to play golf, you know.",
+  "candidates": [
+   "You know, I was thinkin' about a little while back, maybe just after you and Kuze threw down the first time?"
+  ]
+ },
+ {
+  "id": "6:40",
+  "span": "組の絵描くのは風間組。喧嘩番長",
+  "literal": "The Kazama Family draws up the family's plans. The fight boss",
+  "candidates": [
+   "The Kazama Family writes the script, the Kenno Clan's the muscle."
+  ]
+ },
+ {
+  "id": "6:43",
+  "span": "俺にとっちゃ極道なんて“職業”は、そういった人生を楽しむための手段に過ぎねぇ。",
+  "literal": "For me, this \"profession\" called being yakuza is nothing more than a means to enjoy that kind of life.",
+  "candidates": [
+   "Being yakuza's a career for me. A job."
+  ]
+ }
+]
