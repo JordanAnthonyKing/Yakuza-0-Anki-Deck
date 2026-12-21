@@ -21,7 +21,7 @@
    7
   ],
   "literal": "Is there anything you've left undone?",
-  "official": null,
+  "official": "Get down to Sotenbori. No unfinished business left here?",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -34,7 +34,7 @@
    8
   ],
   "literal": "Anything's fine, as long as I don't freeze to death.",
-  "official": null,
+  "official": "Any chance you know of a place I could sleep for the night? As long as I don't freeze, I'm not picky.",
   "unpacked": "<b>凍え死ななければ</b>なんでもいい。",
   "untaught_in_span": []
  },
@@ -491,7 +491,7 @@
    3
   ],
   "literal": "That's what you get for trying to run a cheap scam.",
-  "official": null,
+  "official": "You're blaming me for your shady business deal going bust? Get a life.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -504,7 +504,7 @@
    6
   ],
   "literal": "...Holding a grudge against me is barking up the wrong tree, isn't it?",
-  "official": null,
+  "official": "You're blaming me for your shady business deal going bust? Get a life.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -517,7 +517,7 @@
    12
   ],
   "literal": "...Holding a grudge against me is barking up the wrong tree, isn't it?",
-  "official": null,
+  "official": "You're blaming me for your shady business deal going bust? Get a life.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -595,7 +595,7 @@
    29
   ],
   "literal": "When you really can't avoid it and it's dangerous, using your hands to handle the opponent is a good method too.",
-  "official": null,
+  "official": "Shoving the enemy is another option.",
   "unpacked": "どうしても避けきれなくて危ない時には、手を使って相手を<b>捌く</b>のもいい方法だよ。",
   "untaught_in_span": []
  },
@@ -725,7 +725,7 @@
    4
   ],
   "literal": "If you always keep your distance and avoid standing in front of them, you'll dodge properly, right?",
-  "official": null,
+  "official": "Just keep your distance and don't stand in front of them",
   "unpacked": "常に<b>距離</b>を取って正面に立たないようにすればちゃんと避けるだよ？",
   "untaught_in_span": []
  },
@@ -1050,7 +1050,7 @@
    13
   ],
   "literal": "So rather than tough guys proud of their strength who are after the prize money,",
-  "official": null,
+  "official": "So most challengers are guys looking to blow off steam by hitting someone, and not tough guys looking to win some cash, huh?",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -1195,7 +1195,7 @@
    14
   ],
   "literal": "First we start recruiting customers at 10,000 yen, and if you can dodge that customer's attacks, we recruit at 100,000 yen.",
-  "official": null,
+  "official": "We starts by looking for a ¥10,000 mark,",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -1351,7 +1351,7 @@
    11
   ],
   "literal": "But we pay the local boss here more than the risk is worth.",
-  "official": null,
+  "official": "No doubt about that. But we're paying the guy who runs things here more than enough to offset that risk.",
   "unpacked": "けど、ウチはここの<b>顔役</b>にリスク以上の金を払っている。",
   "untaught_in_span": [
    "リスク"
@@ -1457,7 +1457,7 @@
    25
   ],
   "literal": "Once you get to West Park, please make do there, just for tonight.",
-  "official": null,
+  "official": "Head to West Park and weather the night there. I will return for you tomorrow.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -1470,7 +1470,7 @@
    20
   ],
   "literal": "Still, either way, Osaka is the Omi Alliance's home turf... it's not a place where we can hide out for long.",
-  "official": null,
+  "official": "However, Osaka is the Omi Alliance's backyard.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -1631,7 +1631,7 @@
    19
   ],
   "literal": "Sohei Dojima and Shintaro Kazama held it down by force.",
-  "official": null,
+  "official": "That was until your bosses, Sohei Dojima and Shintaro Kazama, broke that balance with force.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -2060,7 +2060,7 @@
    10
   ],
   "literal": "In other words, even after climbing all the way to Acting Chairman,",
-  "official": null,
+  "official": "Put frankly, your long years spent climbing to the top will only earn you a retirement spent impotent and forgotten.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -2190,7 +2190,7 @@
    2
   ],
   "literal": "Last night... I finally got hold of the owner of the \"Empty Lot.\"",
-  "official": null,
+  "official": "I was at last able to locate the owner of the Empty Lot.",
   "unpacked": "",
   "untaught_in_span": [
    "ようやく"
@@ -2231,7 +2231,7 @@
    13
   ],
   "literal": "At least until we can get a better grasp of the situation,",
-  "official": null,
+  "official": "At the very least, any action on our part will have to wait until we have a clearer picture of the situation.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -2244,7 +2244,7 @@
    6
   ],
   "literal": "we should hold back from taking action.",
-  "official": null,
+  "official": "At the very least, any action on our part will have to wait until we have a clearer picture of the situation.",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -2257,7 +2257,7 @@
    12
   ],
   "literal": "Risk comes with the territory in business, he said.",
-  "official": null,
+  "official": "Any business proposition has its share of risks. Wasn't it you who taught him that?",
   "unpacked": "",
   "untaught_in_span": []
  },
@@ -2309,7 +2309,7 @@
    6
   ],
   "literal": "Next up, at last, is the 100 million yen prize!",
-  "official": null,
+  "official": "Next up is the 100 million yen prize! I'll be waiting.",
   "unpacked": "次は<b>いよいよ</b>賞金１億円だ！",
   "untaught_in_span": []
  },
@@ -2426,7 +2426,7 @@
    9
   ],
   "literal": "To beat your opponent down so thoroughly they can't get up, first dodge their attacks cleanly!",
-  "official": null,
+  "official": "To completely pulverize the enemy,",
   "unpacked": "相手を<b>完膚なきまで</b>叩きのめすには、まずは相手の攻撃をキレイに避けるのだ！",
   "untaught_in_span": []
  },
@@ -2439,7 +2439,7 @@
    14
   ],
   "literal": "To beat your opponent down so thoroughly they can't get up, first dodge their attacks cleanly!",
-  "official": null,
+  "official": "To completely pulverize the enemy,",
   "unpacked": "相手を完膚なきまで<b>叩きのめす</b>には、まずは相手の攻撃をキレイに避けるのだ！",
   "untaught_in_span": []
  },
