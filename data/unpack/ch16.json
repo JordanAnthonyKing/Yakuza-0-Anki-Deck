@@ -1,0 +1,249 @@
+{
+ "16:0": {
+  "key": "7399b685a699",
+  "span": "食欲があるんはええことや。",
+  "start": 3,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Having an appetite's a good thing.",
+  "official": "Yeah. And a big appetite's a good sign.",
+  "unpacked": "<b>食欲</b>があるのはいいことだ。",
+  "untaught_in_span": []
+ },
+ "16:1": {
+  "key": "0b1a84118fc8",
+  "span": "たこ焼き、ごっつ美味かったで。",
+  "start": 0,
+  "bold": [
+   8,
+   13
+  ],
+  "literal": "That takoyaki was damn tasty.",
+  "official": "That was some damn fine takoyaki.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:2": {
+  "key": "7d7c8e4b24ff",
+  "span": "ほな、冷めへんうちに急いで児童公園に戻らな",
+  "start": 22,
+  "bold": [
+   13,
+   17
+  ],
+  "literal": "Right, gotta hurry back to the Children's Park before it gets cold.",
+  "official": "Now to get it back to the Children's Park before it gets cold.",
+  "unpacked": "ほな、冷めないうちに急いで<b>児童公園</b>に戻らなければならない",
+  "untaught_in_span": []
+ },
+ "16:3": {
+  "key": "b83053a0bae4",
+  "span": "……早よ言えやあ!!",
+  "start": 0,
+  "bold": [
+   2,
+   3
+  ],
+  "literal": "...Spit it out already!!",
+  "official": "I said TALK!",
+  "unpacked": "……<b>早</b>く言えや!!",
+  "untaught_in_span": []
+ },
+ "16:4": {
+  "key": "6659a24ba390",
+  "span": "どこほっつき歩いとんねん。マコト……",
+  "start": 0,
+  "bold": [
+   2,
+   10
+  ],
+  "literal": "Where the hell are you wandering around, Makoto...?",
+  "official": "Where the hell'd you go wanderin' off to, Makoto?",
+  "unpacked": "どこ<b>ほっつき歩いている</b>のだ。マコト……",
+  "untaught_in_span": []
+ },
+ "16:6": {
+  "key": "a6bf1fbb98d3",
+  "span": "あの女からウチの親父に土地を譲りてえって連絡が入ってな。",
+  "start": 0,
+  "bold": [
+   14,
+   18
+  ],
+  "literal": "That woman got in touch to say she wants to hand the land over to our boss.",
+  "official": "She reached out to our boss saying she wanted him to take that land off her hands.",
+  "unpacked": "あの女からウチの親父に土地を<b>譲りたい</b>って連絡が入ってな。",
+  "untaught_in_span": []
+ },
+ "16:7": {
+  "key": "47b978137f41",
+  "span": "丁重にお迎えしてやったよ。",
+  "start": 28,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "We gave her a very courteous welcome.",
+  "official": "We gave her a warm welcome.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:8": {
+  "key": "02dc56a79965",
+  "span": "しつこくつきまとってくるから追い払ってくれってよ。",
+  "start": 0,
+  "bold": [
+   4,
+   12
+  ],
+  "literal": "She said to drive you away since you keep following her around so persistently.",
+  "official": "Said she was tired of you followin' her around like a lost puppy.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:9": {
+  "key": "6defdc502643",
+  "span": "お前の行く先は、あの世なんだからな。",
+  "start": 9,
+  "bold": [
+   8,
+   11
+  ],
+  "literal": "Since where you're headed is the next world.",
+  "official": "The only place you're going is off this roof and into a little box.",
+  "unpacked": "お前の行く先は、<b>あの世</b>なのだからな。",
+  "untaught_in_span": []
+ },
+ "16:11": {
+  "key": "0d2bdf6d38ea",
+  "span": "迷ってる暇はない、行くで……！",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "No time to hesitate. Let's go...!",
+  "official": null,
+  "unpacked": "<b>迷っている</b>暇はない、行くで……！",
+  "untaught_in_span": []
+ },
+ "16:12": {
+  "key": "15dfa1228183",
+  "span": "わざわざ時間を指定して呼び出すからには何か考えがあるはずや",
+  "start": 21,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "Since she went out of her way to specify a time and call me out, she must have something in mind.",
+  "official": null,
+  "unpacked": "わざわざ時間を<b>指定</b>して呼び出すからには何か考えがあるはずだ",
+  "untaught_in_span": []
+ },
+ "16:13": {
+  "key": "9dc04b2f9d4f",
+  "span": "乗車賃が払えそうにない。",
+  "start": 0,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "It doesn't look like I can pay the fare.",
+  "official": "(I can't pay the taxi fare.)",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:14": {
+  "key": "c5afda4dce2e",
+  "span": "初乗り料金４７０円になります。",
+  "start": 0,
+  "bold": [
+   0,
+   5
+  ],
+  "literal": "The base fare is 470 yen.",
+  "official": "The taxi fare starts at \\470.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:15": {
+  "key": "c37d04011bde",
+  "span": "すまないが、急用を思い出した。",
+  "start": 0,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "Sorry, but I just remembered some urgent business.",
+  "official": "Sorry, I changed my mind.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:16": {
+  "key": "72ab03679b47",
+  "span": "他の都市ですと１０万円掛かりますが、",
+  "start": 0,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "Going to another city costs 100,000 yen, but...",
+  "official": "If we're going to another city, the fare will be \\100,000.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:18": {
+  "key": "274c7034c34b",
+  "span": "さっさとどかんかい、ボケがあ!!",
+  "start": 0,
+  "bold": [
+   4,
+   7
+  ],
+  "literal": "Get outta the way already, you idiots!!",
+  "official": "I said step aside, assholes!",
+  "unpacked": "さっさと<b>どかない</b>かい、ボケが!!",
+  "untaught_in_span": []
+ },
+ "16:21": {
+  "key": "3e8772bd80f6",
+  "span": "毎度あり！",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Thanks, come again!",
+  "official": "Any time, dear!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:23": {
+  "key": "8ee0066eaccf",
+  "span": "展望テラスだ……",
+  "start": 19,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "The observation terrace...",
+  "official": "rooftop terrace.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "16:24": {
+  "key": "27016b64e3cc",
+  "span": "展望テラスだ……",
+  "start": 19,
+  "bold": [
+   2,
+   5
+  ],
+  "literal": "The observation terrace...",
+  "official": "rooftop terrace.",
+  "unpacked": "",
+  "untaught_in_span": []
+ }
+}

@@ -1,0 +1,836 @@
+{
+ "13:0": {
+  "key": "5d2cf48fb7fb",
+  "span": "平穏無事で済むはずがない。",
+  "start": 21,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "There's no way this ends peacefully without incident.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:1": {
+  "key": "7f2a1b8fc737",
+  "span": "今さっき、メッチャええ勝負があったばかりやねん。",
+  "start": 15,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "There was a really great match just a moment ago.",
+  "official": "Just missed the best damn fight in months.",
+  "unpacked": "<b>今さっき</b>、メッチャいい勝負があったばかりなのだ。",
+  "untaught_in_span": []
+ },
+ "13:3": {
+  "key": "195583faf6e3",
+  "span": "まさか尾田が電話番を代わってくれるとはな……",
+  "start": 0,
+  "bold": [
+   8,
+   9
+  ],
+  "literal": "Never thought Oda would take over phone duty for me...",
+  "official": "(Never would've thought he'd offer to wait by the phone...)",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:4": {
+  "key": "e5b98c84ccac",
+  "span": "その頃の俺らはマフィアと名乗っちゃいたけどほんの４、５人の所帯でね。",
+  "start": 2,
+  "bold": [
+   29,
+   31
+  ],
+  "literal": "Back then we called ourselves a mafia, but it was an outfit of just four or five guys.",
+  "official": "We called ourselves a mafia outfit, but it was small-time. Four, five guys tops.",
+  "unpacked": "その頃の俺らはマフィアと名乗ってはいたけどほんの４、５人の<b>所帯</b>でね。",
+  "untaught_in_span": []
+ },
+ "13:5": {
+  "key": "7363a5d63cb5",
+  "span": "ただ社長はその頃から近江のヤクザにさえ一目置かれてた。",
+  "start": 0,
+  "bold": [
+   19,
+   26
+  ],
+  "literal": "But the boss was held in high regard even by the Omi yakuza from back then.",
+  "official": "Even so, all the Omi yakuza knew who the boss was.",
+  "unpacked": "ただ社長はその頃から近江のヤクザにさえ<b>一目置かれていた</b>。",
+  "untaught_in_span": []
+ },
+ "13:6": {
+  "key": "e8306c97d0df",
+  "span": "で、俺は社長の腰ぎんちゃくだったわけ。",
+  "start": 27,
+  "bold": [
+   7,
+   13
+  ],
+  "literal": "And I was basically the boss's hanger-on.",
+  "official": "I was just riding on the big man's coattails.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:9": {
+  "key": "4269c40b9bfb",
+  "span": "そういうこと。マキムラマコトの引き渡しは……椿園の弁天屋って料亭でやることになった。",
+  "start": 0,
+  "bold": [
+   15,
+   19
+  ],
+  "literal": "That's right. The handover of Makoto Makimura is set to take place at a restaurant called Benten-ya in Tsubakien.",
+  "official": "I did. He'll hand off Makimura at a place called Benten Inn, in the Camellia Grove.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:10": {
+  "key": "4ca60b59d299",
+  "span": "ああ。そこの座敷でこれから世良と会う。",
+  "start": 0,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "Yeah. We're meeting Sera in a tatami room there now.",
+  "official": "Right. We'll head there now and meet with Sera.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:11": {
+  "key": "aa256448ed21",
+  "span": "街中、女を狙う連中であふれてんだ。",
+  "start": 0,
+  "bold": [
+   10,
+   14
+  ],
+  "literal": "The whole town is overflowing with guys going after the woman.",
+  "official": "The town's crawling with guys out to get her.",
+  "unpacked": "街中、女を狙う連中で<b>あふれている</b>のだ。",
+  "untaught_in_span": []
+ },
+ "13:12": {
+  "key": "0eeeed56dd93",
+  "span": "そんなお行儀よく事は進まねえよ。",
+  "start": 17,
+  "bold": [
+   4,
+   6
+  ],
+  "literal": "Things aren't going to go that politely.",
+  "official": "We don't have the time to be proper about this.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:13": {
+  "key": "0d8cad78292e",
+  "span": "マキムラマコトは、自分が「カラの一坪」相続してたこと、世良に聞かされて初めて知ったらしい。",
+  "start": 0,
+  "bold": [
+   19,
+   21
+  ],
+  "literal": "Makoto Makimura apparently only found out she had inherited the \"Empty Lot\" when Sera told her.",
+  "official": "Apparently Makimura didn't know she'd inherited the Empty Lot until Sera told her.",
+  "unpacked": "マキムラマコトは、自分が「カラの一坪」を<b>相続</b>していたこと、世良に聞かされて初めて知ったらしい。",
+  "untaught_in_span": []
+ },
+ "13:14": {
+  "key": "aa0b35bb40e3",
+  "span": "そんな不幸続きん中、相続することになった一坪１０億……",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "In the middle of such a string of misfortunes, she ended up inheriting a one-tsubo lot worth a billion yen...",
+  "official": "She goes from one tragedy to the next, then suddenly inherits land worth a billion yen...",
+  "unpacked": "そんな<b>不幸</b>続きの中、相続することになった一坪１０億……",
+  "untaught_in_span": []
+ },
+ "13:15": {
+  "key": "d56c25fd2296",
+  "span": "かわいそうな娘に手を差し伸べたってことか。",
+  "start": 31,
+  "bold": [
+   10,
+   14
+  ],
+  "literal": "So [God] reached out a hand to the poor girl, huh.",
+  "official": "Guess God figured she deserved a break.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:16": {
+  "key": "7748aa80b9f0",
+  "span": "まわりで死人も出てるってよ。",
+  "start": 38,
+  "bold": [
+   4,
+   6
+  ],
+  "literal": "I hear people around her have even turned up dead.",
+  "official": "From what I hear, they've had her running scared for days now, and the bodies are piling up around her.",
+  "unpacked": "まわりで<b>死人</b>も出ているってよ。",
+  "untaught_in_span": []
+ },
+ "13:17": {
+  "key": "0b20c5a97943",
+  "span": "何にしても、土地に執着もねえし",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "Anyway, she has no attachment to the land",
+  "official": "In any case, she says she's got no attachment to the land.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:18": {
+  "key": "56f043ffcf3f",
+  "span": "よし、それじゃいいか？……女連れ出す段取りはこうだ。",
+  "start": 0,
+  "bold": [
+   18,
+   21
+  ],
+  "literal": "Okay, ready? ...Here's the plan for getting the woman out.",
+  "official": "Okay, ready to do this? Here's the plan to get her out...",
+  "unpacked": "よし、それじゃいいか？……女を連れ出す<b>段取り</b>はこうだ。",
+  "untaught_in_span": []
+ },
+ "13:19": {
+  "key": "d6be52250cf8",
+  "span": "まずお前が弁天屋の中で女を受け取る。",
+  "start": 0,
+  "bold": [
+   13,
+   17
+  ],
+  "literal": "First, you receive the woman inside the Benten Inn.",
+  "official": "First, you head into the Benten Inn and collect the girl.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:21": {
+  "key": "9d074de074e6",
+  "span": "ま、くつろいで。",
+  "start": 0,
+  "bold": [
+   2,
+   7
+  ],
+  "literal": "Well, make yourself comfortable.",
+  "official": "Make yourself cozy.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:1067": {
+  "key": "57555aa4c6b8",
+  "span": "蒼天堀いる頃はまだ透析やってなかったんやけどね。",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "Back when he was in Sotenbori, he wasn't on dialysis yet, though.",
+  "official": null,
+  "unpacked": "蒼天堀にいる頃はまだ<b>透析</b>をやっていなかったのだけどね。",
+  "untaught_in_span": []
+ },
+ "13:22": {
+  "key": "666feecc9ffb",
+  "span": "僕は尾田さんともう２人くらいでケチな愚連隊やっとった。",
+  "start": 19,
+  "bold": [
+   15,
+   17
+  ],
+  "literal": "Oda-san, two other guys and I ran a small-time gang.",
+  "official": "Me, him, and a couple other guys used to run a two-bit gang.",
+  "unpacked": "僕は尾田さんともう２人くらいで<b>ケチ</b>な愚連隊をやっていた。",
+  "untaught_in_span": []
+ },
+ "13:67": {
+  "key": "54054215f74e",
+  "span": "僕は尾田さんともう２人くらいでケチな愚連隊やっとった。",
+  "start": 19,
+  "bold": [
+   18,
+   21
+  ],
+  "literal": "Oda-san, two other guys and I ran a small-time gang.",
+  "official": "Me, him, and a couple other guys used to run a two-bit gang.",
+  "unpacked": "僕は尾田さんともう２人くらいでケチな<b>愚連隊</b>をやっていた。",
+  "untaught_in_span": []
+ },
+ "13:23": {
+  "key": "2e68b361ef21",
+  "span": "そこに２年前、一匹狼やった立華さんが現れたんや。",
+  "start": 0,
+  "bold": [
+   9,
+   10
+  ],
+  "literal": "Two years ago, Tachibana-san, who was a lone wolf, showed up there.",
+  "official": "Then maybe two years ago, this lone wolf Tachibana turns up.",
+  "unpacked": "そこに２年前、一匹<b>狼</b>だった立華さんが現れたのだ。",
+  "untaught_in_span": []
+ },
+ "13:24": {
+  "key": "ab999cc7b512",
+  "span": "しょーもないいざこざやったと思う。",
+  "start": 15,
+  "bold": [
+   6,
+   10
+  ],
+  "literal": "I think it was some stupid little squabble.",
+  "official": "Got into a fight straight outta the gate over some stupid shit.",
+  "unpacked": "しょーもない<b>いざこざ</b>だったと思う。",
+  "untaught_in_span": []
+ },
+ "13:56": {
+  "key": "789061e2d8bd",
+  "span": "きっかけは肩がぶつかったとか、しょーもないいざこざやったと思う。",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "I think what set it off was something like bumping shoulders, some stupid little squabble.",
+  "official": "Bumped shoulders or something. Got into a fight straight outta the gate over some stupid shit.",
+  "unpacked": "<b>きっかけ</b>は肩がぶつかったとか、しょーもないいざこざだったと思う。",
+  "untaught_in_span": []
+ },
+ "13:57": {
+  "key": "3b9a80297926",
+  "span": "きっかけは肩がぶつかったとか、しょーもないいざこざやったと思う。",
+  "start": 0,
+  "bold": [
+   7,
+   12
+  ],
+  "literal": "I think what set it off was something like bumping shoulders, some stupid little squabble.",
+  "official": "Bumped shoulders or something. Got into a fight straight outta the gate over some stupid shit.",
+  "unpacked": "きっかけは肩が<b>ぶつかった</b>とか、しょーもないいざこざだったと思う。",
+  "untaught_in_span": []
+ },
+ "13:25": {
+  "key": "57aee67d3030",
+  "span": "せやけどたったひとりの立華さんに、僕らまるでかなわんかった。",
+  "start": 0,
+  "bold": [
+   19,
+   22
+  ],
+  "literal": "But against Tachibana-san, all on his own, we were no match at all.",
+  "official": "Four of us versus just one, and Tachibana-san totally mopped the floor with us.",
+  "unpacked": "そうだけどたったひとりの立華さんに、僕ら<b>まるで</b>かなわなかった。",
+  "untaught_in_span": [
+   "かなわ"
+  ]
+ },
+ "13:26": {
+  "key": "421fd1d77ac3",
+  "span": "せやけどたったひとりの立華さんに、僕らまるでかなわんかった。",
+  "start": 0,
+  "bold": [
+   22,
+   29
+  ],
+  "literal": "But against Tachibana-san, all on his own, we were no match at all.",
+  "official": "Four of us versus just one, and Tachibana-san totally mopped the floor with us.",
+  "unpacked": "そうだけどたったひとりの立華さんに、僕らまるで<b>かなわなかった</b>。",
+  "untaught_in_span": []
+ },
+ "13:27": {
+  "key": "7753cf003050",
+  "span": "まだあの人が片腕失くす前の話や。",
+  "start": 0,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "This was back before he lost his arm.",
+  "official": "This was before he lost an arm.",
+  "unpacked": "まだあの人が<b>片腕</b>を失くす前の話だ。",
+  "untaught_in_span": []
+ },
+ "13:28": {
+  "key": "9049f075386e",
+  "span": "まあ貫禄の差や。",
+  "start": 0,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "Well, it was a difference in presence.",
+  "official": "The difference in caliber was apparent to anybody.",
+  "unpacked": "まあ<b>貫禄</b>の差だ。",
+  "untaught_in_span": []
+ },
+ "13:29": {
+  "key": "997591e14cbc",
+  "span": "立華さんは生い立ちからして普通とちゃうしね。",
+  "start": 8,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "Tachibana-san wasn't ordinary, starting with his upbringing.",
+  "official": "Ain't no wonder, considerin' the kinda upbringing he got.",
+  "unpacked": "立華さんは<b>生い立ち</b>からして普通とちがうしね。",
+  "untaught_in_span": []
+ },
+ "13:30": {
+  "key": "5a3a84d971a9",
+  "span": "聞いてない？……立華さんは、中国残留孤児の二世やで。",
+  "start": 0,
+  "bold": [
+   14,
+   20
+  ],
+  "literal": "You haven't heard? ...Tachibana-san is the child of a Japanese orphan left behind in China.",
+  "official": "You ain't heard? Tachibana-san's the kid of a Japanese war orphan left stranded in China.",
+  "unpacked": "聞いていない？……立華さんは、<b>中国残留孤児</b>の二世だよ。",
+  "untaught_in_span": []
+ },
+ "13:31": {
+  "key": "be9fdf230268",
+  "span": "旧満州に取り残されてな……",
+  "start": 35,
+  "bold": [
+   4,
+   10
+  ],
+  "literal": "She was left behind in former Manchuria...",
+  "official": "They booked it outta there, but she got left behind in Manchuria.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:58": {
+  "key": "27a1bc0683c7",
+  "span": "戦争の大混乱で親と離れ離れんなって旧満州に取り残されてな……",
+  "start": 18,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "In the great chaos of the war, she got separated from her parents and was left behind in former Manchuria...",
+  "official": "the war took a turn for the crazy, and she got separated from her parents. They booked it outta there, but she got left behind in Manchuria.",
+  "unpacked": "戦争の<b>大混乱</b>で親と離れ離れになって旧満州に取り残されてな……",
+  "untaught_in_span": []
+ },
+ "13:59": {
+  "key": "271dd01a2050",
+  "span": "戦争の大混乱で親と離れ離れんなって旧満州に取り残されてな……",
+  "start": 18,
+  "bold": [
+   9,
+   13
+  ],
+  "literal": "In the great chaos of the war, she got separated from her parents and was left behind in former Manchuria...",
+  "official": "the war took a turn for the crazy, and she got separated from her parents. They booked it outta there, but she got left behind in Manchuria.",
+  "unpacked": "戦争の大混乱で親と<b>離れ離れ</b>になって旧満州に取り残されてな……",
+  "untaught_in_span": []
+ },
+ "13:32": {
+  "key": "0ad264ab6404",
+  "span": "立華さん、日本人の子やいうてまわりからえらいいじめられたそうや。",
+  "start": 0,
+  "bold": [
+   22,
+   28
+  ],
+  "literal": "I hear that, being a Japanese kid, Tachibana-san got bullied terribly by everyone around him.",
+  "official": "He had it damn rough, growin' up.",
+  "unpacked": "立華さん、日本人の子だと言ってまわりからえらい<b>いじめられた</b>そうだ。",
+  "untaught_in_span": []
+ },
+ "13:33": {
+  "key": "0842268e525e",
+  "span": "僕らとじゃ年季がちゃう。",
+  "start": 34,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "He had way more years in the life than us.",
+  "official": "He'd been walkin' the walk for a hell of a lot longer'n any of us.",
+  "unpacked": "僕らとじゃ<b>年季</b>がちがう。",
+  "untaught_in_span": []
+ },
+ "13:34": {
+  "key": "f01f11f3fef0",
+  "span": "よお、店はほったらかしか？　客が困ってたぞ。",
+  "start": 0,
+  "bold": [
+   5,
+   11
+  ],
+  "literal": "Yo, you just leaving the shop unattended? A customer was waiting around confused.",
+  "official": "Yo, your shop gonna tend itself? You got a confused customer waiting out there.",
+  "unpacked": "よお、店は<b>ほったらかし</b>か？　客が困っていたぞ。",
+  "untaught_in_span": []
+ },
+ "13:35": {
+  "key": "e592d4182965",
+  "span": "もしかして俺が社長に惚れ込んでたとかって話か？",
+  "start": 0,
+  "bold": [
+   10,
+   16
+  ],
+  "literal": "Is this the story about how I fell head over heels for the boss?",
+  "official": "The one about how I jizzed my pants over the boss?",
+  "unpacked": "もしかして俺が社長に<b>惚れ込んでいた</b>とかって話か？",
+  "untaught_in_span": []
+ },
+ "13:36": {
+  "key": "eb52da71d061",
+  "span": "案外戻りが早かったな。",
+  "start": 16,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "You got back sooner than I expected.",
+  "official": "I figured you'd take longer to get here.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:37": {
+  "key": "7c80f684fd1c",
+  "span": "何日か前、「マキムラマコトの死体」ってのが蒼天堀に浮かんだらしい。",
+  "start": 19,
+  "bold": [
+   25,
+   29
+  ],
+  "literal": "Apparently, a few days ago, \"Makoto Makimura's corpse\" turned up floating in Sotenbori.",
+  "official": "Apparently Makoto Makimura's corpse turned up floating in the river a few days back.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:38": {
+  "key": "103ae0ce1180",
+  "span": "ほかにも何件かドンパチあったらしい。",
+  "start": 18,
+  "bold": [
+   7,
+   11
+  ],
+  "literal": "Apparently there were a few other shootouts too.",
+  "official": "Heard about a few other incidents, too.",
+  "unpacked": "ほかにも何件か<b>ドンパチ</b>があったらしい。",
+  "untaught_in_span": []
+ },
+ "13:39": {
+  "key": "aed5c697e56f",
+  "span": "ま、愚痴っててもしょうがねえ。",
+  "start": 0,
+  "bold": [
+   2,
+   7
+  ],
+  "literal": "Well, no use griping about it.",
+  "official": "But I guess bitching about it won't help much...",
+  "unpacked": "ま、<b>愚痴っていて</b>もしょうがねえ。",
+  "untaught_in_span": []
+ },
+ "13:40": {
+  "key": "9e4c9229436e",
+  "span": "どんな趣味嗜好でも絶対お好みのが見つかりますわ。",
+  "start": 28,
+  "bold": [
+   3,
+   7
+  ],
+  "literal": "Whatever your tastes and preferences, you're sure to find something you like.",
+  "official": "Whatever yer flavor, we got somethin' to get you there.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:41": {
+  "key": "177e2a1afe53",
+  "span": "あんまりきょろきょろすんな。",
+  "start": 0,
+  "bold": [
+   4,
+   10
+  ],
+  "literal": "Don't look around so restlessly.",
+  "official": "Quit staring like a damn tourist.",
+  "unpacked": "あんまり<b>きょろきょろ</b>するな。",
+  "untaught_in_span": []
+ },
+ "13:42": {
+  "key": "f528ca360d39",
+  "span": "いいか？　俺はここで怪しいやつが店に入ってこねえか見てる。",
+  "start": 14,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "Got it? I'm watching here to see that no suspicious guy comes into the shop.",
+  "official": "You ready? I'll be here watching for anybody suspicious coming in.",
+  "unpacked": "いいか？　俺はここで<b>怪しい</b>やつが店に入ってこねえか見ている。",
+  "untaught_in_span": []
+ },
+ "13:43": {
+  "key": "c969714462cf",
+  "span": "……護衛ってことですよね？",
+  "start": 0,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "...So you're my escort, right?",
+  "official": "You're my bodyguards, then?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:44": {
+  "key": "d4a70ca0dd35",
+  "span": "破滅を覚悟で社長にあんたを会わせるか……",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Either I let you meet the boss, ready for my own ruin...",
+  "official": "Let you meet him, knowing it would be the end of me...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:45": {
+  "key": "a6982d9cb9a5",
+  "span": "俺の他に誰も、俺がその女を殺す動機を知らない。",
+  "start": 5,
+  "bold": [
+   15,
+   17
+  ],
+  "literal": "Nobody besides me knows my motive for killing that woman.",
+  "official": "Yeah... Nobody but me had any clue I had reason to kill her.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:46": {
+  "key": "cc2b326cc486",
+  "span": "ったく。どこまでおめでたいんだよ……",
+  "start": 13,
+  "bold": [
+   9,
+   13
+  ],
+  "literal": "Geez. Just how naive can you be...",
+  "official": "Seriously, how naive can a person be?",
+  "unpacked": "ったく。どこまでお<b>めでたい</b>のだよ……",
+  "untaught_in_span": []
+ },
+ "13:47": {
+  "key": "68039622c1a6",
+  "span": "桐生。銃くれねえか……　俺がやつらを足止めする。",
+  "start": 0,
+  "bold": [
+   18,
+   21
+  ],
+  "literal": "Kiryu. Give me a gun, would you... I'll hold them off.",
+  "official": "Kiryu. Can I have my gun? I'll slow 'em down as best I can.",
+  "unpacked": "桐生。銃をくれねえか……　俺がやつらを<b>足止め</b>する。",
+  "untaught_in_span": []
+ },
+ "13:48": {
+  "key": "c72283e4099a",
+  "span": "その杖は……？",
+  "start": 0,
+  "bold": [
+   2,
+   3
+  ],
+  "literal": "That cane...?",
+  "official": "That cane...?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:49": {
+  "key": "4925f44077d8",
+  "span": "世良さんから、万一の護身用にって。",
+  "start": 0,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "Sera-san gave it to me for self-defense, just in case.",
+  "official": "Sera-san gave it to me. Just in case, he said.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:50": {
+  "key": "a4692c7d1a6d",
+  "span": "桐生さん。……その人の左腕。",
+  "start": 0,
+  "bold": [
+   11,
+   13
+  ],
+  "literal": "Kiryu-san... That man's left arm.",
+  "official": "Kiryu-san... On his left arm,",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:51": {
+  "key": "2e6d3ad0d5e2",
+  "span": "俺が頭張ってた愚連隊の、メンバーの証だ。",
+  "start": 20,
+  "bold": [
+   12,
+   16
+  ],
+  "literal": "It's the mark of the members of the gang I used to head.",
+  "official": null,
+  "unpacked": "俺が頭を張っていた愚連隊の、<b>メンバー</b>の証だ。",
+  "untaught_in_span": []
+ },
+ "13:52": {
+  "key": "54fe64209955",
+  "span": "俺が、大陸のマフィアに借金して日本に密航してきたのは、５年前でね……",
+  "start": 0,
+  "bold": [
+   18,
+   20
+  ],
+  "literal": "It was five years ago that I borrowed money from the mafia on the mainland and stowed away to Japan...",
+  "official": "I borrowed money from the mafia back on the mainland and stowed away on a ship to Japan five years ago...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:53": {
+  "key": "0e3457b87a0b",
+  "span": "普段は……　えらく冷静な感じだ。",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "Normally... he comes across as extremely calm.",
+  "official": "Well, most of the time he's extremely calm.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:54": {
+  "key": "664ea9aaeb72",
+  "span": "電話で彼女を引き渡す段取りを伝えてくる。",
+  "start": 22,
+  "bold": [
+   6,
+   10
+  ],
+  "literal": "He'll call to tell us the arrangements for handing her over.",
+  "official": "We'll work out the handoff details over the phone.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:55": {
+  "key": "743b176828e8",
+  "span": "立華さんの器量にぞっこん惚れ込んで、",
+  "start": 0,
+  "bold": [
+   8,
+   12
+  ],
+  "literal": "He fell head over heels for Tachibana-san's caliber,",
+  "official": "Fell in love with the guy's badassery on the spot,",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:60": {
+  "key": "0d430575a8a2",
+  "span": "中国人農家に拾われて、年頃になるとそこの子供と結婚させられたらしい。",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "She was taken in by a Chinese farming family, and when she came of age she was apparently made to marry their son.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:61": {
+  "key": "0af6a1ffaa59",
+  "span": "中国人農家に拾われて、年頃になるとそこの子供と結婚させられたらしい。",
+  "start": 0,
+  "bold": [
+   11,
+   13
+  ],
+  "literal": "She was taken in by a Chinese farming family, and when she came of age she was apparently made to marry their son.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:62": {
+  "key": "597ccba9391d",
+  "span": "連中もほとんどが金なかったり家柄悪かったりの鼻つまみやからな。",
+  "start": 0,
+  "bold": [
+   14,
+   16
+  ],
+  "literal": "Most of them were outcasts too, with no money or from bad families.",
+  "official": "Guess they were all outcast types. Nobody had any money, and most of 'em came from bad families, y'know?",
+  "unpacked": "連中もほとんどが金がなかったり<b>家柄</b>が悪かったりの鼻つまみだからな。",
+  "untaught_in_span": []
+ },
+ "13:63": {
+  "key": "fc19bddc249f",
+  "span": "連中もほとんどが金なかったり家柄悪かったりの鼻つまみやからな。",
+  "start": 0,
+  "bold": [
+   22,
+   26
+  ],
+  "literal": "Most of them were outcasts too, with no money or from bad families.",
+  "official": "Guess they were all outcast types. Nobody had any money, and most of 'em came from bad families, y'know?",
+  "unpacked": "連中もほとんどが金がなかったり家柄が悪かったりの<b>鼻つまみ</b>だからな。",
+  "untaught_in_span": []
+ },
+ "13:64": {
+  "key": "bb320105f46e",
+  "span": "盗みもやったし強盗（たたき）もやった。",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "I did theft, and I did robbery too.",
+  "official": "Burglary, armed robbery, you name it.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "13:65": {
+  "key": "9f15100efbe3",
+  "span": "盗みもやったし強盗（たたき）もやった。",
+  "start": 0,
+  "bold": [
+   7,
+   14
+  ],
+  "literal": "I did theft, and I did robbery too.",
+  "official": "Burglary, armed robbery, you name it.",
+  "unpacked": "",
+  "untaught_in_span": []
+ }
+}
