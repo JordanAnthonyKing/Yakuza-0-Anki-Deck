@@ -1,0 +1,1671 @@
+[
+ {
+  "box": "013313da#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "一体……　どういうことや……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一体……　どういうことや……!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何でやろなぁ。ま、東城会の内輪揉めなんかワシには関係あらへんことやけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何でやろなぁ。ま、東城会の内輪揉めなんか",
+      "literal": "Wonder why that is. Well, Tojo Clan infighting is nothing I...",
+      "official": "I mean, not like Tojo Clan infightin's anything I give two shits about, but hey."
+     },
+     {
+      "line": "ワシには関係あらへんことやけどな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "日侠連が隠れとる場所は分かっとんのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "日侠連が隠れとる場所は分かっとんのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:66",
+    "word": "内輪揉め",
+    "reading": "うちわもめ",
+    "line": "何でやろなぁ。ま、東城会の内輪揉めなんか",
+    "target": "内輪揉め",
+    "untaught": [],
+    "taught_in": {},
+    "key": "25d7b5379676"
+   }
+  ]
+ },
+ {
+  "box": "013313da#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "日侠連が隠れとる場所は分かっとんのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "日侠連が隠れとる場所は分かっとんのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ちゃんと調べ上げとるで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちゃんと調べ上げとるで。",
+      "literal": "I've looked into it thoroughly.",
+      "official": "I do my homework."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どこや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どこや？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:67",
+    "word": "調べ上げる",
+    "reading": "しらべあげる",
+    "line": "ちゃんと調べ上げとるで。",
+    "target": "調べ上げとる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8c623e162047"
+   }
+  ]
+ },
+ {
+  "box": "013313da#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "知ってどないする気や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "知ってどないする気や？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マコト取り返しに行くに決まっとるやろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マコト取り返しに行くに決まっとるやろ？",
+      "literal": "I'm obviously gonna go get Makoto back, ain't I?",
+      "official": "Go get Makoto back, obviously."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "無理や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "無理や。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:68",
+    "word": "取り返し",
+    "reading": "とりかえし",
+    "line": "マコト取り返しに行くに決まっとるやろ？",
+    "target": "取り返し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5d86bce33a39"
+   }
+  ]
+ },
+ {
+  "box": "013313da#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何やと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何やと……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "東城会の代紋掲げては出来へん汚い仕事をこなしとる特殊部隊や。さながらアメリカのＣＩＡソ連のＫＧＢ、言うたところやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の代紋掲げては出来へん汚い仕事をこなしとる",
+      "literal": "They handle the dirty work that can't be done while flying the Tojo Clan crest.",
+      "official": "They do the kinda work even the Tojo don't want their names on."
+     },
+     {
+      "line": "特殊部隊や。さながらアメリカのＣＩＡ",
+      "literal": "They're a special forces unit. Just like America's CIA",
+      "official": "Black ops shit. They're like the CIA in America or the Soviet KGB."
+     },
+     {
+      "line": "ソ連のＫＧＢ、言うたところやな。",
+      "literal": "You could call them the Soviet KGB.",
+      "official": "They're like the CIA in America or the Soviet KGB."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやけど……　ワシと真島君が組めば、勝ち目が無いわけやない……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど……　ワシと真島君が組めば、"
+     },
+     {
+      "line": "勝ち目が無いわけやない……",
+      "literal": "It's not like we've got no chance of winning...",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:69",
+    "word": "掲げる",
+    "reading": "かかげる",
+    "line": "東城会の代紋掲げては出来へん汚い仕事をこなしとる",
+    "target": "掲げて",
+    "untaught": [
+     "さながら",
+     "勝ち目",
+     "部隊"
+    ],
+    "taught_in": {
+     "さながら": 51,
+     "勝ち目": 3,
+     "部隊": 50
+    },
+    "key": "161f613b3e03"
+   },
+   {
+    "id": "11:131",
+    "word": "こなす",
+    "reading": "こなす",
+    "line": "東城会の代紋掲げては出来へん汚い仕事をこなしとる",
+    "target": "こなしとる",
+    "untaught": [
+     "さながら",
+     "勝ち目",
+     "部隊"
+    ],
+    "taught_in": {
+     "さながら": 50,
+     "勝ち目": 2,
+     "部隊": 49
+    },
+    "key": "6e3fc1580244"
+   },
+   {
+    "id": "11:70",
+    "word": "ＫＧＢ",
+    "reading": "カー・ゲー・ベー",
+    "line": "ソ連のＫＧＢ、言うたところやな。",
+    "target": "ＫＧＢ",
+    "untaught": [
+     "さながら",
+     "勝ち目",
+     "部隊"
+    ],
+    "taught_in": {
+     "さながら": 49,
+     "勝ち目": 1,
+     "部隊": 48
+    },
+    "key": "c4bd12b26754"
+   },
+   {
+    "id": "11:121",
+    "word": "部隊",
+    "reading": "ぶたい",
+    "line": "特殊部隊や。さながらアメリカのＣＩＡ",
+    "target": "部隊",
+    "untaught": [],
+    "taught_in": {},
+    "key": "992a2173d23a"
+   },
+   {
+    "id": "11:122",
+    "word": "さながら",
+    "reading": "さながら",
+    "line": "特殊部隊や。さながらアメリカのＣＩＡ",
+    "target": "さながら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4230d49fbe48"
+   },
+   {
+    "id": "11:123",
+    "word": "ＣＩＡ",
+    "reading": "シー・アイ・エー",
+    "line": "特殊部隊や。さながらアメリカのＣＩＡ",
+    "target": "ＣＩＡ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4b0f16b8b910"
+   }
+  ]
+ },
+ {
+  "box": "013313da#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "東城会の代紋掲げては出来へん汚い仕事をこなしとる特殊部隊や。さながらアメリカのＣＩＡソ連のＫＧＢ、言うたところやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の代紋掲げては出来へん汚い仕事をこなしとる",
+      "literal": "They handle the dirty work that can't be done while flying the Tojo Clan crest.",
+      "official": "They do the kinda work even the Tojo don't want their names on."
+     },
+     {
+      "line": "特殊部隊や。さながらアメリカのＣＩＡ",
+      "literal": "They're a special forces unit. Just like America's CIA",
+      "official": "Black ops shit. They're like the CIA in America or the Soviet KGB."
+     },
+     {
+      "line": "ソ連のＫＧＢ、言うたところやな。",
+      "literal": "You could call them the Soviet KGB.",
+      "official": "They're like the CIA in America or the Soviet KGB."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやけど……　ワシと真島君が組めば、勝ち目が無いわけやない……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど……　ワシと真島君が組めば、"
+     },
+     {
+      "line": "勝ち目が無いわけやない……",
+      "literal": "It's not like we've got no chance of winning...",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……それにワシと組むっちゅうことは他にもええことがあんで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……それにワシと組むっちゅうことは"
+     },
+     {
+      "line": "他にもええことがあんで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:71",
+    "word": "勝ち目",
+    "reading": "かちめ",
+    "line": "勝ち目が無いわけやない……",
+    "target": "勝ち目",
+    "untaught": [
+     "さながら",
+     "部隊"
+    ],
+    "taught_in": {
+     "さながら": 48,
+     "部隊": 47
+    },
+    "key": "4a33d04c0daf"
+   }
+  ]
+ },
+ {
+  "box": "013313da#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "佐川のオッサンからの命令はマコトちゃんを殺す事やろ？　佐川と組んでる以上、マコトちゃんを殺さなアカン局面にぶち当たんで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "佐川のオッサンからの命令はマコトちゃんを"
+     },
+     {
+      "line": "殺す事やろ？　佐川と組んでる以上、"
+     },
+     {
+      "line": "マコトちゃんを殺さなアカン局面にぶち当たんで？",
+      "literal": "You're gonna run into a situation where you have to kill Makoto-chan, y'know?",
+      "official": "Long as you're workin' for him, your fairy tale ends with a bullet in the girl."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でもワシは、殺しやなくて、ガラ押さえて依頼主に渡すよう言われとんねん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもワシは、殺しやなくて、ガラ押さえて",
+      "literal": "But my job isn't to kill her, it's to grab her and...",
+      "official": "But nobody's askin' me to kill her. All my guy wants is for me to bundle her up and ship her over."
+     },
+     {
+      "line": "依頼主に渡すよう言われとんねん。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "佐川裏切ってワシと組めば、とりあえずマコトちゃんを殺すハメにはならんやろう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "佐川裏切ってワシと組めば、とりあえず"
+     },
+     {
+      "line": "マコトちゃんを殺すハメにはならんやろう？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:72",
+    "word": "ガラ",
+    "reading": "ガラ",
+    "line": "でもワシは、殺しやなくて、ガラ押さえて",
+    "target": "ガラ",
+    "untaught": [
+     "ぶち当たん",
+     "依頼主",
+     "局面"
+    ],
+    "taught_in": {
+     "ぶち当たん": 50,
+     "依頼主": null,
+     "局面": 49
+    },
+    "key": "7e8ff5c72ae5"
+   }
+  ]
+ },
+ {
+  "box": "013313da#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もし俺の目的がマコトを殺さんことやったとしたら、そのまま大人しく日侠連に預けとくわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もし俺の目的がマコトを殺さんことやったとしたら、"
+     },
+     {
+      "line": "そのまま大人しく日侠連に預けとくわ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやけど、マコトはもう十分過ぎるほど裏社会の食い物にされてきた。両目まで見えへんようになってな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど、マコトはもう十分過ぎるほど"
+     },
+     {
+      "line": "裏社会の食い物にされてきた。"
+     },
+     {
+      "line": "両目まで見えへんようになってな……",
+      "literal": "She even lost the sight in both her eyes...",
+      "official": "Took her goddamn sight away..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺はマコトを殺せへんかった……俺にはマコトを生かした責任があるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はマコトを殺せへんかった……"
+     },
+     {
+      "line": "俺にはマコトを生かした責任があるんや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:74",
+    "word": "両目",
+    "reading": "りょうめ",
+    "line": "両目まで見えへんようになってな……",
+    "target": "両目",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ec2e0994ee1f"
+   }
+  ]
+ },
+ {
+  "box": "013313da#61",
+  "context": [
+   {
+    "pos": -1,
+    "text": "椿園はなぁ、それはそれは歴史ある料亭街の通称や。日侠連はそん中の“弁天屋”って店にアジト構えとる。マコトちゃんもそこに囚われとるはずや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "椿園はなぁ、それはそれは歴史ある料亭街の通称や。",
+      "literal": "The Camellia Grove, see, is the nickname for a restaurant district with a long, long history.",
+      "official": "Nickname for an old dining and lodging district. Real traditional and historic."
+     },
+     {
+      "line": "日侠連はそん中の“弁天屋”って店にアジト"
+     },
+     {
+      "line": "構えとる。マコトちゃんもそこに囚われとるはずや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "料亭街……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "料亭街……？",
+      "literal": "A district of traditional restaurants...?",
+      "official": "Some inn?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ガイドブックに載っとるようなとこちゃうで。百聞は一見にしかずや……　案内したる。ついでに一緒に暴れたる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ガイドブックに載っとるようなとこちゃうで。"
+     },
+     {
+      "line": "百聞は一見にしかずや……　案内したる。",
+      "literal": "Seeing it once beats hearing about it a hundred times... I'll take you there.",
+      "official": "...You'll get it when you see the place. I'll take ya."
+     },
+     {
+      "line": "ついでに一緒に暴れたる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:75",
+    "word": "料亭",
+    "reading": "りょうてい",
+    "line": "料亭街……？",
+    "target": "料亭",
+    "untaught": [
+     "囚われ",
+     "歴史",
+     "百聞"
+    ],
+    "taught_in": {
+     "囚われ": null,
+     "歴史": 10,
+     "百聞": 49
+    },
+    "key": "4dd36bb66ae8"
+   }
+  ]
+ },
+ {
+  "box": "013313da#65",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんな話は、日侠連からマコトちゃん取り返した後や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな話は、日侠連からマコトちゃん"
+     },
+     {
+      "line": "取り返した後や。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さぁ、真島君と一緒に大暴れや！　楽しなるでぇ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さぁ、真島君と一緒に大暴れや！　楽しなるでぇ！",
+      "literal": "Alright, time to go on a rampage with Majima-kun! This is gonna be fun!",
+      "official": "Shit, I get to beat some ass with Majima-kun! How fuckin' exciting is that!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "わしらみたいな仕事しとるとなぁ、安全なねぐらがよう見つからんのや。あんたもそうちゃうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わしらみたいな仕事しとるとなぁ、"
+     },
+     {
+      "line": "安全なねぐらがよう見つからんのや。"
+     },
+     {
+      "line": "あんたもそうちゃうか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:76",
+    "word": "大暴れ",
+    "reading": "おおあばれ",
+    "line": "さぁ、真島君と一緒に大暴れや！　楽しなるでぇ！",
+    "target": "大暴れ",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 207
+    },
+    "key": "514ef5b23aaf"
+   }
+  ]
+ },
+ {
+  "box": "013313da#68",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやけど、ここは御上に守られた日本一安全なねぐらや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど、ここは御上に守られた",
+      "literal": "But this place is protected by the government...",
+      "official": "Well, you're lookin' at the safest safehouse in Japan. Best security the taxpayers can buy."
+     },
+     {
+      "line": "日本一安全なねぐらや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "こないな連中に囲まれて安全やと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こないな連中に囲まれて安全やと？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:77",
+    "word": "御上",
+    "reading": "おかみ",
+    "line": "せやけど、ここは御上に守られた",
+    "target": "御上",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6452c6ec81da"
+   }
+  ]
+ },
+ {
+  "box": "013313da#71",
+  "context": [
+   {
+    "pos": -1,
+    "text": "拳ひとつでワシのタマ取ろうっちゅうような人間はおらん。たいていは、刃物や飛び道具使ってきよる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "拳ひとつでワシのタマ取ろうっちゅうような"
+     },
+     {
+      "line": "人間はおらん。"
+     },
+     {
+      "line": "たいていは、刃物や飛び道具使ってきよる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ここやったらそないなモン持ち込めへんからな。ここはホンマに熟睡できる我が家やぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ここやったらそないなモン持ち込めへんからな。",
+      "literal": "In here, nobody can bring that kind of stuff in.",
+      "official": "Can't get behind bars with those toys though."
+     },
+     {
+      "line": "ここはホンマに熟睡できる我が家やぁ。",
+      "literal": "This place is a home where I can truly sleep soundly.",
+      "official": "I sleep like a baby in here. Home, sweet home."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "西谷……　マコトをさらった第三の勢力は何者や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷……　マコトをさらった第三の勢力は何者や？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:78",
+    "word": "持ち込む",
+    "reading": "もちこむ",
+    "line": "ここやったらそないなモン持ち込めへんからな。",
+    "target": "持ち込めへん",
+    "untaught": [
+     "我が家",
+     "熟睡"
+    ],
+    "taught_in": {
+     "我が家": 49,
+     "熟睡": 48
+    },
+    "key": "9c771ace706a"
+   },
+   {
+    "id": "11:128",
+    "word": "熟睡",
+    "reading": "じゅくすい",
+    "line": "ここはホンマに熟睡できる我が家やぁ。",
+    "target": "熟睡",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ecb4686b2cc8"
+   },
+   {
+    "id": "11:129",
+    "word": "我が家",
+    "reading": "わがや",
+    "line": "ここはホンマに熟睡できる我が家やぁ。",
+    "target": "我が家",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0676d10cd423"
+   }
+  ]
+ },
+ {
+  "box": "013313da#73",
+  "context": [
+   {
+    "pos": -1,
+    "text": "西谷……　マコトをさらった第三の勢力は何者や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷……　マコトをさらった第三の勢力は何者や？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうやなぁ。真島君は知りたいわなぁ。佐川のオッサンには、到底調べ上げれん相手やもんな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうやなぁ。真島君は知りたいわなぁ。"
+     },
+     {
+      "line": "佐川のオッサンには、"
+     },
+     {
+      "line": "到底調べ上げれん相手やもんな……",
+      "literal": "They're not the kind of people you could ever dig up the truth on...",
+      "official": "they ain't the sorta guys yer pal Sagawa could pin down in a million years."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "教えてあげよかなぁ～。けど、どないしょうかなぁ～。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "教えてあげよかなぁ～。"
+     },
+     {
+      "line": "けど、どないしょうかなぁ～。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:79",
+    "word": "到底",
+    "reading": "とうてい",
+    "line": "到底調べ上げれん相手やもんな……",
+    "target": "到底",
+    "untaught": [],
+    "taught_in": {},
+    "key": "48197fea66ee"
+   }
+  ]
+ },
+ {
+  "box": "013313da#81",
+  "context": [
+   {
+    "pos": -1,
+    "text": "変わった奴やのう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "変わった奴やのう……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お望み通り、とことんしばき倒したるわ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お望み通り、とことんしばき倒したるわ!!",
+      "literal": "Just like you wanted, I'm gonna beat you down for good!!",
+      "official": "Guess you're in luck. I'll smack you down till you stay there!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:80",
+    "word": "しばく",
+    "reading": "しばく",
+    "line": "お望み通り、とことんしばき倒したるわ!!",
+    "target": "しばき",
+    "untaught": [],
+    "taught_in": {},
+    "key": "620b68c6ba1b"
+   }
+  ]
+ },
+ {
+  "box": "013313ba#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ふーん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふーん……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何でどいつもこいつもあの女のことを狙っとんのや!?あいつは、売春の元締めなんかしとらん！あないな小娘に一体何の価値があんのや!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何でどいつもこいつもあの女のことを狙っとんのや!?"
+     },
+     {
+      "line": "あいつは、売春の元締めなんかしとらん！"
+     },
+     {
+      "line": "あないな小娘に一体何の価値があんのや!?",
+      "literal": "What the hell is a little girl like that even worth!?",
+      "official": "What value's one lady got to these guys?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "知りたい？　教えたくても、教えらんないな。……俺だって知らねえんだからよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "知りたい？　教えたくても、教えらんないな。"
+     },
+     {
+      "line": "……俺だって知らねえんだからよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:81",
+    "word": "小娘",
+    "reading": "こむすめ",
+    "line": "あないな小娘に一体何の価値があんのや!?",
+    "target": "小娘",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ded06de432ca"
+   }
+  ]
+ },
+ {
+  "box": "013313cf#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "罪人同士で死刑を執行させ合うてるわけか……ゲスいのう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "罪人同士で死刑を執行させ合うてるわけか……",
+      "literal": "So you've got criminals carrying out each other's death sentences...",
+      "official": "So you're just lettin' convicts carry out each other's death sentences. Real classy."
+     },
+     {
+      "line": "ゲスいのう。",
+      "literal": "That's low.",
+      "official": "So you're just lettin' convicts carry out each other's death sentences. Real classy."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "罪の償いと、世の平和の為や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "罪の償いと、世の平和の為や。",
+      "literal": "It's for atoning for their sins, and for peace in the world.",
+      "official": "All in the name of atonement and world peace, kid."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほな、この観客はなんやねん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほな、この観客はなんやねん？",
+      "literal": "Then what's with this audience?",
+      "official": "And how does the audience factor into that?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:84",
+    "word": "世",
+    "reading": "よ",
+    "line": "罪の償いと、世の平和の為や。",
+    "target": "世",
+    "untaught": [
+     "執行",
+     "死刑",
+     "罪人"
+    ],
+    "taught_in": {
+     "執行": 30,
+     "死刑": null,
+     "罪人": 21
+    },
+    "key": "6e38f7d533ed"
+   }
+  ]
+ },
+ {
+  "box": "013313da#60",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ワケあって蒼天堀の外はあまり行かれへんのや……で、何や？　その椿園っちゅうのは。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワケあって蒼天堀の外はあまり行かれへんのや……"
+     },
+     {
+      "line": "で、何や？　その椿園っちゅうのは。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "椿園はなぁ、それはそれは歴史ある料亭街の通称や。日侠連はそん中の“弁天屋”って店にアジト構えとる。マコトちゃんもそこに囚われとるはずや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "椿園はなぁ、それはそれは歴史ある料亭街の通称や。",
+      "literal": "The Camellia Grove, see, is the nickname for a restaurant district with a long, long history.",
+      "official": "Nickname for an old dining and lodging district. Real traditional and historic."
+     },
+     {
+      "line": "日侠連はそん中の“弁天屋”って店にアジト"
+     },
+     {
+      "line": "構えとる。マコトちゃんもそこに囚われとるはずや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "料亭街……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "料亭街……？",
+      "literal": "A district of traditional restaurants...?",
+      "official": "Some inn?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:86",
+    "word": "歴史",
+    "reading": "れきし",
+    "line": "椿園はなぁ、それはそれは歴史ある料亭街の通称や。",
+    "target": "歴史",
+    "untaught": [
+     "囚われ"
+    ],
+    "taught_in": {
+     "囚われ": null
+    },
+    "key": "e89833f7636d"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "むごい話やな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "むごい話やな……",
+      "literal": "That's a cruel story...",
+      "official": "Talk about a kick in the dick..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "１年かかってようやく犯人を突き止めたが……親父さんは一層どん底に落ちた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "１年かかってようやく犯人を突き止めたが……"
+     },
+     {
+      "line": "親父さんは一層どん底に落ちた。",
+      "literal": "The father sank even further into the depths of despair.",
+      "official": "it only wound up bringin' the girl's dad lower."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何でや……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何でや……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:91",
+    "word": "一層",
+    "reading": "いっそう",
+    "line": "親父さんは一層どん底に落ちた。",
+    "target": "一層",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b4c830d6e168"
+   },
+   {
+    "id": "11:92",
+    "word": "どん底",
+    "reading": "どんぞこ",
+    "line": "親父さんは一層どん底に落ちた。",
+    "target": "どん底",
+    "untaught": [],
+    "taught_in": {},
+    "key": "15170a3443b1"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺はダチやあらへん。西谷の敵や。バリバリの敵や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はダチやあらへん。西谷の敵や。バリバリの敵や。",
+      "literal": "I ain't his buddy. I'm Nishitani's enemy. His hardcore enemy.",
+      "official": "I ain't his friend. Nishitani's an enemy. And an asshole."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "敵と名乗る奴をワザワザ引き合わせると思うかぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "敵と名乗る奴をワザワザ引き合わせると思うかぁ？",
+      "literal": "You think I'd go out of my way to introduce him to a guy who calls himself his enemy?",
+      "official": "And you think I'm bringin' somebody who says they're his enemy in to see him?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ダチって嘘ついたとこで、アンタは見破るやろ？西谷は用心深い奴や。嘘も見破れん刑事を窓口にするはずがない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ダチって嘘ついたとこで、アンタは見破るやろ？",
+      "literal": "Even if I lied and said I was his buddy, you'd see right through it, right?",
+      "official": "You prefer I say we're best friends when you know I'm lyin'?"
+     },
+     {
+      "line": "西谷は用心深い奴や。"
+     },
+     {
+      "line": "嘘も見破れん刑事を窓口にするはずがない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:95",
+    "word": "名乗る",
+    "reading": "なのる",
+    "line": "敵と名乗る奴をワザワザ引き合わせると思うかぁ？",
+    "target": "名乗る",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5d396cb0e121"
+   }
+  ]
+ },
+ {
+  "box": "013313cf#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "この強さは本物だ！　真島吾朗、２連勝!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この強さは本物だ！　真島吾朗、２連勝!!",
+      "literal": "This strength is the real deal! Goro Majima, two wins in a row!!",
+      "official": "The magic is real, people! Goro Majima wins again!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まさかの展開に、会場は興奮のるつぼと化しています！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさかの展開に、会場は興奮のるつぼと",
+      "literal": "With this unbelievable turn of events, the arena has become a cauldron of excitement",
+      "official": "I don't think anybody saw this coming, and the crowd is throbbing with excitement!"
+     },
+     {
+      "line": "化しています！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……しかし、謎のルーキーの快進撃も、残念ながらここまでかも知れません。そう、次の試合では、遂にあの男が登場です!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……しかし、謎のルーキーの快進撃も、",
+      "literal": "...However, even the mysterious rookie's winning streak",
+      "official": "...But I'm afraid our mysterious rookie rumbler's streak may be at its end."
+     },
+     {
+      "line": "残念ながらここまでかも知れません。"
+     },
+     {
+      "line": "そう、次の試合では、遂にあの男が登場です!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:97",
+    "word": "まさか",
+    "reading": "まさか",
+    "line": "まさかの展開に、会場は興奮のるつぼと",
+    "target": "まさか",
+    "untaught": [
+     "しかし",
+     "ルーキー",
+     "化し",
+     "快進撃"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "ルーキー": 3,
+     "化し": null,
+     "快進撃": 4
+    },
+    "key": "b4ccfd4a4c44"
+   },
+   {
+    "id": "11:98",
+    "word": "興奮",
+    "reading": "こうふん",
+    "line": "まさかの展開に、会場は興奮のるつぼと",
+    "target": "興奮",
+    "untaught": [
+     "しかし",
+     "ルーキー",
+     "化し",
+     "快進撃"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "ルーキー": 2,
+     "化し": null,
+     "快進撃": 3
+    },
+    "key": "da96c1670541"
+   },
+   {
+    "id": "11:99",
+    "word": "るつぼ",
+    "reading": "るつぼ",
+    "line": "まさかの展開に、会場は興奮のるつぼと",
+    "target": "るつぼ",
+    "untaught": [
+     "しかし",
+     "ルーキー",
+     "化し",
+     "快進撃"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "ルーキー": 1,
+     "化し": null,
+     "快進撃": 2
+    },
+    "key": "8eacd005031e"
+   }
+  ]
+ },
+ {
+  "box": "013313cf#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まさかの展開に、会場は興奮のるつぼと化しています！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まさかの展開に、会場は興奮のるつぼと",
+      "literal": "With this unbelievable turn of events, the arena has become a cauldron of excitement",
+      "official": "I don't think anybody saw this coming, and the crowd is throbbing with excitement!"
+     },
+     {
+      "line": "化しています！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……しかし、謎のルーキーの快進撃も、残念ながらここまでかも知れません。そう、次の試合では、遂にあの男が登場です!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……しかし、謎のルーキーの快進撃も、",
+      "literal": "...However, even the mysterious rookie's winning streak",
+      "official": "...But I'm afraid our mysterious rookie rumbler's streak may be at its end."
+     },
+     {
+      "line": "残念ながらここまでかも知れません。"
+     },
+     {
+      "line": "そう、次の試合では、遂にあの男が登場です!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "リング上の撲殺数世界一、法では裁けない悪魔の拳！デッド・バンチャー!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "リング上の撲殺数世界一、法では裁けない悪魔の拳！",
+      "literal": "The world's top record for beating men to death in the ring, the devil's fist the law can't judge!",
+      "official": "He's the world champion of \"accidental\" in-fight deaths, the reaper of the ring, immune from the law... Dead Puncher!"
+     },
+     {
+      "line": "デッド・バンチャー!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:100",
+    "word": "ルーキー",
+    "reading": "ルーキー",
+    "line": "……しかし、謎のルーキーの快進撃も、",
+    "target": "ルーキー",
+    "untaught": [
+     "デッド",
+     "バン",
+     "化し",
+     "悪魔",
+     "撲殺"
+    ],
+    "taught_in": {
+     "デッド": null,
+     "バン": null,
+     "化し": null,
+     "悪魔": 3,
+     "撲殺": 2
+    },
+    "key": "c06b95b6b4ab"
+   },
+   {
+    "id": "11:101",
+    "word": "快進撃",
+    "reading": "かいしんげき",
+    "line": "……しかし、謎のルーキーの快進撃も、",
+    "target": "快進撃",
+    "untaught": [
+     "デッド",
+     "バン",
+     "化し",
+     "悪魔",
+     "撲殺"
+    ],
+    "taught_in": {
+     "デッド": null,
+     "バン": null,
+     "化し": null,
+     "悪魔": 2,
+     "撲殺": 1
+    },
+    "key": "51facd2bb4c1"
+   }
+  ]
+ },
+ {
+  "box": "013313cf#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……しかし、謎のルーキーの快進撃も、残念ながらここまでかも知れません。そう、次の試合では、遂にあの男が登場です!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……しかし、謎のルーキーの快進撃も、",
+      "literal": "...However, even the mysterious rookie's winning streak",
+      "official": "...But I'm afraid our mysterious rookie rumbler's streak may be at its end."
+     },
+     {
+      "line": "残念ながらここまでかも知れません。"
+     },
+     {
+      "line": "そう、次の試合では、遂にあの男が登場です!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "リング上の撲殺数世界一、法では裁けない悪魔の拳！デッド・バンチャー!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "リング上の撲殺数世界一、法では裁けない悪魔の拳！",
+      "literal": "The world's top record for beating men to death in the ring, the devil's fist the law can't judge!",
+      "official": "He's the world champion of \"accidental\" in-fight deaths, the reaper of the ring, immune from the law... Dead Puncher!"
+     },
+     {
+      "line": "デッド・バンチャー!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "さぁ、三途の川を渡ることになるのは一体どちらだ!?時間無制限、ルールなし！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さぁ、三途の川を渡ることになるのは一体どちらだ!?"
+     },
+     {
+      "line": "時間無制限、ルールなし！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:102",
+    "word": "撲殺",
+    "reading": "ぼくさつ",
+    "line": "リング上の撲殺数世界一、法では裁けない悪魔の拳！",
+    "target": "撲殺",
+    "untaught": [
+     "しかし",
+     "デッド",
+     "バン"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "デッド": null,
+     "バン": null
+    },
+    "key": "8953fc8673cd"
+   },
+   {
+    "id": "11:103",
+    "word": "悪魔",
+    "reading": "あくま",
+    "line": "リング上の撲殺数世界一、法では裁けない悪魔の拳！",
+    "target": "悪魔",
+    "untaught": [
+     "しかし",
+     "デッド",
+     "バン"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "デッド": null,
+     "バン": null
+    },
+    "key": "a8ebb2dd8b75"
+   }
+  ]
+ },
+ {
+  "box": "013313cf#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さぁ、三途の川を渡ることになるのは一体どちらだ!?時間無制限、ルールなし！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さぁ、三途の川を渡ることになるのは一体どちらだ!?"
+     },
+     {
+      "line": "時間無制限、ルールなし！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なぁ～んとぉお!!突然現れた隻眼の罪人・真島吾朗がデビュー戦でまさかの大勝利だぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なぁ～んとぉお!!"
+     },
+     {
+      "line": "突然現れた隻眼の罪人・真島吾朗が",
+      "literal": "The one-eyed convict who suddenly appeared, Goro Majima,",
+      "official": "The one-eyed monster, Goro Majima, appears out of nowhere with a resounding win in his debut match!"
+     },
+     {
+      "line": "デビュー戦でまさかの大勝利だぁ!!",
+      "literal": "has pulled off a shocking huge victory in his debut match!!",
+      "official": "WHAT AN UPSET! The one-eyed monster, Goro Majima, appears out of nowhere with a resounding win in his debut match!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "これは次の試合にも期待がかかります！……それでは早速参りましょう。次に登場するのはこの男!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これは次の試合にも期待がかかります！"
+     },
+     {
+      "line": "……それでは早速参りましょう。",
+      "literal": "...Well then, let's get right to it.",
+      "official": "Let's get right to it, folks."
+     },
+     {
+      "line": "次に登場するのはこの男!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:104",
+    "word": "突然",
+    "reading": "とつぜん",
+    "line": "突然現れた隻眼の罪人・真島吾朗が",
+    "target": "突然",
+    "untaught": [
+     "デビュー戦"
+    ],
+    "taught_in": {
+     "デビュー戦": 3
+    },
+    "key": "1936179f785c"
+   },
+   {
+    "id": "11:105",
+    "word": "隻眼",
+    "reading": "せきがん",
+    "line": "突然現れた隻眼の罪人・真島吾朗が",
+    "target": "隻眼",
+    "untaught": [
+     "デビュー戦"
+    ],
+    "taught_in": {
+     "デビュー戦": 2
+    },
+    "key": "e147ba79ff4c"
+   },
+   {
+    "id": "11:106",
+    "word": "罪人",
+    "reading": "ざいにん",
+    "line": "突然現れた隻眼の罪人・真島吾朗が",
+    "target": "罪人",
+    "untaught": [
+     "デビュー戦"
+    ],
+    "taught_in": {
+     "デビュー戦": 1
+    },
+    "key": "9286e06a8578"
+   },
+   {
+    "id": "11:107",
+    "word": "デビュー戦",
+    "reading": "でびゅーせん",
+    "line": "デビュー戦でまさかの大勝利だぁ!!",
+    "target": "デビュー戦",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6f010ce167d7"
+   }
+  ]
+ },
+ {
+  "box": "013313cf#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "これは次の試合にも期待がかかります！……それでは早速参りましょう。次に登場するのはこの男!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これは次の試合にも期待がかかります！"
+     },
+     {
+      "line": "……それでは早速参りましょう。",
+      "literal": "...Well then, let's get right to it.",
+      "official": "Let's get right to it, folks."
+     },
+     {
+      "line": "次に登場するのはこの男!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "患者を自然死に見せかけ殺していった快楽殺人医、ドクター・キリヒト!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "患者を自然死に見せかけ殺していった快楽殺人医、",
+      "literal": "The pleasure-killing doctor who murdered his patients and made it look like natural death,",
+      "official": "The pleasure-killing practitioner who passed his patients' deaths off as natural causes... Doctor Kirihitoooo!"
+     },
+     {
+      "line": "ドクター・キリヒト!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "真島吾朗、果たして２連勝なるか!?さぁ、時間無制限、ルールなし！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島吾朗、果たして２連勝なるか!?",
+      "literal": "Will Goro Majima really make it two wins in a row!?",
+      "official": "Can Goro Majima manage an encore victory!?"
+     },
+     {
+      "line": "さぁ、時間無制限、ルールなし！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:108",
+    "word": "自然死",
+    "reading": "しぜんし",
+    "line": "患者を自然死に見せかけ殺していった快楽殺人医、",
+    "target": "自然死",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9082d811c6d4"
+   },
+   {
+    "id": "11:109",
+    "word": "見せかける",
+    "reading": "みせかける",
+    "line": "患者を自然死に見せかけ殺していった快楽殺人医、",
+    "target": "見せかけ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "adc77a3bb7bd"
+   },
+   {
+    "id": "11:110",
+    "word": "快楽殺人",
+    "reading": "かいらくさつじん",
+    "line": "患者を自然死に見せかけ殺していった快楽殺人医、",
+    "target": "快楽殺人",
+    "untaught": [],
+    "taught_in": {},
+    "key": "075c62d3fcb9"
+   }
+  ]
+ }
+]

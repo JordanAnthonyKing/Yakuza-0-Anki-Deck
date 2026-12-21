@@ -1,0 +1,2027 @@
+[
+ {
+  "box": "013312c2#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい、どういうことや真島。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、どういうことや真島。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さっきの電話の男……　多分あいつは、俺が捨てたもんを拾ったんや……　公園のゴミ箱から。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっきの電話の男……　多分あいつは、"
+     },
+     {
+      "line": "俺が捨てたもんを拾ったんや……　公園のゴミ箱から。",
+      "literal": "He picked up what I threw away... from the trash can in the park.",
+      "official": "He musta picked it up after I threw it out. Pulled it from the park trash can."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:0",
+    "word": "ゴミ箱",
+    "reading": "ごみばこ",
+    "line": "俺が捨てたもんを拾ったんや……　公園のゴミ箱から。",
+    "target": "ゴミ箱",
+    "untaught": [],
+    "taught_in": {},
+    "key": "affb584dd4e0"
+   }
+  ]
+ },
+ {
+  "box": "013312c2#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺があんたから取ったほぐし快館の制服……身代わりにするつもりやった女の写真。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺があんたから取ったほぐし快館の制服……",
+      "literal": "The Hogushi Kaikan uniform I took from you...",
+      "official": "The Hogushi Kaikan uniform I got from you..."
+     },
+     {
+      "line": "身代わりにするつもりやった女の写真。",
+      "literal": "...and the photos of the woman I was going to use as a stand-in.",
+      "official": "and the photos of the girl."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺がそれ捨てたとこ……その男はどっからか見てたっちゅうことや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺がそれ捨てたとこ……"
+     },
+     {
+      "line": "その男はどっからか見てたっちゅうことや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:1",
+    "word": "制服",
+    "reading": "せいふく",
+    "line": "俺があんたから取ったほぐし快館の制服……",
+    "target": "制服",
+    "untaught": [
+     "身代わり"
+    ],
+    "taught_in": {
+     "身代わり": 1
+    },
+    "key": "f378a6db5c31"
+   },
+   {
+    "id": "8:2",
+    "word": "身代わり",
+    "reading": "みがわり",
+    "line": "身代わりにするつもりやった女の写真。",
+    "target": "身代わり",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3467109f9dcd"
+   }
+  ]
+ },
+ {
+  "box": "013312c2#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "けど何モンなんや？……もしかして、お前の雇い主とちゃうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど何モンなんや？"
+     },
+     {
+      "line": "……もしかして、お前の雇い主とちゃうか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ちゃう。……俺の雇い主やったら、本人が電話してくる。……電話の男は別口や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちゃう。"
+     },
+     {
+      "line": "……俺の雇い主やったら、本人が電話してくる。"
+     },
+     {
+      "line": "……電話の男は別口や。",
+      "literal": "...The guy on the phone is someone else entirely.",
+      "official": "This guy was someone else."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けど俺が……　マコトの殺し命じられとんのは承知しとる口ぶりやった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど俺が……　マコトの殺し命じられとんのは",
+      "literal": "But he knew that I'd been ordered to kill Makoto...",
+      "official": "Though from the way he talked, he knew I'd been ordered to kill Makoto."
+     },
+     {
+      "line": "承知しとる口ぶりやった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:3",
+    "word": "別口",
+    "reading": "べつくち",
+    "line": "……電話の男は別口や。",
+    "target": "別口",
+    "untaught": [
+     "ンな",
+     "命じ"
+    ],
+    "taught_in": {
+     "ンな": null,
+     "命じ": 1
+    },
+    "key": "7670bca67ad1"
+   }
+  ]
+ },
+ {
+  "box": "013312c2#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ちゃう。……俺の雇い主やったら、本人が電話してくる。……電話の男は別口や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちゃう。"
+     },
+     {
+      "line": "……俺の雇い主やったら、本人が電話してくる。"
+     },
+     {
+      "line": "……電話の男は別口や。",
+      "literal": "...The guy on the phone is someone else entirely.",
+      "official": "This guy was someone else."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けど俺が……　マコトの殺し命じられとんのは承知しとる口ぶりやった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど俺が……　マコトの殺し命じられとんのは",
+      "literal": "But he knew that I'd been ordered to kill Makoto...",
+      "official": "Though from the way he talked, he knew I'd been ordered to kill Makoto."
+     },
+     {
+      "line": "承知しとる口ぶりやった。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "となると……　前にここにきたヤクザどもか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "となると……　前にここにきたヤクザどもか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:4",
+    "word": "命じる",
+    "reading": "めいじる",
+    "line": "けど俺が……　マコトの殺し命じられとんのは",
+    "target": "命じられとん",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dea0750040f6"
+   }
+  ]
+ },
+ {
+  "box": "013312c2#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……これ以上、うろちょろされたら目障りやからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……これ以上、うろちょろされたら目障りやからな。",
+      "literal": "...If he keeps sniffing around any longer, he'll just be an eyesore.",
+      "official": "Better than having him sneakin' around me."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それに……　やつに聞けばあの娘が方々から狙われとるワケもわかるはずや。そろそろケリつけたる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに……　やつに聞けばあの娘が"
+     },
+     {
+      "line": "方々から狙われとるワケもわかるはずや。",
+      "literal": "So he should know why she's being targeted from all sides.",
+      "official": "Besides, he's gotta know the reason why everybody's after her."
+     },
+     {
+      "line": "そろそろケリつけたる。",
+      "literal": "It's about time I settled this.",
+      "official": "I'm way past ready to get that nailed down."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:5",
+    "word": "方々",
+    "reading": "かたがた",
+    "line": "方々から狙われとるワケもわかるはずや。",
+    "target": "方々",
+    "untaught": [
+     "うろちょろ",
+     "ケリ",
+     "目障り"
+    ],
+    "taught_in": {
+     "うろちょろ": 52,
+     "ケリ": 1,
+     "目障り": 53
+    },
+    "key": "defcfd1589b6"
+   },
+   {
+    "id": "8:6",
+    "word": "ケリ",
+    "reading": "けり",
+    "line": "そろそろケリつけたる。",
+    "target": "ケリ",
+    "untaught": [
+     "うろちょろ",
+     "目障り"
+    ],
+    "taught_in": {
+     "うろちょろ": 51,
+     "目障り": 52
+    },
+    "key": "b8c07f2ca80d"
+   }
+  ]
+ },
+ {
+  "box": "013312c5#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "クソッ、待ちぶせされとったか……そんなら全員片付けるまでや！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（クソッ、待ちぶせされとったか……",
+      "literal": "Damn, they were lying in wait for me...",
+      "official": "(Shit, an ambush...)"
+     },
+     {
+      "line": "そんなら全員片付けるまでや！）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……お前ら、佐川に伝えろや。俺らは、この街を出るで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お前ら、佐川に伝えろや。"
+     },
+     {
+      "line": "俺らは、この街を出るで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:7",
+    "word": "待ちぶせ",
+    "reading": "まちぶせ",
+    "line": "クソッ、待ちぶせされとったか……",
+    "target": "待ちぶせ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4ddebca0c9ff"
+   }
+  ]
+ },
+ {
+  "box": "013312c5#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前……　雀荘の闇医者か。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前……　雀荘の闇医者か。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "李さん、どこにいる!?　私、李さんに急ぎの用ある！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "李さん、どこにいる!?　私、李さんに急ぎの用ある！",
+      "literal": "Where is Lee-san!? I have urgent business with Lee-san!",
+      "official": "Where Lee-san now!? I must see Lee-san right away!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "急ぎの用？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "急ぎの用？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:8",
+    "word": "急ぎ",
+    "reading": "いそぎ",
+    "line": "李さん、どこにいる!?　私、李さんに急ぎの用ある！",
+    "target": "急ぎ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d796f7d641f2"
+   }
+  ]
+ },
+ {
+  "box": "013312c5#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "急ぎの用？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "急ぎの用？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "薬届けたい。李さん、痛み止めの薬きれる。取りにくるって言ったのに、全然来ないよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "薬届けたい。李さん、痛み止めの薬きれる。",
+      "literal": "I want to deliver his medicine. Lee-san's painkillers are running out.",
+      "official": "He need drugs. Lee-san run out of painkiller soon."
+     },
+     {
+      "line": "取りにくるって言ったのに、全然来ないよ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……あんた、李と会う約束してたっちゅうことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……あんた、李と会う約束してたっちゅうことか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:9",
+    "word": "痛み止め",
+    "reading": "いたみどめ",
+    "line": "薬届けたい。李さん、痛み止めの薬きれる。",
+    "target": "痛み止め",
+    "untaught": [],
+    "taught_in": {},
+    "key": "96c0bd8439e2"
+   }
+  ]
+ },
+ {
+  "box": "013312c5#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その節はお世話になりました。……お店ん中に、うちの組長がお邪魔しとります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その節はお世話になりました。",
+      "literal": "Thank you for everything that time.",
+      "official": "The last couple times have been a real pleasure..."
+     },
+     {
+      "line": "……お店ん中に、うちの組長がお邪魔しとります。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "組長……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組長……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:10",
+    "word": "その節",
+    "reading": "そのせつ",
+    "line": "その節はお世話になりました。",
+    "target": "その節",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4c8711f25b4e"
+   }
+  ]
+ },
+ {
+  "box": "013312c5#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "組長……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組長……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ええ。……さきほど組長からお電話差し上げたかと。マキムラマコトの死体、お受け取りになられましたよね？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。……さきほど組長からお電話差し上げたかと。",
+      "literal": "Yes... I believe the boss gave you a call a little while ago.",
+      "official": "Yes. I believe you received a phone call from him?"
+     },
+     {
+      "line": "マキムラマコトの死体、お受け取りに",
+      "literal": "About receiving Makoto Makimura's corpse...",
+      "official": "And the gift of Makoto Makimura's dead body."
+     },
+     {
+      "line": "なられましたよね？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうぞ……　親父が待ってますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうぞ……　親父が待ってますから。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:11",
+    "word": "差し上げる",
+    "reading": "さしあげる",
+    "line": "ええ。……さきほど組長からお電話差し上げたかと。",
+    "target": "差し上げた",
+    "untaught": [
+     "受け取り"
+    ],
+    "taught_in": {
+     "受け取り": 1
+    },
+    "key": "2698330cdd5d"
+   },
+   {
+    "id": "8:12",
+    "word": "受け取り",
+    "reading": "うけとり",
+    "line": "マキムラマコトの死体、お受け取りに",
+    "target": "受け取り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "55ab4e906831"
+   }
+  ]
+ },
+ {
+  "box": "013312c5#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうぞ……　親父が待ってますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうぞ……　親父が待ってますから。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……電話の男がグランドにおるはずや。そのツラ、拝ませてもらおうやないか……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……電話の男がグランドにおるはずや。"
+     },
+     {
+      "line": "そのツラ、拝ませてもらおうやないか……！）",
+      "literal": "I'm gonna get a good look at that face of his...!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:13",
+    "word": "拝む",
+    "reading": "おがむ",
+    "line": "そのツラ、拝ませてもらおうやないか……！",
+    "target": "拝ませてもらおう",
+    "untaught": [
+     "グランド"
+    ],
+    "taught_in": {
+     "グランド": null
+    },
+    "key": "f7d9efb837c7"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いつから、ここに……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いつから、ここに……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "サツが店に入ったすぐ後だ。……にしても、ずいぶん騒がしかったなあ。え？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "サツが店に入ったすぐ後だ。"
+     },
+     {
+      "line": "……にしても、ずいぶん騒がしかったなあ。え？",
+      "literal": "...Anyway, it sure was noisy down there, huh?",
+      "official": "Pretty wild scene down there on the floor, eh?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それより真島ちゃんよぉ……お前、仕事終えたら電話しろっつったろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それより真島ちゃんよぉ……"
+     },
+     {
+      "line": "お前、仕事終えたら電話しろっつったろ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:14",
+    "word": "騒がしい",
+    "reading": "さわがしい",
+    "line": "……にしても、ずいぶん騒がしかったなあ。え？",
+    "target": "騒がしかった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a9d16531da4e"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "仕事……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "仕事……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マキムラマコトだ。殺ったんだろ？　ニュースで見たよ。蒼天堀に浮かべるなんて、ずいぶん派手じゃないの。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マキムラマコトだ。"
+     },
+     {
+      "line": "殺ったんだろ？　ニュースで見たよ。"
+     },
+     {
+      "line": "蒼天堀に浮かべるなんて、ずいぶん派手じゃないの。",
+      "literal": "Leaving her floating in Sotenbori — that's pretty flashy of you.",
+      "official": "Leaving her floating down Sotenbori, now that was a bold move."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何ですぐ連絡して来なかった？ホウレンソウはどうした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何ですぐ連絡して来なかった？"
+     },
+     {
+      "line": "ホウレンソウはどうした。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:15",
+    "word": "浮かべる",
+    "reading": "うかべる",
+    "line": "蒼天堀に浮かべるなんて、ずいぶん派手じゃないの。",
+    "target": "浮かべる",
+    "untaught": [
+     "ホウレンソウ"
+    ],
+    "taught_in": {
+     "ホウレンソウ": null
+    },
+    "key": "2d4c431b1506"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何ですぐ連絡して来なかった？ホウレンソウはどうした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何ですぐ連絡して来なかった？"
+     },
+     {
+      "line": "ホウレンソウはどうした。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "うっかりしてたんや。これから連絡するとこやった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うっかりしてたんや。これから連絡するとこやった。",
+      "literal": "It slipped my mind. I was just about to get in touch.",
+      "official": "Look, I forgot. Till just now--I came up here to call you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ふぅん……　うっかりねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふぅん……　うっかりねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:16",
+    "word": "うっかり",
+    "reading": "うっかり",
+    "line": "うっかりしてたんや。これから連絡するとこやった。",
+    "target": "うっかり",
+    "untaught": [
+     "ホウレンソウ"
+    ],
+    "taught_in": {
+     "ホウレンソウ": null
+    },
+    "key": "4fb9779f3aea"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ふぅん……　うっかりねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふぅん……　うっかりねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でも妙なんだよなぁ。例の女の死体……俺ぁ、なんか腑に落ちねんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも妙なんだよなぁ。例の女の死体……"
+     },
+     {
+      "line": "俺ぁ、なんか腑に落ちねんだよ。",
+      "literal": "Something about this just doesn't sit right with me.",
+      "official": "I just can't figure it out."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:17",
+    "word": "腑に落ちる",
+    "reading": "ふにおちる",
+    "line": "俺ぁ、なんか腑に落ちねんだよ。",
+    "target": "腑に落ちね",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e31459dc7c4f"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前さ……　なんでわざわざ死体の顔潰したの？そのくせ死体にゃ、女の働き先の服着せたままだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前さ……　なんでわざわざ死体の顔潰したの？",
+      "literal": "Say... why'd you go to the trouble of smashing the body's face?",
+      "official": "Why go through the trouble of smashing her face in?"
+     },
+     {
+      "line": "そのくせ死体にゃ、女の働き先の服着せたままだ。",
+      "literal": "And yet you left the body dressed in the clothes from the woman's workplace.",
+      "official": "And then you turn around and leave her in her uniform?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "死体の身元隠してえのか、隠したくねえのかよくわからねえじゃねえか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "死体の身元隠してえのか、隠したくねえのか",
+      "literal": "Do you want to hide the body's identity or not?",
+      "official": "Can't tell if you're trying to hide who she is or broadcast it."
+     },
+     {
+      "line": "よくわからねえじゃねえか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:18",
+    "word": "潰す",
+    "reading": "つぶす",
+    "line": "お前さ……　なんでわざわざ死体の顔潰したの？",
+    "target": "潰した",
+    "untaught": [
+     "まま",
+     "働き",
+     "着せ",
+     "身元"
+    ],
+    "taught_in": {
+     "まま": null,
+     "働き": 41,
+     "着せ": 42,
+     "身元": 1
+    },
+    "key": "b51bfd2488bb"
+   },
+   {
+    "id": "8:62",
+    "word": "働き",
+    "reading": "はたらき",
+    "line": "そのくせ死体にゃ、女の働き先の服着せたままだ。",
+    "target": "働き",
+    "untaught": [],
+    "taught_in": {},
+    "key": "df399e1bc185"
+   },
+   {
+    "id": "8:63",
+    "word": "着せる",
+    "reading": "きせる",
+    "line": "そのくせ死体にゃ、女の働き先の服着せたままだ。",
+    "target": "着せた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ccad578bb978"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前さ……　なんでわざわざ死体の顔潰したの？そのくせ死体にゃ、女の働き先の服着せたままだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前さ……　なんでわざわざ死体の顔潰したの？",
+      "literal": "Say... why'd you go to the trouble of smashing the body's face?",
+      "official": "Why go through the trouble of smashing her face in?"
+     },
+     {
+      "line": "そのくせ死体にゃ、女の働き先の服着せたままだ。",
+      "literal": "And yet you left the body dressed in the clothes from the woman's workplace.",
+      "official": "And then you turn around and leave her in her uniform?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "死体の身元隠してえのか、隠したくねえのかよくわからねえじゃねえか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "死体の身元隠してえのか、隠したくねえのか",
+      "literal": "Do you want to hide the body's identity or not?",
+      "official": "Can't tell if you're trying to hide who she is or broadcast it."
+     },
+     {
+      "line": "よくわからねえじゃねえか。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "妙だよなぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "妙だよなぁ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:19",
+    "word": "身元",
+    "reading": "みもと",
+    "line": "死体の身元隠してえのか、隠したくねえのか",
+    "target": "身元",
+    "untaught": [
+     "まま",
+     "働き",
+     "着せ"
+    ],
+    "taught_in": {
+     "まま": null,
+     "働き": 40,
+     "着せ": 41
+    },
+    "key": "d5f547cdebec"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……人、殺したんは初めてやったんや。……自分でもよう覚えとらん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……人、殺したんは初めてやったんや。"
+     },
+     {
+      "line": "……自分でもよう覚えとらん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "気が動転してたって？……フン、ま、そういうこともあるのかな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "気が動転してたって？",
+      "literal": "You say you were shaken up?",
+      "official": "Still in shock?"
+     },
+     {
+      "line": "……フン、ま、そういうこともあるのかな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうでもええやろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうでもええやろ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:20",
+    "word": "動転",
+    "reading": "どうてん",
+    "line": "気が動転してたって？",
+    "target": "動転",
+    "untaught": [
+     "ま"
+    ],
+    "taught_in": {
+     "ま": null
+    },
+    "key": "dcf730fcc970"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……その前にもうひとつ聞きてえ。さっき店で暴れてた男……お前、あいつと何もめてたんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……その前にもうひとつ聞きてえ。"
+     },
+     {
+      "line": "さっき店で暴れてた男……"
+     },
+     {
+      "line": "お前、あいつと何もめてたんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あいつは……　西谷って男でな。あれでも俺と同じ……　近江連合の直参だ。鬼仁会ってな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あいつは……　西谷って男でな。"
+     },
+     {
+      "line": "あれでも俺と同じ……　近江連合の直参だ。",
+      "literal": "Believe it or not, he's just like me... a direct member of the Omi Alliance.",
+      "official": "You wouldn't know it to look at him, but he's Omi Alliance brass, same as me."
+     },
+     {
+      "line": "鬼仁会ってな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……近江連合の？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……近江連合の？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:21",
+    "word": "直参",
+    "reading": "じきさん",
+    "line": "あれでも俺と同じ……　近江連合の直参だ。",
+    "target": "直参",
+    "untaught": [
+     "鬼"
+    ],
+    "taught_in": {
+     "鬼": 886
+    },
+    "key": "335e1c09fa69"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。近江ん中にもいろいろあるがよ、鬼仁会は他の誰ともつるまねえ跳ねっかえりだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。近江ん中にもいろいろあるがよ、"
+     },
+     {
+      "line": "鬼仁会は他の誰ともつるまねえ跳ねっかえりだ。",
+      "literal": "The Kijin Clan are mavericks who don't team up with anyone.",
+      "official": "Omi's got all kinds, but even by that standard, the Kijin Clan are loose cannons. Not exactly team players."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どこの縄張りだろうと好き勝手やらかす。蒼天堀のトラブルメーカーってやつだ。……ま、俺は嫌いじゃねえよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どこの縄張りだろうと好き勝手やらかす。",
+      "literal": "They do whatever they please, no matter whose turf it is.",
+      "official": "They'll roll in on anybody's turf and do whatever they like."
+     },
+     {
+      "line": "蒼天堀のトラブルメーカーってやつだ。",
+      "literal": "They're what you'd call Sotenbori's troublemakers.",
+      "official": "Sotenbori's little band of troublemakers..."
+     },
+     {
+      "line": "……ま、俺は嫌いじゃねえよ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ただ、その鬼仁会が……なんでお前にちょっかい出してきてんだ？連中と何があった？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ、その鬼仁会が……"
+     },
+     {
+      "line": "なんでお前にちょっかい出してきてんだ？",
+      "literal": "Why have they been messing with you?",
+      "official": "Why's the Kijin Clan throwing down in your club?"
+     },
+     {
+      "line": "連中と何があった？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:23",
+    "word": "縄張り",
+    "reading": "なわばり",
+    "line": "どこの縄張りだろうと好き勝手やらかす。",
+    "target": "縄張り",
+    "untaught": [
+     "ちょっかい出し",
+     "つるま",
+     "トラブルメーカー",
+     "跳ね",
+     "鬼"
+    ],
+    "taught_in": {
+     "ちょっかい出し": 2,
+     "つるま": 39,
+     "トラブルメーカー": 1,
+     "跳ね": 40,
+     "鬼": 885
+    },
+    "key": "f84da64fe79b"
+   },
+   {
+    "id": "8:24",
+    "word": "トラブルメーカー",
+    "reading": "トラブルメーカー",
+    "line": "蒼天堀のトラブルメーカーってやつだ。",
+    "target": "トラブルメーカー",
+    "untaught": [
+     "ちょっかい出し",
+     "つるま",
+     "跳ね",
+     "鬼"
+    ],
+    "taught_in": {
+     "ちょっかい出し": 1,
+     "つるま": 38,
+     "跳ね": 39,
+     "鬼": 884
+    },
+    "key": "d0f664bb7c82"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どこの縄張りだろうと好き勝手やらかす。蒼天堀のトラブルメーカーってやつだ。……ま、俺は嫌いじゃねえよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どこの縄張りだろうと好き勝手やらかす。",
+      "literal": "They do whatever they please, no matter whose turf it is.",
+      "official": "They'll roll in on anybody's turf and do whatever they like."
+     },
+     {
+      "line": "蒼天堀のトラブルメーカーってやつだ。",
+      "literal": "They're what you'd call Sotenbori's troublemakers.",
+      "official": "Sotenbori's little band of troublemakers..."
+     },
+     {
+      "line": "……ま、俺は嫌いじゃねえよ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ただ、その鬼仁会が……なんでお前にちょっかい出してきてんだ？連中と何があった？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ、その鬼仁会が……"
+     },
+     {
+      "line": "なんでお前にちょっかい出してきてんだ？",
+      "literal": "Why have they been messing with you?",
+      "official": "Why's the Kijin Clan throwing down in your club?"
+     },
+     {
+      "line": "連中と何があった？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……店ん中で暴れただけや。ええ酒飲み慣れてなかったんとちゃうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……店ん中で暴れただけや。"
+     },
+     {
+      "line": "ええ酒飲み慣れてなかったんとちゃうか？",
+      "literal": "Maybe he just wasn't used to drinking the good stuff?",
+      "official": "Maybe the guy wasn't used to drinkin' the good stuff."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:25",
+    "word": "ちょっかいを出す",
+    "reading": "ちょっかいをだす",
+    "line": "なんでお前にちょっかい出してきてんだ？",
+    "target": "ちょっかい出してきて",
+    "untaught": [
+     "酒飲み",
+     "鬼"
+    ],
+    "taught_in": {
+     "酒飲み": 1,
+     "鬼": 883
+    },
+    "key": "9bb77aaf2a39"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ただ、その鬼仁会が……なんでお前にちょっかい出してきてんだ？連中と何があった？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ、その鬼仁会が……"
+     },
+     {
+      "line": "なんでお前にちょっかい出してきてんだ？",
+      "literal": "Why have they been messing with you?",
+      "official": "Why's the Kijin Clan throwing down in your club?"
+     },
+     {
+      "line": "連中と何があった？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……店ん中で暴れただけや。ええ酒飲み慣れてなかったんとちゃうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……店ん中で暴れただけや。"
+     },
+     {
+      "line": "ええ酒飲み慣れてなかったんとちゃうか？",
+      "literal": "Maybe he just wasn't used to drinking the good stuff?",
+      "official": "Maybe the guy wasn't used to drinkin' the good stuff."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そっか……まあ西谷のやりそうなことではあるか……ならいいんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっか……"
+     },
+     {
+      "line": "まあ西谷のやりそうなことではあるか……"
+     },
+     {
+      "line": "ならいいんだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:26",
+    "word": "酒飲み",
+    "reading": "さけのみ",
+    "line": "ええ酒飲み慣れてなかったんとちゃうか？",
+    "target": "酒飲み",
+    "untaught": [
+     "鬼"
+    ],
+    "taught_in": {
+     "鬼": 882
+    },
+    "key": "abf3ed416213"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何を隠しとるっちゅうんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何を隠しとるっちゅうんや？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフッ……　気ぃ悪くすんなよ。そうだよな、お前が俺に隠し事なんかできるわけがねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフッ……　気ぃ悪くすんなよ。そうだよな、"
+     },
+     {
+      "line": "お前が俺に隠し事なんかできるわけがねえ。",
+      "literal": "There's no way you could keep secrets from me.",
+      "official": "But you're right, there's no way you could keep something from me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……もしそんなことすりゃ、どうなるか身に染みて分かってるはずだもんな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もしそんなことすりゃ、"
+     },
+     {
+      "line": "どうなるか身に染みて分かってるはずだもんな。",
+      "literal": "After all, you know firsthand what would happen if you did.",
+      "official": "...Because you've still got the scars to remind you what would happen to you if you did."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:27",
+    "word": "隠し事",
+    "reading": "かくしごと",
+    "line": "お前が俺に隠し事なんかできるわけがねえ。",
+    "target": "隠し事",
+    "untaught": [
+     "そんな",
+     "染み"
+    ],
+    "taught_in": {
+     "そんな": 570,
+     "染み": 1
+    },
+    "key": "11bd64b38c11"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フフッ……　気ぃ悪くすんなよ。そうだよな、お前が俺に隠し事なんかできるわけがねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフッ……　気ぃ悪くすんなよ。そうだよな、"
+     },
+     {
+      "line": "お前が俺に隠し事なんかできるわけがねえ。",
+      "literal": "There's no way you could keep secrets from me.",
+      "official": "But you're right, there's no way you could keep something from me."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……もしそんなことすりゃ、どうなるか身に染みて分かってるはずだもんな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もしそんなことすりゃ、"
+     },
+     {
+      "line": "どうなるか身に染みて分かってるはずだもんな。",
+      "literal": "After all, you know firsthand what would happen if you did.",
+      "official": "...Because you've still got the scars to remind you what would happen to you if you did."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よし、そんじゃ嶋野の兄弟とはナシつけとくからよ。それまでしっかりこの店もうけさせてくれや。……な？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よし、そんじゃ嶋野の兄弟とはナシつけとくからよ。"
+     },
+     {
+      "line": "それまでしっかりこの店もうけさせてくれや。"
+     },
+     {
+      "line": "……な？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:28",
+    "word": "染みる",
+    "reading": "しみる",
+    "line": "どうなるか身に染みて分かってるはずだもんな。",
+    "target": "染みて",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 569
+    },
+    "key": "889655382a59"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "店が開くまでは事務所で待つか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（店が開くまでは事務所で待つか……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ……　たまらんでぇ……ワシ、こんなん初めてやぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　たまらんでぇ……",
+      "literal": "Ahh... I can't get enough of this...",
+      "official": "Ahh... That was fuckin' amazing..."
+     },
+     {
+      "line": "ワシ、こんなん初めてやぁ……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……しぶとい男やな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……しぶとい男やな。",
+      "literal": "...You're one tough bastard to put down.",
+      "official": "How are you even still talkin'?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:29",
+    "word": "たまらん",
+    "reading": "たまらん",
+    "line": "ああ……　たまらんでぇ……",
+    "target": "たまらん",
+    "untaught": [
+     "しぶとい"
+    ],
+    "taught_in": {
+     "しぶとい": 1
+    },
+    "key": "47c4fc5513de"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ……　たまらんでぇ……ワシ、こんなん初めてやぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　たまらんでぇ……",
+      "literal": "Ahh... I can't get enough of this...",
+      "official": "Ahh... That was fuckin' amazing..."
+     },
+     {
+      "line": "ワシ、こんなん初めてやぁ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……しぶとい男やな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……しぶとい男やな。",
+      "literal": "...You're one tough bastard to put down.",
+      "official": "How are you even still talkin'?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "警察や！　……そこを動くな!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "警察や！　……そこを動くな!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:30",
+    "word": "しぶとい",
+    "reading": "しぶとい",
+    "line": "……しぶとい男やな。",
+    "target": "しぶとい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "73b93892183f"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "警察や！　……そこを動くな!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "警察や！　……そこを動くな!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんやぁ……　もう時間切れかいな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやぁ……　もう時間切れかいな。",
+      "literal": "Aww... time's up already?",
+      "official": "Aww, man... Time's up already?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "サツの旦那方ぁ！ワシがこの店押し込んだ強盗ですわ！えろうお騒がせしましたなあ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "サツの旦那方ぁ！",
+      "literal": "Officers!",
+      "official": "Alright, copper!"
+     },
+     {
+      "line": "ワシがこの店押し込んだ強盗ですわ！",
+      "literal": "I'm the robber who broke into this place!",
+      "official": "I'm the big, bad robber who busted in on this place!"
+     },
+     {
+      "line": "えろうお騒がせしましたなあ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:31",
+    "word": "時間切れ",
+    "reading": "じかんぎれ",
+    "line": "なんやぁ……　もう時間切れかいな。",
+    "target": "時間切れ",
+    "untaught": [
+     "強盗",
+     "押し込ん",
+     "旦那"
+    ],
+    "taught_in": {
+     "強盗": 13,
+     "押し込ん": 24,
+     "旦那": 1
+    },
+    "key": "0e7ae2057c7c"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんやぁ……　もう時間切れかいな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやぁ……　もう時間切れかいな。",
+      "literal": "Aww... time's up already?",
+      "official": "Aww, man... Time's up already?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "サツの旦那方ぁ！ワシがこの店押し込んだ強盗ですわ！えろうお騒がせしましたなあ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "サツの旦那方ぁ！",
+      "literal": "Officers!",
+      "official": "Alright, copper!"
+     },
+     {
+      "line": "ワシがこの店押し込んだ強盗ですわ！",
+      "literal": "I'm the robber who broke into this place!",
+      "official": "I'm the big, bad robber who busted in on this place!"
+     },
+     {
+      "line": "えろうお騒がせしましたなあ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はあ？　なんやそれ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はあ？　なんやそれ!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:32",
+    "word": "旦那",
+    "reading": "だんな",
+    "line": "サツの旦那方ぁ！",
+    "target": "旦那",
+    "untaught": [
+     "強盗",
+     "押し込ん"
+    ],
+    "taught_in": {
+     "強盗": 12,
+     "押し込ん": 23
+    },
+    "key": "df4da42089e0"
+   },
+   {
+    "id": "8:56",
+    "word": "押し込む",
+    "reading": "おしこむ",
+    "line": "ワシがこの店押し込んだ強盗ですわ！",
+    "target": "押し込んだ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8d80568eb120"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はあ？　なんやそれ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はあ？　なんやそれ!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "待てや、西谷。お前らが女狙う理由はなんや？どっからの命令や……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "待てや、西谷。お前らが女狙う理由はなんや？"
+     },
+     {
+      "line": "どっからの命令や……！",
+      "literal": "Who's giving you your orders...!",
+      "official": "Who's givin' the order!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ヒヒ……　それは次会うたときのお楽しみや。お前はもうワシの獲物やでぇ……　真島君。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ヒヒ……　それは次会うたときのお楽しみや。"
+     },
+     {
+      "line": "お前はもうワシの獲物やでぇ……　真島君。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:33",
+    "word": "命令",
+    "reading": "めいれい",
+    "line": "どっからの命令や……！",
+    "target": "命令",
+    "untaught": [],
+    "taught_in": {},
+    "key": "42def6b89a78"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ったく、なんなんやお前……　とにかくこっち来い！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ったく、なんなんやお前……　とにかくこっち来い！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ、あの……　支配人。何があったんですか？貸切のお客様は……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、あの……　支配人。何があったんですか？"
+     },
+     {
+      "line": "貸切のお客様は……？",
+      "literal": "What about the customer who reserved the place...?",
+      "official": "That was the customer who rented the club out, is he...?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……貸切はしまいや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……貸切はしまいや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:35",
+    "word": "貸切",
+    "reading": "かしきり",
+    "line": "貸切のお客様は……？",
+    "target": "貸切",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a66358b6e093"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？　あんなにお金いただいてるのに、もう……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　あんなにお金いただいてるのに、もう……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……ええから、お前はサツの応対しとけ。他のモンには開店準備させろ。今から通常営業や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ええから、お前はサツの応対しとけ。",
+      "literal": "...Never mind that, you just handle the cops.",
+      "official": "...You just deal with the police, would ya?"
+     },
+     {
+      "line": "他のモンには開店準備させろ。今から通常営業や。",
+      "literal": "Have the others get ready to open. We're back to regular business as of now.",
+      "official": "And tell the others to get ready to open. We're back to regular business."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "わ、わかりました。準備でき次第、店開けます。支配人はそれまでどうされてます？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わ、わかりました。準備でき次第、店開けます。",
+      "literal": "U-Understood. We'll open the club as soon as we're ready.",
+      "official": "U-Understood, sir. We'll have the doors open as soon as we're ready."
+     },
+     {
+      "line": "支配人はそれまでどうされてます？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:36",
+    "word": "応対",
+    "reading": "おうたい",
+    "line": "……ええから、お前はサツの応対しとけ。",
+    "target": "応対",
+    "untaught": [
+     "次第",
+     "通常"
+    ],
+    "taught_in": {
+     "次第": 2,
+     "通常": 1
+    },
+    "key": "38a0e1c77656"
+   },
+   {
+    "id": "8:37",
+    "word": "通常",
+    "reading": "つうじょう",
+    "line": "他のモンには開店準備させろ。今から通常営業や。",
+    "target": "通常",
+    "untaught": [
+     "次第"
+    ],
+    "taught_in": {
+     "次第": 1
+    },
+    "key": "32295450b308"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ええから、お前はサツの応対しとけ。他のモンには開店準備させろ。今から通常営業や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ええから、お前はサツの応対しとけ。",
+      "literal": "...Never mind that, you just handle the cops.",
+      "official": "...You just deal with the police, would ya?"
+     },
+     {
+      "line": "他のモンには開店準備させろ。今から通常営業や。",
+      "literal": "Have the others get ready to open. We're back to regular business as of now.",
+      "official": "And tell the others to get ready to open. We're back to regular business."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "わ、わかりました。準備でき次第、店開けます。支配人はそれまでどうされてます？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わ、わかりました。準備でき次第、店開けます。",
+      "literal": "U-Understood. We'll open the club as soon as we're ready.",
+      "official": "U-Understood, sir. We'll have the doors open as soon as we're ready."
+     },
+     {
+      "line": "支配人はそれまでどうされてます？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやな……　店開くまで事務所におるわ。なんかあったら呼べや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやな……　店開くまで事務所におるわ。"
+     },
+     {
+      "line": "なんかあったら呼べや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:38",
+    "word": "次第",
+    "reading": "しだい",
+    "line": "わ、わかりました。準備でき次第、店開けます。",
+    "target": "次第",
+    "untaught": [],
+    "taught_in": {},
+    "key": "599aa44fe1e4"
+   }
+  ]
+ }
+]

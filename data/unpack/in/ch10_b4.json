@@ -1,0 +1,2022 @@
+[
+ {
+  "box": "01331384#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "陳先生は在日華僑に３人いる長老の１人だ。立華不動産の情報網には、この方のネットワークも大きなウェイトを占めている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "陳先生は在日華僑に３人いる長老の１人だ。",
+      "literal": "Chen-sensei is one of the three elders of the overseas Chinese community in Japan.",
+      "official": "Chen-san is one of the three elders leading the Chinese immigrant population in Japan."
+     },
+     {
+      "line": "立華不動産の情報網には、この方のネットワークも",
+      "literal": "In Tachibana Real Estate's information network, this man's network also",
+      "official": "His network is a major part of how Tachibana Real Estate stays informed."
+     },
+     {
+      "line": "大きなウェイトを占めている。",
+      "literal": "carries a lot of weight.",
+      "official": "His network is a major part of how Tachibana Real Estate stays informed."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "亜細亜街に来るのは初めてだろう。……狭くみすぼらしい場所だ。大したお構いもできず申し訳ない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "亜細亜街に来るのは初めてだろう。"
+     },
+     {
+      "line": "……狭くみすぼらしい場所だ。"
+     },
+     {
+      "line": "大したお構いもできず申し訳ない。",
+      "literal": "I'm sorry we can't offer you much in the way of hospitality.",
+      "official": "I'm sorry we can't offer much in the way of hospitality."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "とはいえ……　これでも我々は以前、この神室町でヤクザとも肩を並べていたんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とはいえ……　これでも我々は以前、"
+     },
+     {
+      "line": "この神室町でヤクザとも肩を並べていたんだよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:103",
+    "word": "申し訳ない",
+    "reading": "もうしわけない",
+    "line": "大したお構いもできず申し訳ない。",
+    "target": "申し訳ない",
+    "untaught": [
+     "華僑",
+     "長老"
+    ],
+    "taught_in": {
+     "華僑": 95,
+     "長老": 96
+    },
+    "key": "c8c3c31389c9"
+   },
+   {
+    "id": "10:215",
+    "word": "お構い",
+    "reading": "おかまい",
+    "line": "大したお構いもできず申し訳ない。",
+    "target": "お構い",
+    "untaught": [
+     "華僑",
+     "長老"
+    ],
+    "taught_in": {
+     "華僑": 94,
+     "長老": 95
+    },
+    "key": "985bf11f5562"
+   }
+  ]
+ },
+ {
+  "box": "01331384#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "とはいえ……　これでも我々は以前、この神室町でヤクザとも肩を並べていたんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とはいえ……　これでも我々は以前、"
+     },
+     {
+      "line": "この神室町でヤクザとも肩を並べていたんだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "しかしそれをあなたのボス……堂島宗兵や風間新太郎が力でおさえつけた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかしそれをあなたのボス……",
+      "literal": "But that was until your bosses...",
+      "official": "That was until your bosses, Sohei Dojima and Shintaro Kazama, broke that balance with force."
+     },
+     {
+      "line": "堂島宗兵や風間新太郎が力でおさえつけた。",
+      "literal": "Sohei Dojima and Shintaro Kazama held it down by force.",
+      "official": "That was until your bosses, Sohei Dojima and Shintaro Kazama, broke that balance with force."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "女子供含め多くの血が流され、やがて我々は地下に押し込められた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "女子供含め多くの血が流され、"
+     },
+     {
+      "line": "やがて我々は地下に押し込められた。",
+      "literal": "Eventually we were shoved underground.",
+      "official": "In the end, we were all driven underground."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:104",
+    "word": "ボス",
+    "reading": "ボス",
+    "line": "しかしそれをあなたのボス……",
+    "target": "ボス",
+    "untaught": [
+     "おさえつけ"
+    ],
+    "taught_in": {
+     "おさえつけ": 1
+    },
+    "key": "50cfb7d2e555"
+   },
+   {
+    "id": "10:105",
+    "word": "おさえつける",
+    "reading": "おさえつける",
+    "line": "堂島宗兵や風間新太郎が力でおさえつけた。",
+    "target": "おさえつけた",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "f071928f97f5"
+   }
+  ]
+ },
+ {
+  "box": "01331384#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "しかしそれをあなたのボス……堂島宗兵や風間新太郎が力でおさえつけた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかしそれをあなたのボス……",
+      "literal": "But that was until your bosses...",
+      "official": "That was until your bosses, Sohei Dojima and Shintaro Kazama, broke that balance with force."
+     },
+     {
+      "line": "堂島宗兵や風間新太郎が力でおさえつけた。",
+      "literal": "Sohei Dojima and Shintaro Kazama held it down by force.",
+      "official": "That was until your bosses, Sohei Dojima and Shintaro Kazama, broke that balance with force."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "女子供含め多くの血が流され、やがて我々は地下に押し込められた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "女子供含め多くの血が流され、"
+     },
+     {
+      "line": "やがて我々は地下に押し込められた。",
+      "literal": "Eventually we were shoved underground.",
+      "official": "In the end, we were all driven underground."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "桐生はその頃、まだ堂島組にいませんでした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生はその頃、まだ堂島組にいませんでした。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:106",
+    "word": "押し込む",
+    "reading": "おしこむ",
+    "line": "やがて我々は地下に押し込められた。",
+    "target": "押し込められた",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "8fd2fba06651"
+   }
+  ]
+ },
+ {
+  "box": "01331384#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "桐生はその頃、まだ堂島組にいませんでした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生はその頃、まだ堂島組にいませんでした。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "無論、承知している。ただの世間話だよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "無論、承知している。ただの世間話だよ。",
+      "literal": "Of course, I'm aware of that. It's just small talk.",
+      "official": "I am aware, obviously. Just making small talk."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……失礼しました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……失礼しました。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:107",
+    "word": "無論",
+    "reading": "むろん",
+    "line": "無論、承知している。ただの世間話だよ。",
+    "target": "無論",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dec922be8c49"
+   }
+  ]
+ },
+ {
+  "box": "01331384#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それを言えば、俺や社長も東城会に追われる身です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それを言えば、俺や社長も東城会に追われる身です。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "亜細亜街は同胞を見捨てることはしない。だが桐生さんは日本人のヤクザだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "亜細亜街は同胞を見捨てることはしない。",
+      "literal": "Little Asia does not abandon its own countrymen.",
+      "official": "Little Asia does not turn away its own."
+     },
+     {
+      "line": "だが桐生さんは日本人のヤクザだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それなのに……　立華不動産はこの件我々に対して事前に話を通してもいない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それなのに……　立華不動産はこの件"
+     },
+     {
+      "line": "我々に対して事前に話を通してもいない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:108",
+    "word": "同胞",
+    "reading": "どうほう",
+    "line": "亜細亜街は同胞を見捨てることはしない。",
+    "target": "同胞",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4316c48f9d28"
+   }
+  ]
+ },
+ {
+  "box": "01331384#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それなのに……　立華不動産はこの件我々に対して事前に話を通してもいない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それなのに……　立華不動産はこの件"
+     },
+     {
+      "line": "我々に対して事前に話を通してもいない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……突発的なことでやむを得ませんでした。ですが、ここを追い出されれば桐生は堂島組に殺されます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……突発的なことでやむを得ませんでした。",
+      "literal": "...It was sudden, so it couldn't be helped.",
+      "official": "It was an emergency, sir. We had no other choice."
+     },
+     {
+      "line": "ですが、ここを追い出されれば"
+     },
+     {
+      "line": "桐生は堂島組に殺されます。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それでも、我々は別に困らない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それでも、我々は別に困らない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:109",
+    "word": "突発的",
+    "reading": "とっぱつてき",
+    "line": "……突発的なことでやむを得ませんでした。",
+    "target": "突発的",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c532fdf325b3"
+   }
+  ]
+ },
+ {
+  "box": "01331384#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今までウチと亜細亜街は良い取引をしてきました。その上でのたってのお願いです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今までウチと亜細亜街は良い取引をしてきました。"
+     },
+     {
+      "line": "その上でのたってのお願いです。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "取引は対等なものだった。こちらも金に見合うだけの情報は提供してきたはずだよ。……あんた方にカリはない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "取引は対等なものだった。こちらも",
+      "literal": "Our dealings were on equal terms. We, too,",
+      "official": "Mutually beneficial, as you say."
+     },
+     {
+      "line": "金に見合うだけの情報は提供してきたはずだよ。",
+      "literal": "have provided information worth every bit of the money.",
+      "official": "We have provided you with information equivalent to the price you've paid..."
+     },
+     {
+      "line": "……あんた方にカリはない。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "承知しています。なら……この件については別に金を用意します！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "承知しています。なら……"
+     },
+     {
+      "line": "この件については別に金を用意します！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:110",
+    "word": "対等",
+    "reading": "たいとう",
+    "line": "取引は対等なものだった。こちらも",
+    "target": "対等",
+    "untaught": [
+     "提供"
+    ],
+    "taught_in": {
+     "提供": 1
+    },
+    "key": "957cc9fb7fb5"
+   },
+   {
+    "id": "10:111",
+    "word": "提供",
+    "reading": "ていきょう",
+    "line": "金に見合うだけの情報は提供してきたはずだよ。",
+    "target": "提供",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4dfafc872a0f"
+   }
+  ]
+ },
+ {
+  "box": "01331384#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "陳さん、お騒がせしています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "陳さん、お騒がせしています。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "尾田さん……　陳さんは一度下した決断を変える方じゃありません。私たちも亜細亜街にいる以上、そのことをわきまえておくべきです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田さん……　陳さんは一度下した決断を",
+      "literal": "Oda-san... once Chen-san makes a decision, he doesn't go back on it.",
+      "official": "Oda-san. Chen-san is not the sort to reverse a decision once made."
+     },
+     {
+      "line": "変える方じゃありません。私たちも亜細亜街にいる"
+     },
+     {
+      "line": "以上、そのことをわきまえておくべきです。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ここに桐生さんをかくまうことはできません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ここに桐生さんをかくまうことはできません。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:112",
+    "word": "決断",
+    "reading": "けつだん",
+    "line": "尾田さん……　陳さんは一度下した決断を",
+    "target": "決断",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a2ddadf0a1f1"
+   }
+  ]
+ },
+ {
+  "box": "01331384#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "帰る前にお茶を一杯どうだね？そのくらいはここにいても構わんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "帰る前にお茶を一杯どうだね？"
+     },
+     {
+      "line": "そのくらいはここにいても構わんよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いえ……　お気遣いなく。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いえ……　お気遣いなく。",
+      "literal": "No... please don't trouble yourself.",
+      "official": "No thanks. I won't put you out."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:113",
+    "word": "気遣い",
+    "reading": "きづかい",
+    "line": "いえ……　お気遣いなく。",
+    "target": "気遣い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a83cf5d4c974"
+   }
+  ]
+ },
+ {
+  "box": "0133138f#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "尾田……　あんたが迎えの人間か。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田……　あんたが迎えの人間か。",
+      "literal": "Oda... you're the one who came to pick me up?",
+      "official": "Oda? What, you're my ride?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まあね。ゆうべはゆっくり寝られたか？寒かったろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあね。ゆうべはゆっくり寝られたか？"
+     },
+     {
+      "line": "寒かったろ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:114",
+    "word": "迎え",
+    "reading": "むかえ",
+    "line": "尾田……　あんたが迎えの人間か。",
+    "target": "迎え",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d8b3e6599265"
+   }
+  ]
+ },
+ {
+  "box": "0133138f#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まあね。ゆうべはゆっくり寝られたか？寒かったろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあね。ゆうべはゆっくり寝られたか？"
+     },
+     {
+      "line": "寒かったろ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや。いい宿が見つかったんでな。……それより立華は？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや。いい宿が見つかったんでな。",
+      "literal": "No. I found a nice place to stay.",
+      "official": "It was fine. At least I had a roof over my head."
+     },
+     {
+      "line": "……それより立華は？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "社長は、今あるところでお前を待っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "社長は、今あるところでお前を待っている。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:115",
+    "word": "宿",
+    "reading": "やど",
+    "line": "いや。いい宿が見つかったんでな。",
+    "target": "宿",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d6430e57ba2c"
+   }
+  ]
+ },
+ {
+  "box": "0133138f#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "桐生さん。そうか……　やっぱりね。たしか街で堂島組の連中が探してるやつが、そんな名前だったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さん。そうか……　やっぱりね。"
+     },
+     {
+      "line": "たしか街で堂島組の連中が探してるやつが、"
+     },
+     {
+      "line": "そんな名前だったな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "安心してくれ。ここにはもうあんたを売るような人間はいない。俺たちは貸し借りにうるさいんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "安心してくれ。"
+     },
+     {
+      "line": "ここにはもうあんたを売るような人間はいない。"
+     },
+     {
+      "line": "俺たちは貸し借りにうるさいんだ。",
+      "literal": "We're strict about owing and being owed.",
+      "official": "We take our debts seriously here."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……フッ、そうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……フッ、そうか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:116",
+    "word": "貸し借り",
+    "reading": "かしかり",
+    "line": "俺たちは貸し借りにうるさいんだ。",
+    "target": "貸し借り",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 375
+    },
+    "key": "e2aa1320106d"
+   }
+  ]
+ },
+ {
+  "box": "0133138f#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい、そこにも２人いるぞ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、そこにも２人いるぞ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "へいへいへいへーい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へいへいへいへーい！",
+      "literal": "Hey, hey, hey, heyyy!",
+      "official": "Hey, hey, hey, heyyy!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あれ？　そっちのやつ、なんかホームレスっぽくないじゃん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あれ？　そっちのやつ、"
+     },
+     {
+      "line": "なんかホームレスっぽくないじゃん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:117",
+    "word": "へいへい",
+    "reading": "へいへい",
+    "line": "へいへいへいへーい！",
+    "target": "へいへい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "411970471048"
+   }
+  ]
+ },
+ {
+  "box": "0133138f#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あれ？　そっちのやつ、なんかホームレスっぽくないじゃん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あれ？　そっちのやつ、"
+     },
+     {
+      "line": "なんかホームレスっぽくないじゃん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "べつにいんじゃね？ここにいんだから同罪だよ、同罪。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "べつにいんじゃね？"
+     },
+     {
+      "line": "ここにいんだから同罪だよ、同罪。",
+      "literal": "He's here, so he's just as guilty. Just as guilty.",
+      "official": "He's hanging out here, so he's just more garbage."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ひ、ひいっ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひ、ひいっ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:118",
+    "word": "同罪",
+    "reading": "どうざい",
+    "line": "ここにいんだから同罪だよ、同罪。",
+    "target": "同罪",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9e739d4665fe"
+   }
+  ]
+ },
+ {
+  "box": "01331392#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……今日はもう休むか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……今日はもう休むか）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まだ日が暮れるまで時間もある。休むのはもう少し後にするか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（まだ日が暮れるまで時間もある。"
+     },
+     {
+      "line": "休むのはもう少し後にするか……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:1224",
+    "word": "暮れる",
+    "reading": "くれる",
+    "line": "まだ日が暮れるまで時間もある。",
+    "target": "暮れる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cd801b669ab5"
+   }
+  ]
+ },
+ {
+  "box": "013313a1#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……今んとこ尾けられたりはしてねえようだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……今んとこ尾けられたりはしてねえようだな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "公園に野宿までして隠れてたんだ。少しくらいゆっくりさせてもらうさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "公園に野宿までして隠れてたんだ。",
+      "literal": "I even slept out in the park to stay hidden.",
+      "official": "After spending the night under a tarp in the park,"
+     },
+     {
+      "line": "少しくらいゆっくりさせてもらうさ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それで？　今から行くのは新しい隠れ家ってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それで？　今から行くのは新しい隠れ家ってことか？",
+      "literal": "So? Is where we're going now a new hideout?",
+      "official": "So, where we headed? You guys find a new hideout?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:120",
+    "word": "野宿",
+    "reading": "のじゅく",
+    "line": "公園に野宿までして隠れてたんだ。",
+    "target": "野宿",
+    "untaught": [
+     "隠れ家"
+    ],
+    "taught_in": {
+     "隠れ家": 1
+    },
+    "key": "879f4d2ce197"
+   }
+  ]
+ },
+ {
+  "box": "013313a1#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "公園に野宿までして隠れてたんだ。少しくらいゆっくりさせてもらうさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "公園に野宿までして隠れてたんだ。",
+      "literal": "I even slept out in the park to stay hidden.",
+      "official": "After spending the night under a tarp in the park,"
+     },
+     {
+      "line": "少しくらいゆっくりさせてもらうさ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それで？　今から行くのは新しい隠れ家ってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それで？　今から行くのは新しい隠れ家ってことか？",
+      "literal": "So? Is where we're going now a new hideout?",
+      "official": "So, where we headed? You guys find a new hideout?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや、そういうわけじゃない。堂島組が神室町中に目ぇ光らせているかぎり、あんたはどこに隠れたっていずれは見つかっちまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、そういうわけじゃない。"
+     },
+     {
+      "line": "堂島組が神室町中に目ぇ光らせているかぎり、"
+     },
+     {
+      "line": "あんたはどこに隠れたっていずれは見つかっちまう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:121",
+    "word": "隠れ家",
+    "reading": "かくれが",
+    "line": "それで？　今から行くのは新しい隠れ家ってことか？",
+    "target": "隠れ家",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7499bd2b5769"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "桐生一馬か……あの風間が目をかけただけのことはある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生一馬か……"
+     },
+     {
+      "line": "あの風間が目をかけただけのことはある。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あれもいつか……　化ける男なのかもしれねえな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あれもいつか……　化ける男なのかもしれねえな。",
+      "literal": "Someday he too... might turn into something else entirely.",
+      "official": "He too, may turn into a real monster one day."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "桐生さん！　ご無事でしたか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さん！　ご無事でしたか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:122",
+    "word": "化ける",
+    "reading": "ばける",
+    "line": "あれもいつか……　化ける男なのかもしれねえな。",
+    "target": "化ける",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2017fbc5341b"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ああ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ああ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "御存知でしょうが……東城会二代目代行、二井原さんです。東日本における極道社会の……　最高権力者。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "御存知でしょうが……"
+     },
+     {
+      "line": "東城会二代目代行、二井原さんです。"
+     },
+     {
+      "line": "東日本における極道社会の……　最高権力者。",
+      "literal": "the highest authority in the yakuza world of eastern Japan.",
+      "official": "The highest authority within Japanese yakuza organizations."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前が桐生か。なるほど、その目つき……風間の若い頃を思い出すな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が桐生か。なるほど、その目つき……",
+      "literal": "So you're Kiryu. I see, that look in your eyes...",
+      "official": "So, you're Kiryu. I see. The look in your eyes..."
+     },
+     {
+      "line": "風間の若い頃を思い出すな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:123",
+    "word": "最高権力者",
+    "reading": "さいこうけんりょくしゃ",
+    "line": "東日本における極道社会の……　最高権力者。",
+    "target": "最高権力者",
+    "untaught": [
+     "目つき"
+    ],
+    "taught_in": {
+     "目つき": 2
+    },
+    "key": "79910535a2d5"
+   },
+   {
+    "id": "10:216",
+    "word": "社会",
+    "reading": "しゃかい",
+    "line": "東日本における極道社会の……　最高権力者。",
+    "target": "社会",
+    "untaught": [
+     "目つき"
+    ],
+    "taught_in": {
+     "目つき": 1
+    },
+    "key": "44949a474417"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "御存知でしょうが……東城会二代目代行、二井原さんです。東日本における極道社会の……　最高権力者。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "御存知でしょうが……"
+     },
+     {
+      "line": "東城会二代目代行、二井原さんです。"
+     },
+     {
+      "line": "東日本における極道社会の……　最高権力者。",
+      "literal": "the highest authority in the yakuza world of eastern Japan.",
+      "official": "The highest authority within Japanese yakuza organizations."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前が桐生か。なるほど、その目つき……風間の若い頃を思い出すな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が桐生か。なるほど、その目つき……",
+      "literal": "So you're Kiryu. I see, that look in your eyes...",
+      "official": "So, you're Kiryu. I see. The look in your eyes..."
+     },
+     {
+      "line": "風間の若い頃を思い出すな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "適当に座っていいぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "適当に座っていいぞ。",
+      "literal": "Sit wherever you like.",
+      "official": "Sit wherever you like."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:124",
+    "word": "目つき",
+    "reading": "めつき",
+    "line": "お前が桐生か。なるほど、その目つき……",
+    "target": "目つき",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4aa58e65715d"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前が桐生か。なるほど、その目つき……風間の若い頃を思い出すな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が桐生か。なるほど、その目つき……",
+      "literal": "So you're Kiryu. I see, that look in your eyes...",
+      "official": "So, you're Kiryu. I see. The look in your eyes..."
+     },
+     {
+      "line": "風間の若い頃を思い出すな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "適当に座っていいぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "適当に座っていいぞ。",
+      "literal": "Sit wherever you like.",
+      "official": "Sit wherever you like."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いえ、俺はここで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いえ、俺はここで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:125",
+    "word": "適当",
+    "reading": "てきとう",
+    "line": "適当に座っていいぞ。",
+    "target": "適当",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3139f6282bdc"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まあいい……　そんじゃ始めるか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあいい……　そんじゃ始めるか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さきほどもお話ししましたが……私の望みはウチと東城会さんの神室町での共存です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さきほどもお話ししましたが……"
+     },
+     {
+      "line": "私の望みはウチと東城会さんの神室町での共存です。",
+      "literal": "What I want is for my company and the Tojo Clan to coexist in Kamurocho.",
+      "official": "my goal is for my company and the Tojo Clan to coexist peacefully in Kamurocho."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ウチはあの街にどんな人間が来ても受け入れる。それを許しているからこそ、神室町は発展してきた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチはあの街にどんな人間が来ても受け入れる。",
+      "literal": "We accept any kind of person who comes to that town.",
+      "official": "We welcome anyone who wants to come to Kamurocho."
+     },
+     {
+      "line": "それを許しているからこそ、神室町は発展してきた。",
+      "literal": "It's precisely because we allow that that Kamurocho has developed.",
+      "official": "That's a large part of why our city's grown as it has."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:126",
+    "word": "共存",
+    "reading": "きょうぞん",
+    "line": "私の望みはウチと東城会さんの神室町での共存です。",
+    "target": "共存",
+    "untaught": [
+     "受け入れる",
+     "発展"
+    ],
+    "taught_in": {
+     "受け入れる": 1,
+     "発展": 2
+    },
+    "key": "0d74fe89e4c6"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さきほどもお話ししましたが……私の望みはウチと東城会さんの神室町での共存です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さきほどもお話ししましたが……"
+     },
+     {
+      "line": "私の望みはウチと東城会さんの神室町での共存です。",
+      "literal": "What I want is for my company and the Tojo Clan to coexist in Kamurocho.",
+      "official": "my goal is for my company and the Tojo Clan to coexist peacefully in Kamurocho."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ウチはあの街にどんな人間が来ても受け入れる。それを許しているからこそ、神室町は発展してきた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチはあの街にどんな人間が来ても受け入れる。",
+      "literal": "We accept any kind of person who comes to that town.",
+      "official": "We welcome anyone who wants to come to Kamurocho."
+     },
+     {
+      "line": "それを許しているからこそ、神室町は発展してきた。",
+      "literal": "It's precisely because we allow that that Kamurocho has developed.",
+      "official": "That's a large part of why our city's grown as it has."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ただ……　東城会の代紋を恐れん連中だけは別だ。あんたんとこの商売はそのルールからはみ出している。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ……　東城会の代紋を恐れん連中だけは別だ。"
+     },
+     {
+      "line": "あんたんとこの商売はそのルールから"
+     },
+     {
+      "line": "はみ出している。",
+      "literal": "is stepping out of line.",
+      "official": "The business you've been doing flies in the face of that one rule."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:127",
+    "word": "受け入れる",
+    "reading": "うけいれる",
+    "line": "ウチはあの街にどんな人間が来ても受け入れる。",
+    "target": "受け入れる",
+    "untaught": [
+     "はみ出し",
+     "発展"
+    ],
+    "taught_in": {
+     "はみ出し": 2,
+     "発展": 1
+    },
+    "key": "afeee1727f63"
+   },
+   {
+    "id": "10:128",
+    "word": "発展",
+    "reading": "はってん",
+    "line": "それを許しているからこそ、神室町は発展してきた。",
+    "target": "発展",
+    "untaught": [
+     "はみ出し"
+    ],
+    "taught_in": {
+     "はみ出し": 1
+    },
+    "key": "0cdd5d1f6494"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ウチはあの街にどんな人間が来ても受け入れる。それを許しているからこそ、神室町は発展してきた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチはあの街にどんな人間が来ても受け入れる。",
+      "literal": "We accept any kind of person who comes to that town.",
+      "official": "We welcome anyone who wants to come to Kamurocho."
+     },
+     {
+      "line": "それを許しているからこそ、神室町は発展してきた。",
+      "literal": "It's precisely because we allow that that Kamurocho has developed.",
+      "official": "That's a large part of why our city's grown as it has."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ただ……　東城会の代紋を恐れん連中だけは別だ。あんたんとこの商売はそのルールからはみ出している。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ……　東城会の代紋を恐れん連中だけは別だ。"
+     },
+     {
+      "line": "あんたんとこの商売はそのルールから"
+     },
+     {
+      "line": "はみ出している。",
+      "literal": "is stepping out of line.",
+      "official": "The business you've been doing flies in the face of that one rule."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "私は東城会の恐ろしさをわかっているつもりです。今日伺ったのはそれを形にしてお見せしたかったからです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は東城会の恐ろしさをわかっているつもりです。",
+      "literal": "I believe I understand how frightening the Tojo Clan is.",
+      "official": "I assure you I understand precisely how fearsome the Tojo Clan can be."
+     },
+     {
+      "line": "今日伺ったのはそれを形にして"
+     },
+     {
+      "line": "お見せしたかったからです。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:129",
+    "word": "はみ出す",
+    "reading": "はみだす",
+    "line": "はみ出している。",
+    "target": "はみ出している",
+    "untaught": [
+     "恐ろし"
+    ],
+    "taught_in": {
+     "恐ろし": 1
+    },
+    "key": "0479fb384808"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ただ……　東城会の代紋を恐れん連中だけは別だ。あんたんとこの商売はそのルールからはみ出している。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ……　東城会の代紋を恐れん連中だけは別だ。"
+     },
+     {
+      "line": "あんたんとこの商売はそのルールから"
+     },
+     {
+      "line": "はみ出している。",
+      "literal": "is stepping out of line.",
+      "official": "The business you've been doing flies in the face of that one rule."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私は東城会の恐ろしさをわかっているつもりです。今日伺ったのはそれを形にしてお見せしたかったからです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は東城会の恐ろしさをわかっているつもりです。",
+      "literal": "I believe I understand how frightening the Tojo Clan is.",
+      "official": "I assure you I understand precisely how fearsome the Tojo Clan can be."
+     },
+     {
+      "line": "今日伺ったのはそれを形にして"
+     },
+     {
+      "line": "お見せしたかったからです。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何か手土産があるということか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何か手土産があるということか？",
+      "literal": "You mean you've brought some kind of gift?",
+      "official": "So you've come bearing gifts, have you?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:130",
+    "word": "恐ろしい",
+    "reading": "おそろしい",
+    "line": "私は東城会の恐ろしさをわかっているつもりです。",
+    "target": "恐ろし",
+    "untaught": [
+     "手土産"
+    ],
+    "taught_in": {
+     "手土産": 1
+    },
+    "key": "caa68a4a0aee"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "私は東城会の恐ろしさをわかっているつもりです。今日伺ったのはそれを形にしてお見せしたかったからです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は東城会の恐ろしさをわかっているつもりです。",
+      "literal": "I believe I understand how frightening the Tojo Clan is.",
+      "official": "I assure you I understand precisely how fearsome the Tojo Clan can be."
+     },
+     {
+      "line": "今日伺ったのはそれを形にして"
+     },
+     {
+      "line": "お見せしたかったからです。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何か手土産があるということか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何か手土産があるということか？",
+      "literal": "You mean you've brought some kind of gift?",
+      "official": "So you've come bearing gifts, have you?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ええ。そのうえでひとつ、二代目代行にお願いしたいことがあります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。そのうえでひとつ、"
+     },
+     {
+      "line": "二代目代行にお願いしたいことがあります。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:131",
+    "word": "手土産",
+    "reading": "てみやげ",
+    "line": "何か手土産があるということか？",
+    "target": "手土産",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3fabb87d09bb"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……言ってみろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……言ってみろ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島組に、桐生さんから手を引くよう東城会本家から働きかけてください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組に、桐生さんから手を引くよう"
+     },
+     {
+      "line": "東城会本家から働きかけてください。",
+      "literal": "Please put pressure on them from the Tojo Clan head family.",
+      "official": "Please issue an order as Tojo Clan Chairman instructing the Dojima Family to pursue Kiryu-san no further."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "二井原さんが御存知かどうか……堂島組は桐生さんを消そうとしています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "二井原さんが御存知かどうか……"
+     },
+     {
+      "line": "堂島組は桐生さんを消そうとしています。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:132",
+    "word": "働きかける",
+    "reading": "はたらきかける",
+    "line": "東城会本家から働きかけてください。",
+    "target": "働きかけてください",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c663f2851ddb"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "けど、当然そのアガリは本家にも入る。俺にあんたを助けてやる理由はない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、当然そのアガリは本家にも入る。"
+     },
+     {
+      "line": "俺にあんたを助けてやる理由はない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "話は変わりますが、堂島組は……東城会で稼ぎ頭だとか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "話は変わりますが、堂島組は……"
+     },
+     {
+      "line": "東城会で稼ぎ頭だとか？",
+      "literal": "I hear they're the Tojo Clan's biggest earner?",
+      "official": "am I correct in my understanding that the Dojima Family is your top earner?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "本家の中にさえ、堂島組の力に対抗できるだけの人間はいないそうですね。……あなたも含めて。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本家の中にさえ、堂島組の力に対抗できるだけの"
+     },
+     {
+      "line": "人間はいないそうですね。……あなたも含めて。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:133",
+    "word": "稼ぎ頭",
+    "reading": "かせぎがしら",
+    "line": "東城会で稼ぎ頭だとか？",
+    "target": "稼ぎ頭",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4f55cbb08d28"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "本家の中にさえ、堂島組の力に対抗できるだけの人間はいないそうですね。……あなたも含めて。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本家の中にさえ、堂島組の力に対抗できるだけの"
+     },
+     {
+      "line": "人間はいないそうですね。……あなたも含めて。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……堂島は、本家に莫大なアガリを納めている、できた子分ではあるな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……堂島は、本家に莫大なアガリを納めている、",
+      "literal": "...Dojima pays an enormous cut to the head family,",
+      "official": "...Dojima tithes a massive amount to the clan."
+     },
+     {
+      "line": "できた子分ではあるな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そして東城会の跡目に今一番近い人間です。そう遠くない将来、堂島宗兵が東城会の三代目になる可能性は高い。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして東城会の跡目に今一番近い人間です。"
+     },
+     {
+      "line": "そう遠くない将来、堂島宗兵が"
+     },
+     {
+      "line": "東城会の三代目になる可能性は高い。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:134",
+    "word": "莫大",
+    "reading": "ばくだい",
+    "line": "……堂島は、本家に莫大なアガリを納めている、",
+    "target": "莫大",
+    "untaught": [],
+    "taught_in": {},
+    "key": "aec8245fe520"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "このまま堂島組が「カラの一坪」を手にすれば、さらに莫大な金と力を得ます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このまま堂島組が「カラの一坪」を手にすれば、"
+     },
+     {
+      "line": "さらに莫大な金と力を得ます。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "東城会に絶対的な独裁者が現れることになるでしょう。そうなった人間は、目上の者にも敬意を払わなくなるものです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会に絶対的な独裁者が現れることに",
+      "literal": "it would mean an absolute dictator emerging in the Tojo Clan.",
+      "official": "It would mean the rise of an absolute autocrat within the Tojo Clan."
+     },
+     {
+      "line": "なるでしょう。そうなった人間は、"
+     },
+     {
+      "line": "目上の者にも敬意を払わなくなるものです。",
+      "literal": "Men like that stop showing respect even to their superiors.",
+      "official": "Men of that sort seldom remember to pay deference to those still above them."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "つまり、あなたは会長代行までのぼりつめながら、その老後は劇的にみじめなものになる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり、あなたは会長代行までのぼりつめながら、",
+      "literal": "In other words, even after climbing all the way to Acting Chairman,",
+      "official": "Put frankly, your long years spent climbing to the top will only earn you a retirement spent impotent and forgotten."
+     },
+     {
+      "line": "その老後は劇的にみじめなものになる。",
+      "literal": "Your old age will become dramatically miserable.",
+      "official": "your long years spent climbing to the top will only earn you a retirement spent impotent and forgotten."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:135",
+    "word": "独裁者",
+    "reading": "どくさいしゃ",
+    "line": "東城会に絶対的な独裁者が現れることに",
+    "target": "独裁者",
+    "untaught": [
+     "会長",
+     "劇的",
+     "敬意",
+     "老後"
+    ],
+    "taught_in": {
+     "会長": 2,
+     "劇的": 67,
+     "敬意": 1,
+     "老後": 66
+    },
+    "key": "8b37f105ebb8"
+   },
+   {
+    "id": "10:136",
+    "word": "敬意",
+    "reading": "けいい",
+    "line": "目上の者にも敬意を払わなくなるものです。",
+    "target": "敬意",
+    "untaught": [
+     "会長",
+     "劇的",
+     "老後"
+    ],
+    "taught_in": {
+     "会長": 1,
+     "劇的": 66,
+     "老後": 65
+    },
+    "key": "86af2e653966"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "東城会に絶対的な独裁者が現れることになるでしょう。そうなった人間は、目上の者にも敬意を払わなくなるものです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会に絶対的な独裁者が現れることに",
+      "literal": "it would mean an absolute dictator emerging in the Tojo Clan.",
+      "official": "It would mean the rise of an absolute autocrat within the Tojo Clan."
+     },
+     {
+      "line": "なるでしょう。そうなった人間は、"
+     },
+     {
+      "line": "目上の者にも敬意を払わなくなるものです。",
+      "literal": "Men like that stop showing respect even to their superiors.",
+      "official": "Men of that sort seldom remember to pay deference to those still above them."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "つまり、あなたは会長代行までのぼりつめながら、その老後は劇的にみじめなものになる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり、あなたは会長代行までのぼりつめながら、",
+      "literal": "In other words, even after climbing all the way to Acting Chairman,",
+      "official": "Put frankly, your long years spent climbing to the top will only earn you a retirement spent impotent and forgotten."
+     },
+     {
+      "line": "その老後は劇的にみじめなものになる。",
+      "literal": "Your old age will become dramatically miserable.",
+      "official": "your long years spent climbing to the top will only earn you a retirement spent impotent and forgotten."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なに……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:137",
+    "word": "会長",
+    "reading": "かいちょう",
+    "line": "つまり、あなたは会長代行までのぼりつめながら、",
+    "target": "会長",
+    "untaught": [
+     "劇的",
+     "老後"
+    ],
+    "taught_in": {
+     "劇的": 65,
+     "老後": 64
+    },
+    "key": "60f6626fc4ef"
+   },
+   {
+    "id": "10:207",
+    "word": "老後",
+    "reading": "ろうご",
+    "line": "その老後は劇的にみじめなものになる。",
+    "target": "老後",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9d1ad4fb4c8e"
+   },
+   {
+    "id": "10:208",
+    "word": "劇的",
+    "reading": "げきてき",
+    "line": "その老後は劇的にみじめなものになる。",
+    "target": "劇的",
+    "untaught": [],
+    "taught_in": {},
+    "key": "19a087055ad0"
+   }
+  ]
+ },
+ {
+  "box": "013313a4#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島の開発計画はアガリのデカいシノギだ。東城会本家にも奴から相応の金が納められる。ただそれだけだ。……何も変わりゃしねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島の開発計画はアガリのデカいシノギだ。"
+     },
+     {
+      "line": "東城会本家にも奴から相応の金が納められる。"
+     },
+     {
+      "line": "ただそれだけだ。……何も変わりゃしねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そんな目先の話にとらわれてるようでは、トップは務まりませんよ……　“代行”。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな目先の話にとらわれてるようでは、",
+      "literal": "If you're caught up in such short-sighted matters,",
+      "official": "Anyone blinded by such short-term concerns is unfit to lead such a grand operation..."
+     },
+     {
+      "line": "トップは務まりませんよ……　“代行”。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "てめえ……　口のきき方をしらねえようだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "てめえ……　口のきき方をしらねえようだな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:138",
+    "word": "目先",
+    "reading": "めさき",
+    "line": "そんな目先の話にとらわれてるようでは、",
+    "target": "目先",
+    "untaught": [
+     "開発計画"
+    ],
+    "taught_in": {
+     "開発計画": null
+    },
+    "key": "e9c395d567a2"
+   }
+  ]
+ }
+]

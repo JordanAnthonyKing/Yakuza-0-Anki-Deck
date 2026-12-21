@@ -1,0 +1,75 @@
+[
+ {
+  "box": "01331384#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "尾田さん……　そちらの客人は、亜細亜街に歓迎できんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田さん……　そちらの客人は、"
+     },
+     {
+      "line": "亜細亜街に歓迎できんよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その人はあの堂島や警察にも追われているね。ここに匿えば禍（わざわい）の種になる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その人はあの堂島や警察にも追われているね。"
+     },
+     {
+      "line": "ここに匿えば禍（わざわい）の種になる。",
+      "literal": "If we hide him here, he'll become the seed of disaster.",
+      "official": "Hiding him here invites disaster upon us."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それを言えば、俺や社長も東城会に追われる身です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それを言えば、俺や社長も東城会に追われる身です。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:205",
+    "word": "禍",
+    "reading": "わざわい",
+    "line": "ここに匿えば禍（わざわい）の種になる。",
+    "target": "禍（わざわい）",
+    "untaught": [
+     "そちら"
+    ],
+    "taught_in": {
+     "そちら": null
+    },
+    "key": "1ee5d8aea2c9"
+   },
+   {
+    "id": "10:206",
+    "word": "種",
+    "reading": "たね",
+    "line": "ここに匿えば禍（わざわい）の種になる。",
+    "target": "種",
+    "untaught": [
+     "そちら"
+    ],
+    "taught_in": {
+     "そちら": null
+    },
+    "key": "a72e6828e613"
+   }
+  ]
+ }
+]

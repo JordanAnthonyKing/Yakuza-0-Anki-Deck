@@ -1,0 +1,1740 @@
+[
+ {
+  "box": "0133138f#57",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうしようもねえガキどもだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうしようもねえガキどもだな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうでーす、ぼくらガキの未成年でぇす。人殺しても罪になりませぇん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうでーす、ぼくらガキの未成年でぇす。",
+      "literal": "That's riiight, we're just underage brats.",
+      "official": null
+     },
+     {
+      "line": "人殺しても罪になりませぇん。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "罪にならなきゃ罰は受けねえとでも思ってんのか？……世の中そんなに甘かねえぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "罪にならなきゃ罰は受けねえとでも思ってんのか？"
+     },
+     {
+      "line": "……世の中そんなに甘かねえぞ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:213",
+    "word": "未成年",
+    "reading": "みせいねん",
+    "line": "そうでーす、ぼくらガキの未成年でぇす。",
+    "target": "未成年",
+    "untaught": [
+     "どうしよう"
+    ],
+    "taught_in": {
+     "どうしよう": null
+    },
+    "key": "56513806f374"
+   }
+  ]
+ },
+ {
+  "box": "0033138a#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "よお、桐生君。準備よければ神室町を出るぜ。蒼天堀に向かう。もうやり残したことはねえか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よお、桐生君。準備よければ神室町を出るぜ。"
+     },
+     {
+      "line": "蒼天堀に向かう。もうやり残したことはねえか？",
+      "literal": "We're heading to Sotenbori. Is there anything you've left undone?",
+      "official": "Get down to Sotenbori. No unfinished business left here?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。大丈夫だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。大丈夫だ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:0",
+    "word": "やり残す",
+    "reading": "やりのこす",
+    "line": "蒼天堀に向かう。もうやり残したことはねえか？",
+    "target": "やり残した",
+    "untaught": [],
+    "taught_in": {},
+    "key": "99ff0b911e7e"
+   }
+  ]
+ },
+ {
+  "box": "00331390#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだ、それじゃお仲間ってわけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ、それじゃお仲間ってわけだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。それで……　今夜一晩どこかに寝られる場所はねえか？　凍え死ななけりゃなんでもいい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。それで……　今夜一晩どこかに寝られる場所は"
+     },
+     {
+      "line": "ねえか？　凍え死ななけりゃなんでもいい。",
+      "literal": "...is there? Anywhere's fine, as long as I don't freeze to death.",
+      "official": "Any chance you know of a place I could sleep for the night? As long as I don't freeze, I'm not picky."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いいよ。そんなら俺のねぐらに寝させてやるよ。……ただ、襲ったりすんな？俺はそっちのケはねんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいよ。そんなら俺のねぐらに寝させてやるよ。"
+     },
+     {
+      "line": "……ただ、襲ったりすんな？"
+     },
+     {
+      "line": "俺はそっちのケはねんだ。",
+      "literal": "I'm not into that sort of thing.",
+      "official": "I don't swing that way."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:1",
+    "word": "凍え死ぬ",
+    "reading": "こごえしぬ",
+    "line": "ねえか？　凍え死ななけりゃなんでもいい。",
+    "target": "凍え死ななけりゃ",
+    "untaught": [
+     "はね",
+     "ケ"
+    ],
+    "taught_in": {
+     "はね": null,
+     "ケ": 1
+    },
+    "key": "c389482366cf"
+   }
+  ]
+ },
+ {
+  "box": "00331390#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。それで……　今夜一晩どこかに寝られる場所はねえか？　凍え死ななけりゃなんでもいい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。それで……　今夜一晩どこかに寝られる場所は"
+     },
+     {
+      "line": "ねえか？　凍え死ななけりゃなんでもいい。",
+      "literal": "...is there? Anywhere's fine, as long as I don't freeze to death.",
+      "official": "Any chance you know of a place I could sleep for the night? As long as I don't freeze, I'm not picky."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いいよ。そんなら俺のねぐらに寝させてやるよ。……ただ、襲ったりすんな？俺はそっちのケはねんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいよ。そんなら俺のねぐらに寝させてやるよ。"
+     },
+     {
+      "line": "……ただ、襲ったりすんな？"
+     },
+     {
+      "line": "俺はそっちのケはねんだ。",
+      "literal": "I'm not into that sort of thing.",
+      "official": "I don't swing that way."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "チッ、馬鹿言ってんじゃねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、馬鹿言ってんじゃねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:2",
+    "word": "ケ",
+    "reading": "け",
+    "line": "俺はそっちのケはねんだ。",
+    "target": "ケ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "696a05fd52fb"
+   }
+  ]
+ },
+ {
+  "box": "003313c8#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "今から留置場に案内したるけど、お前の方の準備は出来とるんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今から留置場に案内したるけど、",
+      "literal": "I'll show you to the holding cells now, but...",
+      "official": "I'm good to take you to the holdin' cells whenever."
+     },
+     {
+      "line": "お前の方の準備は出来とるんか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、もう大丈夫や。早いとこ西谷に会わせてもらおやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、もう大丈夫や。"
+     },
+     {
+      "line": "早いとこ西谷に会わせてもらおやないか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:3",
+    "word": "留置場",
+    "reading": "りゅうちじょう",
+    "line": "今から留置場に案内したるけど、",
+    "target": "留置場",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8a53da46016b"
+   }
+  ]
+ },
+ {
+  "box": "01261455#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "あの扉からしか先へは進めないな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あの扉からしか",
+      "literal": "Only through that door...",
+      "official": "(Looks like that door's my only way through...)"
+     },
+     {
+      "line": "先へは進めないな……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:4",
+    "word": "扉",
+    "reading": "とびら",
+    "line": "あの扉からしか",
+    "target": "扉",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d5255905bf10"
+   }
+  ]
+ },
+ {
+  "box": "01261547#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "尾田と立華は無事に逃れたようだな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（尾田と立華は無事に逃れたようだな）",
+      "literal": "(Looks like Oda and Tachibana escaped safely.)",
+      "official": "(Looks like Oda and Tachibana made it out okay.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "桐生さん！　ご無事でしたか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さん！　ご無事でしたか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:5",
+    "word": "逃れる",
+    "reading": "のがれる",
+    "line": "（尾田と立華は無事に逃れたようだな）",
+    "target": "逃れた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b0099aad6547"
+   }
+  ]
+ },
+ {
+  "box": "01261547#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ、尾田さんがついていますから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ、尾田さんがついていますから。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やっぱり、すんなり正面から帰してはくれそうにないか……　ったく、たった３人相手に全力でかかって来やがって！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっぱり、すんなり正面から帰してはくれそうに",
+      "literal": "Just as I thought, they don't look like they'll let us walk out the front door easily...",
+      "official": "Well, forget walking out the front door..."
+     },
+     {
+      "line": "ないか……　ったく、たった３人相手に"
+     },
+     {
+      "line": "全力でかかって来やがって！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何を言っているんです？初めからリスクを承知で飛び込んできたはずですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何を言っているんです？"
+     },
+     {
+      "line": "初めからリスクを承知で飛び込んできたはずですよ。",
+      "literal": "We should have jumped into this knowing the risks from the start.",
+      "official": "Are you so surprised? I thought we both came here knowing the risks."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:6",
+    "word": "すんなり",
+    "reading": "すんなり",
+    "line": "やっぱり、すんなり正面から帰してはくれそうに",
+    "target": "すんなり",
+    "untaught": [
+     "リスク",
+     "飛び込ん"
+    ],
+    "taught_in": {
+     "リスク": 82,
+     "飛び込ん": 1
+    },
+    "key": "7f2dd47ef983"
+   }
+  ]
+ },
+ {
+  "box": "01261547#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やっぱり、すんなり正面から帰してはくれそうにないか……　ったく、たった３人相手に全力でかかって来やがって！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっぱり、すんなり正面から帰してはくれそうに",
+      "literal": "Just as I thought, they don't look like they'll let us walk out the front door easily...",
+      "official": "Well, forget walking out the front door..."
+     },
+     {
+      "line": "ないか……　ったく、たった３人相手に"
+     },
+     {
+      "line": "全力でかかって来やがって！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何を言っているんです？初めからリスクを承知で飛び込んできたはずですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何を言っているんです？"
+     },
+     {
+      "line": "初めからリスクを承知で飛び込んできたはずですよ。",
+      "literal": "We should have jumped into this knowing the risks from the start.",
+      "official": "Are you so surprised? I thought we both came here knowing the risks."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それは、わかってますけど……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それは、わかってますけど……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:7",
+    "word": "飛び込む",
+    "reading": "とびこむ",
+    "line": "初めからリスクを承知で飛び込んできたはずですよ。",
+    "target": "飛び込んできた",
+    "untaught": [
+     "正面"
+    ],
+    "taught_in": {
+     "正面": null
+    },
+    "key": "366c8226bcad"
+   }
+  ]
+ },
+ {
+  "box": "01261547#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それは、わかってますけど……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それは、わかってますけど……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これくらいの修羅場なら、今までに何度も経験してきたじゃないですか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これくらいの修羅場なら、",
+      "literal": "A bloodbath on this scale...",
+      "official": "We have weathered worse storms together numerous times."
+     },
+     {
+      "line": "今までに何度も経験してきたじゃないですか。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それに桐生さんもいるんです。決して勝てない闘いではありません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに桐生さんもいるんです。"
+     },
+     {
+      "line": "決して勝てない闘いではありません。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:8",
+    "word": "修羅場",
+    "reading": "しゅらば",
+    "line": "これくらいの修羅場なら、",
+    "target": "修羅場",
+    "untaught": [],
+    "taught_in": {},
+    "key": "38f5b60fb322"
+   }
+  ]
+ },
+ {
+  "box": "01261547#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ……　そうでした。それじゃいっちょ、ビシっとやりますか！新人に頼りっぱなしじゃ、先輩の沽券に関わる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ……　そうでした。"
+     },
+     {
+      "line": "それじゃいっちょ、ビシっとやりますか！",
+      "literal": "All right then, shall we do this properly?",
+      "official": "All right, then let's do this thing!"
+     },
+     {
+      "line": "新人に頼りっぱなしじゃ、先輩の沽券に関わる。",
+      "literal": "If I keep relying on the new guy, it'll hurt my dignity as his senior.",
+      "official": "Can't let the rookie think he's the only one pulling his weight here."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よし、それじゃそこの扉から外に出よう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よし、それじゃそこの扉から外に出よう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:9",
+    "word": "ビシっと",
+    "reading": "びしっと",
+    "line": "それじゃいっちょ、ビシっとやりますか！",
+    "target": "ビシっと",
+    "untaught": [
+     "沽券に関わる"
+    ],
+    "taught_in": {
+     "沽券に関わる": 1
+    },
+    "key": "69c2a1b76143"
+   },
+   {
+    "id": "10:10",
+    "word": "沽券に関わる",
+    "reading": "こけんにかかわる",
+    "line": "新人に頼りっぱなしじゃ、先輩の沽券に関わる。",
+    "target": "沽券に関わる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c9c7a1f8d5c5"
+   }
+  ]
+ },
+ {
+  "box": "01261548#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ、なんとか……それより、先を急ぎましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ、なんとか……"
+     },
+     {
+      "line": "それより、先を急ぎましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "出口はあっちだ。急ごう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "出口はあっちだ。急ごう。",
+      "literal": "The exit's over there. Let's hurry.",
+      "official": "Exit's that way. Let's go."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:11",
+    "word": "出口",
+    "reading": "でぐち",
+    "line": "出口はあっちだ。急ごう。",
+    "target": "出口",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f2bfca06a3e1"
+   }
+  ]
+ },
+ {
+  "box": "012615fd#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "くそっ……向こう側から塞がれているな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（くそっ……"
+     },
+     {
+      "line": "向こう側から塞がれているな）",
+      "literal": "It's blocked from the other side.",
+      "official": "(Damn. Blocked from the other side.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "む……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（む……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:12",
+    "word": "向こう側",
+    "reading": "むこうがわ",
+    "line": "向こう側から塞がれているな",
+    "target": "向こう側",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cf3ca4b2d3f9"
+   }
+  ]
+ },
+ {
+  "box": "012615fd#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "む……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（む……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "他に行く道は無さそうだ、あの窓に跳び移ってみるか？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（他に行く道は無さそうだ、"
+     },
+     {
+      "line": "あの窓に跳び移ってみるか？）",
+      "literal": "Should I try jumping over to that window?",
+      "official": "(Guess I'll have to jump it.)"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:13",
+    "word": "跳び",
+    "reading": "とび",
+    "line": "あの窓に跳び移ってみるか？",
+    "target": "跳び",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b8aaeaa8d591"
+   }
+  ]
+ },
+ {
+  "box": "01261727#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "……チッ、殺し損ねたか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……チッ、殺し損ねたか。",
+      "literal": "...Tch, I failed to kill him.",
+      "official": "Damn. Still alive."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ちょ、ちょっと、お客さん……？拳銃はさすがにやり過ぎでないの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょ、ちょっと、お客さん……？"
+     },
+     {
+      "line": "拳銃はさすがにやり過ぎでないの？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:14",
+    "word": "損ねる",
+    "reading": "そこねる",
+    "line": "……チッ、殺し損ねたか。",
+    "target": "損ねた",
+    "untaught": [
+     "拳銃"
+    ],
+    "taught_in": {
+     "拳銃": null
+    },
+    "key": "b4fd2bbd42ab"
+   }
+  ]
+ },
+ {
+  "box": "01261727#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ちょ、ちょっと、お客さん……？拳銃はさすがにやり過ぎでないの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょ、ちょっと、お客さん……？"
+     },
+     {
+      "line": "拳銃はさすがにやり過ぎでないの？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……残念だったな。俺を殺したければ１億円揃えてまた来やがれ。いつでも受けてやるぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……残念だったな。"
+     },
+     {
+      "line": "俺を殺したければ１億円揃えてまた来やがれ。",
+      "literal": "If you want to kill me, scrape together 100 million yen and come back.",
+      "official": "If you want me dead, put together another 100 million yen and try again."
+     },
+     {
+      "line": "いつでも受けてやるぜ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……な、なんて奴だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……な、なんて奴だ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:15",
+    "word": "揃える",
+    "reading": "そろえる",
+    "line": "俺を殺したければ１億円揃えてまた来やがれ。",
+    "target": "揃えて",
+    "untaught": [
+     "拳銃"
+    ],
+    "taught_in": {
+     "拳銃": null
+    },
+    "key": "404a89eb93b7"
+   }
+  ]
+ },
+ {
+  "box": "01261727#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "チッ……　気づいてやがったか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ……　気づいてやがったか……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あっ！　アンタ、この前の妖刀の客の時の……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あっ！　アンタ、この前の妖刀の客の時の……",
+      "literal": "Ah! You're the one from the time with that demon-sword customer the other day...",
+      "official": "Hey! It's the guy who was fixing to sell that sword."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前のせいで俺は大損だ……この落とし前、どうつけてくれんだよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前のせいで俺は大損だ……",
+      "literal": "Because of you, I took a huge loss...",
+      "official": "I lost a lot of money thanks to you."
+     },
+     {
+      "line": "この落とし前、どうつけてくれんだよ？",
+      "literal": "How are you going to make amends for this?",
+      "official": "How are you going to make this right?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:16",
+    "word": "妖刀",
+    "reading": "ようとう",
+    "line": "あっ！　アンタ、この前の妖刀の客の時の……",
+    "target": "妖刀",
+    "untaught": [
+     "大損",
+     "落とし前"
+    ],
+    "taught_in": {
+     "大損": 1,
+     "落とし前": 2
+    },
+    "key": "86e93ba47d51"
+   }
+  ]
+ },
+ {
+  "box": "01261727#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あっ！　アンタ、この前の妖刀の客の時の……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あっ！　アンタ、この前の妖刀の客の時の……",
+      "literal": "Ah! You're the one from the time with that demon-sword customer the other day...",
+      "official": "Hey! It's the guy who was fixing to sell that sword."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前のせいで俺は大損だ……この落とし前、どうつけてくれんだよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前のせいで俺は大損だ……",
+      "literal": "Because of you, I took a huge loss...",
+      "official": "I lost a lot of money thanks to you."
+     },
+     {
+      "line": "この落とし前、どうつけてくれんだよ？",
+      "literal": "How are you going to make amends for this?",
+      "official": "How are you going to make this right?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それでハジキまで持ちだして、意趣返しってわけか？生憎と、狙いは大ハズレだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それでハジキまで持ちだして、意趣返しってわけか？",
+      "literal": "So you went as far as pulling out a gun to get your revenge?",
+      "official": "That's why you sent a guy at me with a gun?"
+     },
+     {
+      "line": "生憎と、狙いは大ハズレだな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:17",
+    "word": "大損",
+    "reading": "おおぞん",
+    "line": "お前のせいで俺は大損だ……",
+    "target": "大損",
+    "untaught": [
+     "ハジキ",
+     "意趣返し",
+     "持ちだし",
+     "落とし前"
+    ],
+    "taught_in": {
+     "ハジキ": 143,
+     "意趣返し": 145,
+     "持ちだし": 144,
+     "落とし前": 1
+    },
+    "key": "125f8c37c3e0"
+   },
+   {
+    "id": "10:18",
+    "word": "落とし前",
+    "reading": "おとしまえ",
+    "line": "この落とし前、どうつけてくれんだよ？",
+    "target": "落とし前",
+    "untaught": [
+     "ハジキ",
+     "意趣返し",
+     "持ちだし"
+    ],
+    "taught_in": {
+     "ハジキ": 142,
+     "意趣返し": 144,
+     "持ちだし": 143
+    },
+    "key": "007612a81ed6"
+   }
+  ]
+ },
+ {
+  "box": "01261727#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それでハジキまで持ちだして、意趣返しってわけか？生憎と、狙いは大ハズレだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それでハジキまで持ちだして、意趣返しってわけか？",
+      "literal": "So you went as far as pulling out a gun to get your revenge?",
+      "official": "That's why you sent a guy at me with a gun?"
+     },
+     {
+      "line": "生憎と、狙いは大ハズレだな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いちいちカンに障る野郎だ……こうなったら正面切って血祭りにあげてやるよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いちいちカンに障る野郎だ……"
+     },
+     {
+      "line": "こうなったら正面切って血祭りにあげてやるよ。",
+      "literal": "Now that it's come to this, I'll face you head-on and make a bloody example of you.",
+      "official": "Fine, I'll just have to take care of you myself."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……気が合うな。俺もここでは避けてばっかりだったからなぁ。そろそろ誰かを殴り倒したい気分だったんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……気が合うな。"
+     },
+     {
+      "line": "俺もここでは避けてばっかりだったからなぁ。"
+     },
+     {
+      "line": "そろそろ誰かを殴り倒したい気分だったんだ。",
+      "literal": "I was just getting in the mood to knock someone down.",
+      "official": "Punching someone would be great right now."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:1220",
+    "word": "障る",
+    "reading": "さわる",
+    "line": "いちいちカンに障る野郎だ……",
+    "target": "障る",
+    "untaught": [
+     "ハジキ",
+     "意趣返し",
+     "持ちだし",
+     "正面切って",
+     "殴り倒し",
+     "気が合う",
+     "血祭り"
+    ],
+    "taught_in": {
+     "ハジキ": 141,
+     "意趣返し": 143,
+     "持ちだし": 142,
+     "正面切って": null,
+     "殴り倒し": 2,
+     "気が合う": null,
+     "血祭り": 1
+    },
+    "key": "a5af95c01c2f"
+   },
+   {
+    "id": "10:19",
+    "word": "血祭り",
+    "reading": "ちまつり",
+    "line": "こうなったら正面切って血祭りにあげてやるよ。",
+    "target": "血祭り",
+    "untaught": [
+     "ハジキ",
+     "意趣返し",
+     "持ちだし",
+     "殴り倒し",
+     "気が合う"
+    ],
+    "taught_in": {
+     "ハジキ": 140,
+     "意趣返し": 142,
+     "持ちだし": 141,
+     "殴り倒し": 1,
+     "気が合う": null
+    },
+    "key": "f0bc80ff2278"
+   }
+  ]
+ },
+ {
+  "box": "01261727#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いちいちカンに障る野郎だ……こうなったら正面切って血祭りにあげてやるよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いちいちカンに障る野郎だ……"
+     },
+     {
+      "line": "こうなったら正面切って血祭りにあげてやるよ。",
+      "literal": "Now that it's come to this, I'll face you head-on and make a bloody example of you.",
+      "official": "Fine, I'll just have to take care of you myself."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……気が合うな。俺もここでは避けてばっかりだったからなぁ。そろそろ誰かを殴り倒したい気分だったんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……気が合うな。"
+     },
+     {
+      "line": "俺もここでは避けてばっかりだったからなぁ。"
+     },
+     {
+      "line": "そろそろ誰かを殴り倒したい気分だったんだ。",
+      "literal": "I was just getting in the mood to knock someone down.",
+      "official": "Punching someone would be great right now."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "桐生さん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さん……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:20",
+    "word": "殴り倒す",
+    "reading": "なぐりたおす",
+    "line": "そろそろ誰かを殴り倒したい気分だったんだ。",
+    "target": "殴り倒したい",
+    "untaught": [
+     "正面切って",
+     "気が合う"
+    ],
+    "taught_in": {
+     "正面切って": null,
+     "気が合う": null
+    },
+    "key": "971c9ff1afbd"
+   }
+  ]
+ },
+ {
+  "box": "01261727#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "カモジ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カモジ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「旋回砲火の極み」を習得した敵の隙を突いて連続攻撃をねじ込むフェイントを織り交ぜたテクニカルな一撃。驚き怯んだ状態の敵にボタンを入力。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「旋回砲火の極み」を習得した",
+      "literal": "Learned \"Essence of Revolving Gunfire.\"",
+      "official": "You learned the Essence of Relentless Barrage."
+     },
+     {
+      "line": "敵の隙を突いて連続攻撃をねじ込む",
+      "literal": "Exploit an opening in the enemy and force in a combo attack.",
+      "official": "Exploit a gap in the enemy's defenses to unleash a combo attack."
+     },
+     {
+      "line": "フェイントを織り交ぜたテクニカルな一撃。",
+      "literal": "A technical strike woven together with feints.",
+      "official": "This technical move also incorporates feints."
+     },
+     {
+      "line": "驚き怯んだ状態の敵にボタンを入力。",
+      "literal": "Press the button on an enemy that is startled and flinching.",
+      "official": "Press near a frightened enemy."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "わかった……　お前はそこで見ててくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかった……　お前はそこで見ててくれ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:21",
+    "word": "ねじ込む",
+    "reading": "ねじこむ",
+    "line": "敵の隙を突いて連続攻撃をねじ込む",
+    "target": "ねじ込む",
+    "untaught": [
+     "テクニカル",
+     "フェイント",
+     "一撃",
+     "旋回",
+     "極み",
+     "砲火",
+     "織り交ぜ",
+     "驚き"
+    ],
+    "taught_in": {
+     "テクニカル": 154,
+     "フェイント": 152,
+     "一撃": 155,
+     "旋回": 149,
+     "極み": 151,
+     "砲火": 150,
+     "織り交ぜ": 153,
+     "驚き": 1
+    },
+    "key": "265e966e59d4"
+   },
+   {
+    "id": "10:22",
+    "word": "驚き",
+    "reading": "おどろき",
+    "line": "驚き怯んだ状態の敵にボタンを入力。",
+    "target": "驚き",
+    "untaught": [
+     "テクニカル",
+     "フェイント",
+     "一撃",
+     "旋回",
+     "極み",
+     "砲火",
+     "織り交ぜ",
+     "隙を突い"
+    ],
+    "taught_in": {
+     "テクニカル": 153,
+     "フェイント": 151,
+     "一撃": 154,
+     "旋回": 148,
+     "極み": 150,
+     "砲火": 149,
+     "織り交ぜ": 152,
+     "隙を突い": null
+    },
+    "key": "ca0767fffaf6"
+   },
+   {
+    "id": "10:169",
+    "word": "旋回",
+    "reading": "せんかい",
+    "line": "「旋回砲火の極み」を習得した",
+    "target": "旋回",
+    "untaught": [
+     "テクニカル",
+     "フェイント",
+     "一撃",
+     "織り交ぜ",
+     "隙を突い"
+    ],
+    "taught_in": {
+     "テクニカル": 5,
+     "フェイント": 3,
+     "一撃": 6,
+     "織り交ぜ": 4,
+     "隙を突い": null
+    },
+    "key": "ea6385743b89"
+   },
+   {
+    "id": "10:170",
+    "word": "砲火",
+    "reading": "ほうか",
+    "line": "「旋回砲火の極み」を習得した",
+    "target": "砲火",
+    "untaught": [
+     "テクニカル",
+     "フェイント",
+     "一撃",
+     "織り交ぜ",
+     "隙を突い"
+    ],
+    "taught_in": {
+     "テクニカル": 4,
+     "フェイント": 2,
+     "一撃": 5,
+     "織り交ぜ": 3,
+     "隙を突い": null
+    },
+    "key": "505bda413837"
+   },
+   {
+    "id": "10:171",
+    "word": "極み",
+    "reading": "きわみ",
+    "line": "「旋回砲火の極み」を習得した",
+    "target": "極み",
+    "untaught": [
+     "テクニカル",
+     "フェイント",
+     "一撃",
+     "織り交ぜ",
+     "隙を突い"
+    ],
+    "taught_in": {
+     "テクニカル": 3,
+     "フェイント": 1,
+     "一撃": 4,
+     "織り交ぜ": 2,
+     "隙を突い": null
+    },
+    "key": "33cd6236aeda"
+   },
+   {
+    "id": "10:172",
+    "word": "フェイント",
+    "reading": "フェイント",
+    "line": "フェイントを織り交ぜたテクニカルな一撃。",
+    "target": "フェイント",
+    "untaught": [
+     "隙を突い"
+    ],
+    "taught_in": {
+     "隙を突い": null
+    },
+    "key": "0118fa08b93c"
+   },
+   {
+    "id": "10:173",
+    "word": "織り交ぜる",
+    "reading": "おりまぜる",
+    "line": "フェイントを織り交ぜたテクニカルな一撃。",
+    "target": "織り交ぜた",
+    "untaught": [
+     "隙を突い"
+    ],
+    "taught_in": {
+     "隙を突い": null
+    },
+    "key": "16dd6b3f89d1"
+   },
+   {
+    "id": "10:174",
+    "word": "テクニカル",
+    "reading": "テクニカル",
+    "line": "フェイントを織り交ぜたテクニカルな一撃。",
+    "target": "テクニカル",
+    "untaught": [
+     "隙を突い"
+    ],
+    "taught_in": {
+     "隙を突い": null
+    },
+    "key": "9659a80bb927"
+   },
+   {
+    "id": "10:175",
+    "word": "一撃",
+    "reading": "いちげき",
+    "line": "フェイントを織り交ぜたテクニカルな一撃。",
+    "target": "一撃",
+    "untaught": [
+     "隙を突い"
+    ],
+    "taught_in": {
+     "隙を突い": null
+    },
+    "key": "e93d1a18ae4c"
+   }
+  ]
+ },
+ {
+  "box": "01261727#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "わかった……　お前はそこで見ててくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかった……　お前はそこで見ててくれ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……カモジ、お前は表向きだけじゃなくて、ちゃんとアドバイスをくれる立派な師匠だったぜ。だが、これで「倒してみろ屋」は卒業させてもらう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……カモジ、お前は表向きだけじゃなくて、",
+      "literal": "...Kamoji, not just on the surface, you...",
+      "official": "You're a good teacher, Kamoji."
+     },
+     {
+      "line": "ちゃんとアドバイスをくれる立派な師匠だったぜ。",
+      "literal": "...were a fine master who gave me real advice.",
+      "official": "You're a good teacher, Kamoji."
+     },
+     {
+      "line": "だが、これで「倒してみろ屋」は卒業させてもらう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "桐生さん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さん……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:23",
+    "word": "表向き",
+    "reading": "おもてむき",
+    "line": "……カモジ、お前は表向きだけじゃなくて、",
+    "target": "表向き",
+    "untaught": [
+     "アドバイス"
+    ],
+    "taught_in": {
+     "アドバイス": 1
+    },
+    "key": "70849c01908b"
+   },
+   {
+    "id": "10:24",
+    "word": "アドバイス",
+    "reading": "アドバイス",
+    "line": "ちゃんとアドバイスをくれる立派な師匠だったぜ。",
+    "target": "アドバイス",
+    "untaught": [],
+    "taught_in": {},
+    "key": "512646548afa"
+   }
+  ]
+ },
+ {
+  "box": "01261727#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さぁ、俺を倒してみやがれ！……テメェが倒される前になぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さぁ、俺を倒してみやがれ！"
+     },
+     {
+      "line": "……テメェが倒される前になぁ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうですか！こんな素早そうな男でも斬れちゃうんですよ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうですか！"
+     },
+     {
+      "line": "こんな素早そうな男でも斬れちゃうんですよ!?",
+      "literal": "It can cut even a guy who looks this quick, see!?",
+      "official": "The guy was pretty quick, but you still sliced him up good!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "真っ二つになるかとドキドキしてたんですが……まだ納得がいきませんね。もう少し様子を見させていただいてよろしいか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真っ二つになるかとドキドキしてたんですが……",
+      "literal": "My heart was pounding, thinking he'd be cut in two, but...",
+      "official": "I was hoping the sword could slice him in two."
+     },
+     {
+      "line": "まだ納得がいきませんね。"
+     },
+     {
+      "line": "もう少し様子を見させていただいてよろしいか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:25",
+    "word": "素早い",
+    "reading": "すばやい",
+    "line": "こんな素早そうな男でも斬れちゃうんですよ!?",
+    "target": "素早そう",
+    "untaught": [
+     "テメェ",
+     "ドキドキ"
+    ],
+    "taught_in": {
+     "テメェ": null,
+     "ドキドキ": 1
+    },
+    "key": "65369282edab"
+   }
+  ]
+ },
+ {
+  "box": "01261727#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうですか！こんな素早そうな男でも斬れちゃうんですよ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうですか！"
+     },
+     {
+      "line": "こんな素早そうな男でも斬れちゃうんですよ!?",
+      "literal": "It can cut even a guy who looks this quick, see!?",
+      "official": "The guy was pretty quick, but you still sliced him up good!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "真っ二つになるかとドキドキしてたんですが……まだ納得がいきませんね。もう少し様子を見させていただいてよろしいか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真っ二つになるかとドキドキしてたんですが……",
+      "literal": "My heart was pounding, thinking he'd be cut in two, but...",
+      "official": "I was hoping the sword could slice him in two."
+     },
+     {
+      "line": "まだ納得がいきませんね。"
+     },
+     {
+      "line": "もう少し様子を見させていただいてよろしいか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……は、はい！そりゃあ高い買い物ですからジックリ見てください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……は、はい！"
+     },
+     {
+      "line": "そりゃあ高い買い物ですからジックリ見てください。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:26",
+    "word": "ドキドキ",
+    "reading": "ドキドキ",
+    "line": "真っ二つになるかとドキドキしてたんですが……",
+    "target": "ドキドキ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8c2105ce261c"
+   }
+  ]
+ },
+ {
+  "box": "01261727#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……桐生さん、妖刀なんかに負けちゃダメだぁよ！１０００万円も痛かったけど、桐生さんも怪我治してまた頑張るだぁよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、妖刀なんかに負けちゃダメだぁよ！"
+     },
+     {
+      "line": "１０００万円も痛かったけど、桐生さんも怪我治して"
+     },
+     {
+      "line": "また頑張るだぁよ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "斬り倒せなかった……これは本当に、本物の妖刀なのか……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "斬り倒せなかった……",
+      "literal": "I couldn't cut him down...",
+      "official": "I couldn't cut him down."
+     },
+     {
+      "line": "これは本当に、本物の妖刀なのか……？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "カブさん……　向こうでゆっくり話しましょうか？私との今後の付き合いも含めて。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カブさん……　向こうでゆっくり話しましょうか？"
+     },
+     {
+      "line": "私との今後の付き合いも含めて。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:27",
+    "word": "斬り倒す",
+    "reading": "きりたおす",
+    "line": "斬り倒せなかった……",
+    "target": "斬り倒せなかった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e6fe4e407696"
+   }
+  ]
+ },
+ {
+  "box": "01261727#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前……　桐生とか言ったな？折角の儲け話をフイにしやがって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前……　桐生とか言ったな？"
+     },
+     {
+      "line": "折角の儲け話をフイにしやがって……",
+      "literal": "You went and blew my big moneymaking chance...",
+      "official": "Well thanks to you, I just lost out on a big payday."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……俺を恨むのはお門違いだろ？セコい商売しようとした報いだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺を恨むのはお門違いだろ？",
+      "literal": "...Holding a grudge against me is barking up the wrong tree, isn't it?",
+      "official": "You're blaming me for your shady business deal going bust? Get a life."
+     },
+     {
+      "line": "セコい商売しようとした報いだ。",
+      "literal": "That's what you get for trying to run a cheap scam.",
+      "official": "You're blaming me for your shady business deal going bust? Get a life."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "チッ……　覚えてろよ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ……　覚えてろよ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:28",
+    "word": "セコい",
+    "reading": "せこい",
+    "line": "セコい商売しようとした報いだ。",
+    "target": "セコい",
+    "untaught": [
+     "お門違い",
+     "フイにし",
+     "儲け話",
+     "恨む"
+    ],
+    "taught_in": {
+     "お門違い": 152,
+     "フイにし": 150,
+     "儲け話": 149,
+     "恨む": 151
+    },
+    "key": "d89a293dad23"
+   },
+   {
+    "id": "10:178",
+    "word": "恨む",
+    "reading": "うらむ",
+    "line": "……俺を恨むのはお門違いだろ？",
+    "target": "恨む",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a196fbf8605b"
+   },
+   {
+    "id": "10:179",
+    "word": "お門違い",
+    "reading": "おかどちがい",
+    "line": "……俺を恨むのはお門違いだろ？",
+    "target": "お門違い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b6f57c685bf9"
+   }
+  ]
+ }
+]

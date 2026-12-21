@@ -1,0 +1,1383 @@
+[
+ {
+  "box": "013312cd#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "前にウチの若いモンがマコトちゃんさらいに鍼師んとこ行ったやろ？せやけどあんたが手に負えんいうてなぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "前にウチの若いモンがマコトちゃんさらいに"
+     },
+     {
+      "line": "鍼師んとこ行ったやろ？"
+     },
+     {
+      "line": "せやけどあんたが手に負えんいうてなぁ……",
+      "literal": "But they said you were too much for them to handle...",
+      "official": "But they came back sayin' you were too hot to handle."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "結局、ワシが出てこなあかんようなってもうた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "結局、ワシが出てこなあかんようなってもうた。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:39",
+    "word": "手に負える",
+    "reading": "てにおえる",
+    "line": "せやけどあんたが手に負えんいうてなぁ……",
+    "target": "手に負えん",
+    "untaught": [
+     "さらい"
+    ],
+    "taught_in": {
+     "さらい": null
+    },
+    "key": "760ffd8b46b7"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#52",
+  "context": [
+   {
+    "pos": -1,
+    "text": "結局、ワシが出てこなあかんようなってもうた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "結局、ワシが出てこなあかんようなってもうた。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前があのぼんくらどもの頭っちゅうわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前があのぼんくらどもの頭っちゅうわけか。",
+      "literal": "So you're the head of those numbskulls.",
+      "official": "You're the one leadin' that idiot parade?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんた、強いらしいなぁ？……ワシぁ強い男は大好きやでぇ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんた、強いらしいなぁ？"
+     },
+     {
+      "line": "……ワシぁ強い男は大好きやでぇ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:40",
+    "word": "ぼんくら",
+    "reading": "ぼんくら",
+    "line": "お前があのぼんくらどもの頭っちゅうわけか。",
+    "target": "ぼんくら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "234045805c80"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#56",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……何言うとるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……何言うとるんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まあカリカリせんと聞いてぇ。……ワシらがほしいんはマコトちゃんの命やない。あの娘とちょーっとお話したいだけなんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあカリカリせんと聞いてぇ。",
+      "literal": "Now, don't get all worked up — just hear me out.",
+      "official": "No call for gettin' snotty, now. Hear me out."
+     },
+     {
+      "line": "……ワシらがほしいんはマコトちゃんの命やない。"
+     },
+     {
+      "line": "あの娘とちょーっとお話したいだけなんや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやからマコトちゃん、ワシらに渡してもらえんかなぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやからマコトちゃん、"
+     },
+     {
+      "line": "ワシらに渡してもらえんかなぁ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:41",
+    "word": "カリカリ",
+    "reading": "カリカリ",
+    "line": "まあカリカリせんと聞いてぇ。",
+    "target": "カリカリ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fa6bf425b611"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#60",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……相手は、佐川やろ？キャバレーグランドの裏のオーナーさんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……相手は、佐川やろ？"
+     },
+     {
+      "line": "キャバレーグランドの裏のオーナーさんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あのアホに死体が別人やなんてバレやせん。ワシは口のかたい男や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あのアホに死体が別人やなんてバレやせん。",
+      "literal": "That idiot will never find out the body is someone else.",
+      "official": "That braindead chimpanzee ain't gonna figure out the body's a fake."
+     },
+     {
+      "line": "ワシは口のかたい男や。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "マコトちゃんさえこっちの手に入れば……誰にも秘密は明かさん。墓まで持ってったるわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マコトちゃんさえこっちの手に入れば……"
+     },
+     {
+      "line": "誰にも秘密は明かさん。墓まで持ってったるわ。",
+      "literal": "I won't reveal the secret to anyone. I'll take it to my grave.",
+      "official": "that secret stays with me. I'll carry it to the grave."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:42",
+    "word": "別人",
+    "reading": "べつじん",
+    "line": "あのアホに死体が別人やなんてバレやせん。",
+    "target": "別人",
+    "untaught": [
+     "グランド",
+     "墓",
+     "明かさ"
+    ],
+    "taught_in": {
+     "グランド": null,
+     "墓": 24,
+     "明かさ": 23
+    },
+    "key": "02e8b4988fe2"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#70",
+  "context": [
+   {
+    "pos": -1,
+    "text": "クックックッ……なんやなんや、あんたほんまにワシ好みの男やなぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クックックッ……"
+     },
+     {
+      "line": "なんやなんや、あんたほんまにワシ好みの男やなぁ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやけどどないしよ？　真島君の流儀も大事や。けどワシも早よあんたと殺り合わな、もうおさまりつかんで!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけどどないしよ？　真島君の流儀も大事や。"
+     },
+     {
+      "line": "けどワシも早よあんたと殺り合わな、"
+     },
+     {
+      "line": "もうおさまりつかんで!?",
+      "literal": "There's no settling this down now, is there!?",
+      "official": "But isn't this a predicament!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せや！　そしたらこないしよ。ちょう待って。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せや！　そしたらこないしよ。ちょう待って。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:43",
+    "word": "おさまり",
+    "reading": "おさまり",
+    "line": "もうおさまりつかんで!?",
+    "target": "おさまり",
+    "untaught": [
+     "ちょう"
+    ],
+    "taught_in": {
+     "ちょう": null
+    },
+    "key": "ec8c67e70d64"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#74",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今、頭おかしなったヤクザが店でドス抜いてますねん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、頭おかしなったヤクザが"
+     },
+     {
+      "line": "店でドス抜いてますねん！",
+      "literal": "He's pulled a knife in my club!",
+      "official": "I got this whack job of a yakuza in here right now wavin' a big ol' knife around!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……いえ、全然客やないです！強盗ですわ！　早よ助けに来てください!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……いえ、全然客やないです！"
+     },
+     {
+      "line": "強盗ですわ！　早よ助けに来てください!!",
+      "literal": "He's a robber! Please hurry and come help!!",
+      "official": "He's a robber! Get down here quick, okay!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:44",
+    "word": "ドス",
+    "reading": "ドス",
+    "line": "店でドス抜いてますねん！",
+    "target": "ドス",
+    "untaught": [
+     "助け",
+     "強盗"
+    ],
+    "taught_in": {
+     "助け": 13,
+     "強盗": 1
+    },
+    "key": "1322e96f76b0"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#77",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……何考えとるんや、お前。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……何考えとるんや、お前。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ヒヒ……　これでワシは客やないっちゅうこっちゃ。サツも認める立派な強盗やでぇ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ヒヒ……　これでワシは客やないっちゅうこっちゃ。"
+     },
+     {
+      "line": "サツも認める立派な強盗やでぇ？",
+      "literal": "I'm a genuine robber, certified by the cops, y'know?",
+      "official": "I'm a bona fide robber! Just ask the cops..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "支配人いうたかて、強盗まで殴らんっちゅう流儀はないやろ？　大事な店を守るためや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "支配人いうたかて、強盗まで殴らんっちゅう"
+     },
+     {
+      "line": "流儀はないやろ？　大事な店を守るためや……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:45",
+    "word": "強盗",
+    "reading": "ごうとう",
+    "line": "サツも認める立派な強盗やでぇ？",
+    "target": "強盗",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4d2f7c549315"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#79",
+  "context": [
+   {
+    "pos": -1,
+    "text": "支配人いうたかて、強盗まで殴らんっちゅう流儀はないやろ？　大事な店を守るためや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "支配人いうたかて、強盗まで殴らんっちゅう"
+     },
+     {
+      "line": "流儀はないやろ？　大事な店を守るためや……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "早よ遠慮せんとかかってきてや真島君……ワシゃもう仕事抜きや。楽しませてもらうでぇ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "早よ遠慮せんとかかってきてや真島君……"
+     },
+     {
+      "line": "ワシゃもう仕事抜きや。楽しませてもらうでぇ？",
+      "literal": "This ain't about work for me anymore. I'm gonna enjoy myself, y'hear?",
+      "official": "This ain't even about work anymore. Let's have some fun!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フン……　そこまで言うんやったら付き合うたる。俺も仕事抜きや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フン……　そこまで言うんやったら付き合うたる。"
+     },
+     {
+      "line": "俺も仕事抜きや……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:46",
+    "word": "抜き",
+    "reading": "ぬき",
+    "line": "ワシゃもう仕事抜きや。楽しませてもらうでぇ？",
+    "target": "抜き",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6064e6280b1e"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#81",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フン……　そこまで言うんやったら付き合うたる。俺も仕事抜きや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フン……　そこまで言うんやったら付き合うたる。"
+     },
+     {
+      "line": "俺も仕事抜きや……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ほないくでぇ？　真島君……がっかりさせんなやぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほないくでぇ？　真島君……"
+     },
+     {
+      "line": "がっかりさせんなやぁ!!",
+      "literal": "Don't you let me down!!",
+      "official": "Don't go lettin' me down, now!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:47",
+    "word": "なや",
+    "reading": "なや",
+    "line": "がっかりさせんなやぁ!!",
+    "target": "なや",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1622a14173df"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "う……　うぅ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "う……　うぅ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……中国人同士の絆より、金か……ワシは、たしかにお前にそう言うたな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……中国人同士の絆より、金か……",
+      "literal": "...Money over the bond between fellow Chinese, huh...",
+      "official": "Take money over your countrymen..."
+     },
+     {
+      "line": "ワシは、たしかにお前にそう言うたな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ハァ……　ハァ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハァ……　ハァ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:48",
+    "word": "絆",
+    "reading": "きずな",
+    "line": "……中国人同士の絆より、金か……",
+    "target": "絆",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a70f95ce2dab"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "り……　李、さん……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "り……　李、さん……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "李……　まだ終わっとらんで。……他にも佐川の手のモンが駆けつけてくるはずや。そいつはほっとけ。あんたを裏切った男やぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "李……　まだ終わっとらんで。"
+     },
+     {
+      "line": "……他にも佐川の手のモンが駆けつけてくるはずや。"
+     },
+     {
+      "line": "そいつはほっとけ。あんたを裏切った男やぞ。",
+      "literal": "Leave him be. He's the man who betrayed you.",
+      "official": "Leave him already. He betrayed you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい、どないしたんや李！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、どないしたんや李！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:49",
+    "word": "ほる",
+    "reading": "ほうる",
+    "line": "そいつはほっとけ。あんたを裏切った男やぞ。",
+    "target": "ほっとけ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "94b7bd6241e5"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "全部、私が狙われてるせいなんでしょ？だから２人でいろいろ動いてるんでしょ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "全部、私が狙われてるせいなんでしょ？"
+     },
+     {
+      "line": "だから２人でいろいろ動いてるんでしょ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だったら……　私にもなにか手伝わせて……ただずっとここに篭もって守られてるだけなんて、私……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だったら……　私にもなにか手伝わせて……"
+     },
+     {
+      "line": "ただずっとここに篭もって守られてるだけなんて、",
+      "literal": "Just staying shut away in here the whole time, being protected...",
+      "official": "Staying shut in here while you two put yourselves in danger for me is... I can't."
+     },
+     {
+      "line": "私……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ほぐし快館で、お前をさらいに来たヤクザらがおったやろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ほぐし快館で、お前をさらいに来たヤクザらが"
+     },
+     {
+      "line": "おったやろ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:50",
+    "word": "篭もる",
+    "reading": "こもる",
+    "line": "ただずっとここに篭もって守られてるだけなんて、",
+    "target": "篭もって",
+    "untaught": [
+     "さらい"
+    ],
+    "taught_in": {
+     "さらい": null
+    },
+    "key": "0791db3b023e"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "電話の男やいうたんは、そいつらの頭で西谷って男や。鬼仁会いう組率いとる。そいつがお前を渡せいうてきたんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "電話の男やいうたんは、そいつらの頭で",
+      "literal": "The guy on the phone I mentioned was their boss,",
+      "official": "The guy on the phone was their boss."
+     },
+     {
+      "line": "西谷って男や。鬼仁会いう組率いとる。",
+      "literal": "A man named Nishitani. He leads a clan called the Kijin Clan.",
+      "official": "Went by Nishitani. He runs an outfit called the Kijin Clan."
+     },
+     {
+      "line": "そいつがお前を渡せいうてきたんや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それで……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それで……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:52",
+    "word": "率いる",
+    "reading": "ひきいる",
+    "line": "西谷って男や。鬼仁会いう組率いとる。",
+    "target": "率いとる",
+    "untaught": [
+     "たん"
+    ],
+    "taught_in": {
+     "たん": null
+    },
+    "key": "576ca0533d68"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "西谷も、俺の雇い主の佐川いう男も元をたどれば同じ近江連合や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷も、俺の雇い主の佐川いう男も"
+     },
+     {
+      "line": "元をたどれば同じ近江連合や。",
+      "literal": "Trace it back far enough, and it's all the same Omi Alliance.",
+      "official": "Nishitani's part of the same group as the guy who hired me, Sagawa. The Omi Alliance."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうやら近江ん中でもマキムラマコトをさらう派と殺す派で別々に動いとるらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうやら近江ん中でもマキムラマコトをさらう派と"
+     },
+     {
+      "line": "殺す派で別々に動いとるらしい。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "西谷はさらう派、佐川が殺す派……っちゅうことか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷はさらう派、佐川が殺す派……"
+     },
+     {
+      "line": "っちゅうことか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:1069",
+    "word": "派",
+    "reading": "は",
+    "line": "どうやら近江ん中でもマキムラマコトをさらう派と",
+    "target": "派",
+    "untaught": [
+     "たどれ"
+    ],
+    "taught_in": {
+     "たどれ": 16
+    },
+    "key": "e22a9a46a315"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "西谷はさらう派、佐川が殺す派……っちゅうことか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷はさらう派、佐川が殺す派……"
+     },
+     {
+      "line": "っちゅうことか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せや。けど、今１番の問題は佐川の方や。あいつは多分……　俺がみすみすこの娘殺さんかったこと勘づいとる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せや。けど、今１番の問題は佐川の方や。"
+     },
+     {
+      "line": "あいつは多分……　俺がみすみすこの娘",
+      "literal": "He's probably figured out... that I just let this girl slip away without lifting a finger.",
+      "official": "I'm pretty sure he's wise to the fact I didn't kill his girl."
+     },
+     {
+      "line": "殺さんかったこと勘づいとる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんやと？　ほんまか……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやと？　ほんまか……!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:53",
+    "word": "みすみす",
+    "reading": "みすみす",
+    "line": "あいつは多分……　俺がみすみすこの娘",
+    "target": "みすみす",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c3df901ebc78"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……お前らは、すぐ蒼天堀から出た方がええ。ここも佐川に見つかるんは多分、時間の問題や。……李、どっか、この娘連れて逃げるアテないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お前らは、すぐ蒼天堀から出た方がええ。"
+     },
+     {
+      "line": "ここも佐川に見つかるんは多分、時間の問題や。"
+     },
+     {
+      "line": "……李、どっか、この娘連れて逃げるアテないか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まあ……　ないこともない。せやけど、どこまで逃げてもヤクザは追ってくるで。この娘は、いつまでビクビクせなあかんのや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まあ……　ないこともない。"
+     },
+     {
+      "line": "せやけど、どこまで逃げてもヤクザは追ってくるで。"
+     },
+     {
+      "line": "この娘は、いつまでビクビクせなあかんのや？",
+      "literal": "How long is this girl gonna have to live in fear?",
+      "official": "She gonna have to live the rest of her life waitin' for a bullet?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……俺がなんとかしたる。とにかく今は街を出るんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺がなんとかしたる。"
+     },
+     {
+      "line": "とにかく今は街を出るんや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:54",
+    "word": "ビクビク",
+    "reading": "ビクビク",
+    "line": "この娘は、いつまでビクビクせなあかんのや？",
+    "target": "ビクビク",
+    "untaught": [
+     "アテ"
+    ],
+    "taught_in": {
+     "アテ": null
+    },
+    "key": "788fbae1800c"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#51",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あなたは？　一緒に逃げないの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたは？　一緒に逃げないの？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺は……　この街に囚われの身や。一緒におると、かえってあんたらが逃げ切れんようなる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺は……　この街に囚われの身や。",
+      "literal": "I'm... a prisoner of this town.",
+      "official": "This town's my prison."
+     },
+     {
+      "line": "一緒におると、かえってあんたらが"
+     },
+     {
+      "line": "逃げ切れんようなる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:55",
+    "word": "囚われ",
+    "reading": "とらわれ",
+    "line": "俺は……　この街に囚われの身や。",
+    "target": "囚われ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "982dc3e71f55"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#75",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今、頭おかしなったヤクザが店でドス抜いてますねん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、頭おかしなったヤクザが"
+     },
+     {
+      "line": "店でドス抜いてますねん！",
+      "literal": "He's pulled a knife in my club!",
+      "official": "I got this whack job of a yakuza in here right now wavin' a big ol' knife around!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……いえ、全然客やないです！強盗ですわ！　早よ助けに来てください!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……いえ、全然客やないです！"
+     },
+     {
+      "line": "強盗ですわ！　早よ助けに来てください!!",
+      "literal": "He's a robber! Please hurry and come help!!",
+      "official": "He's a robber! Get down here quick, okay!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……何考えとるんや、お前。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……何考えとるんや、お前。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:57",
+    "word": "助け",
+    "reading": "たすけ",
+    "line": "強盗ですわ！　早よ助けに来てください!!",
+    "target": "助け",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1e19b8794f22"
+   }
+  ]
+ },
+ {
+  "box": "013312c2#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺がそれ捨てたとこ……その男はどっからか見てたっちゅうことや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺がそれ捨てたとこ……"
+     },
+     {
+      "line": "その男はどっからか見てたっちゅうことや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そういうことかいな……それ使こて、マコトの死体を偽装したんやな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういうことかいな……"
+     },
+     {
+      "line": "それ使こて、マコトの死体を偽装したんやな？",
+      "literal": "So he used that to disguise the body as Makoto's?",
+      "official": "So then he takes that, whacks the girl, and plays Makoto dress-up with the body?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けど何モンなんや？……もしかして、お前の雇い主とちゃうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど何モンなんや？"
+     },
+     {
+      "line": "……もしかして、お前の雇い主とちゃうか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:59",
+    "word": "偽装",
+    "reading": "ぎそう",
+    "line": "それ使こて、マコトの死体を偽装したんやな？",
+    "target": "偽装",
+    "untaught": [
+     "ンな"
+    ],
+    "taught_in": {
+     "ンな": null
+    },
+    "key": "28cc23b98374"
+   }
+  ]
+ },
+ {
+  "box": "013312c2#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そらええけど。お前、ひとりでノコノコ出て行くんか？相手はお前を待ち構えとるんやで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そらええけど。お前、ひとりでノコノコ出て行くんか？"
+     },
+     {
+      "line": "相手はお前を待ち構えとるんやで？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……これ以上、うろちょろされたら目障りやからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……これ以上、うろちょろされたら目障りやからな。",
+      "literal": "...If he keeps sniffing around any longer, he'll just be an eyesore.",
+      "official": "Better than having him sneakin' around me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それに……　やつに聞けばあの娘が方々から狙われとるワケもわかるはずや。そろそろケリつけたる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに……　やつに聞けばあの娘が"
+     },
+     {
+      "line": "方々から狙われとるワケもわかるはずや。",
+      "literal": "So he should know why she's being targeted from all sides.",
+      "official": "Besides, he's gotta know the reason why everybody's after her."
+     },
+     {
+      "line": "そろそろケリつけたる。",
+      "literal": "It's about time I settled this.",
+      "official": "I'm way past ready to get that nailed down."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:60",
+    "word": "うろちょろ",
+    "reading": "うろちょろ",
+    "line": "……これ以上、うろちょろされたら目障りやからな。",
+    "target": "うろちょろ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c4bacd5ebbe3"
+   },
+   {
+    "id": "8:61",
+    "word": "目障り",
+    "reading": "めざわり",
+    "line": "……これ以上、うろちょろされたら目障りやからな。",
+    "target": "目障り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4e23727c5cee"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……近江連合の？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……近江連合の？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。近江ん中にもいろいろあるがよ、鬼仁会は他の誰ともつるまねえ跳ねっかえりだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。近江ん中にもいろいろあるがよ、"
+     },
+     {
+      "line": "鬼仁会は他の誰ともつるまねえ跳ねっかえりだ。",
+      "literal": "The Kijin Clan are mavericks who don't team up with anyone.",
+      "official": "Omi's got all kinds, but even by that standard, the Kijin Clan are loose cannons. Not exactly team players."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どこの縄張りだろうと好き勝手やらかす。蒼天堀のトラブルメーカーってやつだ。……ま、俺は嫌いじゃねえよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どこの縄張りだろうと好き勝手やらかす。",
+      "literal": "They do whatever they please, no matter whose turf it is.",
+      "official": "They'll roll in on anybody's turf and do whatever they like."
+     },
+     {
+      "line": "蒼天堀のトラブルメーカーってやつだ。",
+      "literal": "They're what you'd call Sotenbori's troublemakers.",
+      "official": "Sotenbori's little band of troublemakers..."
+     },
+     {
+      "line": "……ま、俺は嫌いじゃねえよ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:64",
+    "word": "つるむ",
+    "reading": "つるむ",
+    "line": "鬼仁会は他の誰ともつるまねえ跳ねっかえりだ。",
+    "target": "つるまねえ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ce14020d58df"
+   },
+   {
+    "id": "8:65",
+    "word": "跳ね",
+    "reading": "はね",
+    "line": "鬼仁会は他の誰ともつるまねえ跳ねっかえりだ。",
+    "target": "跳ね",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5968c76d78f3"
+   }
+  ]
+ },
+ {
+  "box": "013312cd#61",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あのアホに死体が別人やなんてバレやせん。ワシは口のかたい男や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あのアホに死体が別人やなんてバレやせん。",
+      "literal": "That idiot will never find out the body is someone else.",
+      "official": "That braindead chimpanzee ain't gonna figure out the body's a fake."
+     },
+     {
+      "line": "ワシは口のかたい男や。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マコトちゃんさえこっちの手に入れば……誰にも秘密は明かさん。墓まで持ってったるわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マコトちゃんさえこっちの手に入れば……"
+     },
+     {
+      "line": "誰にも秘密は明かさん。墓まで持ってったるわ。",
+      "literal": "I won't reveal the secret to anyone. I'll take it to my grave.",
+      "official": "that secret stays with me. I'll carry it to the grave."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前ら……　なんであの女狙うんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前ら……　なんであの女狙うんや？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:66",
+    "word": "明かす",
+    "reading": "あかす",
+    "line": "誰にも秘密は明かさん。墓まで持ってったるわ。",
+    "target": "明かさん",
+    "untaught": [],
+    "taught_in": {},
+    "key": "51c1d72ec8df"
+   },
+   {
+    "id": "8:67",
+    "word": "墓",
+    "reading": "はか",
+    "line": "誰にも秘密は明かさん。墓まで持ってったるわ。",
+    "target": "墓",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c1c032ba216d"
+   }
+  ]
+ },
+ {
+  "box": "013312dc#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "警察に……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "警察に……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "西谷も、俺の雇い主の佐川いう男も元をたどれば同じ近江連合や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷も、俺の雇い主の佐川いう男も"
+     },
+     {
+      "line": "元をたどれば同じ近江連合や。",
+      "literal": "Trace it back far enough, and it's all the same Omi Alliance.",
+      "official": "Nishitani's part of the same group as the guy who hired me, Sagawa. The Omi Alliance."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうやら近江ん中でもマキムラマコトをさらう派と殺す派で別々に動いとるらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうやら近江ん中でもマキムラマコトをさらう派と"
+     },
+     {
+      "line": "殺す派で別々に動いとるらしい。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "8:68",
+    "word": "元",
+    "reading": "もと",
+    "line": "元をたどれば同じ近江連合や。",
+    "target": "元",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5ad543e82c1d"
+   },
+   {
+    "id": "8:69",
+    "word": "たどる",
+    "reading": "たどる",
+    "line": "元をたどれば同じ近江連合や。",
+    "target": "たどれば",
+    "untaught": [],
+    "taught_in": {},
+    "key": "eaa6b74f91e1"
+   }
+  ]
+ }
+]

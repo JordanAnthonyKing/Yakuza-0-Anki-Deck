@@ -1,0 +1,1858 @@
+[
+ {
+  "box": "013313bd#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "皆が見たない現実を、汚いもんが隠してくれとるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "皆が見たない現実を、"
+     },
+     {
+      "line": "汚いもんが隠してくれとるんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……昔、この川に女子高生の死体が上がってなぁ。可哀そうに、顔は見る影もないほど殴られて、体はナイフで滅多刺しや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……昔、この川に女子高生の死体が上がってなぁ。",
+      "literal": "...Way back, a high-school girl's body washed up in this river.",
+      "official": null
+     },
+     {
+      "line": "可哀そうに、顔は見る影もないほど殴られて、"
+     },
+     {
+      "line": "体はナイフで滅多刺しや……",
+      "literal": "Her body was stabbed over and over with a knife...",
+      "official": "Body stabbed a few dozen times..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ガイシャは片親でなぁ。親父さんが男手一つで育てた大切な一人娘やった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ガイシャは片親でなぁ。",
+      "literal": "The victim only had one parent, see.",
+      "official": "Victim came from a single-parent home."
+     },
+     {
+      "line": "親父さんが男手一つで育てた大切な一人娘やった……",
+      "literal": "She was the precious only daughter her father raised all by himself...",
+      "official": "Victim came from a single-parent home. A dad raisin' his little princess as best he could..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:132",
+    "word": "女子高生",
+    "reading": "じょしこうせい",
+    "line": "……昔、この川に女子高生の死体が上がってなぁ。",
+    "target": "女子高生",
+    "untaught": [
+     "一人娘",
+     "片親",
+     "男手"
+    ],
+    "taught_in": {
+     "一人娘": 88,
+     "片親": 9,
+     "男手": 87
+    },
+    "key": "220dfc5fcdb4"
+   },
+   {
+    "id": "11:9",
+    "word": "滅多",
+    "reading": "めった",
+    "line": "体はナイフで滅多刺しや……",
+    "target": "滅多",
+    "untaught": [
+     "一人娘",
+     "片親",
+     "男手"
+    ],
+    "taught_in": {
+     "一人娘": 80,
+     "片親": 1,
+     "男手": 79
+    },
+    "key": "b5d8ef7308e7"
+   }
+  ]
+ },
+ {
+  "box": "013313cf#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なぁ～んとぉお!!突然現れた隻眼の罪人・真島吾朗がデビュー戦でまさかの大勝利だぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なぁ～んとぉお!!"
+     },
+     {
+      "line": "突然現れた隻眼の罪人・真島吾朗が",
+      "literal": "The one-eyed convict who suddenly appeared, Goro Majima,",
+      "official": "The one-eyed monster, Goro Majima, appears out of nowhere with a resounding win in his debut match!"
+     },
+     {
+      "line": "デビュー戦でまさかの大勝利だぁ!!",
+      "literal": "has pulled off a shocking huge victory in his debut match!!",
+      "official": "WHAT AN UPSET! The one-eyed monster, Goro Majima, appears out of nowhere with a resounding win in his debut match!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これは次の試合にも期待がかかります！……それでは早速参りましょう。次に登場するのはこの男!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これは次の試合にも期待がかかります！"
+     },
+     {
+      "line": "……それでは早速参りましょう。",
+      "literal": "...Well then, let's get right to it.",
+      "official": "Let's get right to it, folks."
+     },
+     {
+      "line": "次に登場するのはこの男!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "患者を自然死に見せかけ殺していった快楽殺人医、ドクター・キリヒト!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "患者を自然死に見せかけ殺していった快楽殺人医、",
+      "literal": "The pleasure-killing doctor who murdered his patients and made it look like natural death,",
+      "official": "The pleasure-killing practitioner who passed his patients' deaths off as natural causes... Doctor Kirihitoooo!"
+     },
+     {
+      "line": "ドクター・キリヒト!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:130",
+    "word": "参る",
+    "reading": "まいる",
+    "line": "……それでは早速参りましょう。",
+    "target": "参りましょう",
+    "untaught": [
+     "デビュー戦",
+     "快楽殺人",
+     "突然",
+     "罪人",
+     "自然死",
+     "見せかけ",
+     "隻眼"
+    ],
+    "taught_in": {
+     "デビュー戦": 104,
+     "快楽殺人": 107,
+     "突然": 101,
+     "罪人": 103,
+     "自然死": 105,
+     "見せかけ": 106,
+     "隻眼": 102
+    },
+    "key": "3e949f578e83"
+   }
+  ]
+ },
+ {
+  "box": "003313cc#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "ほんなら、お前がリングに上がるよう手続きしてきたる。準備はええか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほんなら、お前がリングに上がるよう",
+      "literal": "Well then, so you can get up in the ring,",
+      "official": "Alright, I'll have 'em work you into the next match."
+     },
+     {
+      "line": "手続きしてきたる。準備はええか？",
+      "literal": "I'll go take care of the paperwork. You ready?",
+      "official": "Alright, I'll have 'em work you into the next match. You ready to fight?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ちょっと待てや。まだ準備が出来てへん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょっと待てや。"
+     },
+     {
+      "line": "まだ準備が出来てへん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:0",
+    "word": "リング",
+    "reading": "リング",
+    "line": "ほんなら、お前がリングに上がるよう",
+    "target": "リング",
+    "untaught": [
+     "手続き"
+    ],
+    "taught_in": {
+     "手続き": 1
+    },
+    "key": "ecb7f1ebd254"
+   },
+   {
+    "id": "11:1",
+    "word": "手続き",
+    "reading": "てつづき",
+    "line": "手続きしてきたる。準備はええか？",
+    "target": "手続き",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c0c4f6d66227"
+   }
+  ]
+ },
+ {
+  "box": "013313ba#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あり得る話や……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あり得る話や……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どっかで拾ってきた野良を泥棒猫に仕立てたってわけか。確かに西谷らしい手口だな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どっかで拾ってきた野良を泥棒猫に仕立てた",
+      "literal": "He dressed up some stray he picked up somewhere as a thieving cat.",
+      "official": "So Nishitani picks up a random stray and makes him look like a new challenger..."
+     },
+     {
+      "line": "ってわけか。確かに西谷らしい手口だな……",
+      "literal": "...is that it? That's definitely Nishitani's kind of trick...",
+      "official": "So Nishitani picks up a random stray and makes him look like a new challenger... Feels like a Nishitani special."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうなりゃ西谷を叩いて、女の居所を吐かせたいとこだが……　サツにしょっ引かれて、今頃、留置所か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなりゃ西谷を叩いて、女の居所を",
+      "literal": "In that case, I'd work Nishitani over and get the girl's whereabouts out of him,",
+      "official": "I'd love to go drop the hammer on Nishitani and get him to spill the girl's location"
+     },
+     {
+      "line": "吐かせたいとこだが……　サツにしょっ引かれて、",
+      "literal": "I'd like to make him spill it... but he got hauled in by the cops, and",
+      "official": "I'd love to go drop the hammer on Nishitani and get him to spill the girl's location, but since he got picked up by the cops, he's still cooling in the tank..."
+     },
+     {
+      "line": "今頃、留置所か……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:4",
+    "word": "手口",
+    "reading": "てぐち",
+    "line": "ってわけか。確かに西谷らしい手口だな……",
+    "target": "手口",
+    "untaught": [
+     "いとこ",
+     "しょっ引か",
+     "叩い",
+     "留置所",
+     "野良"
+    ],
+    "taught_in": {
+     "いとこ": 77,
+     "しょっ引か": 23,
+     "叩い": 1,
+     "留置所": null,
+     "野良": 81
+    },
+    "key": "505496d3cb24"
+   },
+   {
+    "id": "11:87",
+    "word": "野良",
+    "reading": "のら",
+    "line": "どっかで拾ってきた野良を泥棒猫に仕立てた",
+    "target": "野良",
+    "untaught": [
+     "留置所"
+    ],
+    "taught_in": {
+     "留置所": null
+    },
+    "key": "42ef013f13f4"
+   },
+   {
+    "id": "11:88",
+    "word": "仕立てる",
+    "reading": "したてる",
+    "line": "どっかで拾ってきた野良を泥棒猫に仕立てた",
+    "target": "仕立てた",
+    "untaught": [
+     "留置所"
+    ],
+    "taught_in": {
+     "留置所": null
+    },
+    "key": "5b2f1de54bc8"
+   }
+  ]
+ },
+ {
+  "box": "013313ba#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どっかで拾ってきた野良を泥棒猫に仕立てたってわけか。確かに西谷らしい手口だな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どっかで拾ってきた野良を泥棒猫に仕立てた",
+      "literal": "He dressed up some stray he picked up somewhere as a thieving cat.",
+      "official": "So Nishitani picks up a random stray and makes him look like a new challenger..."
+     },
+     {
+      "line": "ってわけか。確かに西谷らしい手口だな……",
+      "literal": "...is that it? That's definitely Nishitani's kind of trick...",
+      "official": "So Nishitani picks up a random stray and makes him look like a new challenger... Feels like a Nishitani special."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうなりゃ西谷を叩いて、女の居所を吐かせたいとこだが……　サツにしょっ引かれて、今頃、留置所か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなりゃ西谷を叩いて、女の居所を",
+      "literal": "In that case, I'd work Nishitani over and get the girl's whereabouts out of him,",
+      "official": "I'd love to go drop the hammer on Nishitani and get him to spill the girl's location"
+     },
+     {
+      "line": "吐かせたいとこだが……　サツにしょっ引かれて、",
+      "literal": "I'd like to make him spill it... but he got hauled in by the cops, and",
+      "official": "I'd love to go drop the hammer on Nishitani and get him to spill the girl's location, but since he got picked up by the cops, he's still cooling in the tank..."
+     },
+     {
+      "line": "今頃、留置所か……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや。西谷やなくても、組員もいろいろ知っとる風やった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや。西谷やなくても、"
+     },
+     {
+      "line": "組員もいろいろ知っとる風やった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:5",
+    "word": "叩く",
+    "reading": "たたく",
+    "line": "そうなりゃ西谷を叩いて、女の居所を",
+    "target": "叩いて",
+    "untaught": [
+     "いとこ",
+     "しょっ引か",
+     "留置所",
+     "野良"
+    ],
+    "taught_in": {
+     "いとこ": 76,
+     "しょっ引か": 22,
+     "留置所": null,
+     "野良": 80
+    },
+    "key": "ccfbbe658107"
+   },
+   {
+    "id": "11:82",
+    "word": "いとこ",
+    "reading": "いとこ",
+    "line": "吐かせたいとこだが……　サツにしょっ引かれて、",
+    "target": "いとこ",
+    "untaught": [
+     "留置所",
+     "野良"
+    ],
+    "taught_in": {
+     "留置所": null,
+     "野良": 4
+    },
+    "key": "b6ee892acaaf"
+   }
+  ]
+ },
+ {
+  "box": "013313ba#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前は何も分かっとらん。……あの女の価値を。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は何も分かっとらん。"
+     },
+     {
+      "line": "……あの女の価値を。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ふうん……　そしたら組員からたどれ。鬼仁会の事務所は蒼天堀通り東の第三並木ビルってのに入ってる。たしか３階だったはずだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふうん……　そしたら組員からたどれ。"
+     },
+     {
+      "line": "鬼仁会の事務所は蒼天堀通り東の第三並木ビル",
+      "literal": "The Kijin Clan's office is in the Third Namiki Building on Sotenbori Street East.",
+      "official": "The Kijin Clan offices are on Sotenbori Street East, in a place called the Third Namiki Building."
+     },
+     {
+      "line": "ってのに入ってる。たしか３階だったはずだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "分かった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かった……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:6",
+    "word": "並木",
+    "reading": "なみき",
+    "line": "鬼仁会の事務所は蒼天堀通り東の第三並木ビル",
+    "target": "並木",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b18c726d8b7b"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "しかし、汚い川の底に、あないなもんがあるとはなぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし、汚い川の底に、"
+     },
+     {
+      "line": "あないなもんがあるとはなぁ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "汚いもんがいろいろ隠してくれとんや。水底なんか見えへん方がええ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "汚いもんがいろいろ隠してくれとんや。"
+     },
+     {
+      "line": "水底なんか見えへん方がええ……",
+      "literal": "It's better if you can't see the bottom of the water...",
+      "official": "Sometimes it's best when ya can't see the bottom..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:8",
+    "word": "水底",
+    "reading": "すいてい",
+    "line": "水底なんか見えへん方がええ……",
+    "target": "水底",
+    "untaught": [
+     "あない",
+     "しかし"
+    ],
+    "taught_in": {
+     "あない": null,
+     "しかし": null
+    },
+    "key": "fc5534278dd5"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……昔、この川に女子高生の死体が上がってなぁ。可哀そうに、顔は見る影もないほど殴られて、体はナイフで滅多刺しや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……昔、この川に女子高生の死体が上がってなぁ。",
+      "literal": "...Way back, a high-school girl's body washed up in this river.",
+      "official": null
+     },
+     {
+      "line": "可哀そうに、顔は見る影もないほど殴られて、"
+     },
+     {
+      "line": "体はナイフで滅多刺しや……",
+      "literal": "Her body was stabbed over and over with a knife...",
+      "official": "Body stabbed a few dozen times..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ガイシャは片親でなぁ。親父さんが男手一つで育てた大切な一人娘やった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ガイシャは片親でなぁ。",
+      "literal": "The victim only had one parent, see.",
+      "official": "Victim came from a single-parent home."
+     },
+     {
+      "line": "親父さんが男手一つで育てた大切な一人娘やった……",
+      "literal": "She was the precious only daughter her father raised all by himself...",
+      "official": "Victim came from a single-parent home. A dad raisin' his little princess as best he could..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやけど必死の捜査も空しく、犯人はなかなか捕まらん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど必死の捜査も空しく、",
+      "literal": "But for all our desperate investigating, it came to nothing,",
+      "official": "But our investigation went nowhere. Couldn't pin down a perp."
+     },
+     {
+      "line": "犯人はなかなか捕まらん……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:10",
+    "word": "片親",
+    "reading": "かたおや",
+    "line": "ガイシャは片親でなぁ。",
+    "target": "片親",
+    "untaught": [
+     "一人娘",
+     "男手",
+     "空しく"
+    ],
+    "taught_in": {
+     "一人娘": 79,
+     "男手": 78,
+     "空しく": 1
+    },
+    "key": "93a878ab2cda"
+   },
+   {
+    "id": "11:89",
+    "word": "男手",
+    "reading": "おとこで",
+    "line": "親父さんが男手一つで育てた大切な一人娘やった……",
+    "target": "男手",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bcfc5c01abaa"
+   },
+   {
+    "id": "11:90",
+    "word": "一人娘",
+    "reading": "ひとりむすめ",
+    "line": "親父さんが男手一つで育てた大切な一人娘やった……",
+    "target": "一人娘",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9c93dcad2ac1"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ガイシャは片親でなぁ。親父さんが男手一つで育てた大切な一人娘やった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ガイシャは片親でなぁ。",
+      "literal": "The victim only had one parent, see.",
+      "official": "Victim came from a single-parent home."
+     },
+     {
+      "line": "親父さんが男手一つで育てた大切な一人娘やった……",
+      "literal": "She was the precious only daughter her father raised all by himself...",
+      "official": "Victim came from a single-parent home. A dad raisin' his little princess as best he could..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやけど必死の捜査も空しく、犯人はなかなか捕まらん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど必死の捜査も空しく、",
+      "literal": "But for all our desperate investigating, it came to nothing,",
+      "official": "But our investigation went nowhere. Couldn't pin down a perp."
+     },
+     {
+      "line": "犯人はなかなか捕まらん……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "むごい話やな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "むごい話やな……",
+      "literal": "That's a cruel story...",
+      "official": "Talk about a kick in the dick..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:11",
+    "word": "空しい",
+    "reading": "むなしい",
+    "line": "せやけど必死の捜査も空しく、",
+    "target": "空しく",
+    "untaught": [
+     "むごい",
+     "一人娘",
+     "男手"
+    ],
+    "taught_in": {
+     "むごい": 1,
+     "一人娘": 78,
+     "男手": 77
+    },
+    "key": "3e414775d8c0"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやけど必死の捜査も空しく、犯人はなかなか捕まらん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど必死の捜査も空しく、",
+      "literal": "But for all our desperate investigating, it came to nothing,",
+      "official": "But our investigation went nowhere. Couldn't pin down a perp."
+     },
+     {
+      "line": "犯人はなかなか捕まらん……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "むごい話やな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "むごい話やな……",
+      "literal": "That's a cruel story...",
+      "official": "Talk about a kick in the dick..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "１年かかってようやく犯人を突き止めたが……親父さんは一層どん底に落ちた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "１年かかってようやく犯人を突き止めたが……"
+     },
+     {
+      "line": "親父さんは一層どん底に落ちた。",
+      "literal": "The father sank even further into the depths of despair.",
+      "official": "it only wound up bringin' the girl's dad lower."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:12",
+    "word": "むごい",
+    "reading": "むごい",
+    "line": "むごい話やな……",
+    "target": "むごい",
+    "untaught": [
+     "どん底",
+     "一層"
+    ],
+    "taught_in": {
+     "どん底": 79,
+     "一層": 78
+    },
+    "key": "846edda3815d"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何でや……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何でや……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "犯人は未成年の不良やったんや。法で裁かれることなく、少年院を出たガキは、堂々と街を歩きよる。事件なんて知らん顔でな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "犯人は未成年の不良やったんや。"
+     },
+     {
+      "line": "法で裁かれることなく、少年院を出たガキは、",
+      "literal": "Never judged by the law, the brat got out of juvie and",
+      "official": "No court, no hard time. He got outta juvie and was back on the streets like he never did a thing."
+     },
+     {
+      "line": "堂々と街を歩きよる。事件なんて知らん顔でな。",
+      "literal": "He walks around town bold as you like, acting like he knows nothing about the case.",
+      "official": "He got outta juvie and was back on the streets like he never did a thing."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それを見た親父さんの気持ち、お前は分かるか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それを見た親父さんの気持ち、お前は分かるか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:13",
+    "word": "堂々",
+    "reading": "どうどう",
+    "line": "堂々と街を歩きよる。事件なんて知らん顔でな。",
+    "target": "堂々",
+    "untaught": [
+     "少年院",
+     "法",
+     "裁か"
+    ],
+    "taught_in": {
+     "少年院": 80,
+     "法": 79,
+     "裁か": 81
+    },
+    "key": "317f963224c3"
+   },
+   {
+    "id": "11:93",
+    "word": "法",
+    "reading": "ほう",
+    "line": "法で裁かれることなく、少年院を出たガキは、",
+    "target": "法",
+    "untaught": [],
+    "taught_in": {},
+    "key": "71d46fa6fc57"
+   },
+   {
+    "id": "11:134",
+    "word": "少年院",
+    "reading": "しょうねんいん",
+    "line": "法で裁かれることなく、少年院を出たガキは、",
+    "target": "少年院",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e6c75ca9bac5"
+   },
+   {
+    "id": "11:94",
+    "word": "裁く",
+    "reading": "さばく",
+    "line": "法で裁かれることなく、少年院を出たガキは、",
+    "target": "裁かれる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2755bf1cb9a2"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "西谷が……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷が……!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "西谷は物心ついた頃から、たびたび親父さんの世話になっててな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷は物心ついた頃から、",
+      "literal": "Ever since Nishitani was old enough to understand the world around him,",
+      "official": "Nishitani had been in the care of the victim's old man ever since he was just an ankle biter."
+     },
+     {
+      "line": "たびたび親父さんの世話になっててな。",
+      "literal": "he'd been looked after by the girl's father again and again.",
+      "official": "Nishitani had been in the care of the victim's old man ever since he was just an ankle biter."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "知っとったんやろうなぁ。親父さんが苦しんでんのを。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "知っとったんやろうなぁ。"
+     },
+     {
+      "line": "親父さんが苦しんでんのを。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:14",
+    "word": "物心",
+    "reading": "ものごころ",
+    "line": "西谷は物心ついた頃から、",
+    "target": "物心",
+    "untaught": [
+     "たびたび"
+    ],
+    "taught_in": {
+     "たびたび": 1
+    },
+    "key": "ed732bf0e509"
+   },
+   {
+    "id": "11:15",
+    "word": "たびたび",
+    "reading": "たびたび",
+    "line": "たびたび親父さんの世話になっててな。",
+    "target": "たびたび",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e31fd0c1298a"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "知っとったんやろうなぁ。親父さんが苦しんでんのを。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "知っとったんやろうなぁ。"
+     },
+     {
+      "line": "親父さんが苦しんでんのを。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "外道に生まれついた人間には、外道にしかできん役割があんのや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "外道に生まれついた人間には、",
+      "literal": "For people who were born to be wicked,",
+      "official": "Some people're born to be monsters. Some jobs, only a monster can do."
+     },
+     {
+      "line": "外道にしかできん役割があんのや。",
+      "literal": "There are roles only a brute can fill.",
+      "official": "Some people're born to be monsters. Some jobs, only a monster can do."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "誰に感謝されることもないが、王道を生きる人々を支えとる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "誰に感謝されることもないが、"
+     },
+     {
+      "line": "王道を生きる人々を支えとる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:16",
+    "word": "外道",
+    "reading": "げどう",
+    "line": "外道にしかできん役割があんのや。",
+    "target": "外道",
+    "untaught": [
+     "生まれつい"
+    ],
+    "taught_in": {
+     "生まれつい": 67
+    },
+    "key": "fcc41c3e7ce8"
+   },
+   {
+    "id": "11:83",
+    "word": "生まれつく",
+    "reading": "うまれつく",
+    "line": "外道に生まれついた人間には、",
+    "target": "生まれついた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "923c3948427a"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "誰に感謝されることもないが、王道を生きる人々を支えとる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "誰に感謝されることもないが、"
+     },
+     {
+      "line": "王道を生きる人々を支えとる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "高校生の西谷にそれを教えられた親父さんは、それから“三途の川底”を作り、今じゃあ西谷の窓口になっとるっちゅう話や……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "高校生の西谷にそれを教えられた親父さんは、"
+     },
+     {
+      "line": "それから“三途の川底”を作り、",
+      "literal": "After that, he created the \"Bed of Styx,\"",
+      "official": "After he realized why Nishitani did what he did, the old dad went and built the Bed of Styx."
+     },
+     {
+      "line": "今じゃあ西谷の窓口になっとるっちゅう話や……",
+      "literal": "and word is he's now Nishitani's point of contact...",
+      "official": "Now I hear he's Nishitani's liaison with the force..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "えっ!?……ってことはアンタが……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "えっ!?"
+     },
+     {
+      "line": "……ってことはアンタが……!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:17",
+    "word": "川底",
+    "reading": "かわぞこ",
+    "line": "それから“三途の川底”を作り、",
+    "target": "川底",
+    "untaught": [
+     "窓口"
+    ],
+    "taught_in": {
+     "窓口": 1
+    },
+    "key": "1e7d7f062075"
+   },
+   {
+    "id": "11:18",
+    "word": "窓口",
+    "reading": "まどぐち",
+    "line": "今じゃあ西谷の窓口になっとるっちゅう話や……",
+    "target": "窓口",
+    "untaught": [],
+    "taught_in": {},
+    "key": "51e40f1c6721"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺はどうしても奴に会うて聞かなあかんことがあるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はどうしても奴に会うて"
+     },
+     {
+      "line": "聞かなあかんことがあるんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オメエは西谷の何や？　ダチか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オメエは西谷の何や？　ダチか？",
+      "literal": "What are you to Nishitani? His buddy?",
+      "official": "And you're Nishitani's what, now? Buddy of his?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺はダチやあらへん。西谷の敵や。バリバリの敵や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はダチやあらへん。西谷の敵や。バリバリの敵や。",
+      "literal": "I ain't his buddy. I'm Nishitani's enemy. His hardcore enemy.",
+      "official": "I ain't his friend. Nishitani's an enemy. And an asshole."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:19",
+    "word": "ダチ",
+    "reading": "ダチ",
+    "line": "オメエは西谷の何や？　ダチか？",
+    "target": "ダチ",
+    "untaught": [
+     "バリバリ"
+    ],
+    "taught_in": {
+     "バリバリ": 1
+    },
+    "key": "a33c65e129d5"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "オメエは西谷の何や？　ダチか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オメエは西谷の何や？　ダチか？",
+      "literal": "What are you to Nishitani? His buddy?",
+      "official": "And you're Nishitani's what, now? Buddy of his?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺はダチやあらへん。西谷の敵や。バリバリの敵や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はダチやあらへん。西谷の敵や。バリバリの敵や。",
+      "literal": "I ain't his buddy. I'm Nishitani's enemy. His hardcore enemy.",
+      "official": "I ain't his friend. Nishitani's an enemy. And an asshole."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "敵と名乗る奴をワザワザ引き合わせると思うかぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "敵と名乗る奴をワザワザ引き合わせると思うかぁ？",
+      "literal": "You think I'd go out of my way to introduce him to a guy who calls himself his enemy?",
+      "official": "And you think I'm bringin' somebody who says they're his enemy in to see him?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:20",
+    "word": "バリバリ",
+    "reading": "バリバリ",
+    "line": "俺はダチやあらへん。西谷の敵や。バリバリの敵や。",
+    "target": "バリバリ",
+    "untaught": [
+     "名乗る",
+     "引き合わ"
+    ],
+    "taught_in": {
+     "名乗る": 75,
+     "引き合わ": null
+    },
+    "key": "04abff34a9c5"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "敵と名乗る奴をワザワザ引き合わせると思うかぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "敵と名乗る奴をワザワザ引き合わせると思うかぁ？",
+      "literal": "You think I'd go out of my way to introduce him to a guy who calls himself his enemy?",
+      "official": "And you think I'm bringin' somebody who says they're his enemy in to see him?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ダチって嘘ついたとこで、アンタは見破るやろ？西谷は用心深い奴や。嘘も見破れん刑事を窓口にするはずがない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ダチって嘘ついたとこで、アンタは見破るやろ？",
+      "literal": "Even if I lied and said I was his buddy, you'd see right through it, right?",
+      "official": "You prefer I say we're best friends when you know I'm lyin'?"
+     },
+     {
+      "line": "西谷は用心深い奴や。"
+     },
+     {
+      "line": "嘘も見破れん刑事を窓口にするはずがない。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "正直に言うたら、アンタもひと手間省けるやろうしな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "正直に言うたら、アンタもひと手間",
+      "literal": "If I'm honest with you, it saves you an extra step too.",
+      "official": "Figured bein' honest about it saves us both the time."
+     },
+     {
+      "line": "省けるやろうしな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:21",
+    "word": "見破る",
+    "reading": "みやぶる",
+    "line": "ダチって嘘ついたとこで、アンタは見破るやろ？",
+    "target": "見破る",
+    "untaught": [
+     "ひと手間",
+     "名乗る",
+     "引き合わ"
+    ],
+    "taught_in": {
+     "ひと手間": 1,
+     "名乗る": 74,
+     "引き合わ": null
+    },
+    "key": "24f6dea89b9f"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ダチって嘘ついたとこで、アンタは見破るやろ？西谷は用心深い奴や。嘘も見破れん刑事を窓口にするはずがない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ダチって嘘ついたとこで、アンタは見破るやろ？",
+      "literal": "Even if I lied and said I was his buddy, you'd see right through it, right?",
+      "official": "You prefer I say we're best friends when you know I'm lyin'?"
+     },
+     {
+      "line": "西谷は用心深い奴や。"
+     },
+     {
+      "line": "嘘も見破れん刑事を窓口にするはずがない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "正直に言うたら、アンタもひと手間省けるやろうしな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "正直に言うたら、アンタもひと手間",
+      "literal": "If I'm honest with you, it saves you an extra step too.",
+      "official": "Figured bein' honest about it saves us both the time."
+     },
+     {
+      "line": "省けるやろうしな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ふうん……　潔えんやなぁ。せやけど、それだけで“よし案内したろ”とはいかへんで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふうん……　潔えんやなぁ。せやけど、",
+      "literal": "Hmm... You're upfront about it, huh. But,",
+      "official": null
+     },
+     {
+      "line": "それだけで“よし案内したろ”とはいかへんで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:22",
+    "word": "ひと手間",
+    "reading": "ひとてま",
+    "line": "正直に言うたら、アンタもひと手間",
+    "target": "ひと手間",
+    "untaught": [
+     "潔え"
+    ],
+    "taught_in": {
+     "潔え": 1
+    },
+    "key": "6a674fd3ac58"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "正直に言うたら、アンタもひと手間省けるやろうしな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "正直に言うたら、アンタもひと手間",
+      "literal": "If I'm honest with you, it saves you an extra step too.",
+      "official": "Figured bein' honest about it saves us both the time."
+     },
+     {
+      "line": "省けるやろうしな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ふうん……　潔えんやなぁ。せやけど、それだけで“よし案内したろ”とはいかへんで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふうん……　潔えんやなぁ。せやけど、",
+      "literal": "Hmm... You're upfront about it, huh. But,",
+      "official": null
+     },
+     {
+      "line": "それだけで“よし案内したろ”とはいかへんで。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "分かっとる。なんぼ渡せばええんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かっとる。なんぼ渡せばええんや？",
+      "literal": "I know. How much do I gotta hand over?",
+      "official": "Didn't think it would. What's your price?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:23",
+    "word": "潔い",
+    "reading": "いさぎよい",
+    "line": "ふうん……　潔えんやなぁ。せやけど、",
+    "target": "潔え",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0d01e09254bf"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ふうん……　潔えんやなぁ。せやけど、それだけで“よし案内したろ”とはいかへんで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふうん……　潔えんやなぁ。せやけど、",
+      "literal": "Hmm... You're upfront about it, huh. But,",
+      "official": null
+     },
+     {
+      "line": "それだけで“よし案内したろ”とはいかへんで。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "分かっとる。なんぼ渡せばええんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かっとる。なんぼ渡せばええんや？",
+      "literal": "I know. How much do I gotta hand over?",
+      "official": "Didn't think it would. What's your price?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "嫌やなぁ……今の時代は皆、金で収めようとしよる……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "嫌やなぁ……"
+     },
+     {
+      "line": "今の時代は皆、金で収めようとしよる……",
+      "literal": "These days, everybody tries to settle things with money...",
+      "official": "Shit, these days everybody tries to handle everything with money."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:24",
+    "word": "なんぼ",
+    "reading": "なんぼ",
+    "line": "分かっとる。なんぼ渡せばええんや？",
+    "target": "なんぼ",
+    "untaught": [
+     "としよる"
+    ],
+    "taught_in": {
+     "としよる": 1
+    },
+    "key": "dad71c312c3d"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "分かっとる。なんぼ渡せばええんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かっとる。なんぼ渡せばええんや？",
+      "literal": "I know. How much do I gotta hand over?",
+      "official": "Didn't think it would. What's your price?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "嫌やなぁ……今の時代は皆、金で収めようとしよる……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "嫌やなぁ……"
+     },
+     {
+      "line": "今の時代は皆、金で収めようとしよる……",
+      "literal": "These days, everybody tries to settle things with money...",
+      "official": "Shit, these days everybody tries to handle everything with money."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どないしたらええんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どないしたらええんや？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:25",
+    "word": "としよる",
+    "reading": "としよる",
+    "line": "今の時代は皆、金で収めようとしよる……",
+    "target": "としよる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6dd38a93e62f"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ちょうどええとこに、ほら、船も来たしな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょうどええとこに、ほら、船も来たしな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "屋形船……？　お座敷遊びでもするんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "屋形船……？　お座敷遊びでもするんか？",
+      "literal": "A pleasure boat...? What, we doin' some geisha party games?",
+      "official": "A pleasure barge? We drinkin' on some historical tour?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "黙って乗ったらええんや。西谷に繋いで欲しいんやろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "黙って乗ったらええんや。"
+     },
+     {
+      "line": "西谷に繋いで欲しいんやろ？",
+      "literal": "You want me to connect you to Nishitani, right?",
+      "official": "You want in to see Nishitani, right?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:26",
+    "word": "座敷遊び",
+    "reading": "ざしきあそび",
+    "line": "屋形船……？　お座敷遊びでもするんか？",
+    "target": "座敷遊び",
+    "untaught": [
+     "繋い"
+    ],
+    "taught_in": {
+     "繋い": 1
+    },
+    "key": "9754ac3d43cb"
+   }
+  ]
+ },
+ {
+  "box": "013313bd#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "屋形船……？　お座敷遊びでもするんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "屋形船……？　お座敷遊びでもするんか？",
+      "literal": "A pleasure boat...? What, we doin' some geisha party games?",
+      "official": "A pleasure barge? We drinkin' on some historical tour?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "黙って乗ったらええんや。西谷に繋いで欲しいんやろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "黙って乗ったらええんや。"
+     },
+     {
+      "line": "西谷に繋いで欲しいんやろ？",
+      "literal": "You want me to connect you to Nishitani, right?",
+      "official": "You want in to see Nishitani, right?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "留置場の西谷に会わせてくれる“ビリケンさん”って刑事は、毘沙門橋の所におるって言うてたな……　行ってみるか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（留置場の西谷に会わせてくれる"
+     },
+     {
+      "line": "“ビリケンさん”って刑事は、毘沙門橋の所に"
+     },
+     {
+      "line": "おるって言うてたな……　行ってみるか……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:27",
+    "word": "繋ぐ",
+    "reading": "つなぐ",
+    "line": "西谷に繋いで欲しいんやろ？",
+    "target": "繋いで",
+    "untaught": [
+     "屋形船"
+    ],
+    "taught_in": {
+     "屋形船": null
+    },
+    "key": "8e6c168c6a9a"
+   }
+  ]
+ },
+ {
+  "box": "013313c1#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ホンマや……　聞きたいことがあるんやったら親父に直接聞いてくれや……!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホンマや……　聞きたいことがあるんやったら"
+     },
+     {
+      "line": "親父に直接聞いてくれや……!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "西谷はサツにしょっ引かれて留置場やろが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷はサツにしょっ引かれて留置場やろが！",
+      "literal": "Nishitani got hauled off by the cops and he's in a holding cell!",
+      "official": "Nishitani is rotting in a jail cell at the moment!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやったらアンタも留置場に入ったらええんや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったらアンタも留置場に入ったらええんや！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:28",
+    "word": "しょっ引く",
+    "reading": "しょっぴく",
+    "line": "西谷はサツにしょっ引かれて留置場やろが！",
+    "target": "しょっ引かれて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b3d875a81e6f"
+   }
+  ]
+ },
+ {
+  "box": "013313c1#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ビリケン？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ビリケン？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そや……　ビリケンさんちゅう刑事や。親父の窓口になっとる人で、頼めば、こっそり会わせてくれるかもしれへん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そや……　ビリケンさんちゅう刑事や。",
+      "literal": "That's right... A detective called Billiken-san.",
+      "official": "Yeah. Detective called Billiken-san."
+     },
+     {
+      "line": "親父の窓口になっとる人で、頼めば、"
+     },
+     {
+      "line": "こっそり会わせてくれるかもしれへん！",
+      "literal": "He might let you see him on the sly!",
+      "official": "Ask him, and he might sneak you in to see the boss!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "賄賂でも渡すっちゅうことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "賄賂でも渡すっちゅうことか？",
+      "literal": "You mean I hand him a bribe or somethin'?",
+      "official": "What, I give this guy a bribe?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:29",
+    "word": "そや",
+    "reading": "そや",
+    "line": "そや……　ビリケンさんちゅう刑事や。",
+    "target": "そや",
+    "untaught": [
+     "こっそり",
+     "賄賂"
+    ],
+    "taught_in": {
+     "こっそり": 1,
+     "賄賂": 2
+    },
+    "key": "7bc5b67b335f"
+   },
+   {
+    "id": "11:30",
+    "word": "こっそり",
+    "reading": "こっそり",
+    "line": "こっそり会わせてくれるかもしれへん！",
+    "target": "こっそり",
+    "untaught": [
+     "賄賂"
+    ],
+    "taught_in": {
+     "賄賂": 1
+    },
+    "key": "aa78ab5f1342"
+   }
+  ]
+ },
+ {
+  "box": "013313c1#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そや……　ビリケンさんちゅう刑事や。親父の窓口になっとる人で、頼めば、こっそり会わせてくれるかもしれへん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そや……　ビリケンさんちゅう刑事や。",
+      "literal": "That's right... A detective called Billiken-san.",
+      "official": "Yeah. Detective called Billiken-san."
+     },
+     {
+      "line": "親父の窓口になっとる人で、頼めば、"
+     },
+     {
+      "line": "こっそり会わせてくれるかもしれへん！",
+      "literal": "He might let you see him on the sly!",
+      "official": "Ask him, and he might sneak you in to see the boss!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "賄賂でも渡すっちゅうことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "賄賂でも渡すっちゅうことか？",
+      "literal": "You mean I hand him a bribe or somethin'?",
+      "official": "What, I give this guy a bribe?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それはビリケンさん次第や。誰でも会わせてくれるわけやないけど、とにかくビリケンさんとこ行ったらええ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それはビリケンさん次第や。",
+      "literal": "That depends on Billiken-san.",
+      "official": "That's his call, not mine."
+     },
+     {
+      "line": "誰でも会わせてくれるわけやないけど、"
+     },
+     {
+      "line": "とにかくビリケンさんとこ行ったらええ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:31",
+    "word": "賄賂",
+    "reading": "わいろ",
+    "line": "賄賂でも渡すっちゅうことか？",
+    "target": "賄賂",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3c09e1dcb5e2"
+   }
+  ]
+ }
+]

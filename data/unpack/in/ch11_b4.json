@@ -1,0 +1,214 @@
+[
+ {
+  "box": "013313cf#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何が罪の償いや。金儲けやんか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何が罪の償いや。金儲けやんか……",
+      "literal": "Atonement for sins, my ass. This is just making money...",
+      "official": "Atonement my ass. This is a racket."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "滅多なこと言うもんやあらへん。しがない刑事のささやかな副業や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "滅多なこと言うもんやあらへん。"
+     },
+     {
+      "line": "しがない刑事のささやかな副業や。",
+      "literal": "It's just a humble side job for a lowly detective.",
+      "official": "This is just an underpaid cop's little thing on the side."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……で、俺をここに連れてきたんは何でや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で、俺をここに連れてきたんは何でや？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:117",
+    "word": "しがない",
+    "reading": "しがない",
+    "line": "しがない刑事のささやかな副業や。",
+    "target": "しがない",
+    "untaught": [],
+    "taught_in": {},
+    "key": "feeb3a785d71"
+   },
+   {
+    "id": "11:118",
+    "word": "副業",
+    "reading": "ふくぎょう",
+    "line": "しがない刑事のささやかな副業や。",
+    "target": "副業",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a3a63ef4d699"
+   }
+  ]
+ },
+ {
+  "box": "013313da#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何や……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何や……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "佐川のオッサンからの命令はマコトちゃんを殺す事やろ？　佐川と組んでる以上、マコトちゃんを殺さなアカン局面にぶち当たんで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "佐川のオッサンからの命令はマコトちゃんを"
+     },
+     {
+      "line": "殺す事やろ？　佐川と組んでる以上、"
+     },
+     {
+      "line": "マコトちゃんを殺さなアカン局面にぶち当たんで？",
+      "literal": "You're gonna run into a situation where you have to kill Makoto-chan, y'know?",
+      "official": "Long as you're workin' for him, your fairy tale ends with a bullet in the girl."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でもワシは、殺しやなくて、ガラ押さえて依頼主に渡すよう言われとんねん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもワシは、殺しやなくて、ガラ押さえて",
+      "literal": "But my job isn't to kill her, it's to grab her and...",
+      "official": "But nobody's askin' me to kill her. All my guy wants is for me to bundle her up and ship her over."
+     },
+     {
+      "line": "依頼主に渡すよう言われとんねん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:124",
+    "word": "局面",
+    "reading": "きょくめん",
+    "line": "マコトちゃんを殺さなアカン局面にぶち当たんで？",
+    "target": "局面",
+    "untaught": [
+     "依頼主"
+    ],
+    "taught_in": {
+     "依頼主": null
+    },
+    "key": "60188795c821"
+   },
+   {
+    "id": "11:125",
+    "word": "ぶち当たる",
+    "reading": "ぶちあたる",
+    "line": "マコトちゃんを殺さなアカン局面にぶち当たんで？",
+    "target": "ぶち当たん",
+    "untaught": [
+     "依頼主"
+    ],
+    "taught_in": {
+     "依頼主": null
+    },
+    "key": "3dd53f131936"
+   }
+  ]
+ },
+ {
+  "box": "013313da#62",
+  "context": [
+   {
+    "pos": -1,
+    "text": "料亭街……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "料亭街……？",
+      "literal": "A district of traditional restaurants...?",
+      "official": "Some inn?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ガイドブックに載っとるようなとこちゃうで。百聞は一見にしかずや……　案内したる。ついでに一緒に暴れたる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ガイドブックに載っとるようなとこちゃうで。"
+     },
+     {
+      "line": "百聞は一見にしかずや……　案内したる。",
+      "literal": "Seeing it once beats hearing about it a hundred times... I'll take you there.",
+      "official": "...You'll get it when you see the place. I'll take ya."
+     },
+     {
+      "line": "ついでに一緒に暴れたる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ええんか？俺は死んでもお前にマコトは渡さへんぞ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ええんか？"
+     },
+     {
+      "line": "俺は死んでもお前にマコトは渡さへんぞ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "11:126",
+    "word": "百聞",
+    "reading": "ひゃくぶん",
+    "line": "百聞は一見にしかずや……　案内したる。",
+    "target": "百聞",
+    "untaught": [],
+    "taught_in": {},
+    "key": "38cf2161734e"
+   },
+   {
+    "id": "11:127",
+    "word": "一見",
+    "reading": "いっけん",
+    "line": "百聞は一見にしかずや……　案内したる。",
+    "target": "一見",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d3d25781501e"
+   }
+  ]
+ }
+]

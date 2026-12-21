@@ -1,0 +1,2067 @@
+[
+ {
+  "box": "01261727#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "桐生さん、結局あの刀は本物の妖刀だった？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さん、結局あの刀は本物の妖刀だった？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "妖刀どころか、斬れ味の悪い刀だったな。安物の刀を高額で売りつけようとしてたんだろうな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "妖刀どころか、斬れ味の悪い刀だったな。",
+      "literal": "Far from a demon sword, that was a blade that didn't even cut well.",
+      "official": "No. In fact, it had mostly lost its edge."
+     },
+     {
+      "line": "安物の刀を高額で売りつけようとしてたんだろうな。",
+      "literal": "He was probably trying to palm off a cheap sword at a high price.",
+      "official": "He was probably just trying to get a better price for that junk."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……やっぱりそうだったんだぁね。しかし……　１０００万円をポンと出せる人はやっぱおかしな感覚の人なんだぁね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……やっぱりそうだったんだぁね。"
+     },
+     {
+      "line": "しかし……　１０００万円をポンと出せる人は",
+      "literal": "Still... someone who can casually plunk down ten million yen",
+      "official": "Who can afford to slap down ten million like that, anyway?"
+     },
+     {
+      "line": "やっぱおかしな感覚の人なんだぁね。",
+      "literal": "must have a pretty strange sense of things after all.",
+      "official": "Must have his priorities all wrong."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:29",
+    "word": "斬れ味",
+    "reading": "きれあじ",
+    "line": "妖刀どころか、斬れ味の悪い刀だったな。",
+    "target": "斬れ味",
+    "untaught": [
+     "しかし",
+     "やっぱ",
+     "ポン",
+     "売りつけよう",
+     "安物",
+     "感覚",
+     "高額"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "やっぱ": null,
+     "ポン": 1,
+     "売りつけよう": 153,
+     "安物": 152,
+     "感覚": 2,
+     "高額": 41
+    },
+    "key": "c5a4fc722960"
+   },
+   {
+    "id": "10:180",
+    "word": "安物",
+    "reading": "やすもの",
+    "line": "安物の刀を高額で売りつけようとしてたんだろうな。",
+    "target": "安物",
+    "untaught": [
+     "しかし",
+     "やっぱ"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "やっぱ": null
+    },
+    "key": "169ca6a34193"
+   },
+   {
+    "id": "10:181",
+    "word": "売りつける",
+    "reading": "うりつける",
+    "line": "安物の刀を高額で売りつけようとしてたんだろうな。",
+    "target": "売りつけよう",
+    "untaught": [
+     "しかし",
+     "やっぱ"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "やっぱ": null
+    },
+    "key": "b56ddddcf73b"
+   }
+  ]
+ },
+ {
+  "box": "01261727#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "妖刀どころか、斬れ味の悪い刀だったな。安物の刀を高額で売りつけようとしてたんだろうな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "妖刀どころか、斬れ味の悪い刀だったな。",
+      "literal": "Far from a demon sword, that was a blade that didn't even cut well.",
+      "official": "No. In fact, it had mostly lost its edge."
+     },
+     {
+      "line": "安物の刀を高額で売りつけようとしてたんだろうな。",
+      "literal": "He was probably trying to palm off a cheap sword at a high price.",
+      "official": "He was probably just trying to get a better price for that junk."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……やっぱりそうだったんだぁね。しかし……　１０００万円をポンと出せる人はやっぱおかしな感覚の人なんだぁね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……やっぱりそうだったんだぁね。"
+     },
+     {
+      "line": "しかし……　１０００万円をポンと出せる人は",
+      "literal": "Still... someone who can casually plunk down ten million yen",
+      "official": "Who can afford to slap down ten million like that, anyway?"
+     },
+     {
+      "line": "やっぱおかしな感覚の人なんだぁね。",
+      "literal": "must have a pretty strange sense of things after all.",
+      "official": "Must have his priorities all wrong."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まぁな……次の１億円コースは客が来ないと思った方がいいな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁな……"
+     },
+     {
+      "line": "次の１億円コースは客が来ないと思った方がいいな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:30",
+    "word": "ポン",
+    "reading": "ポン",
+    "line": "しかし……　１０００万円をポンと出せる人は",
+    "target": "ポン",
+    "untaught": [
+     "まぁ",
+     "やっぱ",
+     "売りつけよう",
+     "安物",
+     "感覚",
+     "高額"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "やっぱ": null,
+     "売りつけよう": 152,
+     "安物": 151,
+     "感覚": 1,
+     "高額": 40
+    },
+    "key": "12691c0ff89a"
+   },
+   {
+    "id": "10:31",
+    "word": "感覚",
+    "reading": "かんかく",
+    "line": "やっぱおかしな感覚の人なんだぁね。",
+    "target": "感覚",
+    "untaught": [
+     "しかし",
+     "まぁ",
+     "売りつけよう",
+     "安物",
+     "高額"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "まぁ": null,
+     "売りつけよう": 151,
+     "安物": 150,
+     "高額": 39
+    },
+    "key": "2f7f625107f3"
+   }
+  ]
+ },
+ {
+  "box": "01261727#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何だ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうしても避けきれなくて危ない時には、手を使って相手を捌くのもいい方法だぁよ。それから相手の背後に回り込むんだぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうしても避けきれなくて危ない時には、"
+     },
+     {
+      "line": "手を使って相手を捌くのもいい方法だぁよ。",
+      "literal": "Using your hands to handle the opponent is a good method too.",
+      "official": "Shoving the enemy is another option."
+     },
+     {
+      "line": "それから相手の背後に回り込むんだぁ！",
+      "literal": "Then you circle around behind your opponent!",
+      "official": "Then you move around behind them!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "手を使って捌く、か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "手を使って捌く、か……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:32",
+    "word": "捌く",
+    "reading": "さばく",
+    "line": "手を使って相手を捌くのもいい方法だぁよ。",
+    "target": "捌く",
+    "untaught": [
+     "回り込む",
+     "背後"
+    ],
+    "taught_in": {
+     "回り込む": 152,
+     "背後": 151
+    },
+    "key": "0dcf02d6b573"
+   },
+   {
+    "id": "10:182",
+    "word": "背後",
+    "reading": "はいご",
+    "line": "それから相手の背後に回り込むんだぁ！",
+    "target": "背後",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c6f8fc9b08fe"
+   },
+   {
+    "id": "10:183",
+    "word": "回り込む",
+    "reading": "まわりこむ",
+    "line": "それから相手の背後に回り込むんだぁ！",
+    "target": "回り込む",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f457f5e48042"
+   }
+  ]
+ },
+ {
+  "box": "01261727#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "手を使って捌く、か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "手を使って捌く、か……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「カウンタースウェイ」を習得した敵と自分の位置を入れ替えるような回避技で構えた状態で敵の攻撃に合わせてを入力。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カウンタースウェイ」を習得した",
+      "literal": "You learned \"Counter Sway.\"",
+      "official": "You learned Counter Quickstep."
+     },
+     {
+      "line": "敵と自分の位置を入れ替えるような回避技",
+      "literal": "An evasive technique that swaps your position with the enemy's.",
+      "official": "This lets you evade and switch places with the enemy."
+     },
+     {
+      "line": "で構えた状態で敵の攻撃に合わせてを入力。",
+      "literal": "While in your stance, press the button in time with the enemy's attack.",
+      "official": "Hold to enter a fighting stance, then in time with an enemy's attack."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "カモジ……　いい事を教えてくれた。それも使えると思うぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カモジ……　いい事を教えてくれた。"
+     },
+     {
+      "line": "それも使えると思うぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:34",
+    "word": "入れ替える",
+    "reading": "いれかえる",
+    "line": "敵と自分の位置を入れ替えるような回避技",
+    "target": "入れ替える",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ec2b7a3288dc"
+   },
+   {
+    "id": "10:1221",
+    "word": "位置",
+    "reading": "いち",
+    "line": "敵と自分の位置を入れ替えるような回避技",
+    "target": "位置",
+    "untaught": [],
+    "taught_in": {},
+    "key": "835a3874fb84"
+   },
+   {
+    "id": "10:35",
+    "word": "構える",
+    "reading": "かまえる",
+    "line": "で構えた状態で敵の攻撃に合わせてを入力。",
+    "target": "構えた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "167c3f13d29c"
+   }
+  ]
+ },
+ {
+  "box": "01261727#53",
+  "context": [
+   {
+    "pos": -1,
+    "text": "へへへ……攻撃しなければルール違反じゃないだぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へへへ……"
+     },
+     {
+      "line": "攻撃しなければルール違反じゃないだぁよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ、それからさっきの儲けだけども、いつものように挑戦料の１０００万円は折半だから、全部で１５００万円バックだぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、それからさっきの儲けだけども、"
+     },
+     {
+      "line": "いつものように挑戦料の１０００万円は折半だから、"
+     },
+     {
+      "line": "全部で１５００万円バックだぁよ。",
+      "literal": "That's 15 million yen back to you in total.",
+      "official": "That makes it 15 million yen for you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前が５００万も取るのか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が５００万も取るのか……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:36",
+    "word": "バック",
+    "reading": "バック",
+    "line": "全部で１５００万円バックだぁよ。",
+    "target": "バック",
+    "untaught": [
+     "ルール違反",
+     "折半",
+     "挑戦"
+    ],
+    "taught_in": {
+     "ルール違反": null,
+     "折半": 8,
+     "挑戦": 13
+    },
+    "key": "d65e62edc538"
+   }
+  ]
+ },
+ {
+  "box": "01261727#58",
+  "context": [
+   {
+    "pos": -1,
+    "text": "次はいよいよ賞金１億円だぁ！　待ってるだぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "次はいよいよ賞金１億円だぁ！　待ってるだぁよ。",
+      "literal": "Next up, at last, is the 100 million yen prize! I'll be waitin' for ya.",
+      "official": "Next up is the 100 million yen prize! I'll be waiting."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "へへ……　１００万円いただきだ。アガリを納めてもたっぷりお釣りが出る。残りはパッと使うかぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へへ……　１００万円いただきだ。"
+     },
+     {
+      "line": "アガリを納めてもたっぷりお釣りが出る。",
+      "literal": "Even after I pay in my cut, there'll be plenty left over.",
+      "official": "That'll cover what I need to deliver to the family, and leave plenty of change."
+     },
+     {
+      "line": "残りはパッと使うかぁ！",
+      "literal": "Guess I'll blow the rest in one go!",
+      "official": "Time to paint the town!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……桐生さん、もうちょっと頑張ってくだせぇ。常に距離を取って正面に立たないようにすればちゃんと避けるだぁよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、もうちょっと頑張ってくだせぇ。",
+      "literal": "...Kiryu-san, please try a little harder.",
+      "official": "You gots to put in a little more effort, Kiryu-san."
+     },
+     {
+      "line": "常に距離を取って正面に立たないようにすれば",
+      "literal": "If you always keep your distance and avoid standing right in front of them,",
+      "official": "Just keep your distance and don't stand in front of them"
+     },
+     {
+      "line": "ちゃんと避けるだぁよ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:38",
+    "word": "納める",
+    "reading": "おさめる",
+    "line": "アガリを納めてもたっぷりお釣りが出る。",
+    "target": "納めて",
+    "untaught": [
+     "いよいよ",
+     "くだせ",
+     "パッと",
+     "正面",
+     "残り",
+     "賞金",
+     "距離"
+    ],
+    "taught_in": {
+     "いよいよ": 119,
+     "くだせ": 2,
+     "パッと": null,
+     "正面": null,
+     "残り": 1,
+     "賞金": 8,
+     "距離": 148
+    },
+    "key": "c669e84c73e2"
+   },
+   {
+    "id": "10:39",
+    "word": "残り",
+    "reading": "のこり",
+    "line": "残りはパッと使うかぁ！",
+    "target": "残り",
+    "untaught": [
+     "いよいよ",
+     "くだせ",
+     "正面",
+     "賞金",
+     "距離"
+    ],
+    "taught_in": {
+     "いよいよ": 118,
+     "くだせ": 1,
+     "正面": null,
+     "賞金": 7,
+     "距離": 147
+    },
+    "key": "e049916d4e02"
+   }
+  ]
+ },
+ {
+  "box": "01261727#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "へへ……　１００万円いただきだ。アガリを納めてもたっぷりお釣りが出る。残りはパッと使うかぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へへ……　１００万円いただきだ。"
+     },
+     {
+      "line": "アガリを納めてもたっぷりお釣りが出る。",
+      "literal": "Even after I pay in my cut, there'll be plenty left over.",
+      "official": "That'll cover what I need to deliver to the family, and leave plenty of change."
+     },
+     {
+      "line": "残りはパッと使うかぁ！",
+      "literal": "Guess I'll blow the rest in one go!",
+      "official": "Time to paint the town!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……桐生さん、もうちょっと頑張ってくだせぇ。常に距離を取って正面に立たないようにすればちゃんと避けるだぁよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、もうちょっと頑張ってくだせぇ。",
+      "literal": "...Kiryu-san, please try a little harder.",
+      "official": "You gots to put in a little more effort, Kiryu-san."
+     },
+     {
+      "line": "常に距離を取って正面に立たないようにすれば",
+      "literal": "If you always keep your distance and avoid standing right in front of them,",
+      "official": "Just keep your distance and don't stand in front of them"
+     },
+     {
+      "line": "ちゃんと避けるだぁよ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "のガードの動作前の動作で回避が行えます。タイミングよく入力して敵の攻撃を回避しましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "のガードの動作前の動作で"
+     },
+     {
+      "line": "回避が行えます。タイミングよく入力して"
+     },
+     {
+      "line": "敵の攻撃を回避しましょう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:40",
+    "word": "くだす",
+    "reading": "くだす",
+    "line": "……桐生さん、もうちょっと頑張ってくだせぇ。",
+    "target": "くだせ",
+    "untaught": [
+     "パッと",
+     "正面",
+     "距離"
+    ],
+    "taught_in": {
+     "パッと": null,
+     "正面": null,
+     "距離": 146
+    },
+    "key": "a2b2ab006566"
+   },
+   {
+    "id": "10:185",
+    "word": "距離",
+    "reading": "きょり",
+    "line": "常に距離を取って正面に立たないようにすれば",
+    "target": "距離",
+    "untaught": [
+     "パッと"
+    ],
+    "taught_in": {
+     "パッと": null
+    },
+    "key": "96fd4e2e867b"
+   }
+  ]
+ },
+ {
+  "box": "01261727#61",
+  "context": [
+   {
+    "pos": -1,
+    "text": "のガードの動作前の動作で回避が行えます。タイミングよく入力して敵の攻撃を回避しましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "のガードの動作前の動作で"
+     },
+     {
+      "line": "回避が行えます。タイミングよく入力して"
+     },
+     {
+      "line": "敵の攻撃を回避しましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……桐生さん、これに懲りずに頑張るだぁよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、これに懲りずに頑張るだぁよ！",
+      "literal": "...Kiryu-san, don't let this put you off, keep at it!",
+      "official": "Don't get discouraged, Kiryu-san! You can do this!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "く……　当たらねェ！オレの稼ぎが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "く……　当たらねェ！",
+      "literal": "Ngh... I can't land a hit!",
+      "official": "Damn, you're hard to pin down!"
+     },
+     {
+      "line": "オレの稼ぎが……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:41",
+    "word": "懲りる",
+    "reading": "こりる",
+    "line": "……桐生さん、これに懲りずに頑張るだぁよ！",
+    "target": "懲りず",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6891f0913dfe"
+   }
+  ]
+ },
+ {
+  "box": "01261727#62",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……桐生さん、これに懲りずに頑張るだぁよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、これに懲りずに頑張るだぁよ！",
+      "literal": "...Kiryu-san, don't let this put you off, keep at it!",
+      "official": "Don't get discouraged, Kiryu-san! You can do this!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "く……　当たらねェ！オレの稼ぎが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "く……　当たらねェ！",
+      "literal": "Ngh... I can't land a hit!",
+      "official": "Damn, you're hard to pin down!"
+     },
+     {
+      "line": "オレの稼ぎが……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はーい、お疲れ様ですた！親分への上納金が心配だぁね？無事だったら次回の挑戦、お待ちしてるだぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はーい、お疲れ様ですた！"
+     },
+     {
+      "line": "親分への上納金が心配だぁね？"
+     },
+     {
+      "line": "無事だったら次回の挑戦、お待ちしてるだぁ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:42",
+    "word": "当たる",
+    "reading": "あたる",
+    "line": "く……　当たらねェ！",
+    "target": "当たらねェ",
+    "untaught": [
+     "挑戦",
+     "次回"
+    ],
+    "taught_in": {
+     "挑戦": 8,
+     "次回": 10
+    },
+    "key": "b12c3adb2be2"
+   }
+  ]
+ },
+ {
+  "box": "01261727#64",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はーい、お疲れ様ですた！親分への上納金が心配だぁね？無事だったら次回の挑戦、お待ちしてるだぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はーい、お疲れ様ですた！"
+     },
+     {
+      "line": "親分への上納金が心配だぁね？"
+     },
+     {
+      "line": "無事だったら次回の挑戦、お待ちしてるだぁ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……桐生さん、お疲れ様ですた！いやぁ、強烈なパンチ持った相手だったなぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、お疲れ様ですた！"
+     },
+     {
+      "line": "いやぁ、強烈なパンチ持った相手だったなぁ！",
+      "literal": "Wow, that opponent had a powerful punch!",
+      "official": "That guy sure packed a punch, didn't he?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、ちょっとヤバかったぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、ちょっとヤバかったぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:43",
+    "word": "強烈",
+    "reading": "きょうれつ",
+    "line": "いやぁ、強烈なパンチ持った相手だったなぁ！",
+    "target": "強烈",
+    "untaught": [
+     "挑戦",
+     "次回"
+    ],
+    "taught_in": {
+     "挑戦": 7,
+     "次回": 9
+    },
+    "key": "ae7c3381cc34"
+   }
+  ]
+ },
+ {
+  "box": "01261727#67",
+  "context": [
+   {
+    "pos": -1,
+    "text": "避けきれずにガードも弾かれたら、焦らずもう一度ガードをするだぁよ。そしたらもう一度ガードできるだぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "避けきれずにガードも弾かれたら、"
+     },
+     {
+      "line": "焦らずもう一度ガードをするだぁよ。"
+     },
+     {
+      "line": "そしたらもう一度ガードできるだぁよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……もう一度ガードか。そこからさらに後ろに下がれれば……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もう一度ガードか。"
+     },
+     {
+      "line": "そこからさらに後ろに下がれれば……",
+      "literal": "If I could step back even further from there...",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「フロートリガード1」を習得したガードを崩された体勢でを入力すると、立て直し距離を取る。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「フロートリガード1」を習得した"
+     },
+     {
+      "line": "ガードを崩された体勢でを"
+     },
+     {
+      "line": "入力すると、立て直し距離を取る。",
+      "literal": "Press the input to recover and put some distance between you.",
+      "official": "Press after your guard is broken to move away and put up your guard again."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:44",
+    "word": "下がる",
+    "reading": "さがる",
+    "line": "そこからさらに後ろに下がれれば……",
+    "target": "下がれれば",
+    "untaught": [
+     "フロー",
+     "立て直し",
+     "距離"
+    ],
+    "taught_in": {
+     "フロー": null,
+     "立て直し": 143,
+     "距離": 142
+    },
+    "key": "67f1d479962d"
+   }
+  ]
+ },
+ {
+  "box": "01261727#72",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、それからさっきの儲けだけども、いつものように挑戦料の１００万円は折半だから、全部で１５０万円バックだぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、それからさっきの儲けだけども、"
+     },
+     {
+      "line": "いつものように挑戦料の１００万円は折半だから、"
+     },
+     {
+      "line": "全部で１５０万円バックだぁよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、折半しても結構な額だな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、折半しても結構な額だな……",
+      "literal": "Heh, even split in half, that's a decent amount...",
+      "official": "Heh, even half the winnings is a nice prize."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "次も待ってますぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "次も待ってますぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:46",
+    "word": "折半",
+    "reading": "せっぱん",
+    "line": "フッ、折半しても結構な額だな……",
+    "target": "折半",
+    "untaught": [
+     "挑戦"
+    ],
+    "taught_in": {
+     "挑戦": 5
+    },
+    "key": "8540d4969af0"
+   }
+  ]
+ },
+ {
+  "box": "01261727#74",
+  "context": [
+   {
+    "pos": -1,
+    "text": "次も待ってますぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "次も待ってますぜ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "へへ……　賞金いただきだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へへ……　賞金いただきだ。",
+      "literal": "Heh heh... The prize money's mine.",
+      "official": "Heh heh. I'll be taking that prize money."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……桐生さん、もうちょっと頑張ってくだせぇ。あの程度の相手、桐生さんならスウェイで避ければ全然余裕ですぜ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、もうちょっと頑張ってくだせぇ。",
+      "literal": "...Kiryu-san, please try a little harder.",
+      "official": "You gots to put in a little more effort, Kiryu-san."
+     },
+     {
+      "line": "あの程度の相手、桐生さんならスウェイで避ければ"
+     },
+     {
+      "line": "全然余裕ですぜ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:47",
+    "word": "賞金",
+    "reading": "しょうきん",
+    "line": "へへ……　賞金いただきだ。",
+    "target": "賞金",
+    "untaught": [],
+    "taught_in": {},
+    "key": "578924982f86"
+   }
+  ]
+ },
+ {
+  "box": "01261727#76",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……桐生さん、もうちょっと頑張ってくだせぇ。あの程度の相手、桐生さんならスウェイで避ければ全然余裕ですぜ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、もうちょっと頑張ってくだせぇ。",
+      "literal": "...Kiryu-san, please try a little harder.",
+      "official": "You gots to put in a little more effort, Kiryu-san."
+     },
+     {
+      "line": "あの程度の相手、桐生さんならスウェイで避ければ"
+     },
+     {
+      "line": "全然余裕ですぜ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "で構えながらで敵を正面に捉えつつスウェイが使えます。敵の攻撃をよく見てを入力しましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で構えながらで"
+     },
+     {
+      "line": "敵を正面に捉えつつスウェイが使えます。",
+      "literal": "You can use Sway while keeping the enemy in front of you.",
+      "official": "Hold to enter a fighting stance, then to Quickstep while still facing the enemy."
+     },
+     {
+      "line": "敵の攻撃をよく見てを入力しましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……桐生さん、これに懲りずに頑張るだよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、これに懲りずに頑張るだよ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:48",
+    "word": "捉える",
+    "reading": "とらえる",
+    "line": "敵を正面に捉えつつスウェイが使えます。",
+    "target": "捉え",
+    "untaught": [],
+    "taught_in": {},
+    "key": "de6143eca44c"
+   }
+  ]
+ },
+ {
+  "box": "01261727#80",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はーい、お疲れ様ですた！残念でしたね、次回の挑戦、お待ちすてます！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はーい、お疲れ様ですた！"
+     },
+     {
+      "line": "残念でしたね、次回の挑戦、お待ちすてます！",
+      "literal": "Too bad! We'll be waiting for your next challenge!",
+      "official": "Nice effort there! Always happy to do a rematch!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……桐生さん、お疲れ様ですた！いやぁ、見事な避けっぷりでしたなぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、お疲れ様ですた！"
+     },
+     {
+      "line": "いやぁ、見事な避けっぷりでしたなぁ？",
+      "literal": "Wow, that was some splendid dodging, eh?",
+      "official": "Good work, Kiryu-san! You was quick as the wind there!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ……　ただの酔っ払いよりもスリルがあったぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　ただの酔っ払いよりもスリルがあったぜ。",
+      "literal": "Yeah... It was more of a thrill than just some drunk.",
+      "official": "Well, it was a better challenge than a drunk at least."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:49",
+    "word": "見事",
+    "reading": "みごと",
+    "line": "いやぁ、見事な避けっぷりでしたなぁ？",
+    "target": "見事",
+    "untaught": [
+     "スリル",
+     "挑戦",
+     "次回"
+    ],
+    "taught_in": {
+     "スリル": 1,
+     "挑戦": 2,
+     "次回": 4
+    },
+    "key": "cbd0e002d666"
+   }
+  ]
+ },
+ {
+  "box": "01261727#81",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……桐生さん、お疲れ様ですた！いやぁ、見事な避けっぷりでしたなぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、お疲れ様ですた！"
+     },
+     {
+      "line": "いやぁ、見事な避けっぷりでしたなぁ？",
+      "literal": "Wow, that was some splendid dodging, eh?",
+      "official": "Good work, Kiryu-san! You was quick as the wind there!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ……　ただの酔っ払いよりもスリルがあったぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　ただの酔っ払いよりもスリルがあったぜ。",
+      "literal": "Yeah... It was more of a thrill than just some drunk.",
+      "official": "Well, it was a better challenge than a drunk at least."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "攻撃を喰らった時は、焦らず頭を振るだぁよ。次に大きなパンチが来たら避けれるようになぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "攻撃を喰らった時は、焦らず頭を振るだぁよ。",
+      "literal": "When you take a hit, don't panic, just swing your head.",
+      "official": "When you take a hit, swing your head around so's you don't eat another big punch."
+     },
+     {
+      "line": "次に大きなパンチが来たら避けれるようになぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:50",
+    "word": "スリル",
+    "reading": "スリル",
+    "line": "ああ……　ただの酔っ払いよりもスリルがあったぜ。",
+    "target": "スリル",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2af75edf7720"
+   }
+  ]
+ },
+ {
+  "box": "01261727#87",
+  "context": [
+   {
+    "pos": -1,
+    "text": "えへへ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "えへへ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それからさっきの儲けだけども、挑戦料の１０万円を折半で、桐生さんから預かった１０万円は返すから……　１５万円バックだぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それからさっきの儲けだけども、"
+     },
+     {
+      "line": "挑戦料の１０万円を折半で、桐生さんから預かった",
+      "literal": "We split the 100,000 yen challenge fee, and what I was holding for you, Kiryu-san...",
+      "official": "About the winnings, we split the ¥100,000 entry fee, and I'll give you back your stake."
+     },
+     {
+      "line": "１０万円は返すから……　１５万円バックだぁよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "次も待ってますぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "次も待ってますぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:53",
+    "word": "挑戦",
+    "reading": "ちょうせん",
+    "line": "挑戦料の１０万円を折半で、桐生さんから預かった",
+    "target": "挑戦",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5482f605789f"
+   }
+  ]
+ },
+ {
+  "box": "01261727#93",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……桐生さん、これに懲りずに頑張るだよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、これに懲りずに頑張るだよ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "く……　当たらねェ！兄ちゃん、避けるの上手いねぇ！でもちょっと動いてスッキリしたぜ、ありがとうよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "く……　当たらねェ！",
+      "literal": "Ngh... I can't land a hit!",
+      "official": "Damn, you're hard to pin down!"
+     },
+     {
+      "line": "兄ちゃん、避けるの上手いねぇ！"
+     },
+     {
+      "line": "でもちょっと動いてスッキリしたぜ、ありがとうよ。",
+      "literal": "But moving around a bit cleared my head. Thanks.",
+      "official": "Still, the exercise did me good. Thanks."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はーい、お疲れ様ですた！残念でしたね、次回の挑戦、お待ちすてます！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はーい、お疲れ様ですた！"
+     },
+     {
+      "line": "残念でしたね、次回の挑戦、お待ちすてます！",
+      "literal": "Too bad! We'll be waiting for your next challenge!",
+      "official": "Nice effort there! Always happy to do a rematch!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:55",
+    "word": "スッキリ",
+    "reading": "すっきり",
+    "line": "でもちょっと動いてスッキリしたぜ、ありがとうよ。",
+    "target": "スッキリ",
+    "untaught": [
+     "次回"
+    ],
+    "taught_in": {
+     "次回": 1
+    },
+    "key": "8585ee59166c"
+   }
+  ]
+ },
+ {
+  "box": "01261727#79",
+  "context": [
+   {
+    "pos": -1,
+    "text": "く……　当たらねェ！なんて奴だ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "く……　当たらねェ！",
+      "literal": "Ngh... I can't land a hit!",
+      "official": "Damn, you're hard to pin down!"
+     },
+     {
+      "line": "なんて奴だ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "はーい、お疲れ様ですた！残念でしたね、次回の挑戦、お待ちすてます！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はーい、お疲れ様ですた！"
+     },
+     {
+      "line": "残念でしたね、次回の挑戦、お待ちすてます！",
+      "literal": "Too bad! We'll be waiting for your next challenge!",
+      "official": "Nice effort there! Always happy to do a rematch!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……桐生さん、お疲れ様ですた！いやぁ、見事な避けっぷりでしたなぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、お疲れ様ですた！"
+     },
+     {
+      "line": "いやぁ、見事な避けっぷりでしたなぁ？",
+      "literal": "Wow, that was some splendid dodging, eh?",
+      "official": "Good work, Kiryu-san! You was quick as the wind there!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:56",
+    "word": "次回",
+    "reading": "じかい",
+    "line": "残念でしたね、次回の挑戦、お待ちすてます！",
+    "target": "次回",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cef76d01e428"
+   }
+  ]
+ },
+ {
+  "box": "01261727#95",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はーい、お疲れ様ですた！残念でしたね、次回の挑戦、お待ちすてます！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はーい、お疲れ様ですた！"
+     },
+     {
+      "line": "残念でしたね、次回の挑戦、お待ちすてます！",
+      "literal": "Too bad! We'll be waiting for your next challenge!",
+      "official": "Nice effort there! Always happy to do a rematch!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……桐生さん、お疲れ様でしたぁ！いやぁ、見事な逃げ切りでしたなぁ。お客さんも大満足みたいでよかっただぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、お疲れ様でしたぁ！"
+     },
+     {
+      "line": "いやぁ、見事な逃げ切りでしたなぁ。"
+     },
+     {
+      "line": "お客さんも大満足みたいでよかっただぁよ。",
+      "literal": "Good thing the customer seems really satisfied too.",
+      "official": "The challenger seemed satisfied, too."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、どうにかなったぜ。あれで満足してくれるってのも不思議なもんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、どうにかなったぜ。",
+      "literal": "Yeah, I managed somehow.",
+      "official": "Yeah, it turned out all right."
+     },
+     {
+      "line": "あれで満足してくれるってのも不思議なもんだな。",
+      "literal": "Funny how that's enough to satisfy them.",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:57",
+    "word": "大満足",
+    "reading": "だいまんぞく",
+    "line": "お客さんも大満足みたいでよかっただぁよ。",
+    "target": "大満足",
+    "untaught": [
+     "かなっ"
+    ],
+    "taught_in": {
+     "かなっ": 349
+    },
+    "key": "953b546ed8e2"
+   }
+  ]
+ },
+ {
+  "box": "01261727#96",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……桐生さん、お疲れ様でしたぁ！いやぁ、見事な逃げ切りでしたなぁ。お客さんも大満足みたいでよかっただぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生さん、お疲れ様でしたぁ！"
+     },
+     {
+      "line": "いやぁ、見事な逃げ切りでしたなぁ。"
+     },
+     {
+      "line": "お客さんも大満足みたいでよかっただぁよ。",
+      "literal": "Good thing the customer seems really satisfied too.",
+      "official": "The challenger seemed satisfied, too."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ、どうにかなったぜ。あれで満足してくれるってのも不思議なもんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、どうにかなったぜ。",
+      "literal": "Yeah, I managed somehow.",
+      "official": "Yeah, it turned out all right."
+     },
+     {
+      "line": "あれで満足してくれるってのも不思議なもんだな。",
+      "literal": "Funny how that's enough to satisfy them.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "次はもっとギリギリで避けてみると良いと思うだよ。ギリギリで避けるの成功すると、気分もスッキリすると思うだよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "次はもっとギリギリで避けてみると良いと思うだよ。",
+      "literal": "Next time I think you should try dodging at the very last moment.",
+      "official": "One thing you can try is evading at the last possible moment."
+     },
+     {
+      "line": "ギリギリで避けるの成功すると、"
+     },
+     {
+      "line": "気分もスッキリすると思うだよ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:1216",
+    "word": "満足",
+    "reading": "まんぞく",
+    "line": "あれで満足してくれるってのも不思議なもんだな。",
+    "target": "満足",
+    "untaught": [
+     "かなっ",
+     "ギリギリ"
+    ],
+    "taught_in": {
+     "かなっ": 348,
+     "ギリギリ": 1
+    },
+    "key": "806e1d6736a1"
+   }
+  ]
+ },
+ {
+  "box": "01261727#97",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ、どうにかなったぜ。あれで満足してくれるってのも不思議なもんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、どうにかなったぜ。",
+      "literal": "Yeah, I managed somehow.",
+      "official": "Yeah, it turned out all right."
+     },
+     {
+      "line": "あれで満足してくれるってのも不思議なもんだな。",
+      "literal": "Funny how that's enough to satisfy them.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "次はもっとギリギリで避けてみると良いと思うだよ。ギリギリで避けるの成功すると、気分もスッキリすると思うだよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "次はもっとギリギリで避けてみると良いと思うだよ。",
+      "literal": "Next time I think you should try dodging at the very last moment.",
+      "official": "One thing you can try is evading at the last possible moment."
+     },
+     {
+      "line": "ギリギリで避けるの成功すると、"
+     },
+     {
+      "line": "気分もスッキリすると思うだよ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ギリギリで避ける、か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ギリギリで避ける、か……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:59",
+    "word": "ギリギリ",
+    "reading": "ぎりぎり",
+    "line": "次はもっとギリギリで避けてみると良いと思うだよ。",
+    "target": "ギリギリ",
+    "untaught": [
+     "かなっ"
+    ],
+    "taught_in": {
+     "かなっ": 347
+    },
+    "key": "0cb42ffc1606"
+   }
+  ]
+ },
+ {
+  "box": "01261727#99",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ギリギリで避ける、か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ギリギリで避ける、か……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「スワロウ スピリット」を習得した敵の攻撃に合わせてで回避することでヒートゲージが溜まる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スワロウ スピリット」を習得した",
+      "literal": "You learned \"Swallow Spirit.\"",
+      "official": "You learned Swallow Spirit."
+     },
+     {
+      "line": "敵の攻撃に合わせてで回避することで"
+     },
+     {
+      "line": "ヒートゲージが溜まる。",
+      "literal": "The Heat Gauge fills up.",
+      "official": "Press in time with enemy attacks to build up the Heat Gauge."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "カモジ……　いいアドバイスだ。……感謝するぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カモジ……　いいアドバイスだ。"
+     },
+     {
+      "line": "……感謝するぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:60",
+    "word": "スピリット",
+    "reading": "スピリット",
+    "line": "「スワロウ スピリット」を習得した",
+    "target": "スピリット",
+    "untaught": [],
+    "taught_in": {},
+    "key": "67ec255f9e0d"
+   }
+  ]
+ },
+ {
+  "box": "01261783#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "100万円を手に入れた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "100万円を手に入れた。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "２勝ですね。こちらが賞金になります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "２勝ですね。",
+      "literal": "That's two wins.",
+      "official": "You won two rounds."
+     },
+     {
+      "line": "こちらが賞金になります。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "50万円を手に入れた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "50万円を手に入れた。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:63",
+    "word": "勝",
+    "reading": "しょう",
+    "line": "２勝ですね。",
+    "target": "勝",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0d5a97ebb89a"
+   }
+  ]
+ },
+ {
+  "box": "0126194f#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ここがお前の仕事場か。確か……　“倒してみろ屋”だったな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ここがお前の仕事場か。"
+     },
+     {
+      "line": "確か……　“倒してみろ屋”だったな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうっす！オラの職場だぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうっす！"
+     },
+     {
+      "line": "オラの職場だぁよ。",
+      "literal": "This is my workplace.",
+      "official": "That's my job."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "バッカスの説明ではほとんど分からなかったが、結局どういう仕事なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "バッカスの説明ではほとんど分からなかったが、"
+     },
+     {
+      "line": "結局どういう仕事なんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:64",
+    "word": "職場",
+    "reading": "しょくば",
+    "line": "オラの職場だぁよ。",
+    "target": "職場",
+    "untaught": [],
+    "taught_in": {},
+    "key": "895aba5d764e"
+   }
+  ]
+ },
+ {
+  "box": "0126194f#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "オラをダウンさせたりノックアウトできたら賞金を出すルールだぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オラをダウンさせたりノックアウトできたら",
+      "literal": "If you can knock me down or knock me out,",
+      "official": "You knock me down or knock me out, and the prize money's yours."
+     },
+     {
+      "line": "賞金を出すルールだぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "賞金は挑戦料の倍額。挑戦料が１万円なら、２万円を渡すことになるわけなんだけど……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "賞金は挑戦料の倍額。",
+      "literal": "The prize money is double the challenge fee.",
+      "official": "Prize is double the stakes."
+     },
+     {
+      "line": "挑戦料が１万円なら、２万円を渡すことに"
+     },
+     {
+      "line": "なるわけなんだけど……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "半分はもらった挑戦料をそのまま返すだけだから、オラたちはもう半分を負担すればいい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "半分はもらった挑戦料をそのまま返すだけだから、"
+     },
+     {
+      "line": "オラたちはもう半分を負担すればいい。",
+      "literal": "We only have to cover the other half.",
+      "official": "Half of that's the up-front fee, so we only needs to fork over the other half."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:65",
+    "word": "倍額",
+    "reading": "ばいがく",
+    "line": "賞金は挑戦料の倍額。",
+    "target": "倍額",
+    "untaught": [
+     "ノックアウト",
+     "負担"
+    ],
+    "taught_in": {
+     "ノックアウト": 129,
+     "負担": 1
+    },
+    "key": "7be216b93ce3"
+   }
+  ]
+ },
+ {
+  "box": "0126194f#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "賞金は挑戦料の倍額。挑戦料が１万円なら、２万円を渡すことになるわけなんだけど……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "賞金は挑戦料の倍額。",
+      "literal": "The prize money is double the challenge fee.",
+      "official": "Prize is double the stakes."
+     },
+     {
+      "line": "挑戦料が１万円なら、２万円を渡すことに"
+     },
+     {
+      "line": "なるわけなんだけど……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "半分はもらった挑戦料をそのまま返すだけだから、オラたちはもう半分を負担すればいい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "半分はもらった挑戦料をそのまま返すだけだから、"
+     },
+     {
+      "line": "オラたちはもう半分を負担すればいい。",
+      "literal": "We only have to cover the other half.",
+      "official": "Half of that's the up-front fee, so we only needs to fork over the other half."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "・挑戦料と同額の金をあらかじめカモジに預ける・制限時間は６０秒間・ダウンやノックアウトしてしまったら負け・客に攻撃を当ててしまっても負けになる",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "・挑戦料と同額の金をあらかじめカモジに預ける",
+      "literal": "- Deposit an amount equal to the challenge fee with Kamoji in advance.",
+      "official": "Pay Kamoji an amount equal to the entry fee in advance."
+     },
+     {
+      "line": "・制限時間は６０秒間"
+     },
+     {
+      "line": "・ダウンやノックアウトしてしまったら負け"
+     },
+     {
+      "line": "・客に攻撃を当ててしまっても負けになる"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:66",
+    "word": "負担",
+    "reading": "ふたん",
+    "line": "オラたちはもう半分を負担すればいい。",
+    "target": "負担",
+    "untaught": [
+     "あらかじめ",
+     "ノックアウト",
+     "同額",
+     "当て"
+    ],
+    "taught_in": {
+     "あらかじめ": 130,
+     "ノックアウト": 128,
+     "同額": 129,
+     "当て": null
+    },
+    "key": "eae566e00f30"
+   }
+  ]
+ },
+ {
+  "box": "0126194f#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なるほどな。……そんなに客が来るものなのか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。"
+     },
+     {
+      "line": "……そんなに客が来るものなのか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ムシャクシャしてる酔っ払いが狙い目だぁ。動きが直線的で避けやすいし、パンチが甘ぇし。意識して声を掛けるようにしてるだぁよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ムシャクシャしてる酔っ払いが狙い目だぁ。",
+      "literal": "Drunks who are all worked up are the ones to go after.",
+      "official": "Frustrated drunks, they's your best bet."
+     },
+     {
+      "line": "動きが直線的で避けやすいし、パンチが甘ぇし。",
+      "literal": "Their movements are in a straight line so they're easy to dodge, and their punches are weak.",
+      "official": "Come at you in a nice, straight line, easy to dodge. Punches are garbage, too."
+     },
+     {
+      "line": "意識して声を掛けるようにしてるだぁよ。",
+      "literal": "I make a point of calling out to 'em on purpose, see.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "つまり、賞金目当ての腕自慢というよりもとにかく人を殴りたいってヤツが主な挑戦者ってことか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり、賞金目当ての腕自慢というよりも",
+      "literal": "So rather than tough guys proud of their strength who are after the prize money,",
+      "official": "So most challengers are guys looking to blow off steam by hitting someone, and not tough guys looking to win some cash, huh?"
+     },
+     {
+      "line": "とにかく人を殴りたいってヤツが"
+     },
+     {
+      "line": "主な挑戦者ってことか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "10:67",
+    "word": "直線的",
+    "reading": "ちょくせんてき",
+    "line": "動きが直線的で避けやすいし、パンチが甘ぇし。",
+    "target": "直線的",
+    "untaught": [
+     "ムシャクシャ",
+     "主な",
+     "意識",
+     "狙い目",
+     "腕自慢"
+    ],
+    "taught_in": {
+     "ムシャクシャ": 130,
+     "主な": null,
+     "意識": 1,
+     "狙い目": 131,
+     "腕自慢": 2
+    },
+    "key": "4c5742d94ded"
+   },
+   {
+    "id": "10:1217",
+    "word": "意識",
+    "reading": "いしき",
+    "line": "意識して声を掛けるようにしてるだぁよ。",
+    "target": "意識",
+    "untaught": [
+     "ムシャクシャ",
+     "主な",
+     "狙い目",
+     "腕自慢"
+    ],
+    "taught_in": {
+     "ムシャクシャ": 129,
+     "主な": null,
+     "狙い目": 130,
+     "腕自慢": 1
+    },
+    "key": "9bcccc18595e"
+   },
+   {
+    "id": "10:193",
+    "word": "ムシャクシャ",
+    "reading": "むしゃくしゃ",
+    "line": "ムシャクシャしてる酔っ払いが狙い目だぁ。",
+    "target": "ムシャクシャ",
+    "untaught": [
+     "主な"
+    ],
+    "taught_in": {
+     "主な": null
+    },
+    "key": "9d9865cc905e"
+   },
+   {
+    "id": "10:194",
+    "word": "狙い目",
+    "reading": "ねらいめ",
+    "line": "ムシャクシャしてる酔っ払いが狙い目だぁ。",
+    "target": "狙い目",
+    "untaught": [
+     "主な"
+    ],
+    "taught_in": {
+     "主な": null
+    },
+    "key": "2025fb28493f"
+   }
+  ]
+ }
+]
