@@ -1,0 +1,1335 @@
+[
+ {
+  "box": "010221ea#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ならええわ。あの暴れてたドアホ、一応見張っとけや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ならええわ。"
+     },
+     {
+      "line": "あの暴れてたドアホ、一応見張っとけや。",
+      "literal": "Keep an eye on that idiot who was acting up, just in case.",
+      "official": "Otherwise, just tell 'em to keep an eye on captain grab-ass."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "名刺は押さえちゃあるが、トンズラこかんとも限らんからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "名刺は押さえちゃあるが、"
+     },
+     {
+      "line": "トンズラこかんとも限らんからな。",
+      "literal": "You never know, he might try to skip out.",
+      "official": "I got his card, but that don't mean he ain't stupid enough to try to run out on the tab he's about to rack up."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そちらの方もすでに手配しています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そちらの方もすでに手配しています。",
+      "literal": "I've already arranged for that as well.",
+      "official": "Of course. I'd already taken the liberty."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:166",
+    "word": "トンズラ",
+    "reading": "トンズラ",
+    "line": "トンズラこかんとも限らんからな。",
+    "target": "トンズラ",
+    "untaught": [
+     "すでに",
+     "そちら",
+     "手配"
+    ],
+    "taught_in": {
+     "すでに": 2,
+     "そちら": null,
+     "手配": 3
+    },
+    "key": "7ed617f8ad8c"
+   },
+   {
+    "id": "3:167",
+    "word": "こく",
+    "reading": "こく",
+    "line": "トンズラこかんとも限らんからな。",
+    "target": "こかん",
+    "untaught": [
+     "すでに",
+     "そちら",
+     "手配"
+    ],
+    "taught_in": {
+     "すでに": 1,
+     "そちら": null,
+     "手配": 2
+    },
+    "key": "898a5f1c2fdb"
+   }
+  ]
+ },
+ {
+  "box": "010221ea#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "名刺は押さえちゃあるが、トンズラこかんとも限らんからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "名刺は押さえちゃあるが、"
+     },
+     {
+      "line": "トンズラこかんとも限らんからな。",
+      "literal": "You never know, he might try to skip out.",
+      "official": "I got his card, but that don't mean he ain't stupid enough to try to run out on the tab he's about to rack up."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そちらの方もすでに手配しています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そちらの方もすでに手配しています。",
+      "literal": "I've already arranged for that as well.",
+      "official": "Of course. I'd already taken the liberty."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よっしゃ。……スタッフは最近どんな塩梅や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よっしゃ。"
+     },
+     {
+      "line": "……スタッフは最近どんな塩梅や？",
+      "literal": "...How are the staff doing lately?",
+      "official": "And how's the staff lookin' these days?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:168",
+    "word": "すでに",
+    "reading": "すでに",
+    "line": "そちらの方もすでに手配しています。",
+    "target": "すでに",
+    "untaught": [
+     "スタッフ",
+     "塩梅"
+    ],
+    "taught_in": {
+     "スタッフ": 2,
+     "塩梅": 3
+    },
+    "key": "6fa910e1cc8c"
+   },
+   {
+    "id": "3:169",
+    "word": "手配",
+    "reading": "てはい",
+    "line": "そちらの方もすでに手配しています。",
+    "target": "手配",
+    "untaught": [
+     "スタッフ",
+     "塩梅"
+    ],
+    "taught_in": {
+     "スタッフ": 1,
+     "塩梅": 2
+    },
+    "key": "51a860b29ff5"
+   }
+  ]
+ },
+ {
+  "box": "010221ea#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そちらの方もすでに手配しています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そちらの方もすでに手配しています。",
+      "literal": "I've already arranged for that as well.",
+      "official": "Of course. I'd already taken the liberty."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よっしゃ。……スタッフは最近どんな塩梅や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よっしゃ。"
+     },
+     {
+      "line": "……スタッフは最近どんな塩梅や？",
+      "literal": "...How are the staff doing lately?",
+      "official": "And how's the staff lookin' these days?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "概ね問題はないのですが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "概ね問題はないのですが……",
+      "literal": "There aren't really any problems, for the most part, but...",
+      "official": "No major concerns to speak of. Although..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:170",
+    "word": "スタッフ",
+    "reading": "スタッフ",
+    "line": "……スタッフは最近どんな塩梅や？",
+    "target": "スタッフ",
+    "untaught": [
+     "そちら"
+    ],
+    "taught_in": {
+     "そちら": null
+    },
+    "key": "2b8cb50dbb04"
+   },
+   {
+    "id": "3:171",
+    "word": "塩梅",
+    "reading": "あんばい",
+    "line": "……スタッフは最近どんな塩梅や？",
+    "target": "塩梅",
+    "untaught": [
+     "そちら"
+    ],
+    "taught_in": {
+     "そちら": null
+    },
+    "key": "def15a2abb26"
+   }
+  ]
+ },
+ {
+  "box": "010221f8#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アホぬかせ。誰がこんなこと好きでやるかっちゅうねん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アホぬかせ。誰がこんなこと",
+      "literal": "Don't talk nonsense. Who'd want to do this kind of thing...",
+      "official": "Screw that. Who'd live like this on purpose?"
+     },
+     {
+      "line": "好きでやるかっちゅうねん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そりゃお前、今の立場のありがたみってのが分かってねえよ。金も、地位も、名誉もある。とくりゃあ女だって随分寄ってくるだろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そりゃお前、今の立場のありがたみってのが"
+     },
+     {
+      "line": "分かってねえよ。金も、地位も、名誉もある。",
+      "literal": "You don't get it. You've got money, status, and honor.",
+      "official": "You don't know how good you've got it. Money, standing, fame, you got all three."
+     },
+     {
+      "line": "とくりゃあ女だって随分寄ってくるだろ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんなことは望んでない、ってか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなことは望んでない、ってか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:177",
+    "word": "地位",
+    "reading": "ちい",
+    "line": "分かってねえよ。金も、地位も、名誉もある。",
+    "target": "地位",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1639
+    },
+    "key": "716f30ec89ba"
+   },
+   {
+    "id": "3:178",
+    "word": "名誉",
+    "reading": "めいよ",
+    "line": "分かってねえよ。金も、地位も、名誉もある。",
+    "target": "名誉",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1638
+    },
+    "key": "3dfcc61f8b1d"
+   }
+  ]
+ },
+ {
+  "box": "010221f8#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さあ？　そんな約束したっけかな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さあ？　そんな約束したっけかな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "この件で冗談は通じひんぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この件で冗談は通じひんぞ。",
+      "literal": "Jokes won't fly with me on this.",
+      "official": "I got no patience for jokes on this."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ダメだ。あと５億稼げ。そうしたら口利いてやるよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ダメだ。あと５億稼げ。"
+     },
+     {
+      "line": "そうしたら口利いてやるよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:179",
+    "word": "通じる",
+    "reading": "つうじる",
+    "line": "この件で冗談は通じひんぞ。",
+    "target": "通じ",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1637
+    },
+    "key": "6c9d371883ca"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あの感じは接待とちゃうな。ボトルも入れとるし、かなりの常連や",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あの感じは接待とちゃうな。",
+      "literal": "From the look of it, that's not a business entertaining thing.",
+      "official": "Doesn't look like one's tryin' to impress the other"
+     },
+     {
+      "line": "ボトルも入れとるし、かなりの常連や）",
+      "literal": "He's even got a bottle kept here; he's quite the regular.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "熱心に口説いとるところからすると、相当な入れ込みようやな。ああいう客がおる店は強いで……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（熱心に口説いとるところからすると、",
+      "literal": "Judging by how eagerly they're hitting on the girls,",
+      "official": "(Judgin' from how hard they're talkin' those girls up,"
+     },
+     {
+      "line": "相当な入れ込みようやな。"
+     },
+     {
+      "line": "ああいう客がおる店は強いで……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "派手な私服のオッサンと、プレイボーイ風の中年。それに安い服の若造が１人……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（派手な私服のオッサンと、プレイボーイ風の中年。",
+      "literal": "An old guy in flashy casual clothes, and a playboy-type middle-aged man.",
+      "official": "One old guy in flashy clothes, a middle-age playboy,"
+     },
+     {
+      "line": "それに安い服の若造が１人……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:187",
+    "word": "熱心",
+    "reading": "ねっしん",
+    "line": "熱心に口説いとるところからすると、",
+    "target": "熱心",
+    "untaught": [
+     "プレイボーイ",
+     "中年",
+     "私服"
+    ],
+    "taught_in": {
+     "プレイボーイ": null,
+     "中年": 3,
+     "私服": 2
+    },
+    "key": "b9d1f0179b6e"
+   },
+   {
+    "id": "3:188",
+    "word": "口説く",
+    "reading": "くどく",
+    "line": "熱心に口説いとるところからすると、",
+    "target": "口説いとる",
+    "untaught": [
+     "プレイボーイ",
+     "中年",
+     "私服"
+    ],
+    "taught_in": {
+     "プレイボーイ": null,
+     "中年": 2,
+     "私服": 1
+    },
+    "key": "baabecdff5d0"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "熱心に口説いとるところからすると、相当な入れ込みようやな。ああいう客がおる店は強いで……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（熱心に口説いとるところからすると、",
+      "literal": "Judging by how eagerly they're hitting on the girls,",
+      "official": "(Judgin' from how hard they're talkin' those girls up,"
+     },
+     {
+      "line": "相当な入れ込みようやな。"
+     },
+     {
+      "line": "ああいう客がおる店は強いで……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "派手な私服のオッサンと、プレイボーイ風の中年。それに安い服の若造が１人……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（派手な私服のオッサンと、プレイボーイ風の中年。",
+      "literal": "An old guy in flashy casual clothes, and a playboy-type middle-aged man.",
+      "official": "One old guy in flashy clothes, a middle-age playboy,"
+     },
+     {
+      "line": "それに安い服の若造が１人……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ありゃ芸能関係やな。番組ディレクターと俳優。若いのがＡＤっちゅうところか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ありゃ芸能関係やな。番組ディレクターと俳優。",
+      "literal": "Those guys must be in showbiz. A TV director and an actor.",
+      "official": "Gotta be entertainment biz. The director, the talent,"
+     },
+     {
+      "line": "若いのがＡＤっちゅうところか）",
+      "literal": "and the young one's probably an assistant director.",
+      "official": "and the young one's a PA or some pissboy job."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:189",
+    "word": "私服",
+    "reading": "しふく",
+    "line": "派手な私服のオッサンと、プレイボーイ風の中年。",
+    "target": "私服",
+    "untaught": [
+     "ディレクター",
+     "芸能"
+    ],
+    "taught_in": {
+     "ディレクター": 3,
+     "芸能": 2
+    },
+    "key": "169b4272db10"
+   },
+   {
+    "id": "3:190",
+    "word": "中年",
+    "reading": "ちゅうねん",
+    "line": "派手な私服のオッサンと、プレイボーイ風の中年。",
+    "target": "中年",
+    "untaught": [
+     "ディレクター",
+     "芸能"
+    ],
+    "taught_in": {
+     "ディレクター": 2,
+     "芸能": 1
+    },
+    "key": "64c303b8c794"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "みんながみんな、似たようなところを見ると、店側の方針なんやろな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（みんながみんな、似たようなところを見ると、"
+     },
+     {
+      "line": "店側の方針なんやろな）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "な、なんやアイツは……!?性欲の権化みたいな男やな。オデッセイはあんなんにも人気あるんか……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（な、なんやアイツは……!?"
+     },
+     {
+      "line": "性欲の権化みたいな男やな。",
+      "literal": "That guy's like lust incarnate.",
+      "official": "Dude is like a lust machine!"
+     },
+     {
+      "line": "オデッセイはあんなんにも人気あるんか……？）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "失礼しま～す♪",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "失礼しま～す♪",
+      "literal": "Excuse meee♪",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:198",
+    "word": "性欲",
+    "reading": "せいよく",
+    "line": "性欲の権化みたいな男やな。",
+    "target": "性欲",
+    "untaught": [],
+    "taught_in": {},
+    "key": "212c265b017d"
+   },
+   {
+    "id": "3:199",
+    "word": "権化",
+    "reading": "ごんげ",
+    "line": "性欲の権化みたいな男やな。",
+    "target": "権化",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bd075892ff7c"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほぉ～……　そうやったんか。けど、そない必死になって同伴させるほど、景気悪そうには見えへんけどなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほぉ～……　そうやったんか。"
+     },
+     {
+      "line": "けど、そない必死になって同伴させるほど、",
+      "literal": "But for them to be so desperate about making you bring in dates,",
+      "official": "Gotta say, this place don't look like it's so hard-up that they've gotta force the hostesses to bring dates in."
+     },
+     {
+      "line": "景気悪そうには見えへんけどなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "単に意地張ってるだけですわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "単に意地張ってるだけですわ。",
+      "literal": "They're simply being stubborn, that's all.",
+      "official": "Oh, that's just their pride talkin'."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "意地？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "意地？",
+      "literal": "Pride?",
+      "official": "Pride?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:202",
+    "word": "単に",
+    "reading": "たんに",
+    "line": "単に意地張ってるだけですわ。",
+    "target": "単に",
+    "untaught": [],
+    "taught_in": {},
+    "key": "072303d28fae"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "オデッセイはグランドを抜こうと必死みたいやな。だが、その勢いもそろそろ頭打ち。新しい客が喉から手が出るほど欲しいはず……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（オデッセイはグランドを抜こうと必死みたいやな。",
+      "literal": "Looks like Odyssey is desperate to overtake the Grand.",
+      "official": "(Looks like they're really desperate to beat the Grand here."
+     },
+     {
+      "line": "だが、その勢いもそろそろ頭打ち。",
+      "literal": "But that momentum is about to hit its ceiling.",
+      "official": "Problem is, they're runnin' out of steam."
+     },
+     {
+      "line": "新しい客が喉から手が出るほど欲しいはず……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それにしても、この店は可愛い子がぎょうさん揃っとるのう！全部で何人くらいおるんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それにしても、この店は可愛い子が"
+     },
+     {
+      "line": "ぎょうさん揃っとるのう！",
+      "literal": "You've sure got a whole lot of 'em gathered here!",
+      "official": "I'm still reelin' at how many cuties there are here!"
+     },
+     {
+      "line": "全部で何人くらいおるんや？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "さぁ……　１００人くらいおるんとちゃうかな。今日は４０人くらいやと思いますけど。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さぁ……　１００人くらいおるんとちゃうかな。"
+     },
+     {
+      "line": "今日は４０人くらいやと思いますけど。",
+      "literal": "I think there are about 40 here today, though.",
+      "official": "I think only about 40 are workin' today, though."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:204",
+    "word": "ぎょうさん",
+    "reading": "ぎょうさん",
+    "line": "ぎょうさん揃っとるのう！",
+    "target": "ぎょうさん",
+    "untaught": [
+     "グランド"
+    ],
+    "taught_in": {
+     "グランド": null
+    },
+    "key": "57a6e0fe0f53"
+   },
+   {
+    "id": "3:205",
+    "word": "揃う",
+    "reading": "そろう",
+    "line": "ぎょうさん揃っとるのう！",
+    "target": "揃っとる",
+    "untaught": [
+     "グランド"
+    ],
+    "taught_in": {
+     "グランド": null
+    },
+    "key": "72c5a605f826"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ノゾミさんは特に真面目でやる気のある人やから、そういうお客さんからウケが良くて、指名をたくさん稼いでいったんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノゾミさんは特に真面目でやる気のある人やから、"
+     },
+     {
+      "line": "そういうお客さんからウケが良くて、",
+      "literal": "She's really popular with customers like that, and",
+      "official": "so she's always been popular with those types."
+     },
+     {
+      "line": "指名をたくさん稼いでいったんです。",
+      "literal": "she racked up tons of requests.",
+      "official": "Now a lot of them request her when they come in."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "名実ともにトップレディっちゅうワケやな。ほんなら人気が出んのも当然やな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "名実ともにトップレディっちゅうワケやな。",
+      "literal": "So she's the top lady in both name and reality, huh.",
+      "official": "Sounds like she's on top here for good reason, then."
+     },
+     {
+      "line": "ほんなら人気が出んのも当然やな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、せやけど、この前若いお客さんが来た時は、逆に全然話題についていかれへんくて、めっちゃ面白かったですわ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、せやけど、この前若いお客さんが来た時は、"
+     },
+     {
+      "line": "逆に全然話題についていかれへんくて、",
+      "literal": "On the contrary, I can't keep up with the conversation at all, and...",
+      "official": "Yeah, but the other day, some younger guys came in and she was totally lost tryin' to talk to them."
+     },
+     {
+      "line": "めっちゃ面白かったですわ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:208",
+    "word": "名実ともに",
+    "reading": "めいじつともに",
+    "line": "名実ともにトップレディっちゅうワケやな。",
+    "target": "名実ともに",
+    "untaught": [
+     "逆"
+    ],
+    "taught_in": {
+     "逆": 2
+    },
+    "key": "8ef822792a22"
+   },
+   {
+    "id": "3:210",
+    "word": "レディ",
+    "reading": "レディー",
+    "line": "名実ともにトップレディっちゅうワケやな。",
+    "target": "レディ",
+    "untaught": [
+     "逆"
+    ],
+    "taught_in": {
+     "逆": 1
+    },
+    "key": "0cf0d5f1cbd5"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#60",
+  "context": [
+   {
+    "pos": -1,
+    "text": "名実ともにトップレディっちゅうワケやな。ほんなら人気が出んのも当然やな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "名実ともにトップレディっちゅうワケやな。",
+      "literal": "So she's the top lady in both name and reality, huh.",
+      "official": "Sounds like she's on top here for good reason, then."
+     },
+     {
+      "line": "ほんなら人気が出んのも当然やな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ、せやけど、この前若いお客さんが来た時は、逆に全然話題についていかれへんくて、めっちゃ面白かったですわ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、せやけど、この前若いお客さんが来た時は、"
+     },
+     {
+      "line": "逆に全然話題についていかれへんくて、",
+      "literal": "On the contrary, I can't keep up with the conversation at all, and...",
+      "official": "Yeah, but the other day, some younger guys came in and she was totally lost tryin' to talk to them."
+     },
+     {
+      "line": "めっちゃ面白かったですわ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、今の内緒にしてぇな？ウチがそないなこと言ってたのが他の子にバレたら大変なことになってしまうから……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、今の内緒にしてぇな？",
+      "literal": "Oh, keep what I just said a secret, okay?",
+      "official": "Ooh, keep that last one between us, yeah?"
+     },
+     {
+      "line": "ウチがそないなこと言ってたのが他の子にバレたら",
+      "literal": "If the other girls found out I said something like that,",
+      "official": "If the other girls heard I said that, it'd cause drama..."
+     },
+     {
+      "line": "大変なことになってしまうから……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:211",
+    "word": "逆",
+    "reading": "ぎゃく",
+    "line": "逆に全然話題についていかれへんくて、",
+    "target": "逆",
+    "untaught": [
+     "レディ"
+    ],
+    "taught_in": {
+     "レディ": null
+    },
+    "key": "e3bf30afe442"
+   }
+  ]
+ },
+ {
+  "box": "01022229#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ようこそ、オデッセイへ。楽しまれてますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ようこそ、オデッセイへ。"
+     },
+     {
+      "line": "楽しまれてますか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これはこれは、山形はん。オデッセイの支配人自らお出でになるとは、恐縮やのう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これはこれは、山形はん。オデッセイの支配人"
+     },
+     {
+      "line": "自らお出でになるとは、恐縮やのう。",
+      "literal": "Coming over here yourself? I'm honored.",
+      "official": "Quite an honor to get greeted by the manager himself."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "すまんの、ちょっと外してもらえるか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すまんの、ちょっと外してもらえるか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:214",
+    "word": "自ら",
+    "reading": "みずから",
+    "line": "自らお出でになるとは、恐縮やのう。",
+    "target": "自ら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c946da1e88a8"
+   },
+   {
+    "id": "3:215",
+    "word": "出でる",
+    "reading": "いでる",
+    "line": "自らお出でになるとは、恐縮やのう。",
+    "target": "出で",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b64863f1c2ca"
+   },
+   {
+    "id": "3:216",
+    "word": "恐縮",
+    "reading": "きょうしゅく",
+    "line": "自らお出でになるとは、恐縮やのう。",
+    "target": "恐縮",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4edabeb522eb"
+   }
+  ]
+ },
+ {
+  "box": "01022229#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺が店に入った時、満席っちゅうことで入り口でちぃとばかし待たされた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺が店に入った時、満席っちゅうことで"
+     },
+     {
+      "line": "入り口でちぃとばかし待たされた。",
+      "literal": "I got kept waiting a bit at the entrance.",
+      "official": "Had me wait by the entrance."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやけど、中に入ったら空席が目についた。これは、客全部を相手にできるほどのホステスが出勤してないっちゅうことやろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど、中に入ったら空席が目についた。",
+      "literal": "But once I got inside, the empty seats caught my eye.",
+      "official": "Then I get in and see the open tables."
+     },
+     {
+      "line": "これは、客全部を相手にできるほどのホステスが"
+     },
+     {
+      "line": "出勤してないっちゅうことやろ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その証拠に、男３人に女２人っちゅうテーブルがあった。普通はマンツーマンが基本。場合によってはクレームがきてもおかしない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その証拠に、男３人に女２人っちゅう"
+     },
+     {
+      "line": "テーブルがあった。普通はマンツーマンが基本。",
+      "literal": "...there was a table like that. Normally, one-on-one is the basic rule.",
+      "official": "have a look at that table with three guys and just two girls. One to one's standard practice, slugger."
+     },
+     {
+      "line": "場合によってはクレームがきてもおかしない。",
+      "literal": "Depending on the situation, it wouldn't be strange to get complaints.",
+      "official": "Keep scrimpin' on people and you'll get complaints."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:225",
+    "word": "空席",
+    "reading": "くうせき",
+    "line": "せやけど、中に入ったら空席が目についた。",
+    "target": "空席",
+    "untaught": [
+     "おかし",
+     "クレーム",
+     "テーブル",
+     "マンツーマン",
+     "場合によって"
+    ],
+    "taught_in": {
+     "おかし": null,
+     "クレーム": 4,
+     "テーブル": 1,
+     "マンツーマン": 2,
+     "場合によって": 3
+    },
+    "key": "273835cd49af"
+   }
+  ]
+ },
+ {
+  "box": "01022229#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやけど、中に入ったら空席が目についた。これは、客全部を相手にできるほどのホステスが出勤してないっちゅうことやろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど、中に入ったら空席が目についた。",
+      "literal": "But once I got inside, the empty seats caught my eye.",
+      "official": "Then I get in and see the open tables."
+     },
+     {
+      "line": "これは、客全部を相手にできるほどのホステスが"
+     },
+     {
+      "line": "出勤してないっちゅうことやろ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その証拠に、男３人に女２人っちゅうテーブルがあった。普通はマンツーマンが基本。場合によってはクレームがきてもおかしない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その証拠に、男３人に女２人っちゅう"
+     },
+     {
+      "line": "テーブルがあった。普通はマンツーマンが基本。",
+      "literal": "...there was a table like that. Normally, one-on-one is the basic rule.",
+      "official": "have a look at that table with three guys and just two girls. One to one's standard practice, slugger."
+     },
+     {
+      "line": "場合によってはクレームがきてもおかしない。",
+      "literal": "Depending on the situation, it wouldn't be strange to get complaints.",
+      "official": "Keep scrimpin' on people and you'll get complaints."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、よう観てはるなぁ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、よう観てはるなぁ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:226",
+    "word": "テーブル",
+    "reading": "テーブル",
+    "line": "テーブルがあった。普通はマンツーマンが基本。",
+    "target": "テーブル",
+    "untaught": [
+     "おかし",
+     "クレーム",
+     "場合によって"
+    ],
+    "taught_in": {
+     "おかし": null,
+     "クレーム": 3,
+     "場合によって": 2
+    },
+    "key": "8cb64d09a23e"
+   },
+   {
+    "id": "3:227",
+    "word": "マンツーマン",
+    "reading": "マンツーマン",
+    "line": "テーブルがあった。普通はマンツーマンが基本。",
+    "target": "マンツーマン",
+    "untaught": [
+     "おかし",
+     "クレーム",
+     "場合によって"
+    ],
+    "taught_in": {
+     "おかし": null,
+     "クレーム": 2,
+     "場合によって": 1
+    },
+    "key": "e3d382b48ec8"
+   },
+   {
+    "id": "3:228",
+    "word": "場合によって",
+    "reading": "ばあいによって",
+    "line": "場合によってはクレームがきてもおかしない。",
+    "target": "場合によって",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a3f1363b1f9e"
+   },
+   {
+    "id": "3:229",
+    "word": "クレーム",
+    "reading": "クレーム",
+    "line": "場合によってはクレームがきてもおかしない。",
+    "target": "クレーム",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f75c4e6dc23b"
+   }
+  ]
+ },
+ {
+  "box": "01022229#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、なるほど……こちらの事情はすべてお見通しってわけやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、なるほど……"
+     },
+     {
+      "line": "こちらの事情はすべてお見通しってわけやな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オデッセイのナンバー１はノゾミや。けど、そのノゾミがおらんようになっても今の客層を支えるホステスは十分揃っとる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オデッセイのナンバー１はノゾミや。"
+     },
+     {
+      "line": "けど、そのノゾミがおらんようになっても"
+     },
+     {
+      "line": "今の客層を支えるホステスは十分揃っとる。",
+      "literal": "You've got plenty of hostesses to support your current clientele.",
+      "official": "you got plenty of other hostesses who can cover for that client type"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ここにはホームランバッターは腐るほどおる。そろそろバントの出来る選手が必要な時期なんとちゃうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ここにはホームランバッターは腐るほどおる。",
+      "literal": "You've got home run hitters to spare here.",
+      "official": "This place is swimmin' in home run batters."
+     },
+     {
+      "line": "そろそろバントの出来る選手が",
+      "literal": "it's about time a player who can bunt",
+      "official": "Seems like it's about time you got somebody who could bunt, no?"
+     },
+     {
+      "line": "必要な時期なんとちゃうか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:235",
+    "word": "支える",
+    "reading": "ささえる",
+    "line": "今の客層を支えるホステスは十分揃っとる。",
+    "target": "支える",
+    "untaught": [
+     "ノゾミ",
+     "バッター",
+     "ホームラン"
+    ],
+    "taught_in": {
+     "ノゾミ": null,
+     "バッター": 2,
+     "ホームラン": 1
+    },
+    "key": "0eef7454845d"
+   }
+  ]
+ },
+ {
+  "box": "01022229#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "真島はん、アンタが目ぇ付けた秘蔵っ子をこっちに寄越すと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島はん、アンタが目ぇ付けた秘蔵っ子を",
+      "literal": "Majima-han, the prized talent you scouted yourself,",
+      "official": "Majima-han, you're seriously going to just hand over the fresh blood you've scouted?"
+     },
+     {
+      "line": "こっちに寄越すと？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。走攻守揃った将来間違いなしの連中やで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。走攻守揃った将来間違いなしの連中やで。",
+      "literal": "Yeah. They can run, hit, and field—a bunch with a guaranteed future.",
+      "official": "Sure. And these girls are all the complete package."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ええんですか？　敵に塩を送るようなもんでっせ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええんですか？　敵に塩を送るようなもんでっせ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:240",
+    "word": "走攻守",
+    "reading": "そうこうしゅ",
+    "line": "ああ。走攻守揃った将来間違いなしの連中やで。",
+    "target": "走攻守",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dbd89c161a4b"
+   }
+  ]
+ }
+]

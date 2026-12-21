@@ -1,0 +1,1884 @@
+[
+ {
+  "box": "013311b5#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どけ。お前らじゃ話になんねえ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どけ。お前らじゃ話になんねえ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ガキがトチ狂いやがって！どうなっても知らねえぞ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ガキがトチ狂いやがって！",
+      "literal": "The punk's lost his damn mind!",
+      "official": "You lost your mind, dude?"
+     },
+     {
+      "line": "どうなっても知らねえぞ!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺の服は？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺の服は？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:61",
+    "word": "トチ狂う",
+    "reading": "とちくるう",
+    "line": "ガキがトチ狂いやがって！",
+    "target": "トチ狂いやがって",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0db94d4e477a"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#63",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華さん、だったな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華さん、だったな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ええ。……ご安心ください、私はカタギの人間です。神室町で不動産屋を営んでいます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。……ご安心ください、私はカタギの人間です。"
+     },
+     {
+      "line": "神室町で不動産屋を営んでいます。",
+      "literal": "I run a real estate business in Kamurocho.",
+      "official": "I operate a real estate business in Kamurocho."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "不動産屋……？　それが俺に何の用だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "不動産屋……？　それが俺に何の用だ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:62",
+    "word": "営む",
+    "reading": "いとなむ",
+    "line": "神室町で不動産屋を営んでいます。",
+    "target": "営んでいます",
+    "untaught": [
+     "ください"
+    ],
+    "taught_in": {
+     "ください": null
+    },
+    "key": "c37342d04ba3"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#67",
+  "context": [
+   {
+    "pos": -1,
+    "text": "右手は義手です。不作法なのはご容赦を。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "右手は義手です。不作法なのはご容赦を。",
+      "literal": "My right hand is a prosthetic. Please excuse my poor manners.",
+      "official": "My right hand is prosthetic. Please excuse my table manners."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "数年前に失ってから、寒くなると痛みます。不思議なもので、ないはずの指先までうずいて鎮痛剤もききません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "数年前に失ってから、寒くなると痛みます。",
+      "literal": "Ever since I lost it a few years ago, it aches when the weather turns cold.",
+      "official": "So I simply live with the pain."
+     },
+     {
+      "line": "不思議なもので、ないはずの指先までうずいて",
+      "literal": "Strange thing is, it aches all the way to fingertips that shouldn't even be there—",
+      "official": "A curious thing. I feel it throbbing, down to the fingertips, even though it's gone."
+     },
+     {
+      "line": "鎮痛剤もききません。",
+      "literal": "Even painkillers have no effect.",
+      "official": "Painkillers have no effect."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "四六時中痛みを我慢するだけです。でも痛みを顔に出すのは面倒なんでやめました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "四六時中痛みを我慢するだけです。",
+      "literal": "All I can do is endure the pain around the clock.",
+      "official": "So I simply live with the pain."
+     },
+     {
+      "line": "でも痛みを顔に出すのは面倒なんでやめました。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:63",
+    "word": "失う",
+    "reading": "うしなう",
+    "line": "数年前に失ってから、寒くなると痛みます。",
+    "target": "失って",
+    "untaught": [
+     "うずい",
+     "不作法",
+     "不思議",
+     "右手",
+     "容赦",
+     "我慢",
+     "義手",
+     "鎮痛剤"
+    ],
+    "taught_in": {
+     "うずい": 170,
+     "不作法": 167,
+     "不思議": 169,
+     "右手": 165,
+     "容赦": 168,
+     "我慢": 2,
+     "義手": 166,
+     "鎮痛剤": 1
+    },
+    "key": "e01371193a53"
+   },
+   {
+    "id": "2:64",
+    "word": "鎮痛剤",
+    "reading": "ちんつうざい",
+    "line": "鎮痛剤もききません。",
+    "target": "鎮痛剤",
+    "untaught": [
+     "うずい",
+     "不作法",
+     "不思議",
+     "右手",
+     "容赦",
+     "我慢",
+     "痛み",
+     "義手"
+    ],
+    "taught_in": {
+     "うずい": 169,
+     "不作法": 166,
+     "不思議": 168,
+     "右手": 164,
+     "容赦": 167,
+     "我慢": 1,
+     "痛み": 2058,
+     "義手": 165
+    },
+    "key": "76e124c57b1b"
+   },
+   {
+    "id": "2:230",
+    "word": "不思議",
+    "reading": "ふしぎ",
+    "line": "不思議なもので、ないはずの指先までうずいて",
+    "target": "不思議",
+    "untaught": [
+     "痛み"
+    ],
+    "taught_in": {
+     "痛み": 1890
+    },
+    "key": "aad0ec128959"
+   },
+   {
+    "id": "2:231",
+    "word": "うずく",
+    "reading": "うずく",
+    "line": "不思議なもので、ないはずの指先までうずいて",
+    "target": "うずいて",
+    "untaught": [
+     "痛み"
+    ],
+    "taught_in": {
+     "痛み": 1889
+    },
+    "key": "223a9712a1be"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#68",
+  "context": [
+   {
+    "pos": -1,
+    "text": "数年前に失ってから、寒くなると痛みます。不思議なもので、ないはずの指先までうずいて鎮痛剤もききません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "数年前に失ってから、寒くなると痛みます。",
+      "literal": "Ever since I lost it a few years ago, it aches when the weather turns cold.",
+      "official": "So I simply live with the pain."
+     },
+     {
+      "line": "不思議なもので、ないはずの指先までうずいて",
+      "literal": "Strange thing is, it aches all the way to fingertips that shouldn't even be there—",
+      "official": "A curious thing. I feel it throbbing, down to the fingertips, even though it's gone."
+     },
+     {
+      "line": "鎮痛剤もききません。",
+      "literal": "Even painkillers have no effect.",
+      "official": "Painkillers have no effect."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "四六時中痛みを我慢するだけです。でも痛みを顔に出すのは面倒なんでやめました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "四六時中痛みを我慢するだけです。",
+      "literal": "All I can do is endure the pain around the clock.",
+      "official": "So I simply live with the pain."
+     },
+     {
+      "line": "でも痛みを顔に出すのは面倒なんでやめました。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんなことは聞いてねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなことは聞いてねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:65",
+    "word": "我慢",
+    "reading": "がまん",
+    "line": "四六時中痛みを我慢するだけです。",
+    "target": "我慢",
+    "untaught": [
+     "うずい",
+     "そんな",
+     "不思議"
+    ],
+    "taught_in": {
+     "うずい": 168,
+     "そんな": 2036,
+     "不思議": 167
+    },
+    "key": "ffadaac6a459"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#70",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんなことは聞いてねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなことは聞いてねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "桐生さんは……　頭状花序（とうじょうかじょ）という言葉を知ってますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生さんは……　頭状花序（とうじょうかじょ）",
+      "literal": "Kiryu-san... [are you familiar with] the capitulum, a head-shaped inflorescence?",
+      "official": "Kiryu-san, are you familiar with the term, \"pseudanthium\"?"
+     },
+     {
+      "line": "という言葉を知ってますか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "とうじょ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とうじょ……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:66",
+    "word": "頭状花序",
+    "reading": "とうじょうかじょ",
+    "line": "桐生さんは……　頭状花序（とうじょうかじょ）",
+    "target": "頭状花序（とうじょうかじょ）",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 2035
+    },
+    "key": "373dba76b7a1"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#75",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何の話をしている？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何の話をしている？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「ヒマワリ」ですよ。……ヒマワリのあの大きな花はたくさんの小さな花の集まりなんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ヒマワリ」ですよ。"
+     },
+     {
+      "line": "……ヒマワリのあの大きな花は"
+     },
+     {
+      "line": "たくさんの小さな花の集まりなんです。",
+      "literal": "It's a gathering of many tiny flowers.",
+      "official": "A cluster of many flowers, gathered to form a single, large flower."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "子供が集まる養護施設につけるにはいい名前です。風間さんが「ヒマワリ」と名づけたんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "子供が集まる養護施設につけるにはいい名前です。"
+     },
+     {
+      "line": "風間さんが「ヒマワリ」と名づけたんですか？",
+      "literal": "Was it Kazama-san who named it \"Sunflower\"?",
+      "official": "Was it Kazama-san who named the orphanage \"Sunflower\"?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:67",
+    "word": "集まり",
+    "reading": "あつまり",
+    "line": "たくさんの小さな花の集まりなんです。",
+    "target": "集まり",
+    "untaught": [
+     "名づけ"
+    ],
+    "taught_in": {
+     "名づけ": 1
+    },
+    "key": "6a551069a34b"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#76",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「ヒマワリ」ですよ。……ヒマワリのあの大きな花はたくさんの小さな花の集まりなんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ヒマワリ」ですよ。"
+     },
+     {
+      "line": "……ヒマワリのあの大きな花は"
+     },
+     {
+      "line": "たくさんの小さな花の集まりなんです。",
+      "literal": "It's a gathering of many tiny flowers.",
+      "official": "A cluster of many flowers, gathered to form a single, large flower."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "子供が集まる養護施設につけるにはいい名前です。風間さんが「ヒマワリ」と名づけたんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "子供が集まる養護施設につけるにはいい名前です。"
+     },
+     {
+      "line": "風間さんが「ヒマワリ」と名づけたんですか？",
+      "literal": "Was it Kazama-san who named it \"Sunflower\"?",
+      "official": "Was it Kazama-san who named the orphanage \"Sunflower\"?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんたは、いったい……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたは、いったい……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:68",
+    "word": "名づける",
+    "reading": "なづける",
+    "line": "風間さんが「ヒマワリ」と名づけたんですか？",
+    "target": "名づけた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "84be31cce699"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#78",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんたは、いったい……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたは、いったい……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あなたはヒマワリで錦山さんと兄弟同然に育った。もう１人、澤村由美さんという御嬢さんもです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたはヒマワリで錦山さんと兄弟同然に育った。",
+      "literal": "You grew up at the Sunflower, all but brothers with Nishikiyama-san.",
+      "official": "You and Nishikiyama-san grew up as brothers at the Sunflower Orphanage."
+     },
+     {
+      "line": "もう１人、澤村由美さんという御嬢さんもです。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "やがてあなたと錦山さんは、親と慕う風間さんを追って極道の世界に入った。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やがてあなたと錦山さんは、親と慕う",
+      "literal": "Before long, you and Nishikiyama came to look up to [him] as a father—",
+      "official": "You and Nishikiyama-san regarded Kazama-san as a father, in time following in his footsteps to join the yakuza."
+     },
+     {
+      "line": "風間さんを追って極道の世界に入った。",
+      "literal": "You followed after Kazama-san into the world of the yakuza.",
+      "official": "You and Nishikiyama-san regarded Kazama-san as a father, in time following in his footsteps to join the yakuza."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:69",
+    "word": "同然",
+    "reading": "どうぜん",
+    "line": "あなたはヒマワリで錦山さんと兄弟同然に育った。",
+    "target": "同然",
+    "untaught": [
+     "やがて",
+     "嬢さん",
+     "慕う",
+     "追っ"
+    ],
+    "taught_in": {
+     "やがて": 165,
+     "嬢さん": null,
+     "慕う": 166,
+     "追っ": 1
+    },
+    "key": "4a45d44070b7"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#79",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あなたはヒマワリで錦山さんと兄弟同然に育った。もう１人、澤村由美さんという御嬢さんもです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたはヒマワリで錦山さんと兄弟同然に育った。",
+      "literal": "You grew up at the Sunflower, all but brothers with Nishikiyama-san.",
+      "official": "You and Nishikiyama-san grew up as brothers at the Sunflower Orphanage."
+     },
+     {
+      "line": "もう１人、澤村由美さんという御嬢さんもです。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やがてあなたと錦山さんは、親と慕う風間さんを追って極道の世界に入った。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やがてあなたと錦山さんは、親と慕う",
+      "literal": "Before long, you and Nishikiyama came to look up to [him] as a father—",
+      "official": "You and Nishikiyama-san regarded Kazama-san as a father, in time following in his footsteps to join the yakuza."
+     },
+     {
+      "line": "風間さんを追って極道の世界に入った。",
+      "literal": "You followed after Kazama-san into the world of the yakuza.",
+      "official": "You and Nishikiyama-san regarded Kazama-san as a father, in time following in his footsteps to join the yakuza."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そして今は殺人の濡れ衣を着せられ、その影響で風間さんも破門の危機にある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして今は殺人の濡れ衣を着せられ、",
+      "literal": "And now you've been framed for murder,",
+      "official": "And now you find yourself framed for murder, with Kazama-san facing the risk of expulsion as a result."
+     },
+     {
+      "line": "その影響で風間さんも破門の危機にある。",
+      "literal": "As a result of that, Kazama-san too now faces the risk of excommunication.",
+      "official": "with Kazama-san facing the risk of expulsion as a result."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:70",
+    "word": "追う",
+    "reading": "おう",
+    "line": "風間さんを追って極道の世界に入った。",
+    "target": "追って",
+    "untaught": [
+     "やがて",
+     "危機",
+     "嬢さん",
+     "影響",
+     "慕う",
+     "殺人",
+     "着せ"
+    ],
+    "taught_in": {
+     "やがて": 164,
+     "危機": 167,
+     "嬢さん": null,
+     "影響": 166,
+     "慕う": 165,
+     "殺人": 1,
+     "着せ": 1495
+    },
+    "key": "489f87bbe1c7"
+   },
+   {
+    "id": "2:232",
+    "word": "やがて",
+    "reading": "やがて",
+    "line": "やがてあなたと錦山さんは、親と慕う",
+    "target": "やがて",
+    "untaught": [
+     "危機",
+     "嬢さん",
+     "影響",
+     "着せ"
+    ],
+    "taught_in": {
+     "危機": 3,
+     "嬢さん": null,
+     "影響": 2,
+     "着せ": 1331
+    },
+    "key": "468257cdd873"
+   },
+   {
+    "id": "2:233",
+    "word": "慕う",
+    "reading": "したう",
+    "line": "やがてあなたと錦山さんは、親と慕う",
+    "target": "慕う",
+    "untaught": [
+     "危機",
+     "嬢さん",
+     "影響",
+     "着せ"
+    ],
+    "taught_in": {
+     "危機": 2,
+     "嬢さん": null,
+     "影響": 1,
+     "着せ": 1330
+    },
+    "key": "92a888dd8d85"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#80",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やがてあなたと錦山さんは、親と慕う風間さんを追って極道の世界に入った。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やがてあなたと錦山さんは、親と慕う",
+      "literal": "Before long, you and Nishikiyama came to look up to [him] as a father—",
+      "official": "You and Nishikiyama-san regarded Kazama-san as a father, in time following in his footsteps to join the yakuza."
+     },
+     {
+      "line": "風間さんを追って極道の世界に入った。",
+      "literal": "You followed after Kazama-san into the world of the yakuza.",
+      "official": "You and Nishikiyama-san regarded Kazama-san as a father, in time following in his footsteps to join the yakuza."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そして今は殺人の濡れ衣を着せられ、その影響で風間さんも破門の危機にある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして今は殺人の濡れ衣を着せられ、",
+      "literal": "And now you've been framed for murder,",
+      "official": "And now you find yourself framed for murder, with Kazama-san facing the risk of expulsion as a result."
+     },
+     {
+      "line": "その影響で風間さんも破門の危機にある。",
+      "literal": "As a result of that, Kazama-san too now faces the risk of excommunication.",
+      "official": "with Kazama-san facing the risk of expulsion as a result."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もういい！……あんたが俺を調べたってのはよくわかった。たいした情報源を持ってるらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もういい！"
+     },
+     {
+      "line": "……あんたが俺を調べたってのはよくわかった。"
+     },
+     {
+      "line": "たいした情報源を持ってるらしい。",
+      "literal": "Apparently he has some pretty serious sources of information.",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:71",
+    "word": "殺人",
+    "reading": "さつじん",
+    "line": "そして今は殺人の濡れ衣を着せられ、",
+    "target": "殺人",
+    "untaught": [
+     "やがて",
+     "危機",
+     "影響",
+     "慕う"
+    ],
+    "taught_in": {
+     "やがて": 163,
+     "危機": 166,
+     "影響": 165,
+     "慕う": 164
+    },
+    "key": "9cc05a033109"
+   },
+   {
+    "id": "2:234",
+    "word": "影響",
+    "reading": "えいきょう",
+    "line": "その影響で風間さんも破門の危機にある。",
+    "target": "影響",
+    "untaught": [
+     "着せ"
+    ],
+    "taught_in": {
+     "着せ": 1329
+    },
+    "key": "e6e5518f775d"
+   },
+   {
+    "id": "2:235",
+    "word": "危機",
+    "reading": "きき",
+    "line": "その影響で風間さんも破門の危機にある。",
+    "target": "危機",
+    "untaught": [
+     "着せ"
+    ],
+    "taught_in": {
+     "着せ": 1328
+    },
+    "key": "29e1d03dc350"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#85",
+  "context": [
+   {
+    "pos": -1,
+    "text": "また「カラの一坪」か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "また「カラの一坪」か……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私と、手を組んでいただけませんか、桐生さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私と、手を組んでいただけませんか、桐生さん。",
+      "literal": "Would you join hands with me, Kiryu-san?",
+      "official": "I would like for you to join me, Kiryu-san."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島組の若頭補佐たちが「カラの一坪」を手にすれば、風間さんは破門を免れません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組の若頭補佐たちが「カラの一坪」を"
+     },
+     {
+      "line": "手にすれば、風間さんは破門を免れません。",
+      "literal": "If they get their hands on it, Kazama-san won't escape expulsion.",
+      "official": "If the Dojima Family lieutenants acquire the Empty Lot, Kazama-san's expulsion is a certainty."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:72",
+    "word": "組む",
+    "reading": "くむ",
+    "line": "私と、手を組んでいただけませんか、桐生さん。",
+    "target": "組んでいただけません",
+    "untaught": [
+     "免れ"
+    ],
+    "taught_in": {
+     "免れ": 1
+    },
+    "key": "b699c0b2aa42"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#86",
+  "context": [
+   {
+    "pos": -1,
+    "text": "私と、手を組んでいただけませんか、桐生さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私と、手を組んでいただけませんか、桐生さん。",
+      "literal": "Would you join hands with me, Kiryu-san?",
+      "official": "I would like for you to join me, Kiryu-san."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島組の若頭補佐たちが「カラの一坪」を手にすれば、風間さんは破門を免れません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組の若頭補佐たちが「カラの一坪」を"
+     },
+     {
+      "line": "手にすれば、風間さんは破門を免れません。",
+      "literal": "If they get their hands on it, Kazama-san won't escape expulsion.",
+      "official": "If the Dojima Family lieutenants acquire the Empty Lot, Kazama-san's expulsion is a certainty."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ですが私があの土地を手に入れれば……風間さんを守ることができます。それに、あなたの濡れ衣も晴らさなければ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ですが私があの土地を手に入れれば……"
+     },
+     {
+      "line": "風間さんを守ることができます。"
+     },
+     {
+      "line": "それに、あなたの濡れ衣も晴らさなければ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:73",
+    "word": "免れる",
+    "reading": "まぬがれる",
+    "line": "手にすれば、風間さんは破門を免れません。",
+    "target": "免れません",
+    "untaught": [],
+    "taught_in": {},
+    "key": "510c20725cf6"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#89",
+  "context": [
+   {
+    "pos": -1,
+    "text": "神室町における、我が社の情報網はちょっとしたものです。……私と手を組めばきっと真犯人を追えます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "神室町における、我が社の情報網は",
+      "literal": "Our company's information network in Kamurocho is...",
+      "official": null
+     },
+     {
+      "line": "ちょっとしたものです。"
+     },
+     {
+      "line": "……私と手を組めばきっと真犯人を追えます。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんでそこまでして俺を引き入れようとする？あんたの本当の目的はなんなんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでそこまでして俺を引き入れようとする？",
+      "literal": "Why go so far to try to draw me in?",
+      "official": "Why go to the effort of winning me over?"
+     },
+     {
+      "line": "あんたの本当の目的はなんなんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺の服を返してくれ、立華さん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺の服を返してくれ、立華さん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:74",
+    "word": "引き入れる",
+    "reading": "ひきいれる",
+    "line": "なんでそこまでして俺を引き入れようとする？",
+    "target": "引き入れよう",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8eb50b262f78"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#92",
+  "context": [
+   {
+    "pos": -1,
+    "text": "私の申し入れを拒むと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私の申し入れを拒むと？",
+      "literal": "So you're refusing my offer?",
+      "official": "So you are rejecting my offer?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたの話は俺にとって都合がよすぎる。この街じゃ、そういう時ほど用心しなきゃなんねえ。……生き残るためにはな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたの話は俺にとって都合がよすぎる。"
+     },
+     {
+      "line": "この街じゃ、そういう時ほど用心しなきゃなんねえ。"
+     },
+     {
+      "line": "……生き残るためにはな。",
+      "literal": "...In order to survive.",
+      "official": "In this town, that's when you have to be careful, if you want to survive."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほど。少し甘く見ていたようですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど。少し甘く見ていたようですね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:75",
+    "word": "生き残る",
+    "reading": "いきのこる",
+    "line": "……生き残るためにはな。",
+    "target": "生き残る",
+    "untaught": [
+     "拒む",
+     "申し入れ"
+    ],
+    "taught_in": {
+     "拒む": 164,
+     "申し入れ": 163
+    },
+    "key": "0d3b8507673a"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#94",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なるほど。少し甘く見ていたようですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど。少し甘く見ていたようですね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でもいつか考え直してくださると信じています。せめてこの名刺だけはお持ちいただけますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもいつか考え直してくださると信じています。"
+     },
+     {
+      "line": "せめてこの名刺だけはお持ちいただけますか？",
+      "literal": "Could you at least take my card, then?",
+      "official": "For now, I would ask only that you accept my card."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、わかった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:76",
+    "word": "せめて",
+    "reading": "せめて",
+    "line": "せめてこの名刺だけはお持ちいただけますか？",
+    "target": "せめて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fbf913e550b6"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#96",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ、わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、わかった。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "服はすぐに持ってこさせます。では私は、これで……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "服はすぐに持ってこさせます。",
+      "literal": "I'll have your clothes brought over right away.",
+      "official": "I will have your clothes brought up immediately."
+     },
+     {
+      "line": "では私は、これで……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:77",
+    "word": "こす",
+    "reading": "こす",
+    "line": "服はすぐに持ってこさせます。",
+    "target": "こさせます",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f96450c37598"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "錦……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前、大丈夫だったのか!?おいマジかよ、よく殺されなかったな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前、大丈夫だったのか!?"
+     },
+     {
+      "line": "おいマジかよ、よく殺されなかったな！",
+      "literal": "Hey, seriously? I'm amazed you weren't killed!",
+      "official": "You're okay!? I can't believe you made it out of there alive!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、なんとかな。だがこれで、俺ぁきっちり堂島組を破門になった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、なんとかな。"
+     },
+     {
+      "line": "だがこれで、俺ぁきっちり堂島組を破門になった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:79",
+    "word": "マジ",
+    "reading": "まじ",
+    "line": "おいマジかよ、よく殺されなかったな！",
+    "target": "マジ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "389ae0e195ec"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうか……！それじゃ親っさんももう大丈夫ってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうか……！"
+     },
+     {
+      "line": "それじゃ親っさんももう大丈夫ってことか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……親っさんのことはまだだ。俺の濡れ衣が晴れねえ限り、堂島組は親っさんに責任かぶせる気でいる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……親っさんのことはまだだ。"
+     },
+     {
+      "line": "俺の濡れ衣が晴れねえ限り、堂島組は親っさんに"
+     },
+     {
+      "line": "責任かぶせる気でいる。",
+      "literal": "They mean to pin the blame on him.",
+      "official": "The family intends to hold him accountable"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんでだよ！　お前がもう組を抜けたってのにか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでだよ！　お前がもう組を抜けたってのにか!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:80",
+    "word": "かぶせる",
+    "reading": "かぶせる",
+    "line": "責任かぶせる気でいる。",
+    "target": "かぶせる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "562c6eddd7cb"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや……　俺は東城会から破門された人間だ。もう風間組の事務所には入れねえ。柏木さんにはお前から伝えてくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや……　俺は東城会から破門された人間だ。"
+     },
+     {
+      "line": "もう風間組の事務所には入れねえ。"
+     },
+     {
+      "line": "柏木さんにはお前から伝えてくれ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おい何言ってんだよ、水くせえな。いいから来いって。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい何言ってんだよ、水くせえな。",
+      "literal": "Hey, what are you talking about? Don't be so distant.",
+      "official": "Oh, come on. Don't be like that."
+     },
+     {
+      "line": "いいから来いって。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せめてものケジメだ、錦。きっちり筋は通す。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せめてものケジメだ、錦。きっちり筋は通す。",
+      "literal": "It's the least I can do to square things, Nishiki. I'll do this by the book.",
+      "official": "This is about me taking accountability, Nishiki. Let me do this right."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:82",
+    "word": "水くさい",
+    "reading": "みずくさい",
+    "line": "おい何言ってんだよ、水くせえな。",
+    "target": "水くせえ",
+    "untaught": [
+     "筋",
+     "通す"
+    ],
+    "taught_in": {
+     "筋": 1,
+     "通す": 2
+    },
+    "key": "18fec6005872"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい何言ってんだよ、水くせえな。いいから来いって。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい何言ってんだよ、水くせえな。",
+      "literal": "Hey, what are you talking about? Don't be so distant.",
+      "official": "Oh, come on. Don't be like that."
+     },
+     {
+      "line": "いいから来いって。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せめてものケジメだ、錦。きっちり筋は通す。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せめてものケジメだ、錦。きっちり筋は通す。",
+      "literal": "It's the least I can do to square things, Nishiki. I'll do this by the book.",
+      "official": "This is about me taking accountability, Nishiki. Let me do this right."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "筋って……　お前は何も悪いことしてねえのによ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "筋って……　お前は何も悪いことしてねえのによ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:83",
+    "word": "筋",
+    "reading": "すじ",
+    "line": "せめてものケジメだ、錦。きっちり筋は通す。",
+    "target": "筋",
+    "untaught": [],
+    "taught_in": {},
+    "key": "262918889ee5"
+   },
+   {
+    "id": "2:289",
+    "word": "通す",
+    "reading": "とおす",
+    "line": "せめてものケジメだ、錦。きっちり筋は通す。",
+    "target": "通す",
+    "untaught": [],
+    "taught_in": {},
+    "key": "172c1e8f97e9"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……何か用か？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……何か用か？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺の前を黙って素通りしていいと思っているのか？ちょっとこっち来いよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺の前を黙って素通りしていいと思っているのか？",
+      "literal": "You think you can just walk right past me without a word?",
+      "official": "Yeah, you seem to think you can just walk by me without a word."
+     },
+     {
+      "line": "ちょっとこっち来いよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いきなり何なんだ？ここら一帯、お前のシマってわけでもねぇのに、どうしてお前に挨拶しなきゃいけねぇんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いきなり何なんだ？"
+     },
+     {
+      "line": "ここら一帯、お前のシマってわけでもねぇのに、"
+     },
+     {
+      "line": "どうしてお前に挨拶しなきゃいけねぇんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:84",
+    "word": "素通り",
+    "reading": "すどおり",
+    "line": "俺の前を黙って素通りしていいと思っているのか？",
+    "target": "素通り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9341b880d434"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いきなり何なんだ？ここら一帯、お前のシマってわけでもねぇのに、どうしてお前に挨拶しなきゃいけねぇんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いきなり何なんだ？"
+     },
+     {
+      "line": "ここら一帯、お前のシマってわけでもねぇのに、"
+     },
+     {
+      "line": "どうしてお前に挨拶しなきゃいけねぇんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前と問答をするつもりはない。痛い目に遭いたくなければ、持っている金を全部置いていけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前と問答をするつもりはない。",
+      "literal": "I've no intention of trading words with you.",
+      "official": "I'm not here to chat."
+     },
+     {
+      "line": "痛い目に遭いたくなければ、"
+     },
+     {
+      "line": "持っている金を全部置いていけ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、要はカツアゲか……俺も甘く見られたもんだな。生憎だが、お前に渡す金は１円もねぇよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、要はカツアゲか……",
+      "literal": "Heh, so basically it's a shakedown...",
+      "official": "Heh, so this is a shakedown?"
+     },
+     {
+      "line": "俺も甘く見られたもんだな。"
+     },
+     {
+      "line": "生憎だが、お前に渡す金は１円もねぇよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:85",
+    "word": "問答",
+    "reading": "もんどう",
+    "line": "お前と問答をするつもりはない。",
+    "target": "問答",
+    "untaught": [
+     "カツアゲ",
+     "要"
+    ],
+    "taught_in": {
+     "カツアゲ": 1,
+     "要": 2
+    },
+    "key": "3393394b35f3"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前と問答をするつもりはない。痛い目に遭いたくなければ、持っている金を全部置いていけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前と問答をするつもりはない。",
+      "literal": "I've no intention of trading words with you.",
+      "official": "I'm not here to chat."
+     },
+     {
+      "line": "痛い目に遭いたくなければ、"
+     },
+     {
+      "line": "持っている金を全部置いていけ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、要はカツアゲか……俺も甘く見られたもんだな。生憎だが、お前に渡す金は１円もねぇよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、要はカツアゲか……",
+      "literal": "Heh, so basically it's a shakedown...",
+      "official": "Heh, so this is a shakedown?"
+     },
+     {
+      "line": "俺も甘く見られたもんだな。"
+     },
+     {
+      "line": "生憎だが、お前に渡す金は１円もねぇよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "では、力ずくで奪い取るとしよう。覚悟するんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "では、力ずくで奪い取るとしよう。",
+      "literal": "Then I'll just take it by force.",
+      "official": "Then I guess we'll do this the hard way."
+     },
+     {
+      "line": "覚悟するんだな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:86",
+    "word": "カツアゲ",
+    "reading": "カツあげ",
+    "line": "フッ、要はカツアゲか……",
+    "target": "カツアゲ",
+    "untaught": [
+     "力ずく",
+     "奪い取る"
+    ],
+    "taught_in": {
+     "力ずく": 3,
+     "奪い取る": 2
+    },
+    "key": "f85f82e7ad9b"
+   },
+   {
+    "id": "2:1307",
+    "word": "要",
+    "reading": "よう",
+    "line": "フッ、要はカツアゲか……",
+    "target": "要",
+    "untaught": [
+     "力ずく",
+     "奪い取る"
+    ],
+    "taught_in": {
+     "力ずく": 2,
+     "奪い取る": 1
+    },
+    "key": "b783747386bc"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、要はカツアゲか……俺も甘く見られたもんだな。生憎だが、お前に渡す金は１円もねぇよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、要はカツアゲか……",
+      "literal": "Heh, so basically it's a shakedown...",
+      "official": "Heh, so this is a shakedown?"
+     },
+     {
+      "line": "俺も甘く見られたもんだな。"
+     },
+     {
+      "line": "生憎だが、お前に渡す金は１円もねぇよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "では、力ずくで奪い取るとしよう。覚悟するんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "では、力ずくで奪い取るとしよう。",
+      "literal": "Then I'll just take it by force.",
+      "official": "Then I guess we'll do this the hard way."
+     },
+     {
+      "line": "覚悟するんだな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、なかなかやるな……今回はこれくらいにしておくか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、なかなかやるな……"
+     },
+     {
+      "line": "今回はこれくらいにしておくか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:87",
+    "word": "奪い取る",
+    "reading": "うばいとる",
+    "line": "では、力ずくで奪い取るとしよう。",
+    "target": "奪い取る",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c8e65af86938"
+   },
+   {
+    "id": "2:295",
+    "word": "力ずく",
+    "reading": "ちからずく",
+    "line": "では、力ずくで奪い取るとしよう。",
+    "target": "力ずく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7055bc585776"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なに……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前程度に手こずってしまうとは、まだまだトレーニングに改良の余地があるな。もっと厳しいメニューを増やさねば……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前程度に手こずってしまうとは、",
+      "literal": "To think I'd have this much trouble with the likes of you...",
+      "official": "If I'm having trouble with somebody like you, I need to change my training regimen."
+     },
+     {
+      "line": "まだまだトレーニングに改良の余地があるな。",
+      "literal": "There's still plenty of room to improve my training.",
+      "official": "I need to change my training regimen. Time to bump up the intensity."
+     },
+     {
+      "line": "もっと厳しいメニューを増やさねば……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そのためには金が必要だ。もっとカツアゲをして金を貯めないと……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのためには金が必要だ。"
+     },
+     {
+      "line": "もっとカツアゲをして金を貯めないと……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:88",
+    "word": "手こずる",
+    "reading": "てこずる",
+    "line": "お前程度に手こずってしまうとは、",
+    "target": "手こずってしまう",
+    "untaught": [
+     "トレーニング",
+     "余地",
+     "改良"
+    ],
+    "taught_in": {
+     "トレーニング": 153,
+     "余地": 155,
+     "改良": 154
+    },
+    "key": "84f66c64a8d2"
+   },
+   {
+    "id": "2:240",
+    "word": "トレーニング",
+    "reading": "トレーニング",
+    "line": "まだまだトレーニングに改良の余地があるな。",
+    "target": "トレーニング",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fba5e67a379b"
+   },
+   {
+    "id": "2:241",
+    "word": "改良",
+    "reading": "かいりょう",
+    "line": "まだまだトレーニングに改良の余地があるな。",
+    "target": "改良",
+    "untaught": [],
+    "taught_in": {},
+    "key": "321a6df6a9a3"
+   },
+   {
+    "id": "2:242",
+    "word": "余地",
+    "reading": "よち",
+    "line": "まだまだトレーニングに改良の余地があるな。",
+    "target": "余地",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7a3afc2fc192"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、ああ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ああ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今の男は江頭宏哉と言ってな。奴は通称“カツアゲ君”と呼ばれている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今の男は江頭宏哉と言ってな。"
+     },
+     {
+      "line": "奴は通称“カツアゲ君”と呼ばれている。",
+      "literal": "He goes by the nickname \"Mr. Shakedown.\"",
+      "official": "\"Mr. Shakedown,\" they call him."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "カツアゲ君……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カツアゲ君……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:89",
+    "word": "通称",
+    "reading": "つうしょう",
+    "line": "奴は通称“カツアゲ君”と呼ばれている。",
+    "target": "通称",
+    "untaught": [],
+    "taught_in": {},
+    "key": "17ba4e153002"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "カツアゲ君……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カツアゲ君……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "相手が誰であろうと、目を付けた奴から力ずくで金を奪っていくんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "相手が誰であろうと、目を付けた奴から"
+     },
+     {
+      "line": "力ずくで金を奪っていくんだ。",
+      "literal": "He takes your money by force.",
+      "official": "He'll go after anybody that crosses his path, and then he takes everything they've got."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんたも腕に覚えがあるのかも知れないが、相手が悪すぎる。アイツに見つかったらとにかく逃げろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたも腕に覚えがあるのかも知れないが、",
+      "literal": "You might have some confidence in your own skills, but...",
+      "official": "You seem like you can hold your own in a fight, but that guy's on a whole different level."
+     },
+     {
+      "line": "相手が悪すぎる。"
+     },
+     {
+      "line": "アイツに見つかったらとにかく逃げろ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:90",
+    "word": "奪う",
+    "reading": "うばう",
+    "line": "力ずくで金を奪っていくんだ。",
+    "target": "奪っていく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5173f56f76dd"
+   }
+  ]
+ }
+]

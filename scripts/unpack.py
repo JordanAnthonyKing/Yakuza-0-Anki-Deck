@@ -141,6 +141,10 @@ def current(ch):
         loc = o and locate(c)
         if loc and o["key"] == card_key(c, loc):
             out[c["id"]] = dict(o, box=loc[0])
+    # two cards on one sentence (欲 and かたまり) share its official English
+    off = {o["span"]: o["official"] for o in out.values() if o.get("official")}
+    for o in out.values():
+        o["official"] = o.get("official") or off.get(o["span"])
     return out
 
 def span_view(card, o):
@@ -303,6 +307,8 @@ def merge(ch):
     print(f"ch{ch}: merged {n_ok}, rejected {len(bad)}, skipped {n_stale} stale, total {len(done)} -> {p_out}")
     for b in bad:
         print("  REJECT", *b)
+    if os.path.exists(os.path.join(U, "off", f"out_ch{ch}.json")):
+        offmerge(ch)                            # the official-only pass sits on top of the batches
 
 # ---------------------------------------------------------------- official-only pass
 # For cards whose output has no official though the game's English for their lines exists

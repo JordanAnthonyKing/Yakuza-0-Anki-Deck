@@ -1,0 +1,1863 @@
+[
+ {
+  "box": "013311c0#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "アパートは燃やされてしまった。もう帰る事もないだろう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（アパートは燃やされてしまった。",
+      "literal": "My apartment ended up getting burned down.",
+      "official": "They burned my damn apartment down."
+     },
+     {
+      "line": "もう帰る事もないだろう……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もう帰る場所はない。立華と連絡がつくまで、どこかに身を隠さなければ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（もう帰る場所はない。立華と連絡がつくまで、"
+     },
+     {
+      "line": "どこかに身を隠さなければ）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:158",
+    "word": "燃やす",
+    "reading": "もやす",
+    "line": "アパートは燃やされてしまった。",
+    "target": "燃やされてしまった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f0799399ebac"
+   }
+  ]
+ },
+ {
+  "box": "013311c0#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もう帰る場所はない。立華と連絡がつくまで、どこかに身を隠さなければ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（もう帰る場所はない。立華と連絡がつくまで、"
+     },
+     {
+      "line": "どこかに身を隠さなければ）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺を匿ってくれるような場所がどこかにあればいいんだが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（俺を匿ってくれるような場所が",
+      "literal": "A place that'd take me in and hide me...",
+      "official": "(I hope I can find someplace that'll take me in...)"
+     },
+     {
+      "line": "どこかにあればいいんだが……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まだ帰るには早いな……劇場前広場に大金を稼げる何かがあるらしいが……今はとにかく行ってみるしかねぇな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（まだ帰るには早いな……"
+     },
+     {
+      "line": "劇場前広場に大金を稼げる何かがあるらしいが……"
+     },
+     {
+      "line": "今はとにかく行ってみるしかねぇな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:159",
+    "word": "匿う",
+    "reading": "かくまう",
+    "line": "俺を匿ってくれるような場所が",
+    "target": "匿ってくれる",
+    "untaught": [
+     "稼げる"
+    ],
+    "taught_in": {
+     "稼げる": null
+    },
+    "key": "ac0b623348ba"
+   }
+  ]
+ },
+ {
+  "box": "013311c8#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……街で立華不動産の情報を集めてみるか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……街で立華不動産の情報を集めてみるか）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "久しぶりに帰ってきた気がするな。昨日からいろいろありすぎた……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（久しぶりに帰ってきた気がするな。",
+      "literal": "Feels like I've come home for the first time in ages.",
+      "official": "Feels like I haven't been home in forever."
+     },
+     {
+      "line": "昨日からいろいろありすぎた……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:160",
+    "word": "久しい",
+    "reading": "ひさしい",
+    "line": "久しぶりに帰ってきた気がするな。",
+    "target": "久し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "65f5966227ba"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ビールしかねえぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ビールしかねえぞ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "わかってるって。ほかに期待しちゃいねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかってるって。ほかに期待しちゃいねえ。",
+      "literal": "I know. I wasn't expecting anything else anyway.",
+      "official": "Please. You think I'd expect any different?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "錦。あれから柏木さん、なんか言ってたか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦。あれから柏木さん、なんか言ってたか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:161",
+    "word": "期待",
+    "reading": "きたい",
+    "line": "わかってるって。ほかに期待しちゃいねえ。",
+    "target": "期待",
+    "untaught": [],
+    "taught_in": {},
+    "key": "93b162ce0f8b"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ニュースになってる。会社の中で撃ち殺されてたらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ニュースになってる。"
+     },
+     {
+      "line": "会社の中で撃ち殺されてたらしい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの社長は久瀬の指示でお前を「カラの一坪」におびき出したんだろ？たぶん、久瀬がその口封じに殺させたんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの社長は久瀬の指示でお前を「カラの一坪」に"
+     },
+     {
+      "line": "おびき出したんだろ？",
+      "literal": "He lured you out, didn't he?",
+      "official": "He sent you into the Empty Lot on Kuze's orders, right?"
+     },
+     {
+      "line": "たぶん、久瀬がその口封じに殺させたんだ。",
+      "literal": "Kuze probably had him killed to shut him up.",
+      "official": "Kuze must have wanted to keep that fact quiet."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "久瀬は……　あいつは、そんなに簡単に人を殺すのか……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "久瀬は……　あいつは、"
+     },
+     {
+      "line": "そんなに簡単に人を殺すのか……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:162",
+    "word": "おびき出す",
+    "reading": "おびきだす",
+    "line": "おびき出したんだろ？",
+    "target": "おびき出した",
+    "untaught": [
+     "口封じ",
+     "撃ち殺さ"
+    ],
+    "taught_in": {
+     "口封じ": 1,
+     "撃ち殺さ": null
+    },
+    "key": "1da08e5edbfb"
+   },
+   {
+    "id": "2:163",
+    "word": "口封じ",
+    "reading": "くちふうじ",
+    "line": "たぶん、久瀬がその口封じに殺させたんだ。",
+    "target": "口封じ",
+    "untaught": [
+     "撃ち殺さ"
+    ],
+    "taught_in": {
+     "撃ち殺さ": null
+    },
+    "key": "54aee5347a29"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ん？　立華不動産？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん？　立華不動産？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "組を抜けた後、その立華って男が来たんだ。……「カラの一坪」を手にするために協力しろとな。やつは俺の濡れ衣を晴らせるとも言っていた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組を抜けた後、その立華って男が来たんだ。"
+     },
+     {
+      "line": "……「カラの一坪」を手にするために協力しろとな。",
+      "literal": "...He wants me to cooperate so he can get his hands on the “Empty Lot.”",
+      "official": "He wanted me to help him get the Empty Lot."
+     },
+     {
+      "line": "やつは俺の濡れ衣を晴らせるとも言っていた。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい、待て桐生。……俺知ってるぞ、この立華不動産！　やつら、「カラの一坪」にまで手ぇ出そうとしてんのか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、待て桐生。……俺知ってるぞ、"
+     },
+     {
+      "line": "この立華不動産！　やつら、「カラの一坪」にまで"
+     },
+     {
+      "line": "手ぇ出そうとしてんのか!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:164",
+    "word": "協力",
+    "reading": "きょうりょく",
+    "line": "……「カラの一坪」を手にするために協力しろとな。",
+    "target": "協力",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f7e827ebbe5d"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どういう連中なんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういう連中なんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "立華不動産は、街に事務所かまえてるようなまっとうな会社じゃねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華不動産は、街に事務所かまえてるような",
+      "literal": "Tachibana Real Estate isn't the kind of outfit that keeps an office in town—",
+      "official": "For starters, they're not the sort of business that's got an office."
+     },
+     {
+      "line": "まっとうな会社じゃねえ。",
+      "literal": "—it's no legit company.",
+      "official": "For starters, they're not the sort of business that's got an office."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺も聞きかじりだけどよ……一言でいや、神室町に特化した不動産乗っ取りのスペシャリストだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺も聞きかじりだけどよ……"
+     },
+     {
+      "line": "一言でいや、神室町に特化した",
+      "literal": "In a word, they're a Kamurocho-specialized—",
+      "official": "I've only heard bits here and there, but they're like property acquisition specialists homing in on Kamurocho."
+     },
+     {
+      "line": "不動産乗っ取りのスペシャリストだ。",
+      "literal": "They're specialists in real estate takeovers.",
+      "official": "property acquisition specialists homing in on Kamurocho"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:165",
+    "word": "かまえる",
+    "reading": "かまえる",
+    "line": "立華不動産は、街に事務所かまえてるような",
+    "target": "かまえてる",
+    "untaught": [
+     "まっとう",
+     "スペシャリスト",
+     "乗っ取り",
+     "特化"
+    ],
+    "taught_in": {
+     "まっとう": 1,
+     "スペシャリスト": 39,
+     "乗っ取り": 3,
+     "特化": 2
+    },
+    "key": "0d21cca9c5a0"
+   },
+   {
+    "id": "2:166",
+    "word": "まっとう",
+    "reading": "まっとう",
+    "line": "まっとうな会社じゃねえ。",
+    "target": "まっとう",
+    "untaught": [
+     "スペシャリスト",
+     "乗っ取り",
+     "特化"
+    ],
+    "taught_in": {
+     "スペシャリスト": 38,
+     "乗っ取り": 2,
+     "特化": 1
+    },
+    "key": "03595544758c"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華不動産は、街に事務所かまえてるようなまっとうな会社じゃねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華不動産は、街に事務所かまえてるような",
+      "literal": "Tachibana Real Estate isn't the kind of outfit that keeps an office in town—",
+      "official": "For starters, they're not the sort of business that's got an office."
+     },
+     {
+      "line": "まっとうな会社じゃねえ。",
+      "literal": "—it's no legit company.",
+      "official": "For starters, they're not the sort of business that's got an office."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺も聞きかじりだけどよ……一言でいや、神室町に特化した不動産乗っ取りのスペシャリストだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺も聞きかじりだけどよ……"
+     },
+     {
+      "line": "一言でいや、神室町に特化した",
+      "literal": "In a word, they're a Kamurocho-specialized—",
+      "official": "I've only heard bits here and there, but they're like property acquisition specialists homing in on Kamurocho."
+     },
+     {
+      "line": "不動産乗っ取りのスペシャリストだ。",
+      "literal": "They're specialists in real estate takeovers.",
+      "official": "property acquisition specialists homing in on Kamurocho"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……不動産乗っ取り？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……不動産乗っ取り？",
+      "literal": "...real estate takeover outfit?",
+      "official": "They take over real estate?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:167",
+    "word": "特化",
+    "reading": "とっか",
+    "line": "一言でいや、神室町に特化した",
+    "target": "特化",
+    "untaught": [
+     "スペシャリスト",
+     "乗っ取り"
+    ],
+    "taught_in": {
+     "スペシャリスト": 37,
+     "乗っ取り": 1
+    },
+    "key": "be5bd2121b8c"
+   },
+   {
+    "id": "2:205",
+    "word": "スペシャリスト",
+    "reading": "スペシャリスト",
+    "line": "不動産乗っ取りのスペシャリストだ。",
+    "target": "スペシャリスト",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6759568e13fa"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺も聞きかじりだけどよ……一言でいや、神室町に特化した不動産乗っ取りのスペシャリストだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺も聞きかじりだけどよ……"
+     },
+     {
+      "line": "一言でいや、神室町に特化した",
+      "literal": "In a word, they're a Kamurocho-specialized—",
+      "official": "I've only heard bits here and there, but they're like property acquisition specialists homing in on Kamurocho."
+     },
+     {
+      "line": "不動産乗っ取りのスペシャリストだ。",
+      "literal": "They're specialists in real estate takeovers.",
+      "official": "property acquisition specialists homing in on Kamurocho"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……不動産乗っ取り？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……不動産乗っ取り？",
+      "literal": "...real estate takeover outfit?",
+      "official": "They take over real estate?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。……今、神室町は狭い土地に飲み屋やら風俗やら店がひしめき合って空きがねえ。しかもそのほとんどを東城会の極道たちが仕切ってる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。……今、神室町は狭い土地に飲み屋やら"
+     },
+     {
+      "line": "風俗やら店がひしめき合って空きがねえ。しかも",
+      "literal": "The sex trade and other shops are all crammed in cheek by jowl, so there's no vacant space. And what's more—",
+      "official": "Kamurocho's packed tight, end to end with little bars and night spots, right? And most of them are run by various Tojo Clan families, too."
+     },
+     {
+      "line": "そのほとんどを東城会の極道たちが仕切ってる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:168",
+    "word": "乗っ取り",
+    "reading": "のっとり",
+    "line": "……不動産乗っ取り？",
+    "target": "乗っ取り",
+    "untaught": [
+     "しかも",
+     "ひしめき合っ",
+     "スペシャリスト",
+     "空き",
+     "風俗"
+    ],
+    "taught_in": {
+     "しかも": null,
+     "ひしめき合っ": 97,
+     "スペシャリスト": 36,
+     "空き": null,
+     "風俗": 96
+    },
+    "key": "1964adec6919"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。……今、神室町は狭い土地に飲み屋やら風俗やら店がひしめき合って空きがねえ。しかもそのほとんどを東城会の極道たちが仕切ってる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。……今、神室町は狭い土地に飲み屋やら"
+     },
+     {
+      "line": "風俗やら店がひしめき合って空きがねえ。しかも",
+      "literal": "The sex trade and other shops are all crammed in cheek by jowl, so there's no vacant space. And what's more—",
+      "official": "Kamurocho's packed tight, end to end with little bars and night spots, right? And most of them are run by various Tojo Clan families, too."
+     },
+     {
+      "line": "そのほとんどを東城会の極道たちが仕切ってる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だが立華不動産は、その神室町の“鉄の壁”に……穴を開けることができるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが立華不動産は、その神室町の“鉄の壁”に……",
+      "literal": "But Tachibana Real Estate, against that “iron wall” of Kamurocho...",
+      "official": "But somehow, Tachibana Real Estate came along and started poking holes in that iron wall."
+     },
+     {
+      "line": "穴を開けることができるんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "鉄の壁に、穴を開ける……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "鉄の壁に、穴を開ける……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:169",
+    "word": "鉄",
+    "reading": "てつ",
+    "line": "だが立華不動産は、その神室町の“鉄の壁”に……",
+    "target": "鉄",
+    "untaught": [
+     "しかも",
+     "ひしめき合っ",
+     "穴",
+     "空き",
+     "風俗"
+    ],
+    "taught_in": {
+     "しかも": null,
+     "ひしめき合っ": 96,
+     "穴": 1203,
+     "空き": null,
+     "風俗": 95
+    },
+    "key": "ceeb38fadeee"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "鉄の壁に、穴を開ける……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "鉄の壁に、穴を開ける……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どんなに繁盛してる店だろうが、立華不動産が目をつけりゃ数日もたずに中の人間は追い出されちまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どんなに繁盛してる店だろうが、",
+      "literal": "No matter how thriving a shop might be,",
+      "official": "Doesn't matter how successful the place was, they're gone."
+     },
+     {
+      "line": "立華不動産が目をつけりゃ数日もたずに"
+     },
+     {
+      "line": "中の人間は追い出されちまう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "金、脅迫、いやがらせ……ヤクザ顔負けのやり口で店潰しちゃ空きになった不動産を転売するって話だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "金、脅迫、いやがらせ……",
+      "literal": "Money, threats, harassment...",
+      "official": "Bribes, threats, harassment..."
+     },
+     {
+      "line": "ヤクザ顔負けのやり口で店潰しちゃ",
+      "literal": "Using tactics that'd put a real yakuza to shame, they crush the shops and—",
+      "official": "They're more yakuza than the yakuza. Whatever it takes to crush the business,"
+     },
+     {
+      "line": "空きになった不動産を転売するって話だ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:170",
+    "word": "繁盛",
+    "reading": "はんじょう",
+    "line": "どんなに繁盛してる店だろうが、",
+    "target": "繁盛",
+    "untaught": [
+     "やり口",
+     "潰し",
+     "穴",
+     "脅迫",
+     "顔負け"
+    ],
+    "taught_in": {
+     "やり口": 97,
+     "潰し": 98,
+     "穴": 1202,
+     "脅迫": 1,
+     "顔負け": 96
+    },
+    "key": "a94a23276ce2"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どんなに繁盛してる店だろうが、立華不動産が目をつけりゃ数日もたずに中の人間は追い出されちまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どんなに繁盛してる店だろうが、",
+      "literal": "No matter how thriving a shop might be,",
+      "official": "Doesn't matter how successful the place was, they're gone."
+     },
+     {
+      "line": "立華不動産が目をつけりゃ数日もたずに"
+     },
+     {
+      "line": "中の人間は追い出されちまう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "金、脅迫、いやがらせ……ヤクザ顔負けのやり口で店潰しちゃ空きになった不動産を転売するって話だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "金、脅迫、いやがらせ……",
+      "literal": "Money, threats, harassment...",
+      "official": "Bribes, threats, harassment..."
+     },
+     {
+      "line": "ヤクザ顔負けのやり口で店潰しちゃ",
+      "literal": "Using tactics that'd put a real yakuza to shame, they crush the shops and—",
+      "official": "They're more yakuza than the yakuza. Whatever it takes to crush the business,"
+     },
+     {
+      "line": "空きになった不動産を転売するって話だ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "たとえ東城会のケツモチとカチ合おうがおかまいなしにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たとえ東城会のケツモチとカチ合おうが",
+      "literal": "Even if it means butting heads with the Tojo Clan muscle backing a place—",
+      "official": "They'll even go toe to toe with Tojo Clan muscle protecting a place without batting an eye."
+     },
+     {
+      "line": "おかまいなしにな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:171",
+    "word": "脅迫",
+    "reading": "きょうはく",
+    "line": "金、脅迫、いやがらせ……",
+    "target": "脅迫",
+    "untaught": [
+     "たとえ",
+     "どんなに",
+     "やり口",
+     "カチ",
+     "ケツモチ",
+     "潰し",
+     "顔負け"
+    ],
+    "taught_in": {
+     "たとえ": 98,
+     "どんなに": null,
+     "やり口": 96,
+     "カチ": null,
+     "ケツモチ": 30,
+     "潰し": 97,
+     "顔負け": 95
+    },
+    "key": "97e70e361ca8"
+   },
+   {
+    "id": "2:271",
+    "word": "顔負け",
+    "reading": "かおまけ",
+    "line": "ヤクザ顔負けのやり口で店潰しちゃ",
+    "target": "顔負け",
+    "untaught": [
+     "たとえ",
+     "どんなに"
+    ],
+    "taught_in": {
+     "たとえ": 3,
+     "どんなに": null
+    },
+    "key": "a89ed899a96c"
+   },
+   {
+    "id": "2:272",
+    "word": "やり口",
+    "reading": "やりくち",
+    "line": "ヤクザ顔負けのやり口で店潰しちゃ",
+    "target": "やり口",
+    "untaught": [
+     "たとえ",
+     "どんなに"
+    ],
+    "taught_in": {
+     "たとえ": 2,
+     "どんなに": null
+    },
+    "key": "c17666842128"
+   },
+   {
+    "id": "2:273",
+    "word": "潰す",
+    "reading": "つぶす",
+    "line": "ヤクザ顔負けのやり口で店潰しちゃ",
+    "target": "潰しちゃ",
+    "untaught": [
+     "たとえ",
+     "どんなに"
+    ],
+    "taught_in": {
+     "たとえ": 1,
+     "どんなに": null
+    },
+    "key": "2c83bd22421c"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今どきの不動産まわりは金のわしづかみ競争だ。得体のしれない連中が群がってる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今どきの不動産まわりは金のわしづかみ競争だ。",
+      "literal": "The real estate game these days is a race to grab cash by the fistful.",
+      "official": "Real estate right now is an insane cash war."
+     },
+     {
+      "line": "得体のしれない連中が群がってる。",
+      "literal": "Shady characters no one can make heads or tails of are swarming all over it.",
+      "official": "That means plenty of shady business gets attracted to the action."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けど、その中でも立華不動産は札付きだ。東城会本家も連中を排除しようと追ってるらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、その中でも立華不動産は札付きだ。",
+      "literal": "But even among them, Tachibana Real Estate is notorious.",
+      "official": "But Tachibana's playing on another level."
+     },
+     {
+      "line": "東城会本家も連中を排除しようと追ってるらしい。",
+      "literal": "Apparently even Tojo Clan HQ is after them, trying to root them out.",
+      "official": "Even Tojo HQ is trying to shut them down."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "本家が……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本家が……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:172",
+    "word": "札付き",
+    "reading": "ふだつき",
+    "line": "けど、その中でも立華不動産は札付きだ。",
+    "target": "札付き",
+    "untaught": [
+     "わしづかみ",
+     "得体",
+     "排除",
+     "競争",
+     "群がっ"
+    ],
+    "taught_in": {
+     "わしづかみ": 98,
+     "得体": 100,
+     "排除": 1,
+     "競争": 99,
+     "群がっ": 101
+    },
+    "key": "fcaec8883ca4"
+   },
+   {
+    "id": "2:173",
+    "word": "排除",
+    "reading": "はいじょ",
+    "line": "東城会本家も連中を排除しようと追ってるらしい。",
+    "target": "排除",
+    "untaught": [
+     "わしづかみ",
+     "得体",
+     "競争",
+     "群がっ"
+    ],
+    "taught_in": {
+     "わしづかみ": 97,
+     "得体": 99,
+     "競争": 98,
+     "群がっ": 100
+    },
+    "key": "9b31dd933c66"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "本家が……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本家が……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そのくらい厄介な連中ってことだ。けどそいつらがお前の味方につくとなると……面白くなるな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのくらい厄介な連中ってことだ。"
+     },
+     {
+      "line": "けどそいつらがお前の味方につくとなると……",
+      "literal": "But if those guys were to side with you...",
+      "official": "Although if you had them on your side... things suddenly get interesting."
+     },
+     {
+      "line": "面白くなるな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……信用できる相手ならの話だ。なんで俺を引き込もうとするのか立華の腹が読めねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……信用できる相手ならの話だ。"
+     },
+     {
+      "line": "なんで俺を引き込もうとするのか",
+      "literal": "Just why they're trying to pull me in—",
+      "official": "I still can't figure what Tachibana hopes to gain from winning me over."
+     },
+     {
+      "line": "立華の腹が読めねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:174",
+    "word": "味方",
+    "reading": "みかた",
+    "line": "けどそいつらがお前の味方につくとなると……",
+    "target": "味方",
+    "untaught": [
+     "引き込もう"
+    ],
+    "taught_in": {
+     "引き込もう": 1
+    },
+    "key": "cb16cc01a2e7"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そのくらい厄介な連中ってことだ。けどそいつらがお前の味方につくとなると……面白くなるな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのくらい厄介な連中ってことだ。"
+     },
+     {
+      "line": "けどそいつらがお前の味方につくとなると……",
+      "literal": "But if those guys were to side with you...",
+      "official": "Although if you had them on your side... things suddenly get interesting."
+     },
+     {
+      "line": "面白くなるな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……信用できる相手ならの話だ。なんで俺を引き込もうとするのか立華の腹が読めねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……信用できる相手ならの話だ。"
+     },
+     {
+      "line": "なんで俺を引き込もうとするのか",
+      "literal": "Just why they're trying to pull me in—",
+      "official": "I still can't figure what Tachibana hopes to gain from winning me over."
+     },
+     {
+      "line": "立華の腹が読めねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……なら明日、少しつっこんで立華不動産を調べてみようぜ。探ってみる価値はある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なら明日、少しつっこんで立華不動産を",
+      "literal": "...Then tomorrow, let's dig in a little and look into Tachibana Real Estate—",
+      "official": "All right, then tomorrow you and me can dig around for more info on Tachibana."
+     },
+     {
+      "line": "調べてみようぜ。探ってみる価値はある。",
+      "literal": "—let's check them out. It's worth poking around.",
+      "official": "It's worth investigating."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:175",
+    "word": "引き込む",
+    "reading": "ひきこむ",
+    "line": "なんで俺を引き込もうとするのか",
+    "target": "引き込もう",
+    "untaught": [
+     "価値"
+    ],
+    "taught_in": {
+     "価値": 2
+    },
+    "key": "cbac0c7f89d0"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……信用できる相手ならの話だ。なんで俺を引き込もうとするのか立華の腹が読めねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……信用できる相手ならの話だ。"
+     },
+     {
+      "line": "なんで俺を引き込もうとするのか",
+      "literal": "Just why they're trying to pull me in—",
+      "official": "I still can't figure what Tachibana hopes to gain from winning me over."
+     },
+     {
+      "line": "立華の腹が読めねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……なら明日、少しつっこんで立華不動産を調べてみようぜ。探ってみる価値はある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なら明日、少しつっこんで立華不動産を",
+      "literal": "...Then tomorrow, let's dig in a little and look into Tachibana Real Estate—",
+      "official": "All right, then tomorrow you and me can dig around for more info on Tachibana."
+     },
+     {
+      "line": "調べてみようぜ。探ってみる価値はある。",
+      "literal": "—let's check them out. It's worth poking around.",
+      "official": "It's worth investigating."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや……　調べんのは俺１人でやる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや……　調べんのは俺１人でやる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:176",
+    "word": "突き込む",
+    "reading": "つきこむ",
+    "line": "……なら明日、少しつっこんで立華不動産を",
+    "target": "つっこんで",
+    "untaught": [
+     "価値"
+    ],
+    "taught_in": {
+     "価値": 1
+    },
+    "key": "7e6bc97189e9"
+   },
+   {
+    "id": "2:177",
+    "word": "価値",
+    "reading": "かち",
+    "line": "調べてみようぜ。探ってみる価値はある。",
+    "target": "価値",
+    "untaught": [],
+    "taught_in": {},
+    "key": "83c7dedf730b"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……立華不動産の話を聞きにきたんだが、あんたここの店の？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……立華不動産の話を聞きにきたんだが、"
+     },
+     {
+      "line": "あんたここの店の？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "店長だけど。……もしかして、仁星一家の人？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "店長だけど。",
+      "literal": "I'm the manager.",
+      "official": "I run the place."
+     },
+     {
+      "line": "……もしかして、仁星一家の人？",
+      "literal": "...Are you, by any chance, with the Jinsei Family?",
+      "official": "Are you with the Jinsei Family?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "仁星一家？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "仁星一家？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:178",
+    "word": "店長",
+    "reading": "てんちょう",
+    "line": "店長だけど。",
+    "target": "店長",
+    "untaught": [
+     "一家"
+    ],
+    "taught_in": {
+     "一家": 1
+    },
+    "key": "b8fd0b44a6e2"
+   },
+   {
+    "id": "2:179",
+    "word": "一家",
+    "reading": "いっか",
+    "line": "……もしかして、仁星一家の人？",
+    "target": "一家",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1ebd2847022f"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さっき言ってた仁星一家ってのは？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっき言ってた仁星一家ってのは？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "東城会の四次団体でこの店のケツモチしてたヤクザ。毎月きっちりみかじめ料取ってたくせによ、立華不動産に追い払われちまった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の四次団体でこの店のケツモチしてたヤクザ。",
+      "literal": "Yakuza—a fourth-tier Tojo Clan affiliate that ran protection for this place.",
+      "official": "Tojo Clan, like four tiers down. They run the protection racket here."
+     },
+     {
+      "line": "毎月きっちりみかじめ料取ってたくせによ、"
+     },
+     {
+      "line": "立華不動産に追い払われちまった。",
+      "literal": "They got chased off by Tachibana Real Estate.",
+      "official": "those Tachibana guys sent them running."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "極道がカタギ相手に退いた……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "極道がカタギ相手に退いた……？",
+      "literal": "Yakuza backing down against a civilian...?",
+      "official": "The yakuza flinched against civilians?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:180",
+    "word": "団体",
+    "reading": "だんたい",
+    "line": "東城会の四次団体でこの店のケツモチしてたヤクザ。",
+    "target": "団体",
+    "untaught": [
+     "追い払わ",
+     "退い"
+    ],
+    "taught_in": {
+     "追い払わ": 1,
+     "退い": 2
+    },
+    "key": "7d998f66f7cf"
+   },
+   {
+    "id": "2:181",
+    "word": "追い払う",
+    "reading": "おいはらう",
+    "line": "立華不動産に追い払われちまった。",
+    "target": "追い払われちまった",
+    "untaught": [
+     "ケツモチ",
+     "退い"
+    ],
+    "taught_in": {
+     "ケツモチ": 20,
+     "退い": 1
+    },
+    "key": "619b49ff3266"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "東城会の四次団体でこの店のケツモチしてたヤクザ。毎月きっちりみかじめ料取ってたくせによ、立華不動産に追い払われちまった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の四次団体でこの店のケツモチしてたヤクザ。",
+      "literal": "Yakuza—a fourth-tier Tojo Clan affiliate that ran protection for this place.",
+      "official": "Tojo Clan, like four tiers down. They run the protection racket here."
+     },
+     {
+      "line": "毎月きっちりみかじめ料取ってたくせによ、"
+     },
+     {
+      "line": "立華不動産に追い払われちまった。",
+      "literal": "They got chased off by Tachibana Real Estate.",
+      "official": "those Tachibana guys sent them running."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "極道がカタギ相手に退いた……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "極道がカタギ相手に退いた……？",
+      "literal": "Yakuza backing down against a civilian...?",
+      "official": "The yakuza flinched against civilians?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。呆れたもんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。呆れたもんだよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:182",
+    "word": "退く",
+    "reading": "しりぞく",
+    "line": "極道がカタギ相手に退いた……？",
+    "target": "退いた",
+    "untaught": [
+     "ケツモチ"
+    ],
+    "taught_in": {
+     "ケツモチ": 19
+    },
+    "key": "6bdceb72fcb4"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんた、家族で店に住んでいるのか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんた、家族で店に住んでいるのか……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "住む場所別にする余裕なんてないからね……カミさんはビルに住み着いてるホームレスが怖いって奥から出てこなくなったよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "住む場所別にする余裕なんてないからね……"
+     },
+     {
+      "line": "カミさんはビルに住み着いてるホームレスが怖いって",
+      "literal": "The wife says she's scared of the homeless who've settled into the building,",
+      "official": "Says she's too scared of the homeless guys who took the place over."
+     },
+     {
+      "line": "奥から出てこなくなったよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "連中寄越したのも立華不動産のいやがらせ。ホームレスにビルん中で小便させたり、大声わめかせたり……　不審火まで出しやがる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "連中寄越したのも立華不動産のいやがらせ。",
+      "literal": "Siccing those guys on us is Tachibana Real Estate's harassment too.",
+      "official": "They're on the Tachibana Real Estate bankroll, too."
+     },
+     {
+      "line": "ホームレスにビルん中で小便させたり、",
+      "literal": "Having the homeless piss inside the building, and so on—",
+      "official": "They pay those guys to scream and shout and piss in the halls."
+     },
+     {
+      "line": "大声わめかせたり……　不審火まで出しやがる。",
+      "literal": "They get people to scream and shout... and they even go and start suspicious fires.",
+      "official": "They pay those guys to scream and shout and piss in the halls. Even had an arson attempt a few days back."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:183",
+    "word": "住み着く",
+    "reading": "すみつく",
+    "line": "カミさんはビルに住み着いてるホームレスが怖いって",
+    "target": "住み着いてる",
+    "untaught": [
+     "わめか",
+     "不審火",
+     "大声",
+     "寄越し",
+     "小便"
+    ],
+    "taught_in": {
+     "わめか": 92,
+     "不審火": 93,
+     "大声": 91,
+     "寄越し": 1,
+     "小便": 2
+    },
+    "key": "4f158bff00d0"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "住む場所別にする余裕なんてないからね……カミさんはビルに住み着いてるホームレスが怖いって奥から出てこなくなったよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "住む場所別にする余裕なんてないからね……"
+     },
+     {
+      "line": "カミさんはビルに住み着いてるホームレスが怖いって",
+      "literal": "The wife says she's scared of the homeless who've settled into the building,",
+      "official": "Says she's too scared of the homeless guys who took the place over."
+     },
+     {
+      "line": "奥から出てこなくなったよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "連中寄越したのも立華不動産のいやがらせ。ホームレスにビルん中で小便させたり、大声わめかせたり……　不審火まで出しやがる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "連中寄越したのも立華不動産のいやがらせ。",
+      "literal": "Siccing those guys on us is Tachibana Real Estate's harassment too.",
+      "official": "They're on the Tachibana Real Estate bankroll, too."
+     },
+     {
+      "line": "ホームレスにビルん中で小便させたり、",
+      "literal": "Having the homeless piss inside the building, and so on—",
+      "official": "They pay those guys to scream and shout and piss in the halls."
+     },
+     {
+      "line": "大声わめかせたり……　不審火まで出しやがる。",
+      "literal": "They get people to scream and shout... and they even go and start suspicious fires.",
+      "official": "They pay those guys to scream and shout and piss in the halls. Even had an arson attempt a few days back."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立華不動産の人間も毎日来るのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華不動産の人間も毎日来るのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:184",
+    "word": "寄越す",
+    "reading": "よこす",
+    "line": "連中寄越したのも立華不動産のいやがらせ。",
+    "target": "寄越した",
+    "untaught": [
+     "わめか",
+     "不審火",
+     "大声",
+     "小便"
+    ],
+    "taught_in": {
+     "わめか": 91,
+     "不審火": 92,
+     "大声": 90,
+     "小便": 1
+    },
+    "key": "6deb3d2578c3"
+   },
+   {
+    "id": "2:185",
+    "word": "小便",
+    "reading": "しょうべん",
+    "line": "ホームレスにビルん中で小便させたり、",
+    "target": "小便",
+    "untaught": [
+     "わめか",
+     "不審火",
+     "大声"
+    ],
+    "taught_in": {
+     "わめか": 90,
+     "不審火": 91,
+     "大声": 89
+    },
+    "key": "8ca3cb9b1578"
+   },
+   {
+    "id": "2:280",
+    "word": "大声",
+    "reading": "おおごえ",
+    "line": "大声わめかせたり……　不審火まで出しやがる。",
+    "target": "大声",
+    "untaught": [],
+    "taught_in": {},
+    "key": "66fd5620c314"
+   },
+   {
+    "id": "2:281",
+    "word": "わめく",
+    "reading": "わめく",
+    "line": "大声わめかせたり……　不審火まで出しやがる。",
+    "target": "わめかせ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f105c1e032ee"
+   },
+   {
+    "id": "2:282",
+    "word": "不審火",
+    "reading": "ふしんび",
+    "line": "大声わめかせたり……　不審火まで出しやがる。",
+    "target": "不審火",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b2981e52765d"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華不動産の人間も毎日来るのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華不動産の人間も毎日来るのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "最近来るのは無言電話だけ。夜通し何百回ってかかってくるよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "最近来るのは無言電話だけ。",
+      "literal": "Lately all that comes are silent phone calls.",
+      "official": "Lately I've just been getting silent phone calls."
+     },
+     {
+      "line": "夜通し何百回ってかかってくるよ。",
+      "literal": "They ring hundreds of times, all night long.",
+      "official": "Hundreds of 'em, all through the night."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……誰だ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……誰だ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:186",
+    "word": "無言電話",
+    "reading": "むごんでんわ",
+    "line": "最近来るのは無言電話だけ。",
+    "target": "無言電話",
+    "untaught": [
+     "夜通し"
+    ],
+    "taught_in": {
+     "夜通し": 1
+    },
+    "key": "8e315741ea93"
+   },
+   {
+    "id": "2:187",
+    "word": "夜通し",
+    "reading": "よどおし",
+    "line": "夜通し何百回ってかかってくるよ。",
+    "target": "夜通し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dd461e6c35fa"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お、尾田さん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お、尾田さん……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうも生瀬さん。どうすか、立ち退きの件、考えてくれました？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうも生瀬さん。"
+     },
+     {
+      "line": "どうすか、立ち退きの件、考えてくれました？",
+      "literal": "So how about it—have you thought over the matter of moving out?",
+      "official": "Have you given some thought to that relocation for me yet?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "う、うちは出ていきませんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "う、うちは出ていきませんよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:188",
+    "word": "立ち退き",
+    "reading": "たちのき",
+    "line": "どうすか、立ち退きの件、考えてくれました？",
+    "target": "立ち退き",
+    "untaught": [],
+    "taught_in": {},
+    "key": "caec25e1bcdd"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "う、うちは出ていきませんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "う、うちは出ていきませんよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうはいっても……　このビルはもうウチがオーナーになっているわけだし。勝手な都合並べて居座られちゃあ困っちゃうんだよなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうはいっても……　このビルはもうウチが"
+     },
+     {
+      "line": "オーナーになっているわけだし。勝手な都合並べて",
+      "literal": "After all, we're the owner now. Trotting out your own selfish reasons—",
+      "official": "but we're already the legal owners of the building. Can't have you causing trouble by sticking around for your own selfish reasons."
+     },
+     {
+      "line": "居座られちゃあ困っちゃうんだよなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だからって……　毎日毎日いやがらせしやがって……ウチには赤ん坊だっているんだぞ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だからって……　毎日毎日いやがらせしやがって……"
+     },
+     {
+      "line": "ウチには赤ん坊だっているんだぞ!?",
+      "literal": "We've even got a baby here, you know!?",
+      "official": "We've got an infant here!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:189",
+    "word": "オーナー",
+    "reading": "オーナー",
+    "line": "オーナーになっているわけだし。勝手な都合並べて",
+    "target": "オーナー",
+    "untaught": [
+     "赤ん坊"
+    ],
+    "taught_in": {
+     "赤ん坊": 1
+    },
+    "key": "34a3cf33109b"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうはいっても……　このビルはもうウチがオーナーになっているわけだし。勝手な都合並べて居座られちゃあ困っちゃうんだよなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうはいっても……　このビルはもうウチが"
+     },
+     {
+      "line": "オーナーになっているわけだし。勝手な都合並べて",
+      "literal": "After all, we're the owner now. Trotting out your own selfish reasons—",
+      "official": "but we're already the legal owners of the building. Can't have you causing trouble by sticking around for your own selfish reasons."
+     },
+     {
+      "line": "居座られちゃあ困っちゃうんだよなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だからって……　毎日毎日いやがらせしやがって……ウチには赤ん坊だっているんだぞ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だからって……　毎日毎日いやがらせしやがって……"
+     },
+     {
+      "line": "ウチには赤ん坊だっているんだぞ!?",
+      "literal": "We've even got a baby here, you know!?",
+      "official": "We've got an infant here!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "見ない顔だけどそちらさんは？　……ねえ生瀬さん、こんなヤクザに頼ると後が怖いですよぉ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "見ない顔だけどそちらさんは？　……ねえ生瀬さん、"
+     },
+     {
+      "line": "こんなヤクザに頼ると後が怖いですよぉ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:190",
+    "word": "赤ん坊",
+    "reading": "あかんぼう",
+    "line": "ウチには赤ん坊だっているんだぞ!?",
+    "target": "赤ん坊",
+    "untaught": [
+     "そちら"
+    ],
+    "taught_in": {
+     "そちら": null
+    },
+    "key": "98dffa951a1d"
+   }
+  ]
+ }
+]

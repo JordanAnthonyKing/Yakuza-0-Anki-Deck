@@ -1,0 +1,2000 @@
+[
+ {
+  "box": "0102229a#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……何が本当でもかまへん。どないな奴やろうとマキムラマコトは殺す。……それが俺の仕事や",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……何が本当でもかまへん。"
+     },
+     {
+      "line": "どないな奴やろうとマキムラマコトは殺す。"
+     },
+     {
+      "line": "……それが俺の仕事や）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "招福町南の「ほぐし快館」におるんやったな。……今日中に始末つけたる！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（招福町南の「ほぐし快館」におるんやったな。"
+     },
+     {
+      "line": "……今日中に始末つけたる！）",
+      "literal": "...I'm settlin' this today!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:320",
+    "word": "始末をつける",
+    "reading": "しまつをつける",
+    "line": "……今日中に始末つけたる！",
+    "target": "始末つけ",
+    "untaught": [
+     "ほぐし"
+    ],
+    "taught_in": {
+     "ほぐし": 118
+    },
+    "key": "0980cd329f22"
+   }
+  ]
+ },
+ {
+  "box": "0102227b#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お？　アンタがアッコちゃんか。よう来てくれたなあ！　おおきに。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お？　アンタがアッコちゃんか。"
+     },
+     {
+      "line": "よう来てくれたなあ！　おおきに。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アカン、メッチャ警戒されとる……ここで逃げられたらおしまいや。なんとか警戒を解いて安心させへんと……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（アカン、メッチャ警戒されとる……",
+      "literal": "Damn, she's seriously wary of me...",
+      "official": "(Shit, her guard's up sky-high.)"
+     },
+     {
+      "line": "ここで逃げられたらおしまいや。",
+      "literal": "If they get away from us here, it's all over.",
+      "official": null
+     },
+     {
+      "line": "なんとか警戒を解いて安心させへんと……）",
+      "literal": "I've gotta somehow get her to drop her guard and feel at ease...",
+      "official": "(Gotta find some way to put her at ease here.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ひょっとして、芸能人やってこと、バレた……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひょっとして、芸能人やってこと、バレた……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:319",
+    "word": "おしまい",
+    "reading": "おしまい",
+    "line": "ここで逃げられたらおしまいや。",
+    "target": "おしまい",
+    "untaught": [
+     "解い",
+     "警戒"
+    ],
+    "taught_in": {
+     "解い": 129,
+     "警戒": 128
+    },
+    "key": "4fe2cde45972"
+   },
+   {
+    "id": "4:131",
+    "word": "警戒",
+    "reading": "けいかい",
+    "line": "アカン、メッチャ警戒されとる……",
+    "target": "警戒",
+    "untaught": [
+     "解い"
+    ],
+    "taught_in": {
+     "解い": 1
+    },
+    "key": "d99f5299b621"
+   },
+   {
+    "id": "4:132",
+    "word": "解く",
+    "reading": "とく",
+    "line": "なんとか警戒を解いて安心させへんと……",
+    "target": "解いて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c40975cfed1f"
+   }
+  ]
+ },
+ {
+  "box": "01022274#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "いらっしゃいませ。ご利用はどれくらいになさいますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いらっしゃいませ。"
+     },
+     {
+      "line": "ご利用はどれくらいになさいますか？",
+      "literal": "How long would you like to use our services for?",
+      "official": "How much time would you like today?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……１２０分で頼む。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……１２０分で頼む。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:317",
+    "word": "なさる",
+    "reading": "なさる",
+    "line": "ご利用はどれくらいになさいますか？",
+    "target": "なさいます",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b883ff78d18c"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい、立てるか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、立てるか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "え？　ええ……その声……　さっきのお客さんですか？あの、一体何がどうなって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　ええ……"
+     },
+     {
+      "line": "その声……　さっきのお客さんですか？",
+      "literal": "That voice... Are you the customer from earlier?",
+      "official": null
+     },
+     {
+      "line": "あの、一体何がどうなって……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "クソが……　その女は、渡さへんで……！すぐに仲間が、駆けつける、さかい……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クソが……　その女は、渡さへんで……！",
+      "literal": "Damn you... I ain't handin' that woman over...!",
+      "official": "Listen... You're not... gettin' that woman!"
+     },
+     {
+      "line": "すぐに仲間が、駆けつける、さかい……",
+      "literal": "My buddies'll... come runnin'... any second now...",
+      "official": "More of my boys're... already on their way..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:1320",
+    "word": "声",
+    "reading": "こえ",
+    "line": "その声……　さっきのお客さんですか？",
+    "target": "声",
+    "untaught": [
+     "クソ",
+     "駆けつける"
+    ],
+    "taught_in": {
+     "クソ": 1,
+     "駆けつける": 2
+    },
+    "key": "457c7b316a9e"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？　ええ……その声……　さっきのお客さんですか？あの、一体何がどうなって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　ええ……"
+     },
+     {
+      "line": "その声……　さっきのお客さんですか？",
+      "literal": "That voice... Are you the customer from earlier?",
+      "official": null
+     },
+     {
+      "line": "あの、一体何がどうなって……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "クソが……　その女は、渡さへんで……！すぐに仲間が、駆けつける、さかい……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クソが……　その女は、渡さへんで……！",
+      "literal": "Damn you... I ain't handin' that woman over...!",
+      "official": "Listen... You're not... gettin' that woman!"
+     },
+     {
+      "line": "すぐに仲間が、駆けつける、さかい……",
+      "literal": "My buddies'll... come runnin'... any second now...",
+      "official": "More of my boys're... already on their way..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "しつっこいのう……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しつっこいのう……！",
+      "literal": "You just don't give up, do ya...!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:0",
+    "word": "クソ",
+    "reading": "くそ",
+    "line": "クソが……　その女は、渡さへんで……！",
+    "target": "クソ",
+    "untaught": [
+     "しつっこい",
+     "駆けつける"
+    ],
+    "taught_in": {
+     "しつっこい": 2,
+     "駆けつける": 1
+    },
+    "key": "77432d60ecb8"
+   },
+   {
+    "id": "4:1",
+    "word": "駆けつける",
+    "reading": "かけつける",
+    "line": "すぐに仲間が、駆けつける、さかい……",
+    "target": "駆けつける",
+    "untaught": [
+     "しつっこい"
+    ],
+    "taught_in": {
+     "しつっこい": 1
+    },
+    "key": "a12b6d9d3292"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "クソが……　その女は、渡さへんで……！すぐに仲間が、駆けつける、さかい……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クソが……　その女は、渡さへんで……！",
+      "literal": "Damn you... I ain't handin' that woman over...!",
+      "official": "Listen... You're not... gettin' that woman!"
+     },
+     {
+      "line": "すぐに仲間が、駆けつける、さかい……",
+      "literal": "My buddies'll... come runnin'... any second now...",
+      "official": "More of my boys're... already on their way..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "しつっこいのう……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しつっこいのう……！",
+      "literal": "You just don't give up, do ya...!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "説明は後や！とにかくここを離れるで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "説明は後や！"
+     },
+     {
+      "line": "とにかくここを離れるで！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:2",
+    "word": "しつっこい",
+    "reading": "しつこい",
+    "line": "しつっこいのう……！",
+    "target": "しつっこい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "22d16b48d88b"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "くそ、どないなっとんねん！兄貴、大丈夫でっか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くそ、どないなっとんねん！"
+     },
+     {
+      "line": "兄貴、大丈夫でっか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おい、女はまだ近くにおるはずや、すぐに探すで！応援呼ばんかい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、女はまだ近くにおるはずや、すぐに探すで！"
+     },
+     {
+      "line": "応援呼ばんかい！",
+      "literal": "Call for backup, dammit!",
+      "official": "And call for backup already!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "は、はい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は、はい！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:3",
+    "word": "ばんかい",
+    "reading": "ばんかい",
+    "line": "応援呼ばんかい！",
+    "target": "ばんかい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ca8a4d5d295a"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やっかいなことになったで……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっかいなことになったで……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "追手に発見され、追いつかれてしまうとマコトを守る戦闘になってしまいます。\n街角にたむろしている人達に近づき、で隠れて追手をやりすごしましょう。\n隠れられる場所は、マップにで表示されます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "追手に発見され、追いつかれてしまうと"
+     },
+     {
+      "line": "マコトを守る戦闘になってしまいます。",
+      "literal": "It will turn into a fight to protect Makoto.",
+      "official": "If your pursuers spot you and you're caught, you'll have to fight to protect Makoto."
+     },
+     {
+      "line": "街角にたむろしている人達に近づき、",
+      "literal": "Approach the people hanging around on street corners,",
+      "official": "Approach groups of people standing in the streets"
+     },
+     {
+      "line": "で隠れて追手をやりすごしましょう。",
+      "literal": "...to hide and let your pursuers pass you by.",
+      "official": "Press to blend in and hide yourselves."
+     },
+     {
+      "line": "隠れられる場所は、"
+     },
+     {
+      "line": "マップにで表示されます。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "追手との戦闘では、マコトを守ることを最優先に戦いましょう。追手がマコトを連れ去ろうと掴んでいる間、抵抗するマコトの体力が減ってしまいます。\nマコトの体力が０になるとゲームオーバーなので、慎重に目的地を目指してください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "追手との戦闘では、マコトを守ることを",
+      "literal": "In battles with your pursuers, protecting Makoto",
+      "official": "When fighting off pursuers, keeping Makoto safe should be your top priority."
+     },
+     {
+      "line": "最優先に戦いましょう。",
+      "literal": "should be your top priority as you fight.",
+      "official": "When fighting off pursuers, keeping Makoto safe should be your top priority."
+     },
+     {
+      "line": "追手がマコトを連れ去ろうと掴んでいる間、",
+      "literal": "While a pursuer is grabbing Makoto to carry her off,",
+      "official": "If they grab hold of her and try to drag her off,"
+     },
+     {
+      "line": "抵抗するマコトの体力が減ってしまいます。",
+      "literal": "Makoto's stamina will drop as she resists.",
+      "official": "she'll spend her energy to resist."
+     },
+     {
+      "line": "マコトの体力が０になるとゲームオーバーなので、",
+      "literal": "If Makoto's stamina hits zero, it's game over, so",
+      "official": "If Makoto loses all her energy, it's game over."
+     },
+     {
+      "line": "慎重に目的地を目指してください。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:4",
+    "word": "戦闘",
+    "reading": "せんとう",
+    "line": "マコトを守る戦闘になってしまいます。",
+    "target": "戦闘",
+    "untaught": [
+     "たむろ",
+     "やりすごし",
+     "ゲームオーバー",
+     "慎重",
+     "抵抗",
+     "最優先",
+     "目的地",
+     "街角",
+     "追いつか",
+     "追手",
+     "連れ去ろう"
+    ],
+    "taught_in": {
+     "たむろ": 203,
+     "やりすごし": 195,
+     "ゲームオーバー": 5,
+     "慎重": 1432,
+     "抵抗": 4,
+     "最優先": 2,
+     "目的地": null,
+     "街角": 202,
+     "追いつか": 7,
+     "追手": 1,
+     "連れ去ろう": 3
+    },
+    "key": "5e49465a1ee5"
+   },
+   {
+    "id": "4:210",
+    "word": "やりすごす",
+    "reading": "やりすごす",
+    "line": "で隠れて追手をやりすごしましょう。",
+    "target": "やりすごしましょう",
+    "untaught": [
+     "たむろ",
+     "慎重",
+     "目的地",
+     "街角"
+    ],
+    "taught_in": {
+     "たむろ": 8,
+     "慎重": 1237,
+     "目的地": null,
+     "街角": 7
+    },
+    "key": "e2f38d3998a6"
+   },
+   {
+    "id": "4:217",
+    "word": "街角",
+    "reading": "まちかど",
+    "line": "街角にたむろしている人達に近づき、",
+    "target": "街角",
+    "untaught": [
+     "慎重",
+     "目的地"
+    ],
+    "taught_in": {
+     "慎重": 1230,
+     "目的地": null
+    },
+    "key": "f610ceb45442"
+   },
+   {
+    "id": "4:218",
+    "word": "たむろ",
+    "reading": "たむろ",
+    "line": "街角にたむろしている人達に近づき、",
+    "target": "たむろ",
+    "untaught": [
+     "慎重",
+     "目的地"
+    ],
+    "taught_in": {
+     "慎重": 1229,
+     "目的地": null
+    },
+    "key": "78cebab0a602"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "追手に発見され、追いつかれてしまうとマコトを守る戦闘になってしまいます。\n街角にたむろしている人達に近づき、で隠れて追手をやりすごしましょう。\n隠れられる場所は、マップにで表示されます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "追手に発見され、追いつかれてしまうと"
+     },
+     {
+      "line": "マコトを守る戦闘になってしまいます。",
+      "literal": "It will turn into a fight to protect Makoto.",
+      "official": "If your pursuers spot you and you're caught, you'll have to fight to protect Makoto."
+     },
+     {
+      "line": "街角にたむろしている人達に近づき、",
+      "literal": "Approach the people hanging around on street corners,",
+      "official": "Approach groups of people standing in the streets"
+     },
+     {
+      "line": "で隠れて追手をやりすごしましょう。",
+      "literal": "...to hide and let your pursuers pass you by.",
+      "official": "Press to blend in and hide yourselves."
+     },
+     {
+      "line": "隠れられる場所は、"
+     },
+     {
+      "line": "マップにで表示されます。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "追手との戦闘では、マコトを守ることを最優先に戦いましょう。追手がマコトを連れ去ろうと掴んでいる間、抵抗するマコトの体力が減ってしまいます。\nマコトの体力が０になるとゲームオーバーなので、慎重に目的地を目指してください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "追手との戦闘では、マコトを守ることを",
+      "literal": "In battles with your pursuers, protecting Makoto",
+      "official": "When fighting off pursuers, keeping Makoto safe should be your top priority."
+     },
+     {
+      "line": "最優先に戦いましょう。",
+      "literal": "should be your top priority as you fight.",
+      "official": "When fighting off pursuers, keeping Makoto safe should be your top priority."
+     },
+     {
+      "line": "追手がマコトを連れ去ろうと掴んでいる間、",
+      "literal": "While a pursuer is grabbing Makoto to carry her off,",
+      "official": "If they grab hold of her and try to drag her off,"
+     },
+     {
+      "line": "抵抗するマコトの体力が減ってしまいます。",
+      "literal": "Makoto's stamina will drop as she resists.",
+      "official": "she'll spend her energy to resist."
+     },
+     {
+      "line": "マコトの体力が０になるとゲームオーバーなので、",
+      "literal": "If Makoto's stamina hits zero, it's game over, so",
+      "official": "If Makoto loses all her energy, it's game over."
+     },
+     {
+      "line": "慎重に目的地を目指してください。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "店の方にはまださっきのヤツらがおる……奴らに見つからんようにしながら、ひとまず北の蒼天堀通りの方に行くしかないか！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（店の方にはまださっきのヤツらがおる……"
+     },
+     {
+      "line": "奴らに見つからんようにしながら、"
+     },
+     {
+      "line": "ひとまず北の蒼天堀通りの方に行くしかないか！）",
+      "literal": "For now I got no choice but to head north toward Sotenbori Street!",
+      "official": "Best bet's to get her up north to Sotenbori Street without these bastards seein' her!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:5",
+    "word": "追手",
+    "reading": "おって",
+    "line": "追手との戦闘では、マコトを守ることを",
+    "target": "追手",
+    "untaught": [
+     "たむろ",
+     "ひとまず",
+     "やりすごし",
+     "ゲームオーバー",
+     "慎重",
+     "抵抗",
+     "最優先",
+     "目的地",
+     "街角",
+     "追いつか",
+     "連れ去ろう"
+    ],
+    "taught_in": {
+     "たむろ": 202,
+     "ひとまず": 5,
+     "やりすごし": 194,
+     "ゲームオーバー": 4,
+     "慎重": 1431,
+     "抵抗": 3,
+     "最優先": 1,
+     "目的地": null,
+     "街角": 201,
+     "追いつか": 6,
+     "連れ去ろう": 2
+    },
+    "key": "f8e126415083"
+   },
+   {
+    "id": "4:6",
+    "word": "最優先",
+    "reading": "さいゆうせん",
+    "line": "最優先に戦いましょう。",
+    "target": "最優先",
+    "untaught": [
+     "たむろ",
+     "ひとまず",
+     "やりすごし",
+     "ゲームオーバー",
+     "慎重",
+     "抵抗",
+     "目的地",
+     "街角",
+     "追いつか",
+     "連れ去ろう"
+    ],
+    "taught_in": {
+     "たむろ": 201,
+     "ひとまず": 4,
+     "やりすごし": 193,
+     "ゲームオーバー": 3,
+     "慎重": 1430,
+     "抵抗": 2,
+     "目的地": null,
+     "街角": 200,
+     "追いつか": 5,
+     "連れ去ろう": 1
+    },
+    "key": "4b4f8771c057"
+   },
+   {
+    "id": "4:7",
+    "word": "連れ去る",
+    "reading": "つれさる",
+    "line": "追手がマコトを連れ去ろうと掴んでいる間、",
+    "target": "連れ去ろう",
+    "untaught": [
+     "たむろ",
+     "ひとまず",
+     "やりすごし",
+     "ゲームオーバー",
+     "慎重",
+     "抵抗",
+     "目的地",
+     "街角",
+     "追いつか"
+    ],
+    "taught_in": {
+     "たむろ": 200,
+     "ひとまず": 3,
+     "やりすごし": 192,
+     "ゲームオーバー": 2,
+     "慎重": 1429,
+     "抵抗": 1,
+     "目的地": null,
+     "街角": 199,
+     "追いつか": 4
+    },
+    "key": "b87e20e25cf6"
+   },
+   {
+    "id": "4:8",
+    "word": "抵抗",
+    "reading": "ていこう",
+    "line": "抵抗するマコトの体力が減ってしまいます。",
+    "target": "抵抗",
+    "untaught": [
+     "たむろ",
+     "ひとまず",
+     "やりすごし",
+     "ゲームオーバー",
+     "慎重",
+     "目的地",
+     "街角",
+     "追いつか"
+    ],
+    "taught_in": {
+     "たむろ": 199,
+     "ひとまず": 2,
+     "やりすごし": 191,
+     "ゲームオーバー": 1,
+     "慎重": 1428,
+     "目的地": null,
+     "街角": 198,
+     "追いつか": 3
+    },
+    "key": "086c107faaa3"
+   },
+   {
+    "id": "4:9",
+    "word": "ゲームオーバー",
+    "reading": "ゲームオーバー",
+    "line": "マコトの体力が０になるとゲームオーバーなので、",
+    "target": "ゲームオーバー",
+    "untaught": [
+     "たむろ",
+     "ひとまず",
+     "やりすごし",
+     "慎重",
+     "目的地",
+     "街角",
+     "追いつか"
+    ],
+    "taught_in": {
+     "たむろ": 198,
+     "ひとまず": 1,
+     "やりすごし": 190,
+     "慎重": 1427,
+     "目的地": null,
+     "街角": 197,
+     "追いつか": 2
+    },
+    "key": "16e7898c7064"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "追手との戦闘では、マコトを守ることを最優先に戦いましょう。追手がマコトを連れ去ろうと掴んでいる間、抵抗するマコトの体力が減ってしまいます。\nマコトの体力が０になるとゲームオーバーなので、慎重に目的地を目指してください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "追手との戦闘では、マコトを守ることを",
+      "literal": "In battles with your pursuers, protecting Makoto",
+      "official": "When fighting off pursuers, keeping Makoto safe should be your top priority."
+     },
+     {
+      "line": "最優先に戦いましょう。",
+      "literal": "should be your top priority as you fight.",
+      "official": "When fighting off pursuers, keeping Makoto safe should be your top priority."
+     },
+     {
+      "line": "追手がマコトを連れ去ろうと掴んでいる間、",
+      "literal": "While a pursuer is grabbing Makoto to carry her off,",
+      "official": "If they grab hold of her and try to drag her off,"
+     },
+     {
+      "line": "抵抗するマコトの体力が減ってしまいます。",
+      "literal": "Makoto's stamina will drop as she resists.",
+      "official": "she'll spend her energy to resist."
+     },
+     {
+      "line": "マコトの体力が０になるとゲームオーバーなので、",
+      "literal": "If Makoto's stamina hits zero, it's game over, so",
+      "official": "If Makoto loses all her energy, it's game over."
+     },
+     {
+      "line": "慎重に目的地を目指してください。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "店の方にはまださっきのヤツらがおる……奴らに見つからんようにしながら、ひとまず北の蒼天堀通りの方に行くしかないか！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（店の方にはまださっきのヤツらがおる……"
+     },
+     {
+      "line": "奴らに見つからんようにしながら、"
+     },
+     {
+      "line": "ひとまず北の蒼天堀通りの方に行くしかないか！）",
+      "literal": "For now I got no choice but to head north toward Sotenbori Street!",
+      "official": "Best bet's to get her up north to Sotenbori Street without these bastards seein' her!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "追いついたで……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "追いついたで……！",
+      "literal": "Caught up to ya...!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:10",
+    "word": "ひとまず",
+    "reading": "ひとまず",
+    "line": "ひとまず北の蒼天堀通りの方に行くしかないか！",
+    "target": "ひとまず",
+    "untaught": [
+     "慎重",
+     "目的地",
+     "追いつい"
+    ],
+    "taught_in": {
+     "慎重": 1426,
+     "目的地": null,
+     "追いつい": 1
+    },
+    "key": "6b7fccedaf7a"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "店の方にはまださっきのヤツらがおる……奴らに見つからんようにしながら、ひとまず北の蒼天堀通りの方に行くしかないか！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（店の方にはまださっきのヤツらがおる……"
+     },
+     {
+      "line": "奴らに見つからんようにしながら、"
+     },
+     {
+      "line": "ひとまず北の蒼天堀通りの方に行くしかないか！）",
+      "literal": "For now I got no choice but to head north toward Sotenbori Street!",
+      "official": "Best bet's to get her up north to Sotenbori Street without these bastards seein' her!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "追いついたで……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "追いついたで……！",
+      "literal": "Caught up to ya...!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんやワレ、邪魔すんなや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやワレ、邪魔すんなや！",
+      "literal": "What's your problem? Don't get in my way!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:11",
+    "word": "追いつく",
+    "reading": "おいつく",
+    "line": "追いついたで……！",
+    "target": "追いついた",
+    "untaught": [
+     "ワレ"
+    ],
+    "taught_in": {
+     "ワレ": 1
+    },
+    "key": "d0b53731bbd8"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "追いついたで……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "追いついたで……！",
+      "literal": "Caught up to ya...!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんやワレ、邪魔すんなや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやワレ、邪魔すんなや！",
+      "literal": "What's your problem? Don't get in my way!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どこのヤクザか知らへんけど、こっちもその女渡すわけにいかへんのや。返してもらうで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どこのヤクザか知らへんけど、"
+     },
+     {
+      "line": "こっちもその女渡すわけにいかへんのや。"
+     },
+     {
+      "line": "返してもらうで！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:1323",
+    "word": "ワレ",
+    "reading": "われ",
+    "line": "なんやワレ、邪魔すんなや！",
+    "target": "ワレ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4604acfae05e"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "クソッ……！かまへん、ぶっ殺したれや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クソッ……！"
+     },
+     {
+      "line": "かまへん、ぶっ殺したれや！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "くそっ、あの女をさらった連中、どこに行きよった……!?",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（くそっ、あの女をさらった連中、",
+      "literal": "Damn it, the guys who snatched that woman...",
+      "official": "Crap, which way'd those guys take the girl?"
+     },
+     {
+      "line": "どこに行きよった……!?）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あそこか！　連中の狙いはわからんが、今は女を取り戻すのが最優先や。逃がさへんで……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あそこか！　連中の狙いはわからんが、",
+      "literal": "There they are! I dunno what they're after, but",
+      "official": "There! I dunno what their endgame is, but gettin' her away from them is priority one."
+     },
+     {
+      "line": "今は女を取り戻すのが最優先や。"
+     },
+     {
+      "line": "逃がさへんで……！）",
+      "literal": "I ain't lettin' you get away...!",
+      "official": "You guys aren't goin' anywhere!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:12",
+    "word": "さらう",
+    "reading": "さらう",
+    "line": "くそっ、あの女をさらった連中、",
+    "target": "さらった",
+    "untaught": [
+     "狙い",
+     "逃がさ"
+    ],
+    "taught_in": {
+     "狙い": 1,
+     "逃がさ": 2
+    },
+    "key": "eedfb50cd14f"
+   }
+  ]
+ },
+ {
+  "box": "0102223b#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "くそっ、あの女をさらった連中、どこに行きよった……!?",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（くそっ、あの女をさらった連中、",
+      "literal": "Damn it, the guys who snatched that woman...",
+      "official": "Crap, which way'd those guys take the girl?"
+     },
+     {
+      "line": "どこに行きよった……!?）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あそこか！　連中の狙いはわからんが、今は女を取り戻すのが最優先や。逃がさへんで……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あそこか！　連中の狙いはわからんが、",
+      "literal": "There they are! I dunno what they're after, but",
+      "official": "There! I dunno what their endgame is, but gettin' her away from them is priority one."
+     },
+     {
+      "line": "今は女を取り戻すのが最優先や。"
+     },
+     {
+      "line": "逃がさへんで……！）",
+      "literal": "I ain't lettin' you get away...!",
+      "official": "You guys aren't goin' anywhere!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:13",
+    "word": "狙い",
+    "reading": "ねらい",
+    "line": "あそこか！　連中の狙いはわからんが、",
+    "target": "狙い",
+    "untaught": [
+     "逃がさ"
+    ],
+    "taught_in": {
+     "逃がさ": 1
+    },
+    "key": "fdec48ed1366"
+   },
+   {
+    "id": "4:14",
+    "word": "逃がす",
+    "reading": "にがす",
+    "line": "逃がさへんで……！",
+    "target": "逃がさへん",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b9e1df61e9b3"
+   }
+  ]
+ },
+ {
+  "box": "01022244#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ねぇ、もう大丈夫なの……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ねぇ、もう大丈夫なの……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まだや！　もっと遠くへ逃げなアカン！もたもたしてる暇はないで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まだや！　もっと遠くへ逃げなアカン！"
+     },
+     {
+      "line": "もたもたしてる暇はないで！",
+      "literal": "There's no time to dawdle!",
+      "official": "C'mon, no time to drag yer heels!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ちっ、こいつら倒さな先へは行かれへんか！そんなら片っ端から相手したるまでや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちっ、こいつら倒さな先へは行かれへんか！"
+     },
+     {
+      "line": "そんなら片っ端から相手したるまでや！",
+      "literal": "Then I'll just take 'em on one after another, every last one!",
+      "official": "Alright, fine, line 'em up then!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:15",
+    "word": "もたもた",
+    "reading": "もたもた",
+    "line": "もたもたしてる暇はないで！",
+    "target": "もたもた",
+    "untaught": [
+     "片っ端"
+    ],
+    "taught_in": {
+     "片っ端": 1
+    },
+    "key": "980fe028e7c3"
+   }
+  ]
+ },
+ {
+  "box": "01022244#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まだや！　もっと遠くへ逃げなアカン！もたもたしてる暇はないで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まだや！　もっと遠くへ逃げなアカン！"
+     },
+     {
+      "line": "もたもたしてる暇はないで！",
+      "literal": "There's no time to dawdle!",
+      "official": "C'mon, no time to drag yer heels!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ちっ、こいつら倒さな先へは行かれへんか！そんなら片っ端から相手したるまでや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちっ、こいつら倒さな先へは行かれへんか！"
+     },
+     {
+      "line": "そんなら片っ端から相手したるまでや！",
+      "literal": "Then I'll just take 'em on one after another, every last one!",
+      "official": "Alright, fine, line 'em up then!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:16",
+    "word": "片っ端",
+    "reading": "かたっぱし",
+    "line": "そんなら片っ端から相手したるまでや！",
+    "target": "片っ端",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c86866f8fa53"
+   }
+  ]
+ },
+ {
+  "box": "01022247#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前ら何モンや!?　何であの女を狙っとる！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前ら何モンや!?　何であの女を狙っとる！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……お前、そんなことも、知らんと、あ、あの女をどうこうしようとしてたんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……お前、そんなことも、知らんと、"
+     },
+     {
+      "line": "あ、あの女をどうこうしようとしてたんか？",
+      "literal": "Y-You were tryin' to do somethin' with that woman?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何やと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何やと？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:17",
+    "word": "どうこう",
+    "reading": "どうこう",
+    "line": "あ、あの女をどうこうしようとしてたんか？",
+    "target": "どうこう",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1556
+    },
+    "key": "473d98243b5e"
+   }
+  ]
+ },
+ {
+  "box": "01022247#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前は何も分かっとらん。……あの女の価値を。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は何も分かっとらん。"
+     },
+     {
+      "line": "……あの女の価値を。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "とんだ間抜けや、お前は。自分が、何に足を突っ込んでんのか、わかって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とんだ間抜けや、お前は。",
+      "literal": "You're a real idiot, you are.",
+      "official": "You're a... a goddamn idiot."
+     },
+     {
+      "line": "自分が、何に足を突っ込んでんのか、"
+     },
+     {
+      "line": "わかって……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おい！　どういうことや!?　クソっ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい！　どういうことや!?　クソっ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:18",
+    "word": "間抜け",
+    "reading": "まぬけ",
+    "line": "とんだ間抜けや、お前は。",
+    "target": "間抜け",
+    "untaught": [],
+    "taught_in": {},
+    "key": "db78e58b2543"
+   }
+  ]
+ },
+ {
+  "box": "01022247#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい！　どういうことや!?　クソっ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい！　どういうことや!?　クソっ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あとはここを突っ切れば、ヤツらを振りきれるはずや……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あとはここを突っ切れば、",
+      "literal": "Once we cut through here,",
+      "official": "We cut through here and"
+     },
+     {
+      "line": "ヤツらを振りきれるはずや……！",
+      "literal": "we should be able to shake those guys off...!",
+      "official": "we should be able to shake 'em..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "手こずらせてくれたなぁ、兄さん……マコトちゃん、渡してもらおか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "手こずらせてくれたなぁ、兄さん……"
+     },
+     {
+      "line": "マコトちゃん、渡してもらおか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:19",
+    "word": "突っ切る",
+    "reading": "つっきる",
+    "line": "あとはここを突っ切れば、",
+    "target": "突っ切れば",
+    "untaught": [],
+    "taught_in": {},
+    "key": "509b54647b60"
+   },
+   {
+    "id": "4:20",
+    "word": "振る",
+    "reading": "ふる",
+    "line": "ヤツらを振りきれるはずや……！",
+    "target": "振り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "35b654eb78b7"
+   }
+  ]
+ },
+ {
+  "box": "01022247#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "クソッ、しつこいやっちゃのう……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クソッ、しつこいやっちゃのう……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前はここでじっとしとけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前はここでじっとしとけ。",
+      "literal": "You stay still right here.",
+      "official": "You stay put right there."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "え……？　は、はい……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え……？　は、はい……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:21",
+    "word": "じっと",
+    "reading": "じっと",
+    "line": "お前はここでじっとしとけ。",
+    "target": "じっと",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bf5fdac85b40"
+   }
+  ]
+ },
+ {
+  "box": "01022247#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？　階段!?ちょ、ちょっと待って！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　階段!?"
+     },
+     {
+      "line": "ちょ、ちょっと待って！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "んな余裕ないわ！　しっかりつかまってろや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "んな余裕ないわ！　しっかりつかまってろや！",
+      "literal": "No time for that! Hold on tight!",
+      "official": "No time for that! Hang on to me tight, now!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:22",
+    "word": "つかまる",
+    "reading": "つかまる",
+    "line": "んな余裕ないわ！　しっかりつかまってろや！",
+    "target": "つかまってろ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9f494a6e9729"
+   }
+  ]
+ },
+ {
+  "box": "0102225e#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "……またロクに寝られんかったか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……またロクに寝られんかったか）",
+      "literal": "(...Couldn't get any decent sleep again, huh.)",
+      "official": "(...Another shit night's sleep.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……仕事、行かんとな。今の俺にできるんはこれだけや……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……仕事、行かんとな。"
+     },
+     {
+      "line": "今の俺にできるんはこれだけや……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:23",
+    "word": "ロクに",
+    "reading": "ろくに",
+    "line": "（……またロクに寝られんかったか）",
+    "target": "ロクに",
+    "untaught": [],
+    "taught_in": {},
+    "key": "697b93ca4fa6"
+   }
+  ]
+ },
+ {
+  "box": "01022260#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "キャバレーグランドか……　すごいな。これだけの店は神室町には見当たらないだろうな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（キャバレーグランドか……　すごいな。"
+     },
+     {
+      "line": "これだけの店は神室町には見当たらないだろうな）",
+      "literal": "You probably won't find a place this impressive in Kamurocho.",
+      "official": "I don't think there's any place this big up in Kamurocho."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お兄さん、グランドに御用でっか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お兄さん、グランドに御用でっか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:24",
+    "word": "見当たる",
+    "reading": "みあたる",
+    "line": "これだけの店は神室町には見当たらないだろうな",
+    "target": "見当たらない",
+    "untaught": [
+     "グランド"
+    ],
+    "taught_in": {
+     "グランド": null
+    },
+    "key": "c5a6955a2920"
+   }
+  ]
+ },
+ {
+  "box": "01022260#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうする？　……もう乗り込むか？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どうする？　……もう乗り込むか？）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今はやめとこか。もう少し準備を整えてからや",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（今はやめとこか。"
+     },
+     {
+      "line": "もう少し準備を整えてからや）",
+      "literal": "I'll go once I've gotten a bit more prepared.",
+      "official": "No harm goin' in prepared."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……よし、腹くくったで",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……よし、腹くくったで）",
+      "literal": "(...Alright, I've made up my mind.)",
+      "official": "(Alright, let's see where this goes.)"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:25",
+    "word": "整える",
+    "reading": "ととのえる",
+    "line": "もう少し準備を整えてからや",
+    "target": "整えて",
+    "untaught": [
+     "腹くくっ"
+    ],
+    "taught_in": {
+     "腹くくっ": 1
+    },
+    "key": "9a9fc3744f04"
+   }
+  ]
+ },
+ {
+  "box": "01022260#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今はやめとこか。もう少し準備を整えてからや",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（今はやめとこか。"
+     },
+     {
+      "line": "もう少し準備を整えてからや）",
+      "literal": "I'll go once I've gotten a bit more prepared.",
+      "official": "No harm goin' in prepared."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……よし、腹くくったで",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……よし、腹くくったで）",
+      "literal": "(...Alright, I've made up my mind.)",
+      "official": "(Alright, let's see where this goes.)"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:26",
+    "word": "腹をくくる",
+    "reading": "はらをくくる",
+    "line": "（……よし、腹くくったで）",
+    "target": "腹くくった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "53a85ca3a88a"
+   }
+  ]
+ },
+ {
+  "box": "01022264#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "俺は俺の仕事をしただけや。あとはお前らの方で店、盛り上げてくれや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺は俺の仕事をしただけや。"
+     },
+     {
+      "line": "あとはお前らの方で店、盛り上げてくれや。",
+      "literal": "The rest is up to you guys to liven up the club.",
+      "official": "Now it's up to you guys to keep this place on the upswing."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でも、どうして先に言ってくれなかったんですか！まさかノゾミの他に３人も来るなんて、聞いてませんでしたよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、どうして先に言ってくれなかったんですか！"
+     },
+     {
+      "line": "まさかノゾミの他に３人も来るなんて、"
+     },
+     {
+      "line": "聞いてませんでしたよ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:27",
+    "word": "盛り上げる",
+    "reading": "もりあげる",
+    "line": "あとはお前らの方で店、盛り上げてくれや。",
+    "target": "盛り上げてくれ",
+    "untaught": [
+     "ノゾミ"
+    ],
+    "taught_in": {
+     "ノゾミ": null
+    },
+    "key": "0590ceedeb08"
+   }
+  ]
+ },
+ {
+  "box": "01022264#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ、しかも、そのうちのひとりは、オデッセイでナンバー２のコズエですよ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ、しかも、そのうちのひとりは、"
+     },
+     {
+      "line": "オデッセイでナンバー２のコズエですよ!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "うちからも何名かトレードで出したとはいえ、お釣りが来るどころではないですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うちからも何名かトレードで出したとはいえ、",
+      "literal": "Even though we sent out a few of our own in the trade,",
+      "official": "Sure, we gave up some of our girls in the trade..."
+     },
+     {
+      "line": "お釣りが来るどころではないですよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "一体どんな交渉をしたらこんなすごいことができるんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一体どんな交渉をしたら"
+     },
+     {
+      "line": "こんなすごいことができるんですか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:28",
+    "word": "トレード",
+    "reading": "トレード",
+    "line": "うちからも何名かトレードで出したとはいえ、",
+    "target": "トレード",
+    "untaught": [
+     "しかも",
+     "コズエ"
+    ],
+    "taught_in": {
+     "しかも": null,
+     "コズエ": null
+    },
+    "key": "2e5feb81276b"
+   }
+  ]
+ },
+ {
+  "box": "01022264#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ま、まぁ、交渉っちゅうのは相手の弱みにつけこむことが大事やからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ま、まぁ、交渉っちゅうのは相手の弱みに"
+     },
+     {
+      "line": "つけこむことが大事やからな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "事前の下調べは当然として、現場で得られるもんも多い。やっぱり直接店に行って正解やったわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "事前の下調べは当然として、",
+      "literal": "Doing your groundwork beforehand goes without saying, and",
+      "official": "Gotta do yer homework beforehand,"
+     },
+     {
+      "line": "現場で得られるもんも多い。"
+     },
+     {
+      "line": "やっぱり直接店に行って正解やったわ。",
+      "literal": "Goin' to the club in person was the right call after all.",
+      "official": "Guess it's a good thing I handled it personally."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "さすがは真島支配人。あなたのような人の下で働けて感激です……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さすがは真島支配人。"
+     },
+     {
+      "line": "あなたのような人の下で働けて感激です……！",
+      "literal": "I'm so moved to be working under someone like you...!",
+      "official": "All I can say is that it's an honor to work under a man like you!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:29",
+    "word": "正解",
+    "reading": "せいかい",
+    "line": "やっぱり直接店に行って正解やったわ。",
+    "target": "正解",
+    "untaught": [
+     "まぁ",
+     "下調べ",
+     "事前",
+     "感激"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "下調べ": 181,
+     "事前": 180,
+     "感激": 1
+    },
+    "key": "aca2d99e65d2"
+   },
+   {
+    "id": "4:221",
+    "word": "事前",
+    "reading": "じぜん",
+    "line": "事前の下調べは当然として、",
+    "target": "事前",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "d9cc0af5d722"
+   },
+   {
+    "id": "4:222",
+    "word": "下調べ",
+    "reading": "したしらべ",
+    "line": "事前の下調べは当然として、",
+    "target": "下調べ",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "b9c55119fac7"
+   }
+  ]
+ }
+]

@@ -1,0 +1,2092 @@
+[
+ {
+  "box": "013311b5#88",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ですが私があの土地を手に入れれば……風間さんを守ることができます。それに、あなたの濡れ衣も晴らさなければ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ですが私があの土地を手に入れれば……"
+     },
+     {
+      "line": "風間さんを守ることができます。"
+     },
+     {
+      "line": "それに、あなたの濡れ衣も晴らさなければ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "神室町における、我が社の情報網はちょっとしたものです。……私と手を組めばきっと真犯人を追えます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "神室町における、我が社の情報網は",
+      "literal": "Our company's information network in Kamurocho is...",
+      "official": null
+     },
+     {
+      "line": "ちょっとしたものです。"
+     },
+     {
+      "line": "……私と手を組めばきっと真犯人を追えます。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんでそこまでして俺を引き入れようとする？あんたの本当の目的はなんなんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでそこまでして俺を引き入れようとする？",
+      "literal": "Why go so far to try to draw me in?",
+      "official": "Why go to the effort of winning me over?"
+     },
+     {
+      "line": "あんたの本当の目的はなんなんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:293",
+    "word": "情報網",
+    "reading": "じょうほうもう",
+    "line": "神室町における、我が社の情報網は",
+    "target": "情報網",
+    "untaught": [
+     "引き入れよう",
+     "組め",
+     "追え"
+    ],
+    "taught_in": {
+     "引き入れよう": 87,
+     "組め": 85,
+     "追え": 83
+    },
+    "key": "7f3e533953eb"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#81",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そして今は殺人の濡れ衣を着せられ、その影響で風間さんも破門の危機にある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして今は殺人の濡れ衣を着せられ、",
+      "literal": "And now you've been framed for murder,",
+      "official": "And now you find yourself framed for murder, with Kazama-san facing the risk of expulsion as a result."
+     },
+     {
+      "line": "その影響で風間さんも破門の危機にある。",
+      "literal": "As a result of that, Kazama-san too now faces the risk of excommunication.",
+      "official": "with Kazama-san facing the risk of expulsion as a result."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もういい！……あんたが俺を調べたってのはよくわかった。たいした情報源を持ってるらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もういい！"
+     },
+     {
+      "line": "……あんたが俺を調べたってのはよくわかった。"
+     },
+     {
+      "line": "たいした情報源を持ってるらしい。",
+      "literal": "Apparently he has some pretty serious sources of information.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だがなんで俺を調べた？　あんたの目的はなんなんだ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だがなんで俺を調べた？　あんたの目的はなんなんだ!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:292",
+    "word": "情報源",
+    "reading": "じょうほうげん",
+    "line": "たいした情報源を持ってるらしい。",
+    "target": "情報源",
+    "untaught": [
+     "危機",
+     "影響",
+     "殺人",
+     "着せ"
+    ],
+    "taught_in": {
+     "危機": 249,
+     "影響": 248,
+     "殺人": 83,
+     "着せ": 1577
+    },
+    "key": "5afd889cab78"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#129",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。今のあんたみたいに俺らに近づいてきてね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。今のあんたみたいに俺らに近づいてきてね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうだ、東城会のヤクザの方でも俺たちに同じバイト頼んでくることがあるよ。その連中も地上げ屋だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだ、東城会のヤクザの方でも"
+     },
+     {
+      "line": "俺たちに同じバイト頼んでくることがあるよ。"
+     },
+     {
+      "line": "その連中も地上げ屋だ。",
+      "literal": "Those guys are land sharks too.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いまどきはホームレスも使いようなんだねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いまどきはホームレスも使いようなんだねえ。",
+      "literal": "These days even the homeless have their uses, huh.",
+      "official": "It's a bull market for us homeless folk these days."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:291",
+    "word": "地上げ屋",
+    "reading": "じあげや",
+    "line": "その連中も地上げ屋だ。",
+    "target": "地上げ屋",
+    "untaught": [
+     "いまどき"
+    ],
+    "taught_in": {
+     "いまどき": 154
+    },
+    "key": "480bf190633d"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何の用ってこたぁねぇだろうが。みかじめの集金だ。神室町で商売する限りはウチとの縁は切れねえよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何の用ってこたぁねぇだろうが。"
+     },
+     {
+      "line": "みかじめの集金だ。",
+      "literal": "I'm here to collect the protection money.",
+      "official": "Time to pay your protection money, pal."
+     },
+     {
+      "line": "神室町で商売する限りはウチとの縁は切れねえよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "い、いやですよ！ケツモチなのに肝心な時に守ってくれないで……それでもまたみかじめ払えっていうんですか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "い、いやですよ！"
+     },
+     {
+      "line": "ケツモチなのに肝心な時に守ってくれないで……",
+      "literal": "You're supposed to be our protection, yet you don't guard us when it counts...",
+      "official": "It's not protection money if you don't show up to actually protect me when I need it!"
+     },
+     {
+      "line": "それでもまたみかじめ払えっていうんですか!?",
+      "literal": "And you're still telling me to pay protection money again!?",
+      "official": "And you have the gall to ask for MORE!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "肝心な時？　何のことだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "肝心な時？　何のことだよ。",
+      "literal": "\"When it counts\"? What are you talking about?",
+      "official": "When you need it? What are you talking about?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:290",
+    "word": "みかじめ",
+    "reading": "みかじめ",
+    "line": "それでもまたみかじめ払えっていうんですか!?",
+    "target": "みかじめ",
+    "untaught": [
+     "いや",
+     "ケツモチ",
+     "肝心",
+     "集金"
+    ],
+    "taught_in": {
+     "いや": null,
+     "ケツモチ": 215,
+     "肝心": 116,
+     "集金": 115
+    },
+    "key": "7d95c53bc6a6"
+   },
+   {
+    "id": "2:201",
+    "word": "ケツ持ち",
+    "reading": "けつもち",
+    "line": "ケツモチなのに肝心な時に守ってくれないで……",
+    "target": "ケツモチ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3d46c76a3d97"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、色々言ってた割には、普通じゃないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、色々言ってた割には、普通じゃないか。",
+      "literal": "Heh, for all your fussing, you're talking just fine, aren't you.",
+      "official": "Heh, after all that talk, I was expecting fancier."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そりゃあひと仕事終えた後っつったら、やっぱりビールで乾杯だろうが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そりゃあひと仕事終えた後っつったら、",
+      "literal": "Well, after you've just finished a job,",
+      "official": "There's just no beating a beer at the end of a job!"
+     },
+     {
+      "line": "やっぱりビールで乾杯だろうが！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ひと仕事？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひと仕事？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:287",
+    "word": "終える",
+    "reading": "おえる",
+    "line": "そりゃあひと仕事終えた後っつったら、",
+    "target": "終えた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7ddc9600af44"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんたらに話聞かせてもらいたいんだが、今……　かまわないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたらに話聞かせてもらいたいんだが、"
+     },
+     {
+      "line": "今……　かまわないか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ？　あぁ、別にいいけど……　あ、いや、駄目だ。こう寒くちゃ舌がまわんねえよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？　あぁ、別にいいけど……　あ、いや、駄目だ。"
+     },
+     {
+      "line": "こう寒くちゃ舌がまわんねえよ。",
+      "literal": "When it's this cold, my tongue won't work.",
+      "official": "It's too cold. My tongue's frozen stiff."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:286",
+    "word": "まわる",
+    "reading": "まわる",
+    "line": "こう寒くちゃ舌がまわんねえよ。",
+    "target": "まわんねえ",
+    "untaught": [
+     "別にいいけど"
+    ],
+    "taught_in": {
+     "別にいいけど": null
+    },
+    "key": "c77973d45976"
+   },
+   {
+    "id": "2:1306",
+    "word": "舌",
+    "reading": "した",
+    "line": "こう寒くちゃ舌がまわんねえよ。",
+    "target": "舌",
+    "untaught": [
+     "別にいいけど"
+    ],
+    "taught_in": {
+     "別にいいけど": null
+    },
+    "key": "7bb321e508c7"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "いやぁ、立華不動産のおかげで、思いがけねぇボーナスが入った！こりゃ酒盛りでもしねぇと駄目だよなぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやぁ、立華不動産のおかげで、",
+      "literal": "Ahh, thanks to Tachibana Real Estate,",
+      "official": "Gotta love Tachibana Real Estate."
+     },
+     {
+      "line": "思いがけねぇボーナスが入った！"
+     },
+     {
+      "line": "こりゃ酒盛りでもしねぇと駄目だよなぁ！",
+      "literal": "we've just gotta throw a drinking party over this!",
+      "official": "This calls for a toast, fellas!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おう、今日くらい嫌なこと忘れて、パァーっと呑みてぇよな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう、今日くらい嫌なこと忘れて、",
+      "literal": "Hey, for today at least, forget about all the bad stuff and,",
+      "official": null
+     },
+     {
+      "line": "パァーっと呑みてぇよな！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:1",
+    "word": "酒盛り",
+    "reading": "さかもり",
+    "line": "こりゃ酒盛りでもしねぇと駄目だよなぁ！",
+    "target": "酒盛り",
+    "untaught": [
+     "嫌"
+    ],
+    "taught_in": {
+     "嫌": 1
+    },
+    "key": "a9d8cf8099b7"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いやぁ、立華不動産のおかげで、思いがけねぇボーナスが入った！こりゃ酒盛りでもしねぇと駄目だよなぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやぁ、立華不動産のおかげで、",
+      "literal": "Ahh, thanks to Tachibana Real Estate,",
+      "official": "Gotta love Tachibana Real Estate."
+     },
+     {
+      "line": "思いがけねぇボーナスが入った！"
+     },
+     {
+      "line": "こりゃ酒盛りでもしねぇと駄目だよなぁ！",
+      "literal": "we've just gotta throw a drinking party over this!",
+      "official": "This calls for a toast, fellas!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おう、今日くらい嫌なこと忘れて、パァーっと呑みてぇよな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう、今日くらい嫌なこと忘れて、",
+      "literal": "Hey, for today at least, forget about all the bad stuff and,",
+      "official": null
+     },
+     {
+      "line": "パァーっと呑みてぇよな！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立華不動産に雇われたホームレス……あいつらがそうみたいだな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（立華不動産に雇われたホームレス……",
+      "literal": "Homeless guys hired by Tachibana Real Estate...",
+      "official": "(Looks like these are the homeless guys Tachibana employed.)"
+     },
+     {
+      "line": "あいつらがそうみたいだな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:1295",
+    "word": "嫌",
+    "reading": "いや",
+    "line": "おう、今日くらい嫌なこと忘れて、",
+    "target": "嫌",
+    "untaught": [
+     "雇わ"
+    ],
+    "taught_in": {
+     "雇わ": 1
+    },
+    "key": "0c46215fc635"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おう、今日くらい嫌なこと忘れて、パァーっと呑みてぇよな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう、今日くらい嫌なこと忘れて、",
+      "literal": "Hey, for today at least, forget about all the bad stuff and,",
+      "official": null
+     },
+     {
+      "line": "パァーっと呑みてぇよな！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "立華不動産に雇われたホームレス……あいつらがそうみたいだな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（立華不動産に雇われたホームレス……",
+      "literal": "Homeless guys hired by Tachibana Real Estate...",
+      "official": "(Looks like these are the homeless guys Tachibana employed.)"
+     },
+     {
+      "line": "あいつらがそうみたいだな）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんたらに話聞かせてもらいたいんだが、今……　かまわないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたらに話聞かせてもらいたいんだが、"
+     },
+     {
+      "line": "今……　かまわないか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:2",
+    "word": "雇う",
+    "reading": "やとう",
+    "line": "立華不動産に雇われたホームレス……",
+    "target": "雇われた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "75a419f7f8ab"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうだなぁ、酒でも入れりゃ滑らかにしゃべれるってもんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだなぁ、酒でも入れりゃ"
+     },
+     {
+      "line": "滑らかにしゃべれるってもんだ。",
+      "literal": "then I'd be able to talk smoothly.",
+      "official": "That'd thaw it right out."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんた、話聞きてぇってんなら、ちっとばかし酒を都合してきてくんねぇかな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんた、話聞きてぇってんなら、"
+     },
+     {
+      "line": "ちっとばかし酒を都合してきてくんねぇかな？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:3",
+    "word": "滑らか",
+    "reading": "なめらか",
+    "line": "滑らかにしゃべれるってもんだ。",
+    "target": "滑らか",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d2f4b3061da4"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんた、話聞きてぇってんなら、ちっとばかし酒を都合してきてくんねぇかな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんた、話聞きてぇってんなら、"
+     },
+     {
+      "line": "ちっとばかし酒を都合してきてくんねぇかな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ、そいつはありがたいねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、そいつはありがたいねえ。",
+      "literal": "Ah, now that's much appreciated.",
+      "official": "Ooh, great plan, yeah."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ずいぶん流暢に喋ってるように聞こえるが……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ずいぶん流暢に喋ってるように聞こえるが……？",
+      "literal": "You sound like you're talking pretty fluently to me, though...?",
+      "official": "Your tongue seems to be working just fine to me."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:4",
+    "word": "ありがたい",
+    "reading": "ありがたい",
+    "line": "ああ、そいつはありがたいねえ。",
+    "target": "ありがたい",
+    "untaught": [
+     "流暢"
+    ],
+    "taught_in": {
+     "流暢": 1
+    },
+    "key": "e2193973b02b"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ、そいつはありがたいねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、そいつはありがたいねえ。",
+      "literal": "Ah, now that's much appreciated.",
+      "official": "Ooh, great plan, yeah."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ずいぶん流暢に喋ってるように聞こえるが……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ずいぶん流暢に喋ってるように聞こえるが……？",
+      "literal": "You sound like you're talking pretty fluently to me, though...?",
+      "official": "Your tongue seems to be working just fine to me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "らめらめ、れんれんらめ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "らめらめ、れんれんらめ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:5",
+    "word": "流暢",
+    "reading": "りゅうちょう",
+    "line": "ずいぶん流暢に喋ってるように聞こえるが……？",
+    "target": "流暢",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8e168b82dccd"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、なるほど……呑ませ甲斐がありそうだな、あんたらには。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、なるほど……"
+     },
+     {
+      "line": "呑ませ甲斐がありそうだな、あんたらには。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "酒なら何でもいいってわけじゃねぇからな。俺らにも、選ぶ権利ってモンがあるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "酒なら何でもいいってわけじゃねぇからな。"
+     },
+     {
+      "line": "俺らにも、選ぶ権利ってモンがあるんだ。",
+      "literal": "Even guys like us have the right to choose, y'know.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それぞれの好みに合った酒じゃねぇと、口は滑らかにならねぇんじゃないかなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それぞれの好みに合った酒じゃねぇと、",
+      "literal": "Unless it's booze suited to each one's own taste,",
+      "official": "If you don't give 'em exactly what they want, they're just no good."
+     },
+     {
+      "line": "口は滑らかにならねぇんじゃないかなぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:1296",
+    "word": "権利",
+    "reading": "けんり",
+    "line": "俺らにも、選ぶ権利ってモンがあるんだ。",
+    "target": "権利",
+    "untaught": [
+     "それぞれ",
+     "好み",
+     "甲斐があり"
+    ],
+    "taught_in": {
+     "それぞれ": 211,
+     "好み": 210,
+     "甲斐があり": null
+    },
+    "key": "5adb19d35857"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺はまぁ、ビールだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はまぁ、ビールだな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、色々言ってた割には、普通じゃないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、色々言ってた割には、普通じゃないか。",
+      "literal": "Heh, for all your fussing, you're talking just fine, aren't you.",
+      "official": "Heh, after all that talk, I was expecting fancier."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そりゃあひと仕事終えた後っつったら、やっぱりビールで乾杯だろうが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そりゃあひと仕事終えた後っつったら、",
+      "literal": "Well, after you've just finished a job,",
+      "official": "There's just no beating a beer at the end of a job!"
+     },
+     {
+      "line": "やっぱりビールで乾杯だろうが！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:6",
+    "word": "割",
+    "reading": "わり",
+    "line": "フッ、色々言ってた割には、普通じゃないか。",
+    "target": "割",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "6e0a334c6a30"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ひと仕事？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひと仕事？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おっといけねぇ、口が滑っちまった。とにかくビールな。栓抜きもちゃあんとあるから、瓶でも缶でもどっちでもいいぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おっといけねぇ、口が滑っちまった。"
+     },
+     {
+      "line": "とにかくビールな。栓抜きもちゃあんとあるから、",
+      "literal": "Beer, in any case. I've got a bottle opener too, so",
+      "official": "Beer for me. And I've got a bottle opener, so can or bottle works fine."
+     },
+     {
+      "line": "瓶でも缶でもどっちでもいいぜ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ビールか……　ま、どこでも売ってるだろう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ビールか……　ま、どこでも売ってるだろう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:7",
+    "word": "栓抜き",
+    "reading": "せんぬき",
+    "line": "とにかくビールな。栓抜きもちゃあんとあるから、",
+    "target": "栓抜き",
+    "untaught": [
+     "ま"
+    ],
+    "taught_in": {
+     "ま": null
+    },
+    "key": "dc4a6aafba4a"
+   }
+  ]
+ },
+ {
+  "box": "003311e4#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ビールか……　ま、どこでも売ってるだろう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ビールか……　ま、どこでも売ってるだろう）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんだ、他の人の分がまだじゃないか。早く乾杯してぇから、ちゃっちゃと頼むぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ、他の人の分がまだじゃないか。",
+      "literal": "Hey, the others haven't gotten their share yet.",
+      "official": "Wait, the other guys don't have theirs yet."
+     },
+     {
+      "line": "早く乾杯してぇから、ちゃっちゃと頼むぜ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:8",
+    "word": "分",
+    "reading": "ぶん",
+    "line": "なんだ、他の人の分がまだじゃないか。",
+    "target": "分",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e5e3266e567e"
+   }
+  ]
+ },
+ {
+  "box": "003311e5#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "冬はやっぱり日本酒に限るよねぇ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "冬はやっぱり日本酒に限るよねぇ……！",
+      "literal": "In winter, there's really nothing but sake, huh...!",
+      "official": "There's nothing like sake to warm you up in winter!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おいおい、まさか熱燗を持ってこいとか言うんじゃないだろうな？さすがにそれは無理だぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おいおい、まさか熱燗を持ってこいとか",
+      "literal": "Hey now, don't tell me you want me to bring hot sake",
+      "official": "Whoa, whoa. You don't expect me to bring you hot sake, do you?"
+     },
+     {
+      "line": "言うんじゃないだろうな？"
+     },
+     {
+      "line": "さすがにそれは無理だぞ。",
+      "literal": "That's honestly too much to ask.",
+      "official": "Because that's more than I can promise."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:9",
+    "word": "限る",
+    "reading": "かぎる",
+    "line": "冬はやっぱり日本酒に限るよねぇ……！",
+    "target": "限る",
+    "untaught": [
+     "さすが",
+     "熱燗"
+    ],
+    "taught_in": {
+     "さすが": 2,
+     "熱燗": 1
+    },
+    "key": "a419b81c15cb"
+   }
+  ]
+ },
+ {
+  "box": "003311e5#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "冬はやっぱり日本酒に限るよねぇ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "冬はやっぱり日本酒に限るよねぇ……！",
+      "literal": "In winter, there's really nothing but sake, huh...!",
+      "official": "There's nothing like sake to warm you up in winter!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おいおい、まさか熱燗を持ってこいとか言うんじゃないだろうな？さすがにそれは無理だぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おいおい、まさか熱燗を持ってこいとか",
+      "literal": "Hey now, don't tell me you want me to bring hot sake",
+      "official": "Whoa, whoa. You don't expect me to bring you hot sake, do you?"
+     },
+     {
+      "line": "言うんじゃないだろうな？"
+     },
+     {
+      "line": "さすがにそれは無理だぞ。",
+      "literal": "That's honestly too much to ask.",
+      "official": "Because that's more than I can promise."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それができりゃ最高だけどねぇ。ま、贅沢は言いませんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それができりゃ最高だけどねぇ。"
+     },
+     {
+      "line": "ま、贅沢は言いませんよ。",
+      "literal": "Well, I won't be greedy about it.",
+      "official": "But I'm not that greedy. Room temperature works."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:10",
+    "word": "熱燗",
+    "reading": "あつかん",
+    "line": "おいおい、まさか熱燗を持ってこいとか",
+    "target": "熱燗",
+    "untaught": [
+     "さすが",
+     "贅沢"
+    ],
+    "taught_in": {
+     "さすが": 1,
+     "贅沢": 2
+    },
+    "key": "44ce439e0a75"
+   },
+   {
+    "id": "2:11",
+    "word": "さすが",
+    "reading": "さすが",
+    "line": "さすがにそれは無理だぞ。",
+    "target": "さすが",
+    "untaught": [
+     "ま",
+     "贅沢"
+    ],
+    "taught_in": {
+     "ま": null,
+     "贅沢": 1
+    },
+    "key": "d8759148419a"
+   }
+  ]
+ },
+ {
+  "box": "003311e5#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おいおい、まさか熱燗を持ってこいとか言うんじゃないだろうな？さすがにそれは無理だぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おいおい、まさか熱燗を持ってこいとか",
+      "literal": "Hey now, don't tell me you want me to bring hot sake",
+      "official": "Whoa, whoa. You don't expect me to bring you hot sake, do you?"
+     },
+     {
+      "line": "言うんじゃないだろうな？"
+     },
+     {
+      "line": "さすがにそれは無理だぞ。",
+      "literal": "That's honestly too much to ask.",
+      "official": "Because that's more than I can promise."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それができりゃ最高だけどねぇ。ま、贅沢は言いませんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それができりゃ最高だけどねぇ。"
+     },
+     {
+      "line": "ま、贅沢は言いませんよ。",
+      "literal": "Well, I won't be greedy about it.",
+      "official": "But I'm not that greedy. Room temperature works."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "日本酒か……　コンビニで買えるかな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（日本酒か……　コンビニで買えるかな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:12",
+    "word": "贅沢",
+    "reading": "ぜいたく",
+    "line": "ま、贅沢は言いませんよ。",
+    "target": "贅沢",
+    "untaught": [],
+    "taught_in": {},
+    "key": "addff176f223"
+   }
+  ]
+ },
+ {
+  "box": "003311e5#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "日本酒か……　コンビニで買えるかな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（日本酒か……　コンビニで買えるかな）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ご所望の日本酒だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ご所望の日本酒だ。",
+      "literal": "Here's the sake you requested.",
+      "official": "The sake you ordered."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "きたきた！　俺はこれじゃなきゃ酔えないのよ。兄さん、ありがとな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "きたきた！　俺はこれじゃなきゃ酔えないのよ。"
+     },
+     {
+      "line": "兄さん、ありがとな！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:13",
+    "word": "所望",
+    "reading": "しょもう",
+    "line": "ご所望の日本酒だ。",
+    "target": "所望",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a100808803cb"
+   }
+  ]
+ },
+ {
+  "box": "003311e8#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "…………シャンパン。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…………シャンパン。",
+      "literal": "...Champagne.",
+      "official": "Champagne? Awfully fancy choice."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "シャンパン？　ずいぶんと洒落た趣味だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "シャンパン？　ずいぶんと洒落た趣味だな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:14",
+    "word": "シャンパン",
+    "reading": "シャンパン",
+    "line": "…………シャンパン。",
+    "target": "シャンパン",
+    "untaught": [],
+    "taught_in": {},
+    "key": "501e8a5c5407"
+   }
+  ]
+ },
+ {
+  "box": "003311e8#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "シャンパン？　ずいぶんと洒落た趣味だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "シャンパン？　ずいぶんと洒落た趣味だな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "…………クリスマス。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…………クリスマス。",
+      "literal": "...Christmas.",
+      "official": "Ahh, yeah. I guess it is that time of year."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ……　確かにそんな時期だったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　確かにそんな時期だったな。",
+      "literal": "Ah... it really was that time of year, huh.",
+      "official": "Ahh, yeah. I guess it is that time of year."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:15",
+    "word": "クリスマス",
+    "reading": "クリスマス",
+    "line": "…………クリスマス。",
+    "target": "クリスマス",
+    "untaught": [
+     "そんな",
+     "時期"
+    ],
+    "taught_in": {
+     "そんな": 2091,
+     "時期": 1
+    },
+    "key": "9082e0ae1f5e"
+   }
+  ]
+ },
+ {
+  "box": "003311e8#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "…………クリスマス。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…………クリスマス。",
+      "literal": "...Christmas.",
+      "official": "Ahh, yeah. I guess it is that time of year."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ……　確かにそんな時期だったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　確かにそんな時期だったな。",
+      "literal": "Ah... it really was that time of year, huh.",
+      "official": "Ahh, yeah. I guess it is that time of year."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "シャンパンか……ドン・キホーテに行けば売ってるだろう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（シャンパンか……"
+     },
+     {
+      "line": "ドン・キホーテに行けば売ってるだろう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:16",
+    "word": "時期",
+    "reading": "じき",
+    "line": "ああ……　確かにそんな時期だったな。",
+    "target": "時期",
+    "untaught": [
+     "ドン"
+    ],
+    "taught_in": {
+     "ドン": null
+    },
+    "key": "220170d92dfd"
+   }
+  ]
+ },
+ {
+  "box": "003311e8#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "シャンパンか……ドン・キホーテに行けば売ってるだろう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（シャンパンか……"
+     },
+     {
+      "line": "ドン・キホーテに行けば売ってるだろう）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ほら、シャンパンだぞ。次からはサンタにお願いするんだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほら、シャンパンだぞ。"
+     },
+     {
+      "line": "次からはサンタにお願いするんだな。",
+      "literal": "Next time, go ask Santa for it.",
+      "official": "You'll have to ask Santa for the next bottle."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "…………メリー・クリスマス。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…………メリー・クリスマス。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:17",
+    "word": "サンタ",
+    "reading": "さんた",
+    "line": "次からはサンタにお願いするんだな。",
+    "target": "サンタ",
+    "untaught": [
+     "ドン"
+    ],
+    "taught_in": {
+     "ドン": null
+    },
+    "key": "658de915cad5"
+   }
+  ]
+ },
+ {
+  "box": "003311eb#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "イヒヒヒ、まさか酒をめぐんでもらえるたぁな！人生、そう捨てたもんじゃねぇ。実はオラぁ、ウイスキーに目がねぇでな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "イヒヒヒ、まさか酒をめぐんでもらえるたぁな！",
+      "literal": "Ee hee hee, never thought I'd get booze handed to me for free!",
+      "official": "Ee hee hee, didn't expect a free drink tonight!"
+     },
+     {
+      "line": "人生、そう捨てたもんじゃねぇ。",
+      "literal": "Life's not such a bad thing after all.",
+      "official": "Life's just great, I tell ya."
+     },
+     {
+      "line": "実はオラぁ、ウイスキーに目がねぇでな。",
+      "literal": "Truth is, I've got a real weakness for whisky.",
+      "official": "Oh, and I'm a whisky hound, thanks."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ウイスキーか……　わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウイスキーか……　わかった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:19",
+    "word": "めぐむ",
+    "reading": "めぐむ",
+    "line": "イヒヒヒ、まさか酒をめぐんでもらえるたぁな！",
+    "target": "めぐんでもらえる",
+    "untaught": [
+     "ウイスキー",
+     "人生"
+    ],
+    "taught_in": {
+     "ウイスキー": 2,
+     "人生": 1
+    },
+    "key": "56ce2d9a7a25"
+   },
+   {
+    "id": "2:20",
+    "word": "人生",
+    "reading": "じんせい",
+    "line": "人生、そう捨てたもんじゃねぇ。",
+    "target": "人生",
+    "untaught": [
+     "ウイスキー"
+    ],
+    "taught_in": {
+     "ウイスキー": 1
+    },
+    "key": "3b06713333e3"
+   },
+   {
+    "id": "2:21",
+    "word": "ウイスキー",
+    "reading": "ウイスキー",
+    "line": "実はオラぁ、ウイスキーに目がねぇでな。",
+    "target": "ウイスキー",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8521f0884ccc"
+   }
+  ]
+ },
+ {
+  "box": "003311eb#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ウイスキーか……　わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウイスキーか……　わかった。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おっと、ウイスキーならなんでもええってわけでねーぞ。スコッチじゃねーと駄目だで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おっと、ウイスキーならなんでもええって"
+     },
+     {
+      "line": "わけでねーぞ。スコッチじゃねーと駄目だで。",
+      "literal": "That's not it. It's gotta be scotch or nothing.",
+      "official": "Make sure it's a scotch, would you?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "スコッチか……　まぁコンビニを何軒かあたれば、どこかの店に置いてあるだろう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（スコッチか……　まぁコンビニを何軒かあたれば、"
+     },
+     {
+      "line": "どこかの店に置いてあるだろう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:22",
+    "word": "スコッチ",
+    "reading": "スコッチ",
+    "line": "わけでねーぞ。スコッチじゃねーと駄目だで。",
+    "target": "スコッチ",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "9fae585d872c"
+   }
+  ]
+ },
+ {
+  "box": "003311ec#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "わたしゃ、そうだなぁ……芋焼酎が呑みたいかなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わたしゃ、そうだなぁ……"
+     },
+     {
+      "line": "芋焼酎が呑みたいかなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……芋じゃなきゃ駄目なのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……芋じゃなきゃ駄目なのか？",
+      "literal": "...Does it really have to be potato?",
+      "official": "...It has to be potato shochu?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そりゃあんた。焼酎っつったら、芋でしょうが。兄ちゃん、どうせビールばっか呑んでんじゃないの？もっと色んな酒を呑み比べてみなきゃ。モテないよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そりゃあんた。焼酎っつったら、芋でしょうが。",
+      "literal": "Come on, man. When you say shochu, it's gotta be potato.",
+      "official": "Sweet potato shochu's the only shochu worth drinking."
+     },
+     {
+      "line": "兄ちゃん、どうせビールばっか呑んでんじゃないの？"
+     },
+     {
+      "line": "もっと色んな酒を呑み比べてみなきゃ。モテないよ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:24",
+    "word": "芋",
+    "reading": "いも",
+    "line": "……芋じゃなきゃ駄目なのか？",
+    "target": "芋",
+    "untaught": [
+     "焼酎",
+     "芋焼酎"
+    ],
+    "taught_in": {
+     "焼酎": 1,
+     "芋焼酎": null
+    },
+    "key": "4e49b06dae54"
+   }
+  ]
+ },
+ {
+  "box": "003311ec#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……芋じゃなきゃ駄目なのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……芋じゃなきゃ駄目なのか？",
+      "literal": "...Does it really have to be potato?",
+      "official": "...It has to be potato shochu?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そりゃあんた。焼酎っつったら、芋でしょうが。兄ちゃん、どうせビールばっか呑んでんじゃないの？もっと色んな酒を呑み比べてみなきゃ。モテないよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そりゃあんた。焼酎っつったら、芋でしょうが。",
+      "literal": "Come on, man. When you say shochu, it's gotta be potato.",
+      "official": "Sweet potato shochu's the only shochu worth drinking."
+     },
+     {
+      "line": "兄ちゃん、どうせビールばっか呑んでんじゃないの？"
+     },
+     {
+      "line": "もっと色んな酒を呑み比べてみなきゃ。モテないよ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺が若い頃は、女なんて酒に酔わせりゃコロっと……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺が若い頃は、女なんて酒に酔わせりゃコロっと……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:25",
+    "word": "焼酎",
+    "reading": "しょうちゅう",
+    "line": "そりゃあんた。焼酎っつったら、芋でしょうが。",
+    "target": "焼酎",
+    "untaught": [
+     "コロっと"
+    ],
+    "taught_in": {
+     "コロっと": null
+    },
+    "key": "61badb66b93c"
+   }
+  ]
+ },
+ {
+  "box": "003311ec#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや、俺は呑まないが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、俺は呑まないが……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "駄目だよ、そんなこと言ってちゃ。目上の人に酒を勧められたら、下戸でも呑まなくちゃあ。出世できないよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "駄目だよ、そんなこと言ってちゃ。"
+     },
+     {
+      "line": "目上の人に酒を勧められたら、",
+      "literal": "When a superior offers you a drink,",
+      "official": "When an elder offers you a drink, you drink it!"
+     },
+     {
+      "line": "下戸でも呑まなくちゃあ。出世できないよ？",
+      "literal": "Even a lightweight's gotta drink. You'll never get ahead otherwise, y'know?",
+      "official": "You gotta expand your horizons! You'll never get a woman."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺がサラリーマンやってた頃はさ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺がサラリーマンやってた頃はさ……",
+      "literal": "Back when I was a salaryman...",
+      "official": "When I was a young stud, I'd take gals out, get 'em wasted, and..."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:27",
+    "word": "下戸",
+    "reading": "げこ",
+    "line": "下戸でも呑まなくちゃあ。出世できないよ？",
+    "target": "下戸",
+    "untaught": [
+     "そんな",
+     "サラリーマン",
+     "勧め",
+     "目上"
+    ],
+    "taught_in": {
+     "そんな": 2080,
+     "サラリーマン": 1,
+     "勧め": 194,
+     "目上": 193
+    },
+    "key": "9b8f5d255ce1"
+   },
+   {
+    "id": "2:211",
+    "word": "目上",
+    "reading": "めうえ",
+    "line": "目上の人に酒を勧められたら、",
+    "target": "目上",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1887
+    },
+    "key": "024adc531754"
+   },
+   {
+    "id": "2:212",
+    "word": "勧める",
+    "reading": "すすめる",
+    "line": "目上の人に酒を勧められたら、",
+    "target": "勧められたら",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1886
+    },
+    "key": "0d7f4a302b79"
+   }
+  ]
+ },
+ {
+  "box": "003311ec#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "駄目だよ、そんなこと言ってちゃ。目上の人に酒を勧められたら、下戸でも呑まなくちゃあ。出世できないよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "駄目だよ、そんなこと言ってちゃ。"
+     },
+     {
+      "line": "目上の人に酒を勧められたら、",
+      "literal": "When a superior offers you a drink,",
+      "official": "When an elder offers you a drink, you drink it!"
+     },
+     {
+      "line": "下戸でも呑まなくちゃあ。出世できないよ？",
+      "literal": "Even a lightweight's gotta drink. You'll never get ahead otherwise, y'know?",
+      "official": "You gotta expand your horizons! You'll never get a woman."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺がサラリーマンやってた頃はさ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺がサラリーマンやってた頃はさ……",
+      "literal": "Back when I was a salaryman...",
+      "official": "When I was a young stud, I'd take gals out, get 'em wasted, and..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "わたしゃ、芋焼酎が呑みたいかなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わたしゃ、芋焼酎が呑みたいかなぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:28",
+    "word": "サラリーマン",
+    "reading": "サラリーマン",
+    "line": "俺がサラリーマンやってた頃はさ……",
+    "target": "サラリーマン",
+    "untaught": [
+     "そんな",
+     "勧め",
+     "目上"
+    ],
+    "taught_in": {
+     "そんな": 2079,
+     "勧め": 193,
+     "目上": 192
+    },
+    "key": "28c3fe224d3b"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "あなたは、堂島組の若頭補佐、久瀬さんから風間さんをスパイするように言われましたね？風間さんの隠し持つ「カラの一坪」の情報を探れと。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたは、堂島組の若頭補佐、久瀬さんから"
+     },
+     {
+      "line": "風間さんをスパイするように言われましたね？"
+     },
+     {
+      "line": "風間さんの隠し持つ「カラの一坪」の情報を探れと。",
+      "literal": "[He told me] to dig up the info on the \"Empty Lot\" that Kazama-san keeps hidden.",
+      "official": "To extract from Kazama-san the information he possesses on the Empty Lot."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "風間さんが隠し持っていた情報……　それは「カラの一坪」の所有者を見つけ出すことのできる人間……　つまり、私のことです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間さんが隠し持っていた情報……　それは"
+     },
+     {
+      "line": "「カラの一坪」の所有者を見つけ出すことの"
+     },
+     {
+      "line": "できる人間……　つまり、私のことです。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:29",
+    "word": "隠し持つ",
+    "reading": "かくしもつ",
+    "line": "風間さんの隠し持つ「カラの一坪」の情報を探れと。",
+    "target": "隠し持つ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7b6ab3969eae"
+   }
+  ]
+ },
+ {
+  "box": "013311b5#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いずれそのことを知れば彼らは激怒するでしょう。本気でつぶしにかかってくるはず。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いずれそのことを知れば彼らは激怒するでしょう。",
+      "literal": "Once they eventually learn of that, they'll surely fly into a rage.",
+      "official": "Of course, the moment they learn of that, they will be quite furious"
+     },
+     {
+      "line": "本気でつぶしにかかってくるはず。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ですが……　それを承知で、あなたが我々と手を結ぶことを、ほかならぬ風間さんが望んだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ですが……　それを承知で、",
+      "literal": "But... knowing that full well,",
+      "official": null
+     },
+     {
+      "line": "あなたが我々と手を結ぶことを、",
+      "literal": "That you would join hands with us",
+      "official": "that you and I would join hands"
+     },
+     {
+      "line": "ほかならぬ風間さんが望んだ。",
+      "literal": "was the wish of none other than Kazama-san himself.",
+      "official": "was Kazama-san's ultimate wish."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "私が風間さんからあなたのことを託されたのは、半年前、あの人が刑務所に入るよりも前のことです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私が風間さんからあなたのことを託されたのは、",
+      "literal": "The reason Kazama-san entrusted you to me",
+      "official": "It was half a year ago that Kazama-san entrusted you to my care."
+     },
+     {
+      "line": "半年前、あの人が刑務所に入るよりも前のことです。",
+      "literal": "was half a year ago, before that man went to prison.",
+      "official": "It was half a year ago that Kazama-san entrusted you to my care. Before he departed for prison, of course."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:1297",
+    "word": "承知",
+    "reading": "しょうち",
+    "line": "ですが……　それを承知で、",
+    "target": "承知",
+    "untaught": [
+     "刑務所",
+     "我々",
+     "望ん",
+     "激怒",
+     "結ぶ",
+     "託さ"
+    ],
+    "taught_in": {
+     "刑務所": 5,
+     "我々": 2,
+     "望ん": 3,
+     "激怒": 179,
+     "結ぶ": 1,
+     "託さ": 4
+    },
+    "key": "6a28b0927877"
+   },
+   {
+    "id": "2:30",
+    "word": "結ぶ",
+    "reading": "むすぶ",
+    "line": "あなたが我々と手を結ぶことを、",
+    "target": "結ぶ",
+    "untaught": [
+     "刑務所",
+     "望ん",
+     "激怒",
+     "託さ"
+    ],
+    "taught_in": {
+     "刑務所": 4,
+     "望ん": 2,
+     "激怒": 178,
+     "託さ": 3
+    },
+    "key": "d4f6853804cb"
+   },
+   {
+    "id": "2:1301",
+    "word": "我々",
+    "reading": "われわれ",
+    "line": "あなたが我々と手を結ぶことを、",
+    "target": "我々",
+    "untaught": [
+     "刑務所",
+     "望ん",
+     "激怒",
+     "託さ"
+    ],
+    "taught_in": {
+     "刑務所": 3,
+     "望ん": 1,
+     "激怒": 177,
+     "託さ": 2
+    },
+    "key": "fb15bd307a95"
+   },
+   {
+    "id": "2:31",
+    "word": "望む",
+    "reading": "のぞむ",
+    "line": "ほかならぬ風間さんが望んだ。",
+    "target": "望んだ",
+    "untaught": [
+     "刑務所",
+     "激怒",
+     "託さ"
+    ],
+    "taught_in": {
+     "刑務所": 2,
+     "激怒": 176,
+     "託さ": 1
+    },
+    "key": "a30da57ca1a4"
+   }
+  ]
+ }
+]

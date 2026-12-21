@@ -1,0 +1,1927 @@
+[
+ {
+  "box": "0102229a#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "頼まれてること？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "頼まれてること？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "うん。もしお客さんの中で、「蝙蝠の刺青」をした男の人を見たら、すぐに教えてくれって。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うん。もしお客さんの中で、"
+     },
+     {
+      "line": "「蝙蝠の刺青」をした男の人を見たら、",
+      "literal": "If we see a man with a \"bat tattoo,\"",
+      "official": "If we're ever workin' and find a guy with a tattoo of a bat,"
+     },
+     {
+      "line": "すぐに教えてくれって。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "コウモリの刺青をした男……？誰なんや、それは。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "コウモリの刺青をした男……？"
+     },
+     {
+      "line": "誰なんや、それは。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:184",
+    "word": "蝙蝠",
+    "reading": "こうもり",
+    "line": "「蝙蝠の刺青」をした男の人を見たら、",
+    "target": "蝙蝠",
+    "untaught": [
+     "コウモリ"
+    ],
+    "taught_in": {
+     "コウモリ": null
+    },
+    "key": "1beeb80e2c97"
+   }
+  ]
+ },
+ {
+  "box": "0102229a#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "マコトさんから何か頼まれることなんてそれくらいしかないから、バイトしてる子みんな、協力して探してるんやわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マコトさんから何か頼まれることなんて"
+     },
+     {
+      "line": "それくらいしかないから、バイトしてる子みんな、"
+     },
+     {
+      "line": "協力して探してるんやわ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なるほどのう……　それで最初、俺が刺青しとる言うたら食いついてきたんか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどのう……　それで最初、"
+     },
+     {
+      "line": "俺が刺青しとる言うたら食いついてきたんか。",
+      "literal": "So that's why you jumped at it when I said I had a tattoo.",
+      "official": "So that's why you perked up when ya heard I had a tattoo."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうゆうこと。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうゆうこと。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:185",
+    "word": "食いつく",
+    "reading": "くいつく",
+    "line": "俺が刺青しとる言うたら食いついてきたんか。",
+    "target": "食いついてきた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f51ae57f4411"
+   }
+  ]
+ },
+ {
+  "box": "0102229a#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "マキムラマコトの居場所はわかったが……一体どういうことや？佐川から聞いた話とまるでちゃうやないか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（マキムラマコトの居場所はわかったが……"
+     },
+     {
+      "line": "一体どういうことや？"
+     },
+     {
+      "line": "佐川から聞いた話とまるでちゃうやないか）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "女を道具に金稼ぎしとるゲスのはずが、逆にそういう連中から女を救っとるやと……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（女を道具に金稼ぎしとるゲスのはずが、",
+      "literal": "He was supposed to be scum who uses women as tools to make money, but",
+      "official": "(How's a total scumbag exploitin' women for cash turn into a saint goin' around saving 'em?)"
+     },
+     {
+      "line": "逆にそういう連中から女を救っとるやと……？）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それに、蝙蝠の刺青の男っちゅうのは一体……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（それに、蝙蝠の刺青の男っちゅうのは一体……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:186",
+    "word": "金稼ぎ",
+    "reading": "かねかせぎ",
+    "line": "女を道具に金稼ぎしとるゲスのはずが、",
+    "target": "金稼ぎ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8a95eaee942f"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "お客さん、本当に凝ってますね！相当辛かったんじゃないですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お客さん、本当に凝ってますね！",
+      "literal": "Sir, you're really stiff!",
+      "official": "Goodness, sir, you're so stiff!"
+     },
+     {
+      "line": "相当辛かったんじゃないですか？",
+      "literal": "It must have been pretty painful, hasn't it?",
+      "official": "You must have been in a lot of pain."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、ああ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ああ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:187",
+    "word": "凝る",
+    "reading": "こる",
+    "line": "お客さん、本当に凝ってますね！",
+    "target": "凝ってます",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0ff0a073a45d"
+   },
+   {
+    "id": "4:188",
+    "word": "辛い",
+    "reading": "つらい",
+    "line": "相当辛かったんじゃないですか？",
+    "target": "辛かった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3eb2a5d6d0de"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "仕事……？　俺は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "仕事……？　俺は……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……俺は証券マンや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺は証券マンや。",
+      "literal": "...I'm a securities man.",
+      "official": "I'm a securities trader."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、どうりで！だからこんな足がパンパンにむくんでるんですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、どうりで！",
+      "literal": "Ah, that explains it!",
+      "official": "Ahh, that explains it!"
+     },
+     {
+      "line": "だからこんな足がパンパンにむくんでるんですね。",
+      "literal": "So that's why your legs are this puffed up and swollen.",
+      "official": "Ahh, that explains it! Now I know why your legs are so swollen."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:189",
+    "word": "証券",
+    "reading": "しょうけん",
+    "line": "……俺は証券マンや。",
+    "target": "証券",
+    "untaught": [
+     "どうり",
+     "むくん",
+     "パンパン"
+    ],
+    "taught_in": {
+     "どうり": 1,
+     "むくん": 105,
+     "パンパン": 104
+    },
+    "key": "22faf0025756"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……俺は証券マンや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺は証券マンや。",
+      "literal": "...I'm a securities man.",
+      "official": "I'm a securities trader."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ、どうりで！だからこんな足がパンパンにむくんでるんですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、どうりで！",
+      "literal": "Ah, that explains it!",
+      "official": "Ahh, that explains it!"
+     },
+     {
+      "line": "だからこんな足がパンパンにむくんでるんですね。",
+      "literal": "So that's why your legs are this puffed up and swollen.",
+      "official": "Ahh, that explains it! Now I know why your legs are so swollen."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "へ？　な、なんでそう思うんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へ？　な、なんでそう思うんや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:190",
+    "word": "どうり",
+    "reading": "どうり",
+    "line": "ああ、どうりで！",
+    "target": "どうり",
+    "untaught": [
+     "むくん",
+     "パンパン"
+    ],
+    "taught_in": {
+     "むくん": 104,
+     "パンパン": 103
+    },
+    "key": "a8b850409928"
+   },
+   {
+    "id": "4:301",
+    "word": "パンパン",
+    "reading": "パンパン",
+    "line": "だからこんな足がパンパンにむくんでるんですね。",
+    "target": "パンパン",
+    "untaught": [],
+    "taught_in": {},
+    "key": "63a15b5b1ad7"
+   },
+   {
+    "id": "4:302",
+    "word": "むくむ",
+    "reading": "むくむ",
+    "line": "だからこんな足がパンパンにむくんでるんですね。",
+    "target": "むくんでる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5767c4683485"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、あぁ～、せや！なんや、よう知ってるなぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、あぁ～、せや！"
+     },
+     {
+      "line": "なんや、よう知ってるなぁ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ずっと同じ姿勢でいると、血の巡りが悪くなっちゃいますから、定期的に屈伸とかするといいですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ずっと同じ姿勢でいると、",
+      "literal": "If you stay in the same posture for a long time,",
+      "official": "Staying in the same posture for long periods inhibits proper circulation,"
+     },
+     {
+      "line": "血の巡りが悪くなっちゃいますから、",
+      "literal": "Because it makes your blood circulation worse,",
+      "official": "Staying in the same posture for long periods inhibits proper circulation."
+     },
+     {
+      "line": "定期的に屈伸とかするといいですよ。",
+      "literal": "It's good to do some bending and stretching regularly.",
+      "official": "you should be sure to take periodic breaks to stretch."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そ、そうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そ、そうか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:191",
+    "word": "姿勢",
+    "reading": "しせい",
+    "line": "ずっと同じ姿勢でいると、",
+    "target": "姿勢",
+    "untaught": [
+     "定期的",
+     "屈伸",
+     "血の巡りが悪く"
+    ],
+    "taught_in": {
+     "定期的": 105,
+     "屈伸": 106,
+     "血の巡りが悪く": 1
+    },
+    "key": "a441919a6219"
+   },
+   {
+    "id": "4:192",
+    "word": "血の巡りが悪い",
+    "reading": "ちのめぐりがわるい",
+    "line": "血の巡りが悪くなっちゃいますから、",
+    "target": "血の巡りが悪く",
+    "untaught": [
+     "定期的",
+     "屈伸"
+    ],
+    "taught_in": {
+     "定期的": 104,
+     "屈伸": 105
+    },
+    "key": "77dec6ddd98a"
+   },
+   {
+    "id": "4:305",
+    "word": "定期的",
+    "reading": "ていきてき",
+    "line": "定期的に屈伸とかするといいですよ。",
+    "target": "定期的",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cad7a8b263fe"
+   },
+   {
+    "id": "4:306",
+    "word": "屈伸",
+    "reading": "くっしん",
+    "line": "定期的に屈伸とかするといいですよ。",
+    "target": "屈伸",
+    "untaught": [],
+    "taught_in": {},
+    "key": "847730a6229b"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そ、そうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そ、そうか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……俺はキャバレーのボーイや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺はキャバレーのボーイや。",
+      "literal": "...I'm a waiter at a cabaret.",
+      "official": "I'm a cabaret waiter."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうなんですか。同業の方、たくさんいらっしゃいますよ。やっぱり大変なお仕事みたいですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんですか。同業の方、",
+      "literal": "Oh, is that right? People in the same line of work,",
+      "official": "Oh, I see. We get a lot of customers in your line of work."
+     },
+     {
+      "line": "たくさんいらっしゃいますよ。"
+     },
+     {
+      "line": "やっぱり大変なお仕事みたいですね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:193",
+    "word": "ボーイ",
+    "reading": "ボーイ",
+    "line": "……俺はキャバレーのボーイや。",
+    "target": "ボーイ",
+    "untaught": [
+     "同業"
+    ],
+    "taught_in": {
+     "同業": 1
+    },
+    "key": "ad1152d0e5bb"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……俺はキャバレーのボーイや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺はキャバレーのボーイや。",
+      "literal": "...I'm a waiter at a cabaret.",
+      "official": "I'm a cabaret waiter."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうなんですか。同業の方、たくさんいらっしゃいますよ。やっぱり大変なお仕事みたいですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんですか。同業の方、",
+      "literal": "Oh, is that right? People in the same line of work,",
+      "official": "Oh, I see. We get a lot of customers in your line of work."
+     },
+     {
+      "line": "たくさんいらっしゃいますよ。"
+     },
+     {
+      "line": "やっぱり大変なお仕事みたいですね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "この前も、グランドって有名なお店の人が来て、支配人が無茶苦茶ばかりするから毎日すごい大変だってぼやいてました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この前も、グランドって有名なお店の人が来て、"
+     },
+     {
+      "line": "支配人が無茶苦茶ばかりするから"
+     },
+     {
+      "line": "毎日すごい大変だってぼやいてました。",
+      "literal": "were grumbling that every day is really rough.",
+      "official": "He was saying it was like a war zone."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:194",
+    "word": "同業",
+    "reading": "どうぎょう",
+    "line": "そうなんですか。同業の方、",
+    "target": "同業",
+    "untaught": [
+     "ぼやい",
+     "グランド"
+    ],
+    "taught_in": {
+     "ぼやい": 1,
+     "グランド": null
+    },
+    "key": "58446e082c24"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうなんですか。同業の方、たくさんいらっしゃいますよ。やっぱり大変なお仕事みたいですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんですか。同業の方、",
+      "literal": "Oh, is that right? People in the same line of work,",
+      "official": "Oh, I see. We get a lot of customers in your line of work."
+     },
+     {
+      "line": "たくさんいらっしゃいますよ。"
+     },
+     {
+      "line": "やっぱり大変なお仕事みたいですね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "この前も、グランドって有名なお店の人が来て、支配人が無茶苦茶ばかりするから毎日すごい大変だってぼやいてました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この前も、グランドって有名なお店の人が来て、"
+     },
+     {
+      "line": "支配人が無茶苦茶ばかりするから"
+     },
+     {
+      "line": "毎日すごい大変だってぼやいてました。",
+      "literal": "were grumbling that every day is really rough.",
+      "official": "He was saying it was like a war zone."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほ、ほぉ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほ、ほぉ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:195",
+    "word": "ぼやく",
+    "reading": "ぼやく",
+    "line": "毎日すごい大変だってぼやいてました。",
+    "target": "ぼやいてました",
+    "untaught": [
+     "グランド"
+    ],
+    "taught_in": {
+     "グランド": null
+    },
+    "key": "e7a113178bca"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "誰や、一体……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "誰や、一体……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よく貧乏暇なしって言いますけど、私は忙しい方が色んなお客さんと知りあえるから全然苦にならないんですよね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よく貧乏暇なしって言いますけど、",
+      "literal": "People often say \"the poor have no time to rest,\" but",
+      "official": "They say there's no rest for the weary,"
+     },
+     {
+      "line": "私は忙しい方が色んなお客さんと知りあえるから"
+     },
+     {
+      "line": "全然苦にならないんですよね。",
+      "literal": "it doesn't bother me at all, you know.",
+      "official": "but I like keeping busy."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "内緒や……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "内緒や……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:196",
+    "word": "貧乏暇なし",
+    "reading": "びんぼうひまなし",
+    "line": "よく貧乏暇なしって言いますけど、",
+    "target": "貧乏暇なし",
+    "untaught": [
+     "苦"
+    ],
+    "taught_in": {
+     "苦": 1
+    },
+    "key": "b97f94bd3b6c"
+   },
+   {
+    "id": "4:197",
+    "word": "苦",
+    "reading": "く",
+    "line": "全然苦にならないんですよね。",
+    "target": "苦",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d9cdf59f4948"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほう……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "このままこっちの素性探られてもしゃあない……むしろこの女から、情報を聞き出しとこか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（このままこっちの素性探られてもしゃあない……",
+      "literal": "No point just letting her keep digging into who I am like this...",
+      "official": "(If I keep quiet, she'll just keep askin' questions.)"
+     },
+     {
+      "line": "むしろこの女から、情報を聞き出しとこか）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほな姉ちゃんの話、聞かせてくれや。なんや趣味とかあるんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほな姉ちゃんの話、聞かせてくれや。"
+     },
+     {
+      "line": "なんや趣味とかあるんか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:198",
+    "word": "素性",
+    "reading": "すじょう",
+    "line": "このままこっちの素性探られてもしゃあない……",
+    "target": "素性",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a5b31a72ae1f"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほな姉ちゃんの話、聞かせてくれや。なんや趣味とかあるんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほな姉ちゃんの話、聞かせてくれや。"
+     },
+     {
+      "line": "なんや趣味とかあるんか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうですねぇ……点字の本を読んだりもしますけど、ラジオを聴く方が好きかなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうですねぇ……"
+     },
+     {
+      "line": "点字の本を読んだりもしますけど、",
+      "literal": "I do read braille books and such, but",
+      "official": "I do like to read books in braille,"
+     },
+     {
+      "line": "ラジオを聴く方が好きかなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ラジオか。最近はテレビの方がええて思ってたけど、目ぇ見えへん人でも楽しめるっちゅうんは、ラジオのええところやなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ラジオか。最近はテレビの方がええて思ってたけど、"
+     },
+     {
+      "line": "目ぇ見えへん人でも楽しめるっちゅうんは、"
+     },
+     {
+      "line": "ラジオのええところやなぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:199",
+    "word": "点字",
+    "reading": "てんじ",
+    "line": "点字の本を読んだりもしますけど、",
+    "target": "点字",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4a9b8549a997"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……そういうものなんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そういうものなんですか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そんなもんや。その点、姉ちゃんはいい線いっとると思うで。……しかし仕事が好きか。そら羨ましいのう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなもんや。"
+     },
+     {
+      "line": "その点、姉ちゃんはいい線いっとると思うで。"
+     },
+     {
+      "line": "……しかし仕事が好きか。そら羨ましいのう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お仕事、好きじゃないんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お仕事、好きじゃないんですか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:1326",
+    "word": "線",
+    "reading": "せん",
+    "line": "その点、姉ちゃんはいい線いっとると思うで。",
+    "target": "線",
+    "untaught": [
+     "しかし",
+     "そんな"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "そんな": 1385
+    },
+    "key": "74eda106901b"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お仕事、好きじゃないんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お仕事、好きじゃないんですか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ん？　まあ上司が、ちょっと、な……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん？　まあ上司が、ちょっと、な……",
+      "literal": "Hm? Well, my boss is kinda, y'know...",
+      "official": "Hm? Oh, my boss is kinda... y'know."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうなんですか……じゃあきっと私は、上司に恵まれてるんですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんですか……"
+     },
+     {
+      "line": "じゃあきっと私は、上司に恵まれてるんですね。",
+      "literal": "Then I guess I must be blessed with a good boss.",
+      "official": "I guess I'm pretty lucky in that respect."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:200",
+    "word": "上司",
+    "reading": "じょうし",
+    "line": "ん？　まあ上司が、ちょっと、な……",
+    "target": "上司",
+    "untaught": [
+     "恵まれ"
+    ],
+    "taught_in": {
+     "恵まれ": 1
+    },
+    "key": "16290f4fdfb2"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ん？　まあ上司が、ちょっと、な……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん？　まあ上司が、ちょっと、な……",
+      "literal": "Hm? Well, my boss is kinda, y'know...",
+      "official": "Hm? Oh, my boss is kinda... y'know."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうなんですか……じゃあきっと私は、上司に恵まれてるんですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんですか……"
+     },
+     {
+      "line": "じゃあきっと私は、上司に恵まれてるんですね。",
+      "literal": "Then I guess I must be blessed with a good boss.",
+      "official": "I guess I'm pretty lucky in that respect."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "店長に出会えて、私本当に助かったんです。店長のお店だったから今までやってこれたけど、他のお店だったら、とても……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "店長に出会えて、私本当に助かったんです。",
+      "literal": "Meeting the manager really saved me.",
+      "official": "Meeting my boss here really turned my life around."
+     },
+     {
+      "line": "店長のお店だったから今までやってこれたけど、"
+     },
+     {
+      "line": "他のお店だったら、とても……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:201",
+    "word": "恵まれる",
+    "reading": "めぐまれる",
+    "line": "じゃあきっと私は、上司に恵まれてるんですね。",
+    "target": "恵まれてる",
+    "untaught": [
+     "出会え"
+    ],
+    "taught_in": {
+     "出会え": 1
+    },
+    "key": "65183372082a"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうなんですか……じゃあきっと私は、上司に恵まれてるんですね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんですか……"
+     },
+     {
+      "line": "じゃあきっと私は、上司に恵まれてるんですね。",
+      "literal": "Then I guess I must be blessed with a good boss.",
+      "official": "I guess I'm pretty lucky in that respect."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "店長に出会えて、私本当に助かったんです。店長のお店だったから今までやってこれたけど、他のお店だったら、とても……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "店長に出会えて、私本当に助かったんです。",
+      "literal": "Meeting the manager really saved me.",
+      "official": "Meeting my boss here really turned my life around."
+     },
+     {
+      "line": "店長のお店だったから今までやってこれたけど、"
+     },
+     {
+      "line": "他のお店だったら、とても……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "店長に相当感謝しとるようやな……一体どないなヤツなんや……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（店長に相当感謝しとるようやな……"
+     },
+     {
+      "line": "一体どないなヤツなんや……？）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:202",
+    "word": "出会う",
+    "reading": "であう",
+    "line": "店長に出会えて、私本当に助かったんです。",
+    "target": "出会えて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "90c893dee1fb"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんや、その見た目は、っちゅうのは。まるで実はちゃうみたいやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんや、その見た目は、っちゅうのは。"
+     },
+     {
+      "line": "まるで実はちゃうみたいやないか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だって、あんなに優しい人、他にいませんよ？そりゃあ怒鳴ると怖いかも知れませんけど……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だって、あんなに優しい人、他にいませんよ？"
+     },
+     {
+      "line": "そりゃあ怒鳴ると怖いかも知れませんけど……",
+      "literal": "Sure, he might be scary when he yells, but...",
+      "official": "Sure, it's really intimidating when he yells, but other than that..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その、なんや、暴力を振るうタイプとちゃうんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その、なんや、暴力を振るうタイプとちゃうんか？",
+      "literal": "He's not, y'know, the type to get violent, is he?",
+      "official": "But he's, y'know, not the type to use force or anything?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:203",
+    "word": "怒鳴る",
+    "reading": "どなる",
+    "line": "そりゃあ怒鳴ると怖いかも知れませんけど……",
+    "target": "怒鳴る",
+    "untaught": [
+     "振るう",
+     "暴力"
+    ],
+    "taught_in": {
+     "振るう": 1682,
+     "暴力": 1
+    },
+    "key": "1a3d7cf74058"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その、なんや、暴力を振るうタイプとちゃうんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その、なんや、暴力を振るうタイプとちゃうんか？",
+      "literal": "He's not, y'know, the type to get violent, is he?",
+      "official": "But he's, y'know, not the type to use force or anything?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "暴力？　確かに店長、力は強いみたいですね。店長の指圧を受けてるお客さんは、いっつも悲鳴を上げてますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "暴力？　確かに店長、力は強いみたいですね。",
+      "literal": "Violence? Well, the manager does seem to be really strong.",
+      "official": "Force? Well, it must be true that he's strong."
+     },
+     {
+      "line": "店長の指圧を受けてるお客さんは、",
+      "literal": "The customers who get shiatsu from the manager",
+      "official": "The clients getting shiatsu from him make the funniest noises sometimes."
+     },
+     {
+      "line": "いっつも悲鳴を上げてますよ。",
+      "literal": "are always screaming.",
+      "official": "The clients getting shiatsu from him make the funniest noises sometimes."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "は？　いや、そういう意味やのうてな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は？　いや、そういう意味やのうてな……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:204",
+    "word": "暴力",
+    "reading": "ぼうりょく",
+    "line": "暴力？　確かに店長、力は強いみたいですね。",
+    "target": "暴力",
+    "untaught": [
+     "うてな",
+     "悲鳴",
+     "指圧",
+     "振るう"
+    ],
+    "taught_in": {
+     "うてな": null,
+     "悲鳴": 2,
+     "指圧": 1,
+     "振るう": 1681
+    },
+    "key": "46dc9ea44b65"
+   },
+   {
+    "id": "4:205",
+    "word": "指圧",
+    "reading": "しあつ",
+    "line": "店長の指圧を受けてるお客さんは、",
+    "target": "指圧",
+    "untaught": [
+     "うてな",
+     "悲鳴",
+     "暴力を振るう"
+    ],
+    "taught_in": {
+     "うてな": null,
+     "悲鳴": 1,
+     "暴力を振るう": 10
+    },
+    "key": "5e8c191045eb"
+   },
+   {
+    "id": "4:206",
+    "word": "悲鳴",
+    "reading": "ひめい",
+    "line": "いっつも悲鳴を上げてますよ。",
+    "target": "悲鳴",
+    "untaught": [
+     "うてな",
+     "暴力を振るう"
+    ],
+    "taught_in": {
+     "うてな": null,
+     "暴力を振るう": 9
+    },
+    "key": "5edf4a211dce"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#51",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうしてもお店に来られないって人のために、出張訪問まですることもありますし。いつもお客さんの健康を第一に考えてるんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうしてもお店に来られないって人のために、"
+     },
+     {
+      "line": "出張訪問まですることもありますし。"
+     },
+     {
+      "line": "いつもお客さんの健康を第一に考えてるんです。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "整体師としてもそうですけど、人間としてとっても尊敬できる人ですよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "整体師としてもそうですけど、"
+     },
+     {
+      "line": "人間としてとっても尊敬できる人ですよ。",
+      "literal": "He's someone I can really respect as a person.",
+      "official": "I really look up to him, not only to his therapy skills, but his humanity too."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ふーん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふーん……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:208",
+    "word": "尊敬",
+    "reading": "そんけい",
+    "line": "人間としてとっても尊敬できる人ですよ。",
+    "target": "尊敬",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e4ca5eaf7c37"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#53",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ふーん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふーん……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それに以前、私も店長に救われたし……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに以前、私も店長に救われたし……",
+      "literal": "Besides, the manager saved me once before too...",
+      "official": "Plus, he really saved me..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "救われた……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "救われた……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:209",
+    "word": "以前",
+    "reading": "いぜん",
+    "line": "それに以前、私も店長に救われたし……",
+    "target": "以前",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e80b39bea83f"
+   }
+  ]
+ },
+ {
+  "box": "01022264#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ノゾミには劣りますが、経験豊富なベテランで集客力も侮れません。前の店の客をそのまま引っ張ってきてくれそうです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノゾミには劣りますが、経験豊富なベテランで"
+     },
+     {
+      "line": "集客力も侮れません。",
+      "literal": "Her pull with customers isn't something to sneeze at, either.",
+      "official": "She's still a veteran with a solid following."
+     },
+     {
+      "line": "前の店の客をそのまま引っ張ってきてくれそうです。",
+      "literal": "It looks like they'll bring their customers from their old club right along with them.",
+      "official": "With any luck, they'll bring all their old regulars straight to us."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "うちからも何名かトレードで出しましたから、これなら充分釣り合いが取れてますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うちからも何名かトレードで出しましたから、"
+     },
+     {
+      "line": "これなら充分釣り合いが取れてますよ。",
+      "literal": "With this, things balance out more than enough.",
+      "official": "Considering what we gained, I'd take this deal any day."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そか。ま、それなら出向いた甲斐あったわ。少しは役に立てたようやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そか。ま、それなら出向いた甲斐あったわ。",
+      "literal": "I see. Well, then it was worth goin' over there.",
+      "official": "Yeah? Glad I hauled my ass over there, then."
+     },
+     {
+      "line": "少しは役に立てたようやな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:211",
+    "word": "釣り合い",
+    "reading": "つりあい",
+    "line": "これなら充分釣り合いが取れてますよ。",
+    "target": "釣り合い",
+    "untaught": [
+     "そ",
+     "ベテラン",
+     "侮れ",
+     "劣り",
+     "役に立て",
+     "甲斐あっ",
+     "経験豊富",
+     "集客力"
+    ],
+    "taught_in": {
+     "そ": null,
+     "ベテラン": 16,
+     "侮れ": 22,
+     "劣り": 14,
+     "役に立て": null,
+     "甲斐あっ": null,
+     "経験豊富": 15,
+     "集客力": 17
+    },
+    "key": "5801552a2e66"
+   }
+  ]
+ },
+ {
+  "box": "01022279#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、そーや。……ゴローさん、やったっけ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、そーや。"
+     },
+     {
+      "line": "……ゴローさん、やったっけ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ゴローさん……　刺青、してはったりせぇへん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ゴローさん……　刺青、してはったりせぇへん？",
+      "literal": "Goro-san... you wouldn't happen to have a tattoo, would you?",
+      "official": "Goro-san, you don't happen to have any tattoos, do ya?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ん？　刺青、やと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん？　刺青、やと……？",
+      "literal": "Hm? Tattoos, you say...?",
+      "official": "Hm? Tattoos, now?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:212",
+    "word": "はったり",
+    "reading": "ハッタリ",
+    "line": "ゴローさん……　刺青、してはったりせぇへん？",
+    "target": "はったり",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c53c5bd3e95d"
+   }
+  ]
+ },
+ {
+  "box": "01022279#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんでそないなことが気になるんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんでそないなことが気になるんや？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ウチ、絵の勉強してんねん。せやけど、刺青なんて滅多に見られへんやん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチ、絵の勉強してんねん。"
+     },
+     {
+      "line": "せやけど、刺青なんて滅多に見られへんやん？",
+      "literal": "But you hardly ever get to see tattoos, right?",
+      "official": "But nobody really shows their tattoos in public, y'know?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやから、もし刺青しとる人がおったら、実際に会うて、生で見せてもらったりすんねん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやから、もし刺青しとる人がおったら、",
+      "literal": "So if there's someone with a tattoo,",
+      "official": "So when I get somebody with ink on the line,"
+     },
+     {
+      "line": "実際に会うて、生で見せてもらったりすんねん。",
+      "literal": "I actually meet up with them and have them show it to me in person.",
+      "official": "sometimes I'll meet up with 'em in person to get a look at it."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:213",
+    "word": "滅多",
+    "reading": "めった",
+    "line": "せやけど、刺青なんて滅多に見られへんやん？",
+    "target": "滅多",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ae4279b4e98a"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だって、あんなに優しい人、他にいませんよ？そりゃあ怒鳴ると怖いかも知れませんけど……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だって、あんなに優しい人、他にいませんよ？"
+     },
+     {
+      "line": "そりゃあ怒鳴ると怖いかも知れませんけど……",
+      "literal": "Sure, he might be scary when he yells, but...",
+      "official": "Sure, it's really intimidating when he yells, but other than that..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その、なんや、暴力を振るうタイプとちゃうんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その、なんや、暴力を振るうタイプとちゃうんか？",
+      "literal": "He's not, y'know, the type to get violent, is he?",
+      "official": "But he's, y'know, not the type to use force or anything?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "暴力？　確かに店長、力は強いみたいですね。店長の指圧を受けてるお客さんは、いっつも悲鳴を上げてますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "暴力？　確かに店長、力は強いみたいですね。",
+      "literal": "Violence? Well, the manager does seem to be really strong.",
+      "official": "Force? Well, it must be true that he's strong."
+     },
+     {
+      "line": "店長の指圧を受けてるお客さんは、",
+      "literal": "The customers who get shiatsu from the manager",
+      "official": "The clients getting shiatsu from him make the funniest noises sometimes."
+     },
+     {
+      "line": "いっつも悲鳴を上げてますよ。",
+      "literal": "are always screaming.",
+      "official": "The clients getting shiatsu from him make the funniest noises sometimes."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:216",
+    "word": "暴力を振るう",
+    "reading": "ぼうりょくをふるう",
+    "line": "その、なんや、暴力を振るうタイプとちゃうんか？",
+    "target": "暴力を振るう",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8561b6992cd0"
+   }
+  ]
+ },
+ {
+  "box": "01022260#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さすがにそこまで待つ時間はないだろうな。残念だが、諦めよう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（さすがにそこまで待つ時間はないだろうな。"
+     },
+     {
+      "line": "残念だが、諦めよう……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "キャバレーグランド……月山の秘書・ことみが待ち構えとるらしいが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（キャバレーグランド……"
+     },
+     {
+      "line": "月山の秘書・ことみが待ち構えとるらしいが……）",
+      "literal": "Word is Tsukiyama's secretary, Kotomi, is lying in wait...",
+      "official": "(Tsukiyama's psycho secretary is holed up inside.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうする？　……もう乗り込むか？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どうする？　……もう乗り込むか？）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:219",
+    "word": "秘書",
+    "reading": "ひしょ",
+    "line": "月山の秘書・ことみが待ち構えとるらしいが……",
+    "target": "秘書",
+    "untaught": [
+     "グランド"
+    ],
+    "taught_in": {
+     "グランド": null
+    },
+    "key": "188981415a84"
+   },
+   {
+    "id": "4:220",
+    "word": "待ち構える",
+    "reading": "まちかまえる",
+    "line": "月山の秘書・ことみが待ち構えとるらしいが……",
+    "target": "待ち構えとる",
+    "untaught": [
+     "グランド"
+    ],
+    "taught_in": {
+     "グランド": null
+    },
+    "key": "52187a41e7dd"
+   }
+  ]
+ },
+ {
+  "box": "01022264#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ん？　他やと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん？　他やと……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ノゾミには劣りますが、経験豊富なベテランで集客力も侮れません。前の店の客をそのまま引っ張ってきてくれそうです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノゾミには劣りますが、経験豊富なベテランで"
+     },
+     {
+      "line": "集客力も侮れません。",
+      "literal": "Her pull with customers isn't something to sneeze at, either.",
+      "official": "She's still a veteran with a solid following."
+     },
+     {
+      "line": "前の店の客をそのまま引っ張ってきてくれそうです。",
+      "literal": "It looks like they'll bring their customers from their old club right along with them.",
+      "official": "With any luck, they'll bring all their old regulars straight to us."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "うちからも何名かトレードで出しましたから、これなら充分釣り合いが取れてますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うちからも何名かトレードで出しましたから、"
+     },
+     {
+      "line": "これなら充分釣り合いが取れてますよ。",
+      "literal": "With this, things balance out more than enough.",
+      "official": "Considering what we gained, I'd take this deal any day."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:236",
+    "word": "侮る",
+    "reading": "あなどる",
+    "line": "集客力も侮れません。",
+    "target": "侮れません",
+    "untaught": [],
+    "taught_in": {},
+    "key": "73e93e432539"
+   }
+  ]
+ },
+ {
+  "box": "01022265#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "すまんの。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すまんの。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あしたば公園……　ヤツに似合いの下品な場所や。遅れたら何言われるかわかったもんやない、急いで向かうとしよか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あしたば公園……　ヤツに似合いの下品な場所や。",
+      "literal": "Ashitaba Park... A trashy place that suits him.",
+      "official": "(Ashitaba Park... Classy spot for a classy guy.)"
+     },
+     {
+      "line": "遅れたら何言われるかわかったもんやない、"
+     },
+     {
+      "line": "急いで向かうとしよか）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:237",
+    "word": "似合い",
+    "reading": "にあい",
+    "line": "あしたば公園……　ヤツに似合いの下品な場所や。",
+    "target": "似合い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f9b9b6563da2"
+   },
+   {
+    "id": "4:238",
+    "word": "下品",
+    "reading": "げひん",
+    "line": "あしたば公園……　ヤツに似合いの下品な場所や。",
+    "target": "下品",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9a5be1bfbed4"
+   }
+  ]
+ },
+ {
+  "box": "0102226b#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あの嶋野の兄弟が、何でお前みたいな奴を生かしておいてるんだか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの嶋野の兄弟が、何でお前みたいな奴を"
+     },
+     {
+      "line": "生かしておいてるんだか。",
+      "literal": "(why he's) keeping you alive.",
+      "official": "Makes me wonder why my oath brother even bothers keeping you alive."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフ、まあ訳分かんねえよなあ。極道の世界で親に逆らった奴は必ず相応の報いを受けるもんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ、まあ訳分かんねえよなあ。極道の世界で"
+     },
+     {
+      "line": "親に逆らった奴は必ず相応の報いを受けるもんだ。",
+      "literal": "Anyone who defies their boss always gets what's coming to them.",
+      "official": "Yakuza who willingly defy their bosses always get served."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "破門、絶縁……　その辺ならまだいいが、ひでえ時には人知れずなぶり殺しにされることもある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "破門、絶縁……　その辺ならまだいいが、",
+      "literal": "Expulsion, severing ties... those are the lucky outcomes, but",
+      "official": "Expelled, disavowed... That's if they're lucky."
+     },
+     {
+      "line": "ひでえ時には人知れず"
+     },
+     {
+      "line": "なぶり殺しにされることもある。",
+      "literal": "sometimes you get tortured to death.",
+      "official": "Worst case, you disappear into some black site for a nice, slow death."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:239",
+    "word": "相応",
+    "reading": "そうおう",
+    "line": "親に逆らった奴は必ず相応の報いを受けるもんだ。",
+    "target": "相応",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d77446bae684"
+   },
+   {
+    "id": "4:240",
+    "word": "報い",
+    "reading": "むくい",
+    "line": "親に逆らった奴は必ず相応の報いを受けるもんだ。",
+    "target": "報い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0bb285089d1d"
+   }
+  ]
+ }
+]

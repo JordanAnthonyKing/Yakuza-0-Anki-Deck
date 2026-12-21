@@ -1,0 +1,1938 @@
+[
+ {
+  "box": "013311b9#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "相手が誰であろうと、目を付けた奴から力ずくで金を奪っていくんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "相手が誰であろうと、目を付けた奴から"
+     },
+     {
+      "line": "力ずくで金を奪っていくんだ。",
+      "literal": "He takes your money by force.",
+      "official": "He'll go after anybody that crosses his path, and then he takes everything they've got."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたも腕に覚えがあるのかも知れないが、相手が悪すぎる。アイツに見つかったらとにかく逃げろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたも腕に覚えがあるのかも知れないが、",
+      "literal": "You might have some confidence in your own skills, but...",
+      "official": "You seem like you can hold your own in a fight, but that guy's on a whole different level."
+     },
+     {
+      "line": "相手が悪すぎる。"
+     },
+     {
+      "line": "アイツに見つかったらとにかく逃げろ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "たしかに、生半可な強さではヤツに勝つことは難しいだろうな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たしかに、生半可な強さでは",
+      "literal": "True, with any half-baked strength...",
+      "official": "He's definitely more than your average tough guy could handle."
+     },
+     {
+      "line": "ヤツに勝つことは難しいだろうな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:91",
+    "word": "知れる",
+    "reading": "しれる",
+    "line": "あんたも腕に覚えがあるのかも知れないが、",
+    "target": "知れない",
+    "untaught": [
+     "生半可"
+    ],
+    "taught_in": {
+     "生半可": 1
+    },
+    "key": "96205bc6becc"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんたも腕に覚えがあるのかも知れないが、相手が悪すぎる。アイツに見つかったらとにかく逃げろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたも腕に覚えがあるのかも知れないが、",
+      "literal": "You might have some confidence in your own skills, but...",
+      "official": "You seem like you can hold your own in a fight, but that guy's on a whole different level."
+     },
+     {
+      "line": "相手が悪すぎる。"
+     },
+     {
+      "line": "アイツに見つかったらとにかく逃げろ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "たしかに、生半可な強さではヤツに勝つことは難しいだろうな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たしかに、生半可な強さでは",
+      "literal": "True, with any half-baked strength...",
+      "official": "He's definitely more than your average tough guy could handle."
+     },
+     {
+      "line": "ヤツに勝つことは難しいだろうな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "くそっ！　どこかにアイツから奪われた金を取り返せるくらい、強い人がいればいいんだが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くそっ！　どこかにアイツから奪われた金を"
+     },
+     {
+      "line": "取り返せるくらい、強い人がいればいいんだが……",
+      "literal": "If only there were someone strong enough to get it back...",
+      "official": "Still! I wish somebody would come along and beat all that stolen money out of him, though!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:92",
+    "word": "生半可",
+    "reading": "なまはんか",
+    "line": "たしかに、生半可な強さでは",
+    "target": "生半可",
+    "untaught": [
+     "取り返せる"
+    ],
+    "taught_in": {
+     "取り返せる": 1
+    },
+    "key": "40556298dda5"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "たしかに、生半可な強さではヤツに勝つことは難しいだろうな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たしかに、生半可な強さでは",
+      "literal": "True, with any half-baked strength...",
+      "official": "He's definitely more than your average tough guy could handle."
+     },
+     {
+      "line": "ヤツに勝つことは難しいだろうな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "くそっ！　どこかにアイツから奪われた金を取り返せるくらい、強い人がいればいいんだが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くそっ！　どこかにアイツから奪われた金を"
+     },
+     {
+      "line": "取り返せるくらい、強い人がいればいいんだが……",
+      "literal": "If only there were someone strong enough to get it back...",
+      "official": "Still! I wish somebody would come along and beat all that stolen money out of him, though!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ひょっとして……　アンタもヤツに金を？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひょっとして……　アンタもヤツに金を？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:93",
+    "word": "取り返す",
+    "reading": "とりかえす",
+    "line": "取り返せるくらい、強い人がいればいいんだが……",
+    "target": "取り返せる",
+    "untaught": [
+     "ひょっとして"
+    ],
+    "taught_in": {
+     "ひょっとして": 1
+    },
+    "key": "699bafc99824"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "くそっ！　どこかにアイツから奪われた金を取り返せるくらい、強い人がいればいいんだが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くそっ！　どこかにアイツから奪われた金を"
+     },
+     {
+      "line": "取り返せるくらい、強い人がいればいいんだが……",
+      "literal": "If only there were someone strong enough to get it back...",
+      "official": "Still! I wish somebody would come along and beat all that stolen money out of him, though!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ひょっとして……　アンタもヤツに金を？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひょっとして……　アンタもヤツに金を？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうなんだよ。冬のボーナスをもらったばかりで、浮かれていたのがいけなかったんだが……アンタも大金持ってる時は気をつけなよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんだよ。冬のボーナスをもらったばかりで、"
+     },
+     {
+      "line": "浮かれていたのがいけなかったんだが……",
+      "literal": "It was my own fault for getting carried away, but...",
+      "official": "I knew I should've made a beeline to the bank with it."
+     },
+     {
+      "line": "アンタも大金持ってる時は気をつけなよ。",
+      "literal": "You be careful too when you're carrying a lot of cash.",
+      "official": "You be careful too, next time you're sitting on a stack of cash."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:1305",
+    "word": "ひょっとして",
+    "reading": "ひょっとして",
+    "line": "ひょっとして……　アンタもヤツに金を？",
+    "target": "ひょっとして",
+    "untaught": [
+     "大金",
+     "浮かれ"
+    ],
+    "taught_in": {
+     "大金": 2,
+     "浮かれ": 1
+    },
+    "key": "b35a5cdac2ae"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ひょっとして……　アンタもヤツに金を？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ひょっとして……　アンタもヤツに金を？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうなんだよ。冬のボーナスをもらったばかりで、浮かれていたのがいけなかったんだが……アンタも大金持ってる時は気をつけなよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんだよ。冬のボーナスをもらったばかりで、"
+     },
+     {
+      "line": "浮かれていたのがいけなかったんだが……",
+      "literal": "It was my own fault for getting carried away, but...",
+      "official": "I knew I should've made a beeline to the bank with it."
+     },
+     {
+      "line": "アンタも大金持ってる時は気をつけなよ。",
+      "literal": "You be careful too when you're carrying a lot of cash.",
+      "official": "You be careful too, next time you're sitting on a stack of cash."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それと、カツアゲ君はさっきの江頭だけじゃない。他にもいるって噂だ。神室町以外の街にもいるらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それと、カツアゲ君はさっきの江頭だけじゃない。"
+     },
+     {
+      "line": "他にもいるって噂だ。"
+     },
+     {
+      "line": "神室町以外の街にもいるらしい。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:94",
+    "word": "浮かれる",
+    "reading": "うかれる",
+    "line": "浮かれていたのがいけなかったんだが……",
+    "target": "浮かれていた",
+    "untaught": [
+     "大金"
+    ],
+    "taught_in": {
+     "大金": 1
+    },
+    "key": "b00c178ac199"
+   },
+   {
+    "id": "2:95",
+    "word": "大金",
+    "reading": "たいきん",
+    "line": "アンタも大金持ってる時は気をつけなよ。",
+    "target": "大金",
+    "untaught": [],
+    "taught_in": {},
+    "key": "989360f4ea0e"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それと、カツアゲ君はさっきの江頭だけじゃない。他にもいるって噂だ。神室町以外の街にもいるらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それと、カツアゲ君はさっきの江頭だけじゃない。"
+     },
+     {
+      "line": "他にもいるって噂だ。"
+     },
+     {
+      "line": "神室町以外の街にもいるらしい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "カツアゲ君か……　途方も無い強さだった。またいずれこの辺りで会うかもしれない。見かけたら気をつけるようにするか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（カツアゲ君か……　途方も無い強さだった。",
+      "literal": "Mr. Shakedown, huh... His strength was off the charts.",
+      "official": "(\"Mr. Shakedown,\" huh? He was insanely tough.)"
+     },
+     {
+      "line": "またいずれこの辺りで会うかもしれない。",
+      "literal": "I may well run into him around here again someday.",
+      "official": "(I probably haven't seen the last of him.)"
+     },
+     {
+      "line": "見かけたら気をつけるようにするか……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "カツアゲ君とのバトルに負けると、所持金が全額奪われてしまいます。\n街でカツアゲ君を見かけたら、絡まれる前に逃げるのが最も有効な手段です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カツアゲ君とのバトルに負けると、"
+     },
+     {
+      "line": "所持金が全額奪われてしまいます。",
+      "literal": "You'll have every last yen on you taken.",
+      "official": "If you lose to Mr. Shakedown in battle, he'll take all the money you have."
+     },
+     {
+      "line": "街でカツアゲ君を見かけたら、"
+     },
+     {
+      "line": "絡まれる前に逃げるのが最も有効な手段です。",
+      "literal": "The most effective tactic is to run before you get accosted.",
+      "official": "If you spot him in the street, the safest tactic is to run away before he can rope you into fighting."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:96",
+    "word": "途方も無い",
+    "reading": "とほうもない",
+    "line": "カツアゲ君か……　途方も無い強さだった。",
+    "target": "途方も無い",
+    "untaught": [
+     "全額",
+     "手段",
+     "最も",
+     "有効",
+     "絡ま"
+    ],
+    "taught_in": {
+     "全額": 2,
+     "手段": 150,
+     "最も": 148,
+     "有効": 149,
+     "絡ま": 147
+    },
+    "key": "4320bb751106"
+   },
+   {
+    "id": "2:97",
+    "word": "いずれ",
+    "reading": "いずれ",
+    "line": "またいずれこの辺りで会うかもしれない。",
+    "target": "いずれ",
+    "untaught": [
+     "全額",
+     "手段",
+     "最も",
+     "有効",
+     "絡ま"
+    ],
+    "taught_in": {
+     "全額": 1,
+     "手段": 149,
+     "最も": 147,
+     "有効": 148,
+     "絡ま": 146
+    },
+    "key": "1497d725af0a"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "カツアゲ君か……　途方も無い強さだった。またいずれこの辺りで会うかもしれない。見かけたら気をつけるようにするか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（カツアゲ君か……　途方も無い強さだった。",
+      "literal": "Mr. Shakedown, huh... His strength was off the charts.",
+      "official": "(\"Mr. Shakedown,\" huh? He was insanely tough.)"
+     },
+     {
+      "line": "またいずれこの辺りで会うかもしれない。",
+      "literal": "I may well run into him around here again someday.",
+      "official": "(I probably haven't seen the last of him.)"
+     },
+     {
+      "line": "見かけたら気をつけるようにするか……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "カツアゲ君とのバトルに負けると、所持金が全額奪われてしまいます。\n街でカツアゲ君を見かけたら、絡まれる前に逃げるのが最も有効な手段です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カツアゲ君とのバトルに負けると、"
+     },
+     {
+      "line": "所持金が全額奪われてしまいます。",
+      "literal": "You'll have every last yen on you taken.",
+      "official": "If you lose to Mr. Shakedown in battle, he'll take all the money you have."
+     },
+     {
+      "line": "街でカツアゲ君を見かけたら、"
+     },
+     {
+      "line": "絡まれる前に逃げるのが最も有効な手段です。",
+      "literal": "The most effective tactic is to run before you get accosted.",
+      "official": "If you spot him in the street, the safest tactic is to run away before he can rope you into fighting."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "一度カツアゲ君に奪われてしまったお金は、カツアゲ君を倒すことで取り戻せます。\nカツアゲ君の所持金は状況によって変動しています。カツアゲ君の所持金が多い時に喧嘩で勝利できれば、奪われた所持金よりも多くのお金が入手できます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一度カツアゲ君に奪われてしまったお金は、"
+     },
+     {
+      "line": "カツアゲ君を倒すことで取り戻せます。",
+      "literal": "You can get it back by defeating Mr. Shakedown.",
+      "official": "If you can beat Mr. Shakedown, you'll reclaim all the money he's stolen from you."
+     },
+     {
+      "line": "カツアゲ君の所持金は状況によって変動しています。",
+      "literal": "The cash Mr. Shakedown carries fluctuates depending on the situation.",
+      "official": "The amount he's carrying varies at different times."
+     },
+     {
+      "line": "カツアゲ君の所持金が多い時に喧嘩で勝利できれば、"
+     },
+     {
+      "line": "奪われた所持金よりも多くのお金が入手できます。",
+      "literal": "You can obtain even more money than what was taken from you.",
+      "official": "If you can take him down when he's especially flush with cash, you can make back more than what you've lost."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:98",
+    "word": "全額",
+    "reading": "ぜんがく",
+    "line": "所持金が全額奪われてしまいます。",
+    "target": "全額",
+    "untaught": [
+     "取り戻せ",
+     "変動",
+     "多く",
+     "手段",
+     "最も",
+     "有効",
+     "状況によって",
+     "絡ま"
+    ],
+    "taught_in": {
+     "取り戻せ": 1,
+     "変動": 2,
+     "多く": 3,
+     "手段": 148,
+     "最も": 146,
+     "有効": 147,
+     "状況によって": null,
+     "絡ま": 145
+    },
+    "key": "7cd1009a7466"
+   },
+   {
+    "id": "2:243",
+    "word": "絡む",
+    "reading": "からむ",
+    "line": "絡まれる前に逃げるのが最も有効な手段です。",
+    "target": "絡まれる",
+    "untaught": [
+     "状況によって"
+    ],
+    "taught_in": {
+     "状況によって": null
+    },
+    "key": "ad2c0abeae8e"
+   },
+   {
+    "id": "2:244",
+    "word": "最も",
+    "reading": "もっとも",
+    "line": "絡まれる前に逃げるのが最も有効な手段です。",
+    "target": "最も",
+    "untaught": [
+     "状況によって"
+    ],
+    "taught_in": {
+     "状況によって": null
+    },
+    "key": "5bb2ecce8a4a"
+   },
+   {
+    "id": "2:245",
+    "word": "有効",
+    "reading": "ゆうこう",
+    "line": "絡まれる前に逃げるのが最も有効な手段です。",
+    "target": "有効",
+    "untaught": [
+     "状況によって"
+    ],
+    "taught_in": {
+     "状況によって": null
+    },
+    "key": "0c847b098026"
+   },
+   {
+    "id": "2:246",
+    "word": "手段",
+    "reading": "しゅだん",
+    "line": "絡まれる前に逃げるのが最も有効な手段です。",
+    "target": "手段",
+    "untaught": [
+     "状況によって"
+    ],
+    "taught_in": {
+     "状況によって": null
+    },
+    "key": "cc37916d737f"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "カツアゲ君とのバトルに負けると、所持金が全額奪われてしまいます。\n街でカツアゲ君を見かけたら、絡まれる前に逃げるのが最も有効な手段です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カツアゲ君とのバトルに負けると、"
+     },
+     {
+      "line": "所持金が全額奪われてしまいます。",
+      "literal": "You'll have every last yen on you taken.",
+      "official": "If you lose to Mr. Shakedown in battle, he'll take all the money you have."
+     },
+     {
+      "line": "街でカツアゲ君を見かけたら、"
+     },
+     {
+      "line": "絡まれる前に逃げるのが最も有効な手段です。",
+      "literal": "The most effective tactic is to run before you get accosted.",
+      "official": "If you spot him in the street, the safest tactic is to run away before he can rope you into fighting."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "一度カツアゲ君に奪われてしまったお金は、カツアゲ君を倒すことで取り戻せます。\nカツアゲ君の所持金は状況によって変動しています。カツアゲ君の所持金が多い時に喧嘩で勝利できれば、奪われた所持金よりも多くのお金が入手できます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一度カツアゲ君に奪われてしまったお金は、"
+     },
+     {
+      "line": "カツアゲ君を倒すことで取り戻せます。",
+      "literal": "You can get it back by defeating Mr. Shakedown.",
+      "official": "If you can beat Mr. Shakedown, you'll reclaim all the money he's stolen from you."
+     },
+     {
+      "line": "カツアゲ君の所持金は状況によって変動しています。",
+      "literal": "The cash Mr. Shakedown carries fluctuates depending on the situation.",
+      "official": "The amount he's carrying varies at different times."
+     },
+     {
+      "line": "カツアゲ君の所持金が多い時に喧嘩で勝利できれば、"
+     },
+     {
+      "line": "奪われた所持金よりも多くのお金が入手できます。",
+      "literal": "You can obtain even more money than what was taken from you.",
+      "official": "If you can take him down when he's especially flush with cash, you can make back more than what you've lost."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "とりあえず、今日はもう家に帰ろう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（とりあえず、今日はもう家に帰ろう……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:99",
+    "word": "取り戻す",
+    "reading": "とりもどす",
+    "line": "カツアゲ君を倒すことで取り戻せます。",
+    "target": "取り戻せます",
+    "untaught": [
+     "変動",
+     "多く",
+     "手段",
+     "最も",
+     "有効",
+     "状況によって",
+     "絡ま"
+    ],
+    "taught_in": {
+     "変動": 1,
+     "多く": 2,
+     "手段": 147,
+     "最も": 145,
+     "有効": 146,
+     "状況によって": null,
+     "絡ま": 144
+    },
+    "key": "39838286f7dd"
+   },
+   {
+    "id": "2:100",
+    "word": "変動",
+    "reading": "へんどう",
+    "line": "カツアゲ君の所持金は状況によって変動しています。",
+    "target": "変動",
+    "untaught": [
+     "多く",
+     "手段",
+     "最も",
+     "有効",
+     "絡ま"
+    ],
+    "taught_in": {
+     "多く": 1,
+     "手段": 146,
+     "最も": 144,
+     "有効": 145,
+     "絡ま": 143
+    },
+    "key": "08d6cc8488e3"
+   },
+   {
+    "id": "2:101",
+    "word": "多く",
+    "reading": "おおく",
+    "line": "奪われた所持金よりも多くのお金が入手できます。",
+    "target": "多く",
+    "untaught": [
+     "手段",
+     "最も",
+     "有効",
+     "状況によって",
+     "絡ま"
+    ],
+    "taught_in": {
+     "手段": 145,
+     "最も": 143,
+     "有効": 144,
+     "状況によって": null,
+     "絡ま": 142
+    },
+    "key": "6899a0d5628f"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "とりあえず、今日はもう家に帰ろう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（とりあえず、今日はもう家に帰ろう……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おう、マスター。……探したぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう、マスター。",
+      "literal": "Hey, boss.",
+      "official": "Hey there, buddy."
+     },
+     {
+      "line": "……探したぜ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、あんたは……！いまさら何の用ですか……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、あんたは……！"
+     },
+     {
+      "line": "いまさら何の用ですか……!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:102",
+    "word": "マスター",
+    "reading": "マスター",
+    "line": "おう、マスター。",
+    "target": "マスター",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ad03a2f505b9"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、あんたは……！いまさら何の用ですか……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、あんたは……！"
+     },
+     {
+      "line": "いまさら何の用ですか……!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何の用ってこたぁねぇだろうが。みかじめの集金だ。神室町で商売する限りはウチとの縁は切れねえよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何の用ってこたぁねぇだろうが。"
+     },
+     {
+      "line": "みかじめの集金だ。",
+      "literal": "I'm here to collect the protection money.",
+      "official": "Time to pay your protection money, pal."
+     },
+     {
+      "line": "神室町で商売する限りはウチとの縁は切れねえよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "い、いやですよ！ケツモチなのに肝心な時に守ってくれないで……それでもまたみかじめ払えっていうんですか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "い、いやですよ！"
+     },
+     {
+      "line": "ケツモチなのに肝心な時に守ってくれないで……",
+      "literal": "You're supposed to be our protection, yet you don't guard us when it counts...",
+      "official": "It's not protection money if you don't show up to actually protect me when I need it!"
+     },
+     {
+      "line": "それでもまたみかじめ払えっていうんですか!?",
+      "literal": "And you're still telling me to pay protection money again!?",
+      "official": "And you have the gall to ask for MORE!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:103",
+    "word": "集金",
+    "reading": "しゅうきん",
+    "line": "みかじめの集金だ。",
+    "target": "集金",
+    "untaught": [
+     "ケツモチ",
+     "肝心"
+    ],
+    "taught_in": {
+     "ケツモチ": 100,
+     "肝心": 1
+    },
+    "key": "b1ed9761f87a"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "い、いやですよ！ケツモチなのに肝心な時に守ってくれないで……それでもまたみかじめ払えっていうんですか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "い、いやですよ！"
+     },
+     {
+      "line": "ケツモチなのに肝心な時に守ってくれないで……",
+      "literal": "You're supposed to be our protection, yet you don't guard us when it counts...",
+      "official": "It's not protection money if you don't show up to actually protect me when I need it!"
+     },
+     {
+      "line": "それでもまたみかじめ払えっていうんですか!?",
+      "literal": "And you're still telling me to pay protection money again!?",
+      "official": "And you have the gall to ask for MORE!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "肝心な時？　何のことだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "肝心な時？　何のことだよ。",
+      "literal": "\"When it counts\"? What are you talking about?",
+      "official": "When you need it? What are you talking about?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立華不動産のことですよ！連中が地上げに来た時、全然守ってくれなかったじゃないですか！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華不動産のことですよ！"
+     },
+     {
+      "line": "連中が地上げに来た時、"
+     },
+     {
+      "line": "全然守ってくれなかったじゃないですか！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:105",
+    "word": "肝心",
+    "reading": "かんじん",
+    "line": "肝心な時？　何のことだよ。",
+    "target": "肝心",
+    "untaught": [
+     "ケツモチ"
+    ],
+    "taught_in": {
+     "ケツモチ": 99
+    },
+    "key": "9d4e96344130"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#53",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？　あぁ、立華不動産か……まぁ、あれはちょっと、色々あってだな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？　あぁ、立華不動産か……"
+     },
+     {
+      "line": "まぁ、あれはちょっと、色々あってだな……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なにが色々あって、ですか……要するに立華不動産にビビって逃げたんでしょ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なにが色々あって、ですか……"
+     },
+     {
+      "line": "要するに立華不動産にビビって逃げたんでしょ？",
+      "literal": "In short, you got scared of Tachibana Real Estate and ran, didn't you?",
+      "official": "Complicated my ass! You got scared and ran away. What could be simpler?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だ、誰がビビっただと!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だ、誰がビビっただと!?",
+      "literal": "Wh-Who got scared!?",
+      "official": "S-Scared!? Who do you think--"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:106",
+    "word": "要する",
+    "reading": "ようする",
+    "line": "要するに立華不動産にビビって逃げたんでしょ？",
+    "target": "要する",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "4dee863ae1c0"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#55",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だ、誰がビビっただと!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だ、誰がビビっただと!?",
+      "literal": "Wh-Who got scared!?",
+      "official": "S-Scared!? Who do you think--"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おかげでこっちはしたくもない移転させられて……減った客足取り戻さなきゃいけないし、みかじめなんて払えませんよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おかげでこっちはしたくもない移転させられて……"
+     },
+     {
+      "line": "減った客足取り戻さなきゃいけないし、",
+      "literal": "I've got to win back the customers I've lost, and...",
+      "official": "Now I'm scrambling to get new customers to make up for all the ones I lost."
+     },
+     {
+      "line": "みかじめなんて払えませんよ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "てめえ、調子のってんじゃねえぞ、こらあ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "てめえ、調子のってんじゃねえぞ、こらあ!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:108",
+    "word": "客足",
+    "reading": "きゃくあし",
+    "line": "減った客足取り戻さなきゃいけないし、",
+    "target": "客足",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2e1b3d4189f3"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#66",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "この店は向こう３０年、ウチの組がケツ持つことになってんだ！シマ荒らす気なら戦争だぞ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この店は向こう３０年、"
+     },
+     {
+      "line": "ウチの組がケツ持つことになってんだ！",
+      "literal": "It's our family that's got this place's back!",
+      "official": "Our family's handled this cafe's protection for 30 years!"
+     },
+     {
+      "line": "シマ荒らす気なら戦争だぞ！",
+      "literal": "If you mean to muscle in on our turf, it's war!",
+      "official": "You try to swoop in on our turf, it'll mean war!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……どうやら、お前を黙らせねえとマスターとは話ができないらしいな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……どうやら、お前を黙らせねえと"
+     },
+     {
+      "line": "マスターとは話ができないらしいな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:109",
+    "word": "ケツ",
+    "reading": "けつ",
+    "line": "ウチの組がケツ持つことになってんだ！",
+    "target": "ケツ",
+    "untaught": [
+     "荒らす"
+    ],
+    "taught_in": {
+     "荒らす": 1
+    },
+    "key": "90f7ae2c5870"
+   },
+   {
+    "id": "2:110",
+    "word": "荒らす",
+    "reading": "あらす",
+    "line": "シマ荒らす気なら戦争だぞ！",
+    "target": "荒らす",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1129b21c18a4"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#68",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……どうやら、お前を黙らせねえとマスターとは話ができないらしいな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……どうやら、お前を黙らせねえと"
+     },
+     {
+      "line": "マスターとは話ができないらしいな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "うるせえ！　ぶっ殺してやる！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うるせえ！　ぶっ殺してやる！",
+      "literal": "Shut up! I'll kill you!",
+      "official": "Shut your mouth and try me. I'll kill you!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "こ、こんな若造に……　この俺が負けるなんて……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こ、こんな若造に……　この俺が負けるなんて……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:111",
+    "word": "打ち殺す",
+    "reading": "ぶちころす",
+    "line": "うるせえ！　ぶっ殺してやる！",
+    "target": "ぶっ殺してやる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "87a6dedd201b"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#70",
+  "context": [
+   {
+    "pos": -1,
+    "text": "こ、こんな若造に……　この俺が負けるなんて……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こ、こんな若造に……　この俺が負けるなんて……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さっさと失せろ……二度とこの店にツラみせんな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっさと失せろ……",
+      "literal": "Get lost, now...",
+      "official": "Now get lost,"
+     },
+     {
+      "line": "二度とこの店にツラみせんな。",
+      "literal": "Don't ever show your face at this shop again.",
+      "official": "don't show your face around this guy's shop again."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "く、くそっ……　覚えてやがれ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "く、くそっ……　覚えてやがれ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:112",
+    "word": "失せる",
+    "reading": "うせる",
+    "line": "さっさと失せろ……",
+    "target": "失せろ",
+    "untaught": [
+     "ツラ"
+    ],
+    "taught_in": {
+     "ツラ": 1
+    },
+    "key": "c4466f80ea16"
+   },
+   {
+    "id": "2:113",
+    "word": "ツラ",
+    "reading": "つら",
+    "line": "二度とこの店にツラみせんな。",
+    "target": "ツラ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b3cb12216086"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#73",
+  "context": [
+   {
+    "pos": -1,
+    "text": "さて……これでやっとアンタと話ができるな、マスター。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さて……"
+     },
+     {
+      "line": "これでやっとアンタと話ができるな、マスター。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "け、結局……　あいつのかわりにあんたがウチからみかじめ取るってことですか？勘弁してもらえません……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "け、結局……　あいつのかわりに",
+      "literal": "S-So in the end... in place of that guy...",
+      "official": "in the end you're just taking his place as the guy squeezing me for protection money?"
+     },
+     {
+      "line": "あんたがウチからみかじめ取るってことですか？"
+     },
+     {
+      "line": "勘弁してもらえません……？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だからそんなんじゃねえって……俺ぁカタギの人間だ。それよりちょっとだけ話をさせてくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だからそんなんじゃねえって……"
+     },
+     {
+      "line": "俺ぁカタギの人間だ。"
+     },
+     {
+      "line": "それよりちょっとだけ話をさせてくれ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:114",
+    "word": "結局",
+    "reading": "けっきょく",
+    "line": "け、結局……　あいつのかわりに",
+    "target": "結局",
+    "untaught": [
+     "さて",
+     "そんな"
+    ],
+    "taught_in": {
+     "さて": null,
+     "そんな": 1987
+    },
+    "key": "dc3c04e46b95"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#77",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華不動産のことだ。連中について、ちょっと調べていてな。なんでもいい、知ってることを教えてくれないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華不動産のことだ。"
+     },
+     {
+      "line": "連中について、ちょっと調べていてな。"
+     },
+     {
+      "line": "なんでもいい、知ってることを教えてくれないか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "知ってることって言われても、ねぇ……私はもうあんな連中、関わりたくないんだよ。おっかなくって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "知ってることって言われても、ねぇ……"
+     },
+     {
+      "line": "私はもうあんな連中、関わりたくないんだよ。"
+     },
+     {
+      "line": "おっかなくって……",
+      "literal": "They're so scary...",
+      "official": "They're terrifying."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうおっかねんだ？あんた、立華不動産に何された？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうおっかねんだ？"
+     },
+     {
+      "line": "あんた、立華不動産に何された？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:1303",
+    "word": "あんな",
+    "reading": "あんな",
+    "line": "私はもうあんな連中、関わりたくないんだよ。",
+    "target": "あんな",
+    "untaught": [
+     "おっかなく",
+     "おっかね"
+    ],
+    "taught_in": {
+     "おっかなく": 1,
+     "おっかね": 1
+    },
+    "key": "93c406a21fdf"
+   },
+   {
+    "id": "2:116",
+    "word": "おっかない",
+    "reading": "おっかない",
+    "line": "おっかなくって……",
+    "target": "おっかなく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d12a58a2f375"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#81",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どういうことだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういうことだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "親の居場所に娘の学校……店の仕入れ先に顧客情報も何もかも。敵に回したら何されるかわからない……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "親の居場所に娘の学校……",
+      "literal": "My parents' whereabouts, my daughter's school...",
+      "official": "My parents' home address, my daughter's school..."
+     },
+     {
+      "line": "店の仕入れ先に顧客情報も何もかも。",
+      "literal": "The shop's suppliers, its customer records—everything.",
+      "official": "Where I source all the cafe's supplies, who all my customers are."
+     },
+     {
+      "line": "敵に回したら何されるかわからない……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あれでカタギだって言うんだから、ヤクザよりタチ悪いよ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あれでカタギだって言うんだから、"
+     },
+     {
+      "line": "ヤクザよりタチ悪いよ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:117",
+    "word": "親",
+    "reading": "おや",
+    "line": "親の居場所に娘の学校……",
+    "target": "親",
+    "untaught": [
+     "タチ悪い",
+     "仕入れ先",
+     "顧客情報"
+    ],
+    "taught_in": {
+     "タチ悪い": null,
+     "仕入れ先": 132,
+     "顧客情報": 133
+    },
+    "key": "848315c2d557"
+   },
+   {
+    "id": "2:247",
+    "word": "仕入れ先",
+    "reading": "しいれさき",
+    "line": "店の仕入れ先に顧客情報も何もかも。",
+    "target": "仕入れ先",
+    "untaught": [
+     "タチ悪い"
+    ],
+    "taught_in": {
+     "タチ悪い": null
+    },
+    "key": "ac7fba89f39f"
+   },
+   {
+    "id": "2:248",
+    "word": "顧客情報",
+    "reading": "こきゃくじょうほう",
+    "line": "店の仕入れ先に顧客情報も何もかも。",
+    "target": "顧客情報",
+    "untaught": [
+     "タチ悪い"
+    ],
+    "taught_in": {
+     "タチ悪い": null
+    },
+    "key": "9d72554994b3"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#86",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どこだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どこだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ウチが元々入ってたビルだよ。七福通りの「白亜ビル」。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチが元々入ってたビルだよ。",
+      "literal": "It's the building my place was originally in.",
+      "official": "The place my cafe was in."
+     },
+     {
+      "line": "七福通りの「白亜ビル」。",
+      "literal": "The \"Hakua Building\" on Shichifuku Street.",
+      "official": "The Hakua Building on Shichifuku Street."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほとんどの店が立ち退いてガラ空きになってるけど１軒だけ、絶対出て行かないって頑固な店があったんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほとんどの店が立ち退いてガラ空きになってるけど",
+      "literal": "Most of the shops have moved out and it's nearly empty, but...",
+      "official": "They've driven most of the tenants out, so the place is practically empty,"
+     },
+     {
+      "line": "１軒だけ、絶対出て行かないって"
+     },
+     {
+      "line": "頑固な店があったんだよ。",
+      "literal": "There was one stubborn holdout of a shop.",
+      "official": "there was one stubborn guy who said the only way he was leaving was in a casket."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:118",
+    "word": "元々",
+    "reading": "もともと",
+    "line": "ウチが元々入ってたビルだよ。",
+    "target": "元々",
+    "untaught": [
+     "ガラ空き",
+     "白亜",
+     "頑固"
+    ],
+    "taught_in": {
+     "ガラ空き": 2,
+     "白亜": 1,
+     "頑固": 3
+    },
+    "key": "bd41a966d970"
+   },
+   {
+    "id": "2:119",
+    "word": "白亜",
+    "reading": "はくあ",
+    "line": "七福通りの「白亜ビル」。",
+    "target": "白亜",
+    "untaught": [
+     "ガラ空き",
+     "頑固"
+    ],
+    "taught_in": {
+     "ガラ空き": 1,
+     "頑固": 2
+    },
+    "key": "bcafe0a6b376"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#87",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ウチが元々入ってたビルだよ。七福通りの「白亜ビル」。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチが元々入ってたビルだよ。",
+      "literal": "It's the building my place was originally in.",
+      "official": "The place my cafe was in."
+     },
+     {
+      "line": "七福通りの「白亜ビル」。",
+      "literal": "The \"Hakua Building\" on Shichifuku Street.",
+      "official": "The Hakua Building on Shichifuku Street."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ほとんどの店が立ち退いてガラ空きになってるけど１軒だけ、絶対出て行かないって頑固な店があったんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほとんどの店が立ち退いてガラ空きになってるけど",
+      "literal": "Most of the shops have moved out and it's nearly empty, but...",
+      "official": "They've driven most of the tenants out, so the place is practically empty,"
+     },
+     {
+      "line": "１軒だけ、絶対出て行かないって"
+     },
+     {
+      "line": "頑固な店があったんだよ。",
+      "literal": "There was one stubborn holdout of a shop.",
+      "official": "there was one stubborn guy who said the only way he was leaving was in a casket."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "頑固な店？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "頑固な店？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:120",
+    "word": "ガラ空き",
+    "reading": "がらあき",
+    "line": "ほとんどの店が立ち退いてガラ空きになってるけど",
+    "target": "ガラ空き",
+    "untaught": [
+     "頑固"
+    ],
+    "taught_in": {
+     "頑固": 1
+    },
+    "key": "c2890caf0d41"
+   },
+   {
+    "id": "2:121",
+    "word": "頑固",
+    "reading": "がんこ",
+    "line": "頑固な店があったんだよ。",
+    "target": "頑固",
+    "untaught": [],
+    "taught_in": {},
+    "key": "63b4e56e84b1"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#89",
+  "context": [
+   {
+    "pos": -1,
+    "text": "頑固な店？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "頑固な店？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そう。どれだけいい条件を提示されても、決してうんと言わなかった店があったんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そう。どれだけいい条件を提示されても、",
+      "literal": "That's right. No matter how good the terms he was offered...",
+      "official": "They were making him all kinds of sweet deals, but he turned down every last one."
+     },
+     {
+      "line": "決してうんと言わなかった店があったんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もし、その店が今もあるなら、立華不動産はそこを立ち退かせようとしてるはずだよ。行けば連中に出くわすんじゃないかな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もし、その店が今もあるなら、立華不動産は"
+     },
+     {
+      "line": "そこを立ち退かせようとしてるはずだよ。"
+     },
+     {
+      "line": "行けば連中に出くわすんじゃないかな。",
+      "literal": "If you go there, you'll probably run into those guys.",
+      "official": "If he's still there now, Tachibana's boys will be, too. Go have a look if you really want to get mixed up with them."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:122",
+    "word": "提示",
+    "reading": "ていじ",
+    "line": "そう。どれだけいい条件を提示されても、",
+    "target": "提示",
+    "untaught": [
+     "出くわす"
+    ],
+    "taught_in": {
+     "出くわす": 1
+    },
+    "key": "91c8f4c44546"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#90",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そう。どれだけいい条件を提示されても、決してうんと言わなかった店があったんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そう。どれだけいい条件を提示されても、",
+      "literal": "That's right. No matter how good the terms he was offered...",
+      "official": "They were making him all kinds of sweet deals, but he turned down every last one."
+     },
+     {
+      "line": "決してうんと言わなかった店があったんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もし、その店が今もあるなら、立華不動産はそこを立ち退かせようとしてるはずだよ。行けば連中に出くわすんじゃないかな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もし、その店が今もあるなら、立華不動産は"
+     },
+     {
+      "line": "そこを立ち退かせようとしてるはずだよ。"
+     },
+     {
+      "line": "行けば連中に出くわすんじゃないかな。",
+      "literal": "If you go there, you'll probably run into those guys.",
+      "official": "If he's still there now, Tachibana's boys will be, too. Go have a look if you really want to get mixed up with them."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほど……　わかった。助かったよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど……　わかった。助かったよ。",
+      "literal": "I see... Understood. You've been a big help.",
+      "official": "All right, thanks. I appreciate it."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:123",
+    "word": "出くわす",
+    "reading": "でくわす",
+    "line": "行けば連中に出くわすんじゃないかな。",
+    "target": "出くわす",
+    "untaught": [
+     "助かっ"
+    ],
+    "taught_in": {
+     "助かっ": 1
+    },
+    "key": "782e5bc96cb8"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#91",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もし、その店が今もあるなら、立華不動産はそこを立ち退かせようとしてるはずだよ。行けば連中に出くわすんじゃないかな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もし、その店が今もあるなら、立華不動産は"
+     },
+     {
+      "line": "そこを立ち退かせようとしてるはずだよ。"
+     },
+     {
+      "line": "行けば連中に出くわすんじゃないかな。",
+      "literal": "If you go there, you'll probably run into those guys.",
+      "official": "If he's still there now, Tachibana's boys will be, too. Go have a look if you really want to get mixed up with them."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なるほど……　わかった。助かったよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど……　わかった。助かったよ。",
+      "literal": "I see... Understood. You've been a big help.",
+      "official": "All right, thanks. I appreciate it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "七福通りの白亜ビル……そこを立華不動産が地上げしているらしい。とりあえず行ってみるか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（七福通りの白亜ビル……"
+     },
+     {
+      "line": "そこを立華不動産が地上げしているらしい。"
+     },
+     {
+      "line": "とりあえず行ってみるか）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:124",
+    "word": "助かる",
+    "reading": "たすかる",
+    "line": "なるほど……　わかった。助かったよ。",
+    "target": "助かった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d5a043a88439"
+   }
+  ]
+ },
+ {
+  "box": "013311b9#94",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ここが白亜ビルだな。立華不動産が地上げをしているらしいが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ここが白亜ビルだな。"
+     },
+     {
+      "line": "立華不動産が地上げをしているらしいが……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これが立華不動産の地上げの痕か……？ひでえもんだ……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（これが立華不動産の地上げの痕か……？"
+     },
+     {
+      "line": "ひでえもんだ……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「スナック　なませ」……この店以外はもう全部立華不動産に追い出されたってことらしい",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（「スナック　なませ」……",
+      "literal": "\"Snack Namase\"...",
+      "official": "\"Namase Bar\"..."
+     },
+     {
+      "line": "この店以外はもう全部立華不動産に"
+     },
+     {
+      "line": "追い出されたってことらしい）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:1308",
+    "word": "痕",
+    "reading": "あと",
+    "line": "これが立華不動産の地上げの痕か……？",
+    "target": "痕",
+    "untaught": [
+     "なませ",
+     "スナック"
+    ],
+    "taught_in": {
+     "なませ": 127,
+     "スナック": 126
+    },
+    "key": "29682d481c7d"
+   }
+  ]
+ }
+]

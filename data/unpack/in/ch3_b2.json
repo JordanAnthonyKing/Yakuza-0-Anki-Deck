@@ -1,0 +1,1854 @@
+[
+ {
+  "box": "010221fc#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ、俺もさっき知ったわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、俺もさっき知ったわ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ご存知でしたか。……何だってこんな急に！ノリコちゃんがいなくなったら、売上に相当響きますよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ご存知でしたか。……何だってこんな急に！"
+     },
+     {
+      "line": "ノリコちゃんがいなくなったら、"
+     },
+     {
+      "line": "売上に相当響きますよ！",
+      "literal": "That'll hit our sales hard!",
+      "official": "Losing her will have a serious effect on our numbers!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "分かっとる。せやけどオーナー様のご決定や。どうしようもあらへん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かっとる。せやけどオーナー様のご決定や。",
+      "literal": "I know. But it's the owner's decision.",
+      "official": "Tell me about it. But it's the owner's call."
+     },
+     {
+      "line": "どうしようもあらへん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:38",
+    "word": "響く",
+    "reading": "ひびく",
+    "line": "売上に相当響きますよ！",
+    "target": "響きます",
+    "untaught": [
+     "どうしよう"
+    ],
+    "taught_in": {
+     "どうしよう": null
+    },
+    "key": "7f481e974db3"
+   }
+  ]
+ },
+ {
+  "box": "010221fc#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ご存知でしたか。……何だってこんな急に！ノリコちゃんがいなくなったら、売上に相当響きますよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ご存知でしたか。……何だってこんな急に！"
+     },
+     {
+      "line": "ノリコちゃんがいなくなったら、"
+     },
+     {
+      "line": "売上に相当響きますよ！",
+      "literal": "That'll hit our sales hard!",
+      "official": "Losing her will have a serious effect on our numbers!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "分かっとる。せやけどオーナー様のご決定や。どうしようもあらへん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かっとる。せやけどオーナー様のご決定や。",
+      "literal": "I know. But it's the owner's decision.",
+      "official": "Tell me about it. But it's the owner's call."
+     },
+     {
+      "line": "どうしようもあらへん。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうだったんですか。でもこれからどうすれば……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだったんですか。"
+     },
+     {
+      "line": "でもこれからどうすれば……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:39",
+    "word": "決定",
+    "reading": "けってい",
+    "line": "分かっとる。せやけどオーナー様のご決定や。",
+    "target": "決定",
+    "untaught": [
+     "どうしよう"
+    ],
+    "taught_in": {
+     "どうしよう": null
+    },
+    "key": "3302c1bfe55e"
+   }
+  ]
+ },
+ {
+  "box": "010221fc#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうだったんですか。でもこれからどうすれば……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうだったんですか。"
+     },
+     {
+      "line": "でもこれからどうすれば……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……ったく、落ち込んどる暇もあらへんなぁ。最近、他所でイケとるホステスいうたら誰や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ったく、落ち込んどる暇もあらへんなぁ。",
+      "literal": "...Jeez, I don't even have time to feel down.",
+      "official": "Please. We ain't got time to mope about it."
+     },
+     {
+      "line": "最近、他所でイケとるホステスいうたら誰や？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "他所ですか？他所の子でしたら、そうですね……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "他所ですか？"
+     },
+     {
+      "line": "他所の子でしたら、そうですね……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:40",
+    "word": "落ち込む",
+    "reading": "おちこむ",
+    "line": "……ったく、落ち込んどる暇もあらへんなぁ。",
+    "target": "落ち込んどる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2657106f5c3a"
+   }
+  ]
+ },
+ {
+  "box": "010221fc#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "他所ですか？他所の子でしたら、そうですね……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "他所ですか？"
+     },
+     {
+      "line": "他所の子でしたら、そうですね……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オデッセイのノゾミちゃんがダントツでしょうね。オデッセイ自体がウチのライバルみたいなものですし。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オデッセイのノゾミちゃんがダントツでしょうね。",
+      "literal": "Nozomi-chan from Odyssey is far and away the best, I'd say.",
+      "official": "Nozomi-chan from Odyssey is the clear winner."
+     },
+     {
+      "line": "オデッセイ自体がウチのライバルみたいなもの",
+      "literal": "Odyssey itself is practically our rival",
+      "official": "She's a big part of why they're our strongest rival."
+     },
+     {
+      "line": "ですし。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうか。……じゃ、一丁行ってくるかのう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうか。……じゃ、一丁行ってくるかのう。",
+      "literal": "I see. ...Well then, guess I'll go give it a shot.",
+      "official": "Yeah? Then I guess I'm headed out."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:41",
+    "word": "ダントツ",
+    "reading": "だんトツ",
+    "line": "オデッセイのノゾミちゃんがダントツでしょうね。",
+    "target": "ダントツ",
+    "untaught": [
+     "ライバル"
+    ],
+    "taught_in": {
+     "ライバル": 1
+    },
+    "key": "b491f38eec8a"
+   },
+   {
+    "id": "3:42",
+    "word": "ライバル",
+    "reading": "ライバル",
+    "line": "オデッセイ自体がウチのライバルみたいなもの",
+    "target": "ライバル",
+    "untaught": [],
+    "taught_in": {},
+    "key": "07d293f10363"
+   }
+  ]
+ },
+ {
+  "box": "010221fc#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "オデッセイのノゾミちゃんがダントツでしょうね。オデッセイ自体がウチのライバルみたいなものですし。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オデッセイのノゾミちゃんがダントツでしょうね。",
+      "literal": "Nozomi-chan from Odyssey is far and away the best, I'd say.",
+      "official": "Nozomi-chan from Odyssey is the clear winner."
+     },
+     {
+      "line": "オデッセイ自体がウチのライバルみたいなもの",
+      "literal": "Odyssey itself is practically our rival",
+      "official": "She's a big part of why they're our strongest rival."
+     },
+     {
+      "line": "ですし。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうか。……じゃ、一丁行ってくるかのう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうか。……じゃ、一丁行ってくるかのう。",
+      "literal": "I see. ...Well then, guess I'll go give it a shot.",
+      "official": "Yeah? Then I guess I'm headed out."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの支配人、どちらへ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの支配人、どちらへ!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:43",
+    "word": "丁",
+    "reading": "ちょう",
+    "line": "そうか。……じゃ、一丁行ってくるかのう。",
+    "target": "丁",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8c1c09778fef"
+   }
+  ]
+ },
+ {
+  "box": "010221fc#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あの支配人、どちらへ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの支配人、どちらへ!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "決まっとるやろ。ノゾミをウチに引き抜く。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "決まっとるやろ。ノゾミをウチに引き抜く。",
+      "literal": "Isn't it obvious? I'm poaching Nozomi over to our place.",
+      "official": "You gotta ask? I'm poachin' Nozomi over to our team."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "え……　ライバル店のナンバー１を引き抜くって、さすがにマズくないですか!?そもそもそんなことどうやって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え……　ライバル店のナンバー１を引き抜くって、"
+     },
+     {
+      "line": "さすがにマズくないですか!?"
+     },
+     {
+      "line": "そもそもそんなことどうやって……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:44",
+    "word": "引き抜く",
+    "reading": "ひきぬく",
+    "line": "決まっとるやろ。ノゾミをウチに引き抜く。",
+    "target": "引き抜く",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1772
+    },
+    "key": "67ca7173f261"
+   }
+  ]
+ },
+ {
+  "box": "010221fc#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え……　ライバル店のナンバー１を引き抜くって、さすがにマズくないですか!?そもそもそんなことどうやって……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え……　ライバル店のナンバー１を引き抜くって、"
+     },
+     {
+      "line": "さすがにマズくないですか!?"
+     },
+     {
+      "line": "そもそもそんなことどうやって……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "夜の世界は弱肉強食。ここでコケたらウチはあっちゅう間に崩れるで。やらなしゃあないんや。店の方は任せたで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "夜の世界は弱肉強食。"
+     },
+     {
+      "line": "ここでコケたらウチはあっちゅう間に崩れるで。",
+      "literal": "If we stumble here, our place'll crumble in no time.",
+      "official": "We trip, and the Grand'll come crumblin' down in days."
+     },
+     {
+      "line": "やらなしゃあないんや。店の方は任せたで。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "分かりました……　どうか、お気をつけて！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "分かりました……　どうか、お気をつけて！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:45",
+    "word": "崩れる",
+    "reading": "くずれる",
+    "line": "ここでコケたらウチはあっちゅう間に崩れるで。",
+    "target": "崩れる",
+    "untaught": [
+     "しゃあない",
+     "そんな"
+    ],
+    "taught_in": {
+     "しゃあない": null,
+     "そんな": 1771
+    },
+    "key": "8f29643b55f4"
+   }
+  ]
+ },
+ {
+  "box": "01022200#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "……こんくらい聞けば仕込みは十分やろ。さ、オデッセイに乗り込んでノゾミの引き抜きといくか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……こんくらい聞けば仕込みは十分やろ。",
+      "literal": "...After hearing this much, my groundwork should be enough.",
+      "official": "(That should be enough info to give me some leverage.)"
+     },
+     {
+      "line": "さ、オデッセイに乗り込んで",
+      "literal": "Alright, time to storm into Odyssey and",
+      "official": "Now to storm the gates and poach Nozomi from Odyssey."
+     },
+     {
+      "line": "ノゾミの引き抜きといくか）",
+      "literal": "go headhunt Nozomi.",
+      "official": "Now to storm the gates and poach Nozomi from Odyssey."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「オデッセイ」は招福町やったな……とにかく行ってみるとしよか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（「オデッセイ」は招福町やったな……",
+      "literal": "Odyssey was in Shofukucho, right...",
+      "official": "Odyssey's in Shofukucho."
+     },
+     {
+      "line": "とにかく行ってみるとしよか）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:46",
+    "word": "乗り込む",
+    "reading": "のりこむ",
+    "line": "さ、オデッセイに乗り込んで",
+    "target": "乗り込んで",
+    "untaught": [
+     "ノゾミ",
+     "仕込み",
+     "十分",
+     "引き抜き",
+     "招福"
+    ],
+    "taught_in": {
+     "ノゾミ": null,
+     "仕込み": 99,
+     "十分": 46,
+     "引き抜き": 1,
+     "招福": 2
+    },
+    "key": "e09349f1c7b6"
+   },
+   {
+    "id": "3:47",
+    "word": "引き抜き",
+    "reading": "ひきぬき",
+    "line": "ノゾミの引き抜きといくか",
+    "target": "引き抜き",
+    "untaught": [
+     "仕込み",
+     "十分",
+     "招福"
+    ],
+    "taught_in": {
+     "仕込み": 98,
+     "十分": 45,
+     "招福": 1
+    },
+    "key": "55a9e96c58c3"
+   },
+   {
+    "id": "3:146",
+    "word": "仕込み",
+    "reading": "しこみ",
+    "line": "……こんくらい聞けば仕込みは十分やろ。",
+    "target": "仕込み",
+    "untaught": [
+     "ノゾミ"
+    ],
+    "taught_in": {
+     "ノゾミ": null
+    },
+    "key": "e17875a9ae87"
+   }
+  ]
+ },
+ {
+  "box": "01022200#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……こんくらい聞けば仕込みは十分やろ。さ、オデッセイに乗り込んでノゾミの引き抜きといくか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……こんくらい聞けば仕込みは十分やろ。",
+      "literal": "...After hearing this much, my groundwork should be enough.",
+      "official": "(That should be enough info to give me some leverage.)"
+     },
+     {
+      "line": "さ、オデッセイに乗り込んで",
+      "literal": "Alright, time to storm into Odyssey and",
+      "official": "Now to storm the gates and poach Nozomi from Odyssey."
+     },
+     {
+      "line": "ノゾミの引き抜きといくか）",
+      "literal": "go headhunt Nozomi.",
+      "official": "Now to storm the gates and poach Nozomi from Odyssey."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「オデッセイ」は招福町やったな……とにかく行ってみるとしよか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（「オデッセイ」は招福町やったな……",
+      "literal": "Odyssey was in Shofukucho, right...",
+      "official": "Odyssey's in Shofukucho."
+     },
+     {
+      "line": "とにかく行ってみるとしよか）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:48",
+    "word": "招福",
+    "reading": "しょうふく",
+    "line": "「オデッセイ」は招福町やったな……",
+    "target": "招福",
+    "untaught": [
+     "ノゾミ",
+     "仕込み",
+     "十分"
+    ],
+    "taught_in": {
+     "ノゾミ": null,
+     "仕込み": 97,
+     "十分": 44
+    },
+    "key": "e272868b1f41"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ノゾミはどこにおるやろか……まずは店内の様子を観察しよか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ノゾミはどこにおるやろか……"
+     },
+     {
+      "line": "まずは店内の様子を観察しよか）",
+      "literal": "First, let's observe what's going on inside the club.",
+      "official": "Better scope things out first."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マウスを使用し店内を見回すことができます。気になるところをボタンで観察してみましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マウスを使用し店内を見回すことができます。",
+      "literal": "You can use the mouse to look around the club.",
+      "official": "Look around the club interior."
+     },
+     {
+      "line": "気になるところをボタンで観察してみましょう。",
+      "literal": "Use the button to observe anything that catches your interest.",
+      "official": "Look around the club interior, then press the button to observe areas of interest."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "５０過ぎたオッサンが２人。スーツは上物、腕時計もイタリア製の高級品や。金融系か不動産系で間違いない",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（５０過ぎたオッサンが２人。",
+      "literal": "Two old guys over fifty.",
+      "official": "A pair of 50-something guys."
+     },
+     {
+      "line": "スーツは上物、腕時計もイタリア製の高級品や。",
+      "literal": "The suits are top-quality, and the watches are high-end Italian ones too.",
+      "official": "Designer suits, watches look Italian."
+     },
+     {
+      "line": "金融系か不動産系で間違いない）",
+      "literal": "No doubt they're in finance or real estate.",
+      "official": "Gotta be in finance, maybe real estate."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:49",
+    "word": "観察",
+    "reading": "かんさつ",
+    "line": "気になるところをボタンで観察してみましょう。",
+    "target": "観察",
+    "untaught": [
+     "ノゾミ",
+     "マウス",
+     "上物",
+     "店内",
+     "見回す",
+     "金融",
+     "高級品"
+    ],
+    "taught_in": {
+     "ノゾミ": null,
+     "マウス": 133,
+     "上物": 135,
+     "店内": 98,
+     "見回す": 134,
+     "金融": 1,
+     "高級品": 136
+    },
+    "key": "2a36f0519998"
+   },
+   {
+    "id": "3:183",
+    "word": "マウス",
+    "reading": "マウス",
+    "line": "マウスを使用し店内を見回すことができます。",
+    "target": "マウス",
+    "untaught": [
+     "ノゾミ",
+     "上物",
+     "高級品"
+    ],
+    "taught_in": {
+     "ノゾミ": null,
+     "上物": 2,
+     "高級品": 3
+    },
+    "key": "1fbcb4666089"
+   },
+   {
+    "id": "3:184",
+    "word": "見回す",
+    "reading": "みまわす",
+    "line": "マウスを使用し店内を見回すことができます。",
+    "target": "見回す",
+    "untaught": [
+     "ノゾミ",
+     "上物",
+     "高級品"
+    ],
+    "taught_in": {
+     "ノゾミ": null,
+     "上物": 1,
+     "高級品": 2
+    },
+    "key": "b5627502cb88"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "マウスを使用し店内を見回すことができます。気になるところをボタンで観察してみましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マウスを使用し店内を見回すことができます。",
+      "literal": "You can use the mouse to look around the club.",
+      "official": "Look around the club interior."
+     },
+     {
+      "line": "気になるところをボタンで観察してみましょう。",
+      "literal": "Use the button to observe anything that catches your interest.",
+      "official": "Look around the club interior, then press the button to observe areas of interest."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "５０過ぎたオッサンが２人。スーツは上物、腕時計もイタリア製の高級品や。金融系か不動産系で間違いない",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（５０過ぎたオッサンが２人。",
+      "literal": "Two old guys over fifty.",
+      "official": "A pair of 50-something guys."
+     },
+     {
+      "line": "スーツは上物、腕時計もイタリア製の高級品や。",
+      "literal": "The suits are top-quality, and the watches are high-end Italian ones too.",
+      "official": "Designer suits, watches look Italian."
+     },
+     {
+      "line": "金融系か不動産系で間違いない）",
+      "literal": "No doubt they're in finance or real estate.",
+      "official": "Gotta be in finance, maybe real estate."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの感じは接待とちゃうな。ボトルも入れとるし、かなりの常連や",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あの感じは接待とちゃうな。",
+      "literal": "From the look of it, that's not a business entertaining thing.",
+      "official": "Doesn't look like one's tryin' to impress the other"
+     },
+     {
+      "line": "ボトルも入れとるし、かなりの常連や）",
+      "literal": "He's even got a bottle kept here; he's quite the regular.",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:51",
+    "word": "金融",
+    "reading": "きんゆう",
+    "line": "金融系か不動産系で間違いない",
+    "target": "金融",
+    "untaught": [
+     "ボトル",
+     "マウス",
+     "上物",
+     "店内",
+     "接待",
+     "見回す",
+     "高級品"
+    ],
+    "taught_in": {
+     "ボトル": 2,
+     "マウス": 132,
+     "上物": 134,
+     "店内": 97,
+     "接待": 1,
+     "見回す": 133,
+     "高級品": 135
+    },
+    "key": "682e9b792bbf"
+   },
+   {
+    "id": "3:185",
+    "word": "上物",
+    "reading": "じょうもの",
+    "line": "スーツは上物、腕時計もイタリア製の高級品や。",
+    "target": "上物",
+    "untaught": [],
+    "taught_in": {},
+    "key": "998b1bdc1287"
+   },
+   {
+    "id": "3:186",
+    "word": "高級品",
+    "reading": "こうきゅうひん",
+    "line": "スーツは上物、腕時計もイタリア製の高級品や。",
+    "target": "高級品",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c81b66268057"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "５０過ぎたオッサンが２人。スーツは上物、腕時計もイタリア製の高級品や。金融系か不動産系で間違いない",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（５０過ぎたオッサンが２人。",
+      "literal": "Two old guys over fifty.",
+      "official": "A pair of 50-something guys."
+     },
+     {
+      "line": "スーツは上物、腕時計もイタリア製の高級品や。",
+      "literal": "The suits are top-quality, and the watches are high-end Italian ones too.",
+      "official": "Designer suits, watches look Italian."
+     },
+     {
+      "line": "金融系か不動産系で間違いない）",
+      "literal": "No doubt they're in finance or real estate.",
+      "official": "Gotta be in finance, maybe real estate."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの感じは接待とちゃうな。ボトルも入れとるし、かなりの常連や",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あの感じは接待とちゃうな。",
+      "literal": "From the look of it, that's not a business entertaining thing.",
+      "official": "Doesn't look like one's tryin' to impress the other"
+     },
+     {
+      "line": "ボトルも入れとるし、かなりの常連や）",
+      "literal": "He's even got a bottle kept here; he's quite the regular.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "熱心に口説いとるところからすると、相当な入れ込みようやな。ああいう客がおる店は強いで……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（熱心に口説いとるところからすると、",
+      "literal": "Judging by how eagerly they're hitting on the girls,",
+      "official": "(Judgin' from how hard they're talkin' those girls up,"
+     },
+     {
+      "line": "相当な入れ込みようやな。"
+     },
+     {
+      "line": "ああいう客がおる店は強いで……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:52",
+    "word": "接待",
+    "reading": "せったい",
+    "line": "あの感じは接待とちゃうな。",
+    "target": "接待",
+    "untaught": [
+     "ボトル",
+     "上物",
+     "口説い",
+     "熱心",
+     "高級品"
+    ],
+    "taught_in": {
+     "ボトル": 1,
+     "上物": 133,
+     "口説い": 136,
+     "熱心": 135,
+     "高級品": 134
+    },
+    "key": "6511c234225d"
+   },
+   {
+    "id": "3:1248",
+    "word": "ボトル",
+    "reading": "ボトル",
+    "line": "ボトルも入れとるし、かなりの常連や",
+    "target": "ボトル",
+    "untaught": [
+     "上物",
+     "口説い",
+     "熱心",
+     "高級品"
+    ],
+    "taught_in": {
+     "上物": 132,
+     "口説い": 135,
+     "熱心": 134,
+     "高級品": 133
+    },
+    "key": "d8931cedc2f6"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "派手な私服のオッサンと、プレイボーイ風の中年。それに安い服の若造が１人……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（派手な私服のオッサンと、プレイボーイ風の中年。",
+      "literal": "An old guy in flashy casual clothes, and a playboy-type middle-aged man.",
+      "official": "One old guy in flashy clothes, a middle-age playboy,"
+     },
+     {
+      "line": "それに安い服の若造が１人……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ありゃ芸能関係やな。番組ディレクターと俳優。若いのがＡＤっちゅうところか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ありゃ芸能関係やな。番組ディレクターと俳優。",
+      "literal": "Those guys must be in showbiz. A TV director and an actor.",
+      "official": "Gotta be entertainment biz. The director, the talent,"
+     },
+     {
+      "line": "若いのがＡＤっちゅうところか）",
+      "literal": "and the young one's probably an assistant director.",
+      "official": "and the young one's a PA or some pissboy job."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "客が３人に対して、ホステスが２人……どうにもバランスが悪いのう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（客が３人に対して、ホステスが２人……",
+      "literal": "Three customers to just two hostesses...",
+      "official": "Three customers and only two girls..."
+     },
+     {
+      "line": "どうにもバランスが悪いのう）",
+      "literal": "The balance is just off, huh.",
+      "official": "Feels off balance."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:53",
+    "word": "ＡＤ",
+    "reading": "エー・ディー",
+    "line": "若いのがＡＤっちゅうところか",
+    "target": "ＡＤ",
+    "untaught": [
+     "ディレクター",
+     "バランス",
+     "プレイボーイ",
+     "中年",
+     "私服",
+     "芸能"
+    ],
+    "taught_in": {
+     "ディレクター": 138,
+     "バランス": 2,
+     "プレイボーイ": null,
+     "中年": 136,
+     "私服": 135,
+     "芸能": 137
+    },
+    "key": "0f6ecc13c3e6"
+   },
+   {
+    "id": "3:191",
+    "word": "芸能",
+    "reading": "げいのう",
+    "line": "ありゃ芸能関係やな。番組ディレクターと俳優。",
+    "target": "芸能",
+    "untaught": [
+     "プレイボーイ"
+    ],
+    "taught_in": {
+     "プレイボーイ": null
+    },
+    "key": "ba5dabb38d5c"
+   },
+   {
+    "id": "3:192",
+    "word": "ディレクター",
+    "reading": "ディレクター",
+    "line": "ありゃ芸能関係やな。番組ディレクターと俳優。",
+    "target": "ディレクター",
+    "untaught": [
+     "プレイボーイ"
+    ],
+    "taught_in": {
+     "プレイボーイ": null
+    },
+    "key": "d6a7b3309c7d"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ありゃ芸能関係やな。番組ディレクターと俳優。若いのがＡＤっちゅうところか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ありゃ芸能関係やな。番組ディレクターと俳優。",
+      "literal": "Those guys must be in showbiz. A TV director and an actor.",
+      "official": "Gotta be entertainment biz. The director, the talent,"
+     },
+     {
+      "line": "若いのがＡＤっちゅうところか）",
+      "literal": "and the young one's probably an assistant director.",
+      "official": "and the young one's a PA or some pissboy job."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "客が３人に対して、ホステスが２人……どうにもバランスが悪いのう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（客が３人に対して、ホステスが２人……",
+      "literal": "Three customers to just two hostesses...",
+      "official": "Three customers and only two girls..."
+     },
+     {
+      "line": "どうにもバランスが悪いのう）",
+      "literal": "The balance is just off, huh.",
+      "official": "Feels off balance."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おや……？　あそこは空いとるな。確か満席っちゅう話やったが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（おや……？　あそこは空いとるな。"
+     },
+     {
+      "line": "確か満席っちゅう話やったが……）",
+      "literal": "I'm pretty sure they said it was a full house...",
+      "official": "Thought this place was booked solid."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:54",
+    "word": "対する",
+    "reading": "たいする",
+    "line": "客が３人に対して、ホステスが２人……",
+    "target": "対して",
+    "untaught": [
+     "ディレクター",
+     "バランス",
+     "満席",
+     "芸能"
+    ],
+    "taught_in": {
+     "ディレクター": 137,
+     "バランス": 1,
+     "満席": 2,
+     "芸能": 136
+    },
+    "key": "29f2078a8d9d"
+   },
+   {
+    "id": "3:55",
+    "word": "バランス",
+    "reading": "バランス",
+    "line": "どうにもバランスが悪いのう",
+    "target": "バランス",
+    "untaught": [
+     "ディレクター",
+     "満席",
+     "芸能"
+    ],
+    "taught_in": {
+     "ディレクター": 136,
+     "満席": 1,
+     "芸能": 135
+    },
+    "key": "d42caed8dbcd"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "客が３人に対して、ホステスが２人……どうにもバランスが悪いのう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（客が３人に対して、ホステスが２人……",
+      "literal": "Three customers to just two hostesses...",
+      "official": "Three customers and only two girls..."
+     },
+     {
+      "line": "どうにもバランスが悪いのう）",
+      "literal": "The balance is just off, huh.",
+      "official": "Feels off balance."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おや……？　あそこは空いとるな。確か満席っちゅう話やったが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（おや……？　あそこは空いとるな。"
+     },
+     {
+      "line": "確か満席っちゅう話やったが……）",
+      "literal": "I'm pretty sure they said it was a full house...",
+      "official": "Thought this place was booked solid."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "人気店っちゅう雰囲気を出すために、席に余裕があっても、わざと入り口で客を待たせとるのかも知れんな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（人気店っちゅう雰囲気を出すために、",
+      "literal": "To give off the vibe of a popular club,",
+      "official": "Could be they keep a queue at the entrance even when there's space to make it seem like demand's high."
+     },
+     {
+      "line": "席に余裕があっても、わざと入り口で",
+      "literal": "they deliberately keep people waiting at the entrance even when there are seats free,",
+      "official": "Could be they keep a queue at the entrance even when there's space to make it seem like demand's high."
+     },
+     {
+      "line": "客を待たせとるのかも知れんな……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:56",
+    "word": "満席",
+    "reading": "まんせき",
+    "line": "確か満席っちゅう話やったが……",
+    "target": "満席",
+    "untaught": [
+     "わざと",
+     "雰囲気"
+    ],
+    "taught_in": {
+     "わざと": 2,
+     "雰囲気": 1
+    },
+    "key": "1ac1dbc20f5f"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おや……？　あそこは空いとるな。確か満席っちゅう話やったが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（おや……？　あそこは空いとるな。"
+     },
+     {
+      "line": "確か満席っちゅう話やったが……）",
+      "literal": "I'm pretty sure they said it was a full house...",
+      "official": "Thought this place was booked solid."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "人気店っちゅう雰囲気を出すために、席に余裕があっても、わざと入り口で客を待たせとるのかも知れんな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（人気店っちゅう雰囲気を出すために、",
+      "literal": "To give off the vibe of a popular club,",
+      "official": "Could be they keep a queue at the entrance even when there's space to make it seem like demand's high."
+     },
+     {
+      "line": "席に余裕があっても、わざと入り口で",
+      "literal": "they deliberately keep people waiting at the entrance even when there are seats free,",
+      "official": "Could be they keep a queue at the entrance even when there's space to make it seem like demand's high."
+     },
+     {
+      "line": "客を待たせとるのかも知れんな……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ホステスがどの子も微妙に古いのう。“ザ・女子大生”っちゅう感じで、良く言えば王道、悪く言えばひと昔前の流行や",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……ホステスがどの子も微妙に古いのう。",
+      "literal": "...Every one of these hostesses is a little dated, huh.",
+      "official": "The hostesses feel oddly old-fashioned."
+     },
+     {
+      "line": "“ザ・女子大生”っちゅう感じで、"
+     },
+     {
+      "line": "良く言えば王道、悪く言えばひと昔前の流行や）",
+      "literal": "Put nicely, it's the classic style; put badly, it's a trend from a decade ago.",
+      "official": "Maybe it's a classic look, but I say it's straight up dated."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:57",
+    "word": "雰囲気",
+    "reading": "ふんいき",
+    "line": "人気店っちゅう雰囲気を出すために、",
+    "target": "雰囲気",
+    "untaught": [
+     "ひと昔前",
+     "わざと",
+     "微妙",
+     "流行",
+     "王道"
+    ],
+    "taught_in": {
+     "ひと昔前": 136,
+     "わざと": 1,
+     "微妙": 2,
+     "流行": 137,
+     "王道": 135
+    },
+    "key": "eaf9a39654f2"
+   },
+   {
+    "id": "3:58",
+    "word": "わざと",
+    "reading": "わざと",
+    "line": "席に余裕があっても、わざと入り口で",
+    "target": "わざと",
+    "untaught": [
+     "ひと昔前",
+     "微妙",
+     "流行",
+     "王道"
+    ],
+    "taught_in": {
+     "ひと昔前": 135,
+     "微妙": 1,
+     "流行": 136,
+     "王道": 134
+    },
+    "key": "23d3e0a743e5"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "人気店っちゅう雰囲気を出すために、席に余裕があっても、わざと入り口で客を待たせとるのかも知れんな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（人気店っちゅう雰囲気を出すために、",
+      "literal": "To give off the vibe of a popular club,",
+      "official": "Could be they keep a queue at the entrance even when there's space to make it seem like demand's high."
+     },
+     {
+      "line": "席に余裕があっても、わざと入り口で",
+      "literal": "they deliberately keep people waiting at the entrance even when there are seats free,",
+      "official": "Could be they keep a queue at the entrance even when there's space to make it seem like demand's high."
+     },
+     {
+      "line": "客を待たせとるのかも知れんな……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……ホステスがどの子も微妙に古いのう。“ザ・女子大生”っちゅう感じで、良く言えば王道、悪く言えばひと昔前の流行や",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……ホステスがどの子も微妙に古いのう。",
+      "literal": "...Every one of these hostesses is a little dated, huh.",
+      "official": "The hostesses feel oddly old-fashioned."
+     },
+     {
+      "line": "“ザ・女子大生”っちゅう感じで、"
+     },
+     {
+      "line": "良く言えば王道、悪く言えばひと昔前の流行や）",
+      "literal": "Put nicely, it's the classic style; put badly, it's a trend from a decade ago.",
+      "official": "Maybe it's a classic look, but I say it's straight up dated."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "同年代の男にはあまりウケへんやろうが、歳の離れたオッサンには、案外そないな方が安定してウケるもんや",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（同年代の男にはあまりウケへんやろうが、",
+      "literal": "It probably doesn't go over well with guys their own age, but",
+      "official": "Guys their own age probably don't get anything from it,"
+     },
+     {
+      "line": "歳の離れたオッサンには、",
+      "literal": "with old guys a lot older than them,",
+      "official": "but I bet it makes the old boys club feel right at home."
+     },
+     {
+      "line": "案外そないな方が安定してウケるもんや）",
+      "literal": "Surprisingly, that kind of thing tends to be a reliable hit.",
+      "official": "I bet it makes the old boys club feel right at home."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:59",
+    "word": "微妙",
+    "reading": "びみょう",
+    "line": "……ホステスがどの子も微妙に古いのう。",
+    "target": "微妙",
+    "untaught": [
+     "そない",
+     "ひと昔前",
+     "同年代",
+     "安定",
+     "案外",
+     "流行",
+     "王道",
+     "離れ"
+    ],
+    "taught_in": {
+     "そない": 8,
+     "ひと昔前": 134,
+     "同年代": 1,
+     "安定": 137,
+     "案外": 136,
+     "流行": 135,
+     "王道": 133,
+     "離れ": 2
+    },
+    "key": "19f1302dd5df"
+   },
+   {
+    "id": "3:193",
+    "word": "王道",
+    "reading": "おうどう",
+    "line": "良く言えば王道、悪く言えばひと昔前の流行や",
+    "target": "王道",
+    "untaught": [
+     "安定",
+     "案外"
+    ],
+    "taught_in": {
+     "安定": 4,
+     "案外": 3
+    },
+    "key": "16a337d4eba5"
+   },
+   {
+    "id": "3:194",
+    "word": "ひと昔前",
+    "reading": "ひとむかしまえ",
+    "line": "良く言えば王道、悪く言えばひと昔前の流行や",
+    "target": "ひと昔前",
+    "untaught": [
+     "安定",
+     "案外"
+    ],
+    "taught_in": {
+     "安定": 3,
+     "案外": 2
+    },
+    "key": "4c1f6616376b"
+   },
+   {
+    "id": "3:195",
+    "word": "流行",
+    "reading": "りゅうこう",
+    "line": "良く言えば王道、悪く言えばひと昔前の流行や",
+    "target": "流行",
+    "untaught": [
+     "安定",
+     "案外"
+    ],
+    "taught_in": {
+     "安定": 2,
+     "案外": 1
+    },
+    "key": "eccd2c76344a"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ホステスがどの子も微妙に古いのう。“ザ・女子大生”っちゅう感じで、良く言えば王道、悪く言えばひと昔前の流行や",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……ホステスがどの子も微妙に古いのう。",
+      "literal": "...Every one of these hostesses is a little dated, huh.",
+      "official": "The hostesses feel oddly old-fashioned."
+     },
+     {
+      "line": "“ザ・女子大生”っちゅう感じで、"
+     },
+     {
+      "line": "良く言えば王道、悪く言えばひと昔前の流行や）",
+      "literal": "Put nicely, it's the classic style; put badly, it's a trend from a decade ago.",
+      "official": "Maybe it's a classic look, but I say it's straight up dated."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "同年代の男にはあまりウケへんやろうが、歳の離れたオッサンには、案外そないな方が安定してウケるもんや",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（同年代の男にはあまりウケへんやろうが、",
+      "literal": "It probably doesn't go over well with guys their own age, but",
+      "official": "Guys their own age probably don't get anything from it,"
+     },
+     {
+      "line": "歳の離れたオッサンには、",
+      "literal": "with old guys a lot older than them,",
+      "official": "but I bet it makes the old boys club feel right at home."
+     },
+     {
+      "line": "案外そないな方が安定してウケるもんや）",
+      "literal": "Surprisingly, that kind of thing tends to be a reliable hit.",
+      "official": "I bet it makes the old boys club feel right at home."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "みんながみんな、似たようなところを見ると、店側の方針なんやろな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（みんながみんな、似たようなところを見ると、"
+     },
+     {
+      "line": "店側の方針なんやろな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:60",
+    "word": "同年代",
+    "reading": "どうねんだい",
+    "line": "同年代の男にはあまりウケへんやろうが、",
+    "target": "同年代",
+    "untaught": [
+     "そない",
+     "ひと昔前",
+     "安定",
+     "案外",
+     "流行",
+     "王道",
+     "離れ"
+    ],
+    "taught_in": {
+     "そない": 7,
+     "ひと昔前": 133,
+     "安定": 136,
+     "案外": 135,
+     "流行": 134,
+     "王道": 132,
+     "離れ": 1
+    },
+    "key": "85074b2a26cc"
+   },
+   {
+    "id": "3:61",
+    "word": "離れる",
+    "reading": "はなれる",
+    "line": "歳の離れたオッサンには、",
+    "target": "離れた",
+    "untaught": [
+     "そない",
+     "ひと昔前",
+     "安定",
+     "案外",
+     "流行",
+     "王道"
+    ],
+    "taught_in": {
+     "そない": 6,
+     "ひと昔前": 132,
+     "安定": 135,
+     "案外": 134,
+     "流行": 133,
+     "王道": 131
+    },
+    "key": "37a0d92fd280"
+   },
+   {
+    "id": "3:196",
+    "word": "案外",
+    "reading": "あんがい",
+    "line": "案外そないな方が安定してウケるもんや",
+    "target": "案外",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6e11d376eea7"
+   },
+   {
+    "id": "3:197",
+    "word": "安定",
+    "reading": "あんてい",
+    "line": "案外そないな方が安定してウケるもんや",
+    "target": "安定",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b12dd3d5a87b"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "な、なんやアイツは……!?性欲の権化みたいな男やな。オデッセイはあんなんにも人気あるんか……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（な、なんやアイツは……!?"
+     },
+     {
+      "line": "性欲の権化みたいな男やな。",
+      "literal": "That guy's like lust incarnate.",
+      "official": "Dude is like a lust machine!"
+     },
+     {
+      "line": "オデッセイはあんなんにも人気あるんか……？）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "失礼しま～す♪",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "失礼しま～す♪",
+      "literal": "Excuse meee♪",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "タカコで～す♪",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "タカコで～す♪"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:1249",
+    "word": "失礼",
+    "reading": "しつれい",
+    "line": "失礼しま～す♪",
+    "target": "失礼",
+    "untaught": [
+     "性欲",
+     "権化"
+    ],
+    "taught_in": {
+     "性欲": 135,
+     "権化": 136
+    },
+    "key": "cc894e0baf3f"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "タカコで～す♪",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "タカコで～す♪"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やっぱりそう簡単に一見の客にノゾミは来んか……まぁええ、この子から色々話聞かせてもらおか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（やっぱりそう簡単に一見の客にノゾミは来んか……",
+      "literal": "Figures Nozomi won't come to a first-time customer that easily...",
+      "official": "Figures they wouldn't waste Nozomi on a first-timer."
+     },
+     {
+      "line": "まぁええ、この子から色々話聞かせてもらおか）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おぉ～、こらえらいべっぴんさんが来たなぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おぉ～、こらえらいべっぴんさんが来たなぁ！",
+      "literal": "Whoa, what a real beauty they've sent over!",
+      "official": "Whoa, they sent me a ten and a half!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:62",
+    "word": "一見",
+    "reading": "いっけん",
+    "line": "やっぱりそう簡単に一見の客にノゾミは来んか……",
+    "target": "一見",
+    "untaught": [
+     "べっぴん",
+     "まぁ"
+    ],
+    "taught_in": {
+     "べっぴん": 1,
+     "まぁ": null
+    },
+    "key": "3d5a48edd0ff"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やっぱりそう簡単に一見の客にノゾミは来んか……まぁええ、この子から色々話聞かせてもらおか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（やっぱりそう簡単に一見の客にノゾミは来んか……",
+      "literal": "Figures Nozomi won't come to a first-time customer that easily...",
+      "official": "Figures they wouldn't waste Nozomi on a first-timer."
+     },
+     {
+      "line": "まぁええ、この子から色々話聞かせてもらおか）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おぉ～、こらえらいべっぴんさんが来たなぁ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おぉ～、こらえらいべっぴんさんが来たなぁ！",
+      "literal": "Whoa, what a real beauty they've sent over!",
+      "official": "Whoa, they sent me a ten and a half!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おおきに♪　飲み物、何呑まはります？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おおきに♪　飲み物、何呑まはります？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:63",
+    "word": "べっぴん",
+    "reading": "べっぴん",
+    "line": "おぉ～、こらえらいべっぴんさんが来たなぁ！",
+    "target": "べっぴん",
+    "untaught": [
+     "まぁ",
+     "ノゾミ"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "ノゾミ": null
+    },
+    "key": "d5faa8a47691"
+   }
+  ]
+ },
+ {
+  "box": "0102220e#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "タカコちゃんは何が趣味なん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "タカコちゃんは何が趣味なん？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ウチ？　ウチは最近スキーにハマってんねん。週末はいっつもスキー場行って滑ってますわ♪",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチ？　ウチは最近スキーにハマってんねん。",
+      "literal": "Me? Lately I've gotten really into skiing.",
+      "official": "Me? I'm super into skiing lately."
+     },
+     {
+      "line": "週末はいっつもスキー場行って滑ってますわ♪"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でね、新しいウェアがめっちゃ可愛いねん！誰か買うてくれへんかなぁ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でね、新しいウェアがめっちゃ可愛いねん！",
+      "literal": "And so, the new ski wear is super cute!",
+      "official": "I got my eye on this new snow suit that's MEGA cute!"
+     },
+     {
+      "line": "誰か買うてくれへんかなぁ……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "3:64",
+    "word": "ハマる",
+    "reading": "はまる",
+    "line": "ウチ？　ウチは最近スキーにハマってんねん。",
+    "target": "ハマってん",
+    "untaught": [
+     "めっちゃ",
+     "ウェア"
+    ],
+    "taught_in": {
+     "めっちゃ": 18,
+     "ウェア": 83
+    },
+    "key": "324986b62994"
+   }
+  ]
+ }
+]

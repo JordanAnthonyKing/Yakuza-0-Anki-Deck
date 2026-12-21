@@ -1,0 +1,328 @@
+[
+ {
+  "box": "013311ca#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……不動産乗っ取り？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……不動産乗っ取り？",
+      "literal": "...real estate takeover outfit?",
+      "official": "They take over real estate?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。……今、神室町は狭い土地に飲み屋やら風俗やら店がひしめき合って空きがねえ。しかもそのほとんどを東城会の極道たちが仕切ってる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。……今、神室町は狭い土地に飲み屋やら"
+     },
+     {
+      "line": "風俗やら店がひしめき合って空きがねえ。しかも",
+      "literal": "The sex trade and other shops are all crammed in cheek by jowl, so there's no vacant space. And what's more—",
+      "official": "Kamurocho's packed tight, end to end with little bars and night spots, right? And most of them are run by various Tojo Clan families, too."
+     },
+     {
+      "line": "そのほとんどを東城会の極道たちが仕切ってる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だが立華不動産は、その神室町の“鉄の壁”に……穴を開けることができるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが立華不動産は、その神室町の“鉄の壁”に……",
+      "literal": "But Tachibana Real Estate, against that “iron wall” of Kamurocho...",
+      "official": "But somehow, Tachibana Real Estate came along and started poking holes in that iron wall."
+     },
+     {
+      "line": "穴を開けることができるんだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:269",
+    "word": "風俗",
+    "reading": "ふうぞく",
+    "line": "風俗やら店がひしめき合って空きがねえ。しかも",
+    "target": "風俗",
+    "untaught": [
+     "穴"
+    ],
+    "taught_in": {
+     "穴": 1108
+    },
+    "key": "a326e5e9cb2c"
+   },
+   {
+    "id": "2:270",
+    "word": "ひしめき合う",
+    "reading": "ひしめきあう",
+    "line": "風俗やら店がひしめき合って空きがねえ。しかも",
+    "target": "ひしめき合って",
+    "untaught": [
+     "穴"
+    ],
+    "taught_in": {
+     "穴": 1107
+    },
+    "key": "1dce6b6e0b6a"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "金、脅迫、いやがらせ……ヤクザ顔負けのやり口で店潰しちゃ空きになった不動産を転売するって話だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "金、脅迫、いやがらせ……",
+      "literal": "Money, threats, harassment...",
+      "official": "Bribes, threats, harassment..."
+     },
+     {
+      "line": "ヤクザ顔負けのやり口で店潰しちゃ",
+      "literal": "Using tactics that'd put a real yakuza to shame, they crush the shops and—",
+      "official": "They're more yakuza than the yakuza. Whatever it takes to crush the business,"
+     },
+     {
+      "line": "空きになった不動産を転売するって話だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "たとえ東城会のケツモチとカチ合おうがおかまいなしにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たとえ東城会のケツモチとカチ合おうが",
+      "literal": "Even if it means butting heads with the Tojo Clan muscle backing a place—",
+      "official": "They'll even go toe to toe with Tojo Clan muscle protecting a place without batting an eye."
+     },
+     {
+      "line": "おかまいなしにな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今どきの不動産まわりは金のわしづかみ競争だ。得体のしれない連中が群がってる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今どきの不動産まわりは金のわしづかみ競争だ。",
+      "literal": "The real estate game these days is a race to grab cash by the fistful.",
+      "official": "Real estate right now is an insane cash war."
+     },
+     {
+      "line": "得体のしれない連中が群がってる。",
+      "literal": "Shady characters no one can make heads or tails of are swarming all over it.",
+      "official": "That means plenty of shady business gets attracted to the action."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:274",
+    "word": "たとえ",
+    "reading": "たとえ",
+    "line": "たとえ東城会のケツモチとカチ合おうが",
+    "target": "たとえ",
+    "untaught": [
+     "わしづかみ",
+     "得体",
+     "競争",
+     "群がっ"
+    ],
+    "taught_in": {
+     "わしづかみ": 1,
+     "得体": 3,
+     "競争": 2,
+     "群がっ": 4
+    },
+    "key": "86d8f3a2d818"
+   }
+  ]
+ },
+ {
+  "box": "013311ca#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "たとえ東城会のケツモチとカチ合おうがおかまいなしにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たとえ東城会のケツモチとカチ合おうが",
+      "literal": "Even if it means butting heads with the Tojo Clan muscle backing a place—",
+      "official": "They'll even go toe to toe with Tojo Clan muscle protecting a place without batting an eye."
+     },
+     {
+      "line": "おかまいなしにな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今どきの不動産まわりは金のわしづかみ競争だ。得体のしれない連中が群がってる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今どきの不動産まわりは金のわしづかみ競争だ。",
+      "literal": "The real estate game these days is a race to grab cash by the fistful.",
+      "official": "Real estate right now is an insane cash war."
+     },
+     {
+      "line": "得体のしれない連中が群がってる。",
+      "literal": "Shady characters no one can make heads or tails of are swarming all over it.",
+      "official": "That means plenty of shady business gets attracted to the action."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "けど、その中でも立華不動産は札付きだ。東城会本家も連中を排除しようと追ってるらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けど、その中でも立華不動産は札付きだ。",
+      "literal": "But even among them, Tachibana Real Estate is notorious.",
+      "official": "But Tachibana's playing on another level."
+     },
+     {
+      "line": "東城会本家も連中を排除しようと追ってるらしい。",
+      "literal": "Apparently even Tojo Clan HQ is after them, trying to root them out.",
+      "official": "Even Tojo HQ is trying to shut them down."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:276",
+    "word": "わしづかみ",
+    "reading": "わしづかみ",
+    "line": "今どきの不動産まわりは金のわしづかみ競争だ。",
+    "target": "わしづかみ",
+    "untaught": [
+     "得体",
+     "群がっ"
+    ],
+    "taught_in": {
+     "得体": 2,
+     "群がっ": 3
+    },
+    "key": "0ef039c0218f"
+   },
+   {
+    "id": "2:277",
+    "word": "競争",
+    "reading": "きょうそう",
+    "line": "今どきの不動産まわりは金のわしづかみ競争だ。",
+    "target": "競争",
+    "untaught": [
+     "得体",
+     "群がっ"
+    ],
+    "taught_in": {
+     "得体": 1,
+     "群がっ": 2
+    },
+    "key": "b1381d4c9dbb"
+   },
+   {
+    "id": "2:278",
+    "word": "得体",
+    "reading": "えたい",
+    "line": "得体のしれない連中が群がってる。",
+    "target": "得体",
+    "untaught": [],
+    "taught_in": {},
+    "key": "182a0dd7a4f4"
+   },
+   {
+    "id": "2:279",
+    "word": "群がる",
+    "reading": "むらがる",
+    "line": "得体のしれない連中が群がってる。",
+    "target": "群がってる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3cc5e8b6d86e"
+   }
+  ]
+ },
+ {
+  "box": "013311d9#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "２００万……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "２００万……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それとウチの社長から気持ちとしてプラス２００万。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それとウチの社長から気持ちとしてプラス２００万。",
+      "literal": "And on top of that, an extra two million as a token of goodwill from our president.",
+      "official": "Plus another two million as a gift from our president."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お子さんのミルク代にもう２００万かな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お子さんのミルク代にもう２００万かな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "2:283",
+    "word": "気持ち",
+    "reading": "きもち",
+    "line": "それとウチの社長から気持ちとしてプラス２００万。",
+    "target": "気持ち",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5257980436ba"
+   },
+   {
+    "id": "2:284",
+    "word": "プラス",
+    "reading": "プラス",
+    "line": "それとウチの社長から気持ちとしてプラス２００万。",
+    "target": "プラス",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1ccd6debef54"
+   }
+  ]
+ }
+]

@@ -1,0 +1,259 @@
+[
+ {
+  "box": "010222a1#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、ああ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ああ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "こんなに体を酷使されてるなんて……失礼ですが、お仕事は何をされてるんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こんなに体を酷使されてるなんて……",
+      "literal": "To think you've been working your body this hard...",
+      "official": "You've really done a number on yourself."
+     },
+     {
+      "line": "失礼ですが、お仕事は何をされてるんですか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "仕事……？　俺は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "仕事……？　俺は……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:299",
+    "word": "こんなに",
+    "reading": "こんなに",
+    "line": "こんなに体を酷使されてるなんて……",
+    "target": "こんなに",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8c2d28e8cfb3"
+   },
+   {
+    "id": "4:300",
+    "word": "酷使",
+    "reading": "こくし",
+    "line": "こんなに体を酷使されてるなんて……",
+    "target": "酷使",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3ac981e58b61"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "へ？　な、なんでそう思うんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へ？　な、なんでそう思うんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だって、証券会社の人って、朝から晩まで取引してる間ずっと立ちっぱなしなんでしょう？実はすごい肉体労働なんだって。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だって、証券会社の人って、朝から晩まで"
+     },
+     {
+      "line": "取引してる間ずっと立ちっぱなしなんでしょう？"
+     },
+     {
+      "line": "実はすごい肉体労働なんだって。",
+      "literal": "I hear it's actually really hard physical labor.",
+      "official": "That puts a huge strain on your muscles."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、あぁ～、せや！なんや、よう知ってるなぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、あぁ～、せや！"
+     },
+     {
+      "line": "なんや、よう知ってるなぁ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:303",
+    "word": "肉体労働",
+    "reading": "にくたいろうどう",
+    "line": "実はすごい肉体労働なんだって。",
+    "target": "肉体労働",
+    "untaught": [
+     "晩"
+    ],
+    "taught_in": {
+     "晩": null
+    },
+    "key": "422064361ccb"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "私、お客さんから仕事のこととか、街のこととか、聞くのが好きなんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私、お客さんから仕事のこととか、"
+     },
+     {
+      "line": "街のこととか、聞くのが好きなんです。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お客さんが普段どんな仕事をしてて、それで身体がこんな風に凝ってるんだなぁって、施術をしながら頭の中で想像したりするんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お客さんが普段どんな仕事をしてて、"
+     },
+     {
+      "line": "それで身体がこんな風に凝ってるんだなぁって、"
+     },
+     {
+      "line": "施術をしながら頭の中で想像したりするんです。",
+      "literal": "I picture it in my head while I'm giving the treatment.",
+      "official": "Hearing them talk about their work, I like to imagine them going about it,"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほう……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:307",
+    "word": "施術",
+    "reading": "せじゅつ",
+    "line": "施術をしながら頭の中で想像したりするんです。",
+    "target": "施術",
+    "untaught": [],
+    "taught_in": {},
+    "key": "628f1d5a22a2"
+   },
+   {
+    "id": "4:308",
+    "word": "想像",
+    "reading": "そうぞう",
+    "line": "施術をしながら頭の中で想像したりするんです。",
+    "target": "想像",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2f67e7702131"
+   }
+  ]
+ },
+ {
+  "box": "010222a1#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "でも、あんなに強く指圧してるのに、もみ返しが起こることが全然ないって、すっごく評判なんですよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、あんなに強く指圧してるのに、"
+     },
+     {
+      "line": "もみ返しが起こることが全然ないって、"
+     },
+     {
+      "line": "すっごく評判なんですよ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ゴッドハンドっちゅうやつか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ゴッドハンドっちゅうやつか……",
+      "literal": "So that's what they call a \"God Hand\"...",
+      "official": "Must be those God Hands."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうしてもお店に来られないって人のために、出張訪問まですることもありますし。いつもお客さんの健康を第一に考えてるんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうしてもお店に来られないって人のために、"
+     },
+     {
+      "line": "出張訪問まですることもありますし。"
+     },
+     {
+      "line": "いつもお客さんの健康を第一に考えてるんです。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:311",
+    "word": "ゴッドハンド",
+    "reading": "ゴッドハンド",
+    "line": "ゴッドハンドっちゅうやつか……",
+    "target": "ゴッドハンド",
+    "untaught": [
+     "もみ返し"
+    ],
+    "taught_in": {
+     "もみ返し": null
+    },
+    "key": "ebee06ac5fce"
+   }
+  ]
+ }
+]

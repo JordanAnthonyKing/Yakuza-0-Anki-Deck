@@ -1,0 +1,1496 @@
+[
+ {
+  "box": "0102226b#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前は「穴倉」行きっていう、その最悪のケースを踏んじまったはずなんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は「穴倉」行きっていう、",
+      "literal": "You got sent to \"the Hole,\"",
+      "official": "You got the hole."
+     },
+     {
+      "line": "その最悪のケースを踏んじまったはずなんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だが「穴倉」での拷問に１年間も耐え抜いたお前を、嶋野はあそこから出した……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが「穴倉」での拷問に１年間も耐え抜いたお前を、",
+      "literal": "But you, who endured a whole year of torture in the \"Hole\",",
+      "official": "But you toughed out a year of torture like a champ,"
+     },
+     {
+      "line": "嶋野はあそこから出した……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "耐えたお前のタフさも信じられねえけど、何より一度「穴倉」に落とした奴を、あの嶋野が救うとはなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "耐えたお前のタフさも信じられねえけど、",
+      "literal": "It's unbelievable how tough you were to endure it, but",
+      "official": "How you made it through that without cracking's a mystery,"
+     },
+     {
+      "line": "何より一度「穴倉」に落とした奴を、"
+     },
+     {
+      "line": "あの嶋野が救うとはなぁ。",
+      "literal": "that Shimano of all people would save you...",
+      "official": "but why he brought somebody back from the hole is even harder to figure out."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:241",
+    "word": "拷問",
+    "reading": "ごうもん",
+    "line": "だが「穴倉」での拷問に１年間も耐え抜いたお前を、",
+    "target": "拷問",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b71c9fec5a62"
+   },
+   {
+    "id": "4:242",
+    "word": "年間",
+    "reading": "ねんかん",
+    "line": "だが「穴倉」での拷問に１年間も耐え抜いたお前を、",
+    "target": "年間",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4c1034582ae4"
+   }
+  ]
+ },
+ {
+  "box": "0102226b#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前が東城会にいた時の兄弟分だっけ？そいつのためって言ってたよなあ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が東城会にいた時の兄弟分だっけ？"
+     },
+     {
+      "line": "そいつのためって言ってたよなあ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「１８人殺しの冴島大河」か……当時は大騒ぎになったもんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「１８人殺しの冴島大河」か……"
+     },
+     {
+      "line": "当時は大騒ぎになったもんだ。",
+      "literal": "It caused a huge uproar back then.",
+      "official": "It was huge at the time."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "東城会と敵対していた地元組織・上野誠和会の会合に単身襲撃……結果、相手組員１８人を射殺したんだからよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会と敵対していた地元組織・上野誠和会の",
+      "literal": "the Ueno Seiwa Clan, a local outfit that was hostile to the Tojo Clan,",
+      "official": "the Ueno Seiwa Clan who'd been making trouble for the Tojo Clan."
+     },
+     {
+      "line": "会合に単身襲撃……",
+      "literal": "He attacked their meeting all by himself...",
+      "official": "Solo raid on the Ueno Seiwa Clan"
+     },
+     {
+      "line": "結果、相手組員１８人を射殺したんだからよ。",
+      "literal": "And in the end, he shot eighteen of their members dead.",
+      "official": "Hard to believe he took out 18 men and walked away breathin'."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:243",
+    "word": "当時",
+    "reading": "とうじ",
+    "line": "当時は大騒ぎになったもんだ。",
+    "target": "当時",
+    "untaught": [
+     "会合",
+     "単身",
+     "地元",
+     "射殺",
+     "敵対",
+     "結果",
+     "襲撃"
+    ],
+    "taught_in": {
+     "会合": 4,
+     "単身": 5,
+     "地元": 3,
+     "射殺": 8,
+     "敵対": 2,
+     "結果": 7,
+     "襲撃": 6
+    },
+    "key": "e14bf9070187"
+   },
+   {
+    "id": "4:244",
+    "word": "大騒ぎ",
+    "reading": "おおさわぎ",
+    "line": "当時は大騒ぎになったもんだ。",
+    "target": "大騒ぎ",
+    "untaught": [
+     "会合",
+     "単身",
+     "地元",
+     "射殺",
+     "敵対",
+     "結果",
+     "襲撃"
+    ],
+    "taught_in": {
+     "会合": 3,
+     "単身": 4,
+     "地元": 2,
+     "射殺": 7,
+     "敵対": 1,
+     "結果": 6,
+     "襲撃": 5
+    },
+    "key": "8ee32395f3cf"
+   }
+  ]
+ },
+ {
+  "box": "0102226b#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「１８人殺しの冴島大河」か……当時は大騒ぎになったもんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「１８人殺しの冴島大河」か……"
+     },
+     {
+      "line": "当時は大騒ぎになったもんだ。",
+      "literal": "It caused a huge uproar back then.",
+      "official": "It was huge at the time."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "東城会と敵対していた地元組織・上野誠和会の会合に単身襲撃……結果、相手組員１８人を射殺したんだからよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会と敵対していた地元組織・上野誠和会の",
+      "literal": "the Ueno Seiwa Clan, a local outfit that was hostile to the Tojo Clan,",
+      "official": "the Ueno Seiwa Clan who'd been making trouble for the Tojo Clan."
+     },
+     {
+      "line": "会合に単身襲撃……",
+      "literal": "He attacked their meeting all by himself...",
+      "official": "Solo raid on the Ueno Seiwa Clan"
+     },
+     {
+      "line": "結果、相手組員１８人を射殺したんだからよ。",
+      "literal": "And in the end, he shot eighteen of their members dead.",
+      "official": "Hard to believe he took out 18 men and walked away breathin'."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "東城会の生ける伝説……こっちでも随分話題になった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の生ける伝説……",
+      "literal": "The living legend of the Tojo Clan...",
+      "official": "The guy's a living Tojo Clan legend."
+     },
+     {
+      "line": "こっちでも随分話題になった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:245",
+    "word": "敵対",
+    "reading": "てきたい",
+    "line": "東城会と敵対していた地元組織・上野誠和会の",
+    "target": "敵対",
+    "untaught": [
+     "会合",
+     "単身",
+     "射殺",
+     "結果",
+     "襲撃"
+    ],
+    "taught_in": {
+     "会合": 2,
+     "単身": 3,
+     "射殺": 6,
+     "結果": 5,
+     "襲撃": 4
+    },
+    "key": "f57ce376493d"
+   },
+   {
+    "id": "4:246",
+    "word": "地元",
+    "reading": "じもと",
+    "line": "東城会と敵対していた地元組織・上野誠和会の",
+    "target": "地元",
+    "untaught": [
+     "会合",
+     "単身",
+     "射殺",
+     "結果",
+     "襲撃"
+    ],
+    "taught_in": {
+     "会合": 1,
+     "単身": 2,
+     "射殺": 5,
+     "結果": 4,
+     "襲撃": 3
+    },
+    "key": "8b71021cfc80"
+   },
+   {
+    "id": "4:247",
+    "word": "会合",
+    "reading": "かいごう",
+    "line": "会合に単身襲撃……",
+    "target": "会合",
+    "untaught": [
+     "射殺",
+     "結果"
+    ],
+    "taught_in": {
+     "射殺": 4,
+     "結果": 3
+    },
+    "key": "48bb3372f28a"
+   },
+   {
+    "id": "4:248",
+    "word": "単身",
+    "reading": "たんしん",
+    "line": "会合に単身襲撃……",
+    "target": "単身",
+    "untaught": [
+     "射殺",
+     "結果"
+    ],
+    "taught_in": {
+     "射殺": 3,
+     "結果": 2
+    },
+    "key": "02e9f802fd5e"
+   },
+   {
+    "id": "4:249",
+    "word": "襲撃",
+    "reading": "しゅうげき",
+    "line": "会合に単身襲撃……",
+    "target": "襲撃",
+    "untaught": [
+     "射殺",
+     "結果"
+    ],
+    "taught_in": {
+     "射殺": 2,
+     "結果": 1
+    },
+    "key": "bd36d0ec108a"
+   },
+   {
+    "id": "4:250",
+    "word": "結果",
+    "reading": "けっか",
+    "line": "結果、相手組員１８人を射殺したんだからよ。",
+    "target": "結果",
+    "untaught": [],
+    "taught_in": {},
+    "key": "43ed6779de6a"
+   },
+   {
+    "id": "4:251",
+    "word": "射殺",
+    "reading": "しゃさつ",
+    "line": "結果、相手組員１８人を射殺したんだからよ。",
+    "target": "射殺",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c25cc5d33845"
+   }
+  ]
+ },
+ {
+  "box": "0102226b#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "東城会の生ける伝説……こっちでも随分話題になった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の生ける伝説……",
+      "literal": "The living legend of the Tojo Clan...",
+      "official": "The guy's a living Tojo Clan legend."
+     },
+     {
+      "line": "こっちでも随分話題になった。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "けどその冴島も今やムショん中。１８人も殺ったんだ。あとは死刑判決を待つだけだろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "けどその冴島も今やムショん中。"
+     },
+     {
+      "line": "１８人も殺ったんだ。"
+     },
+     {
+      "line": "あとは死刑判決を待つだけだろ。",
+      "literal": "All that's left is to wait for the death sentence.",
+      "official": "All that's left for him is to wait for the axe to fall on his death sentence."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なのにお前はそいつのために東城会への復帰を望んでいる。そこが分かんねんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なのにお前はそいつのために"
+     },
+     {
+      "line": "東城会への復帰を望んでいる。",
+      "literal": "...you want to get back into the Tojo Clan.",
+      "official": "Meanwhile, you're here working to get back in the Tojo Clan for his sake."
+     },
+     {
+      "line": "そこが分かんねんだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:252",
+    "word": "死刑判決",
+    "reading": "しけいはんけつ",
+    "line": "あとは死刑判決を待つだけだろ。",
+    "target": "死刑判決",
+    "untaught": [],
+    "taught_in": {},
+    "key": "993f4244d954"
+   }
+  ]
+ },
+ {
+  "box": "0102226b#53",
+  "context": [
+   {
+    "pos": -1,
+    "text": "売春……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "売春……",
+      "literal": "Prostitution...",
+      "official": "Prostitution?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マキムラはそこらの女子大生やら、若い女を捕まえては稼がせて、そのアガリを吸い上げてる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マキムラはそこらの女子大生やら、"
+     },
+     {
+      "line": "若い女を捕まえては稼がせて、"
+     },
+     {
+      "line": "そのアガリを吸い上げてる。",
+      "literal": "and siphons off the profits.",
+      "official": "then takes all the profits."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その上組織から逃げ出そうもんなら、見せしめに赤ん坊の産めねえ体にされるってよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その上組織から逃げ出そうもんなら、",
+      "literal": "And on top of that, if any of them try to run away from the organization,",
+      "official": "Word is, any girls who try to get out of the ring get beat so bad they'll never have kids, to serve as an example."
+     },
+     {
+      "line": "見せしめに赤ん坊の産めねえ体にされるってよ。",
+      "literal": "Word is, they get messed up so they can never have babies, as an example to the others.",
+      "official": "Word is, any girls who try to get out of the ring get beat so bad they'll never have kids, to serve as an example."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:254",
+    "word": "アガリ",
+    "reading": "あがり",
+    "line": "そのアガリを吸い上げてる。",
+    "target": "アガリ",
+    "untaught": [
+     "産め",
+     "見せしめ"
+    ],
+    "taught_in": {
+     "産め": 3,
+     "見せしめ": 2
+    },
+    "key": "f250cd226099"
+   },
+   {
+    "id": "4:255",
+    "word": "吸い上げる",
+    "reading": "すいあげる",
+    "line": "そのアガリを吸い上げてる。",
+    "target": "吸い上げてる",
+    "untaught": [
+     "産め",
+     "見せしめ"
+    ],
+    "taught_in": {
+     "産め": 2,
+     "見せしめ": 1
+    },
+    "key": "a75e777f98b1"
+   }
+  ]
+ },
+ {
+  "box": "0102226b#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "テレクラでマキムラの息のかかった女を探す、ちゅうことか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "テレクラでマキムラの息のかかった女を探す、"
+     },
+     {
+      "line": "ちゅうことか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "仕事の期限は２日だ。それまでに標的（マト）を仕留めろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "仕事の期限は２日だ。"
+     },
+     {
+      "line": "それまでに標的（マト）を仕留めろ。",
+      "literal": "Take out the target before then.",
+      "official": "Have the issue resolved by then."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もしそれを超えた場合……今度はお前が狙われる立場になる。いいな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もしそれを超えた場合……",
+      "literal": "If it goes over that...",
+      "official": null
+     },
+     {
+      "line": "今度はお前が狙われる立場になる。いいな？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:258",
+    "word": "マト",
+    "reading": "まと",
+    "line": "それまでに標的（マト）を仕留めろ。",
+    "target": "標的（マト）",
+    "untaught": [
+     "息のかかっ"
+    ],
+    "taught_in": {
+     "息のかかっ": null
+    },
+    "key": "82b46bcab499"
+   },
+   {
+    "id": "4:259",
+    "word": "仕留める",
+    "reading": "しとめる",
+    "line": "それまでに標的（マト）を仕留めろ。",
+    "target": "仕留めろ",
+    "untaught": [
+     "息のかかっ"
+    ],
+    "taught_in": {
+     "息のかかっ": null
+    },
+    "key": "81a5543405d4"
+   }
+  ]
+ },
+ {
+  "box": "01022274#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ちょうど今なー、子供がお昼寝したとこやねん。ほんでな、暇やから電話してみたんよー。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょうど今なー、子供がお昼寝したとこやねん。",
+      "literal": "Right now, see, my kid just went down for a nap.",
+      "official": "The baby finally went down for his nap."
+     },
+     {
+      "line": "ほんでな、暇やから電話してみたんよー。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "子持ちの主婦か……　ハズレや。ま、そない簡単にいくはずもないか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（子持ちの主婦か……　ハズレや。",
+      "literal": "A housewife with a kid... That's a miss.",
+      "official": "(Housewife with a kid? That's off the mark.)"
+     },
+     {
+      "line": "ま、そない簡単にいくはずもないか）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "こら、長期戦を覚悟しとくか……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（こら、長期戦を覚悟しとくか……！）",
+      "literal": "(Guess I'd better brace myself for a long haul...!)",
+      "official": "(This is gonna take a while...!)"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:260",
+    "word": "子持ち",
+    "reading": "こもち",
+    "line": "子持ちの主婦か……　ハズレや。",
+    "target": "子持ち",
+    "untaught": [
+     "ちょうど今",
+     "ま"
+    ],
+    "taught_in": {
+     "ちょうど今": null,
+     "ま": null
+    },
+    "key": "6360897543d4"
+   },
+   {
+    "id": "4:261",
+    "word": "主婦",
+    "reading": "しゅふ",
+    "line": "子持ちの主婦か……　ハズレや。",
+    "target": "主婦",
+    "untaught": [
+     "ちょうど今",
+     "ま"
+    ],
+    "taught_in": {
+     "ちょうど今": null,
+     "ま": null
+    },
+    "key": "431f2b29ecec"
+   },
+   {
+    "id": "4:262",
+    "word": "ハズレ",
+    "reading": "はずれ",
+    "line": "子持ちの主婦か……　ハズレや。",
+    "target": "ハズレ",
+    "untaught": [
+     "ちょうど今",
+     "ま"
+    ],
+    "taught_in": {
+     "ちょうど今": null,
+     "ま": null
+    },
+    "key": "91f1c867e5b4"
+   }
+  ]
+ },
+ {
+  "box": "01022279#52",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ゴローさんはどんな格好してんの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ゴローさんはどんな格好してんの？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "グラサンに黒のジャケット。髪は長髪を後ろで結んどる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "グラサンに黒のジャケット。",
+      "literal": "Sunglasses and a black jacket.",
+      "official": "Shades and a black jacket."
+     },
+     {
+      "line": "髪は長髪を後ろで結んどる。",
+      "literal": "My hair's long, tied back behind me.",
+      "official": "Hair's long, back in a ponytail."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "目立つからすぐわかると思うで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "目立つからすぐわかると思うで。",
+      "literal": "I stand out, so I think you'll spot me right away.",
+      "official": "I tend to stand out, so you won't have much trouble."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:266",
+    "word": "グラサン",
+    "reading": "ぐらさん",
+    "line": "グラサンに黒のジャケット。",
+    "target": "グラサン",
+    "untaught": [
+     "長髪"
+    ],
+    "taught_in": {
+     "長髪": 2
+    },
+    "key": "3b41a29ddd96"
+   },
+   {
+    "id": "4:267",
+    "word": "黒",
+    "reading": "くろ",
+    "line": "グラサンに黒のジャケット。",
+    "target": "黒",
+    "untaught": [
+     "長髪"
+    ],
+    "taught_in": {
+     "長髪": 1
+    },
+    "key": "5cbd9670459f"
+   },
+   {
+    "id": "4:268",
+    "word": "長髪",
+    "reading": "ちょうはつ",
+    "line": "髪は長髪を後ろで結んどる。",
+    "target": "長髪",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e266b358eac3"
+   },
+   {
+    "id": "4:269",
+    "word": "結ぶ",
+    "reading": "むすぶ",
+    "line": "髪は長髪を後ろで結んどる。",
+    "target": "結んどる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9c26c1e9c7ff"
+   }
+  ]
+ },
+ {
+  "box": "0102227a#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "…………ま、そう思われてもしゃあないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…………ま、そう思われてもしゃあないか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "っちゅーか、そういうお前こそ何なんや？俺の行く先にことごとく現れとるっちゅうことは、お前も同じ場所に用があるってことやろうが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "っちゅーか、そういうお前こそ何なんや？"
+     },
+     {
+      "line": "俺の行く先にことごとく現れとるっちゅうことは、",
+      "literal": "The fact that you've turned up at every single place I go means...",
+      "official": "The fact you been everywhere I have means you got business with all these establishments, too, don't it?"
+     },
+     {
+      "line": "お前も同じ場所に用があるってことやろうが。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ん～、俺の場合、１日３回じゃ足りないんだよね～。だからいつもこうして店をハシゴしてるっていうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん～、俺の場合、１日３回じゃ足りないんだよね～。"
+     },
+     {
+      "line": "だからいつもこうして店をハシゴしてるっていうか。",
+      "literal": "So I guess that's why I'm always hopping from shop to shop like this.",
+      "official": "so I wind up just going from spot to spot most days."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:270",
+    "word": "行く先",
+    "reading": "ゆくさき",
+    "line": "俺の行く先にことごとく現れとるっちゅうことは、",
+    "target": "行く先",
+    "untaught": [
+     "しゃあない"
+    ],
+    "taught_in": {
+     "しゃあない": null
+    },
+    "key": "2a1c88ee5f6b"
+   },
+   {
+    "id": "4:271",
+    "word": "ことごとく",
+    "reading": "ことごとく",
+    "line": "俺の行く先にことごとく現れとるっちゅうことは、",
+    "target": "ことごとく",
+    "untaught": [
+     "しゃあない"
+    ],
+    "taught_in": {
+     "しゃあない": null
+    },
+    "key": "8ce7530c0dc4"
+   }
+  ]
+ },
+ {
+  "box": "0102227a#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "街を歩きながら、可愛い子見つけるたびに、「あの子出てくれないかな～？」ってチェックしてるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "街を歩きながら、可愛い子見つけるたびに、"
+     },
+     {
+      "line": "「あの子出てくれないかな～？」って"
+     },
+     {
+      "line": "チェックしてるんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前、筋金入りのドスケベやな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前、筋金入りのドスケベやな……",
+      "literal": "You're a hardcore pervert, huh...",
+      "official": "Goddamn, you're one certifiable perv."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや、アンタも可愛い子見たら絶対そう思うから！俺が可愛い子見かけた場所を教えてあげるから、今度試しに行ってみなよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、アンタも可愛い子見たら絶対そう思うから！"
+     },
+     {
+      "line": "俺が可愛い子見かけた場所を教えてあげるから、"
+     },
+     {
+      "line": "今度試しに行ってみなよ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:272",
+    "word": "筋金入り",
+    "reading": "すじがねいり",
+    "line": "お前、筋金入りのドスケベやな……",
+    "target": "筋金入り",
+    "untaught": [
+     "たび"
+    ],
+    "taught_in": {
+     "たび": null
+    },
+    "key": "e65a7c6327ed"
+   },
+   {
+    "id": "4:273",
+    "word": "ドスケベ",
+    "reading": "どすけべ",
+    "line": "お前、筋金入りのドスケベやな……",
+    "target": "ドスケベ",
+    "untaught": [
+     "たび"
+    ],
+    "taught_in": {
+     "たび": null
+    },
+    "key": "98bc311dadcb"
+   }
+  ]
+ },
+ {
+  "box": "0102227b#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ゴローさんすごい！めっちゃイカス！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ゴローさんすごい！"
+     },
+     {
+      "line": "めっちゃイカス！",
+      "literal": "That was so cool!",
+      "official": "That was sweet!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ま、ざっとこんなモンや……　せやけど、男をダシにして金稼ぐのも程々にしときや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ま、ざっとこんなモンや……　せやけど、"
+     },
+     {
+      "line": "男をダシにして金稼ぐのも程々にしときや。",
+      "literal": "Don't overdo it with using men to make money.",
+      "official": "Still, you best keep the whole milkin' guys for freebies thing in check."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今はたまたま俺がおったけど、いつでも例のマキムラはんを呼べるとは限らんやろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今はたまたま俺がおったけど、",
+      "literal": "This time I just happened to be around, but",
+      "official": "I was here to step in this time,"
+     },
+     {
+      "line": "いつでも例のマキムラはんを呼べるとは限らんやろ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:274",
+    "word": "ダシにする",
+    "reading": "だしにする",
+    "line": "男をダシにして金稼ぐのも程々にしときや。",
+    "target": "ダシにして",
+    "untaught": [
+     "ざっと"
+    ],
+    "taught_in": {
+     "ざっと": null
+    },
+    "key": "ff3c96a03e82"
+   },
+   {
+    "id": "4:275",
+    "word": "程々",
+    "reading": "ほどほど",
+    "line": "男をダシにして金稼ぐのも程々にしときや。",
+    "target": "程々",
+    "untaught": [
+     "ざっと"
+    ],
+    "taught_in": {
+     "ざっと": null
+    },
+    "key": "d3410f367829"
+   }
+  ]
+ },
+ {
+  "box": "0102227b#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ディスコぉ？　あんだけ食った後で、よう踊る気ぃになるな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ディスコぉ？　あんだけ食った後で、"
+     },
+     {
+      "line": "よう踊る気ぃになるな。",
+      "literal": "...how you can even feel like dancing.",
+      "official": "I don't see how anybody could eat that much food and then feel like dancin'."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフ、実はさっき電話でＶＩＰルーム予約してん！ウチな、一度でええからＶＩＰルームに入ってみたいって思っててん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ、実はさっき電話でＶＩＰルーム予約してん！",
+      "literal": "Heh, actually I just booked the VIP room over the phone a minute ago!",
+      "official": "Haha, I actually just made a call and reserved us the VIP room!"
+     },
+     {
+      "line": "ウチな、一度でええからＶＩＰルームに"
+     },
+     {
+      "line": "入ってみたいって思っててん。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いつの間に予約しとったんや。ヒトの金や思うて、好き勝手してくれるのう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いつの間に予約しとったんや。"
+     },
+     {
+      "line": "ヒトの金や思うて、好き勝手してくれるのう……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:276",
+    "word": "ＶＩＰ",
+    "reading": "ブイ・アイ・ピー",
+    "line": "フフ、実はさっき電話でＶＩＰルーム予約してん！",
+    "target": "ＶＩＰ",
+    "untaught": [
+     "あん"
+    ],
+    "taught_in": {
+     "あん": null
+    },
+    "key": "aaed673701d9"
+   },
+   {
+    "id": "4:277",
+    "word": "ルーム",
+    "reading": "ルーム",
+    "line": "フフ、実はさっき電話でＶＩＰルーム予約してん！",
+    "target": "ルーム",
+    "untaught": [
+     "あん"
+    ],
+    "taught_in": {
+     "あん": null
+    },
+    "key": "993fcd3148f7"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺にさんざん奢らせた挙句、そろそろホテルに行く頃やっちゅう時に、ごっつい男呼んで俺をボコボコにしてくれたやんなぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺にさんざん奢らせた挙句、そろそろホテルに",
+      "literal": "After making me pay for you over and over, right when it was time to head to a hotel...",
+      "official": "You drag me all around town makin' me foot the bill, then when it comes time to hit a hotel,"
+     },
+     {
+      "line": "行く頃やっちゅう時に、ごっつい男呼んで"
+     },
+     {
+      "line": "俺をボコボコにしてくれたやんなぁ……",
+      "literal": "You had me beaten to a pulp, didn't you...",
+      "official": "ya call yer roided-up buddy to come beat the shit outta me!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アンタが悪いんやろ！　ウチ、見たんやで？アンタが呑みもんに睡眠薬混ぜてたの。そんな男についてくハズないやん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタが悪いんやろ！　ウチ、見たんやで？"
+     },
+     {
+      "line": "アンタが呑みもんに睡眠薬混ぜてたの。",
+      "literal": "You were slipping sleeping pills into my drink.",
+      "official": "Don't think I didn't see you put that pill in my drink."
+     },
+     {
+      "line": "そんな男についてくハズないやん！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんや、今日はこの前の男はおらんのか？おらんのやったら呼んでもかまへんで。そん代わりこっちも人連れてきとるからなぁ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんや、今日はこの前の男はおらんのか？"
+     },
+     {
+      "line": "おらんのやったら呼んでもかまへんで。"
+     },
+     {
+      "line": "そん代わりこっちも人連れてきとるからなぁ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:284",
+    "word": "睡眠薬",
+    "reading": "すいみんやく",
+    "line": "アンタが呑みもんに睡眠薬混ぜてたの。",
+    "target": "睡眠薬",
+    "untaught": [
+     "いやん",
+     "そんな"
+    ],
+    "taught_in": {
+     "いやん": null,
+     "そんな": 1308
+    },
+    "key": "160e5a0162c0"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああん？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんやワレ……自分もこのアマのお守りなんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやワレ……"
+     },
+     {
+      "line": "自分もこのアマのお守りなんか？",
+      "literal": "You one of this bitch's babysitters too?",
+      "official": "The hell're you? Another one a' this bitch's bodyguards?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ハッ、何勘違いしとるんや……俺はそない女のことなんて全然知らへんで？ただ、お前らが邪魔やから言うとるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッ、何勘違いしとるんや……",
+      "literal": "Hah, what are you getting the wrong idea about...",
+      "official": "Hah, you crazy?"
+     },
+     {
+      "line": "俺はそない女のことなんて全然知らへんで？"
+     },
+     {
+      "line": "ただ、お前らが邪魔やから言うとるんや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:286",
+    "word": "このアマ",
+    "reading": "このあま",
+    "line": "自分もこのアマのお守りなんか？",
+    "target": "このアマ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f035b4d6ab7e"
+   },
+   {
+    "id": "4:287",
+    "word": "お守り",
+    "reading": "おもり",
+    "line": "自分もこのアマのお守りなんか？",
+    "target": "お守り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b22ff44359a5"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アホぬかすのも大概にしとけや、このボケ……！そない踊りたいんやったら、踊らしたるわ。ただし、俺らのサンドバッグとしてな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アホぬかすのも大概にしとけや、このボケ……！",
+      "literal": "Quit spouting that stupid crap, you moron...!",
+      "official": null
+     },
+     {
+      "line": "そない踊りたいんやったら、踊らしたるわ。"
+     },
+     {
+      "line": "ただし、俺らのサンドバッグとしてな！",
+      "literal": "But as our punching bag!",
+      "official": "Hope ya like breakdancin', pal, 'cause you're gettin' broke!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ちょうどええ機会や……　さっき橋の上で見たブレイクダンスいうのを真似した動き、いっちょ試してみようやないか！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ちょうどええ機会や……　さっき橋の上で見た"
+     },
+     {
+      "line": "ブレイクダンスいうのを真似した動き、",
+      "literal": "Moves copied from that thing they call breakdancing...",
+      "official": "I was hopin' I'd get a chance to try out that breakdancin' shit I saw on the bridge."
+     },
+     {
+      "line": "いっちょ試してみようやないか！）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おう表出ろや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう表出ろや！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:291",
+    "word": "ブレイクダンス",
+    "reading": "ブレイクダンス",
+    "line": "ブレイクダンスいうのを真似した動き、",
+    "target": "ブレイクダンス",
+    "untaught": [
+     "ちょうど",
+     "踊らし"
+    ],
+    "taught_in": {
+     "ちょうど": null,
+     "踊らし": null
+    },
+    "key": "f403fbcee87d"
+   },
+   {
+    "id": "4:292",
+    "word": "真似",
+    "reading": "まね",
+    "line": "ブレイクダンスいうのを真似した動き、",
+    "target": "真似",
+    "untaught": [
+     "ちょうど",
+     "踊らし"
+    ],
+    "taught_in": {
+     "ちょうど": null,
+     "踊らし": null
+    },
+    "key": "3b5c45c1bc37"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやからみんな仕方なく、街で男捕まえてホテル泊まったりするけど、やっぱり危ないことの方が多いし……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやからみんな仕方なく、街で男捕まえて"
+     },
+     {
+      "line": "ホテル泊まったりするけど、"
+     },
+     {
+      "line": "やっぱり危ないことの方が多いし……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マキムラマコトっちゅうヤツは、そないな行き場のない子が、夜の街で妙なヤツに悪さされんように仕切ってるっちゅうことか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マキムラマコトっちゅうヤツは、"
+     },
+     {
+      "line": "そないな行き場のない子が、夜の街で妙なヤツに",
+      "literal": "Girls like that with nowhere to go, getting mixed up with some shady guy in the city at night...",
+      "official": "lookin' out for girls like you with no place else to go, keeping 'em safe on the streets at night?"
+     },
+     {
+      "line": "悪さされんように仕切ってるっちゅうことか。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやけど中には危ない客もおるやろが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど中には危ない客もおるやろが。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:293",
+    "word": "行き場",
+    "reading": "ゆきば",
+    "line": "そないな行き場のない子が、夜の街で妙なヤツに",
+    "target": "行き場",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d5f479053b7c"
+   },
+   {
+    "id": "4:294",
+    "word": "妙",
+    "reading": "みょう",
+    "line": "そないな行き場のない子が、夜の街で妙なヤツに",
+    "target": "妙",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3f787706bec6"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あん？　そういえば、さっきもそないなことを言うとったな。マキムラっちゅうんは、そない喧嘩が強いんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あん？　そういえば、さっきもそないなことを"
+     },
+     {
+      "line": "言うとったな。マキムラっちゅうんは、"
+     },
+     {
+      "line": "そない喧嘩が強いんか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "強いなんてもんやないって！筋肉モリモリで背ぇもめっちゃ高いし、たいていの人はカッコ見ただけで謝って逃げるわ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "強いなんてもんやないって！"
+     },
+     {
+      "line": "筋肉モリモリで背ぇもめっちゃ高いし、",
+      "literal": "He's super buff and really tall, too,",
+      "official": "He's tall as a tree, with muscles like a bear."
+     },
+     {
+      "line": "たいていの人はカッコ見ただけで謝って逃げるわ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほぉ……　そらごっついのう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほぉ……　そらごっついのう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:295",
+    "word": "筋肉",
+    "reading": "きんにく",
+    "line": "筋肉モリモリで背ぇもめっちゃ高いし、",
+    "target": "筋肉",
+    "untaught": [
+     "あん",
+     "カッコ",
+     "マキ",
+     "ムラ"
+    ],
+    "taught_in": {
+     "あん": null,
+     "カッコ": null,
+     "マキ": 1418,
+     "ムラ": null
+    },
+    "key": "697642f8e19f"
+   },
+   {
+    "id": "4:296",
+    "word": "モリモリ",
+    "reading": "もりもり",
+    "line": "筋肉モリモリで背ぇもめっちゃ高いし、",
+    "target": "モリモリ",
+    "untaught": [
+     "あん",
+     "カッコ",
+     "マキ",
+     "ムラ"
+    ],
+    "taught_in": {
+     "あん": null,
+     "カッコ": null,
+     "マキ": 1417,
+     "ムラ": null
+    },
+    "key": "c992daf5c14d"
+   }
+  ]
+ }
+]

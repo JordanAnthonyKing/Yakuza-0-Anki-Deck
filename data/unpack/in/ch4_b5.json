@@ -1,0 +1,2268 @@
+[
+ {
+  "box": "01022280#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほな１万くらいでおまかせするわ。あと、今日のええとこ、お造りにしてくれや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほな１万くらいでおまかせするわ。",
+      "literal": "Then I'll leave it up to you, for about 10,000 yen.",
+      "official": "Gimme 10G's worth of your finest."
+     },
+     {
+      "line": "あと、今日のええとこ、お造りにしてくれや。",
+      "literal": "And make the best of today's catch into sashimi for us.",
+      "official": "Oh, and some sashimi of today's best catch."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ、うにといくらは絶対入れてな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、うにといくらは絶対入れてな！",
+      "literal": "Oh, and make sure you put in sea urchin and salmon roe!",
+      "official": "Ooh, and make sure there's uni and ikura in there!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あいよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あいよ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:147",
+    "word": "うに",
+    "reading": "うに",
+    "line": "あ、うにといくらは絶対入れてな！",
+    "target": "うに",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e2e317057ee1"
+   }
+  ]
+ },
+ {
+  "box": "01022280#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "一応、仕事中やからなぁ。今はやめとこ。それよりアッコちゃんの話、聞かせてくれや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一応、仕事中やからなぁ。今はやめとこ。"
+     },
+     {
+      "line": "それよりアッコちゃんの話、聞かせてくれや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "大学生にしたらずいぶん慣れとるようやけど、こないな店、よう来るんか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大学生にしたらずいぶん慣れとるようやけど、"
+     },
+     {
+      "line": "こないな店、よう来るんか。",
+      "literal": "You come to places like this often?",
+      "official": "Come to places like this a lot?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まぁね～。最近は割と毎日。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁね～。最近は割と毎日。",
+      "literal": "Well, yeah. Lately, pretty much every day.",
+      "official": "I guess, yeah. Lately, I'd say once a day?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:148",
+    "word": "こない",
+    "reading": "こない",
+    "line": "こないな店、よう来るんか。",
+    "target": "こない",
+    "untaught": [
+     "まぁ",
+     "割と"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "割と": 1
+    },
+    "key": "9bce3be55006"
+   }
+  ]
+ },
+ {
+  "box": "01022280#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "大学生にしたらずいぶん慣れとるようやけど、こないな店、よう来るんか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大学生にしたらずいぶん慣れとるようやけど、"
+     },
+     {
+      "line": "こないな店、よう来るんか。",
+      "literal": "You come to places like this often?",
+      "official": "Come to places like this a lot?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まぁね～。最近は割と毎日。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁね～。最近は割と毎日。",
+      "literal": "Well, yeah. Lately, pretty much every day.",
+      "official": "I guess, yeah. Lately, I'd say once a day?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "毎日!?　なんや、そないノルマ厳しいんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "毎日!?　なんや、そないノルマ厳しいんか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:149",
+    "word": "割と",
+    "reading": "わりと",
+    "line": "まぁね～。最近は割と毎日。",
+    "target": "割と",
+    "untaught": [],
+    "taught_in": {},
+    "key": "475614d45e73"
+   }
+  ]
+ },
+ {
+  "box": "01022280#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ノルマ？　そんなんあるはずないやん。いつでも好きな時にやれるのがこのバイトのええとこやのに。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノルマ？　そんなんあるはずないやん。"
+     },
+     {
+      "line": "いつでも好きな時にやれるのが"
+     },
+     {
+      "line": "このバイトのええとこやのに。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いやいや、バイトっちゅうことは、つまり誰かから依頼されてやっとるわけやろ？その元締めが例の、マキムラはんやろが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやいや、バイトっちゅうことは、"
+     },
+     {
+      "line": "つまり誰かから依頼されてやっとるわけやろ？",
+      "literal": "In other words, you're doing it because someone asked you to, right?",
+      "official": "So somebody's askin' ya to do it."
+     },
+     {
+      "line": "その元締めが例の、マキムラはんやろが。",
+      "literal": "And the one running the whole thing is that Makimura-han, isn't it?",
+      "official": "I thought the guy runnin' the show was Makimura-han?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "聞いた話やと女子大生にテレクラで男捕まえさせて、その稼ぎをかっさらっとるらしいやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "聞いた話やと女子大生にテレクラで男捕まえさせて、"
+     },
+     {
+      "line": "その稼ぎをかっさらっとるらしいやないか。",
+      "literal": "And I hear he's been snatching up your earnings, hasn't he?",
+      "official": "then he sweeps in and grabs their take."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:151",
+    "word": "依頼",
+    "reading": "いらい",
+    "line": "つまり誰かから依頼されてやっとるわけやろ？",
+    "target": "依頼",
+    "untaught": [
+     "いやん",
+     "こや",
+     "そんな",
+     "マキ",
+     "ムラ",
+     "元締め",
+     "稼ぎ"
+    ],
+    "taught_in": {
+     "いやん": null,
+     "こや": null,
+     "そんな": 1432,
+     "マキ": 1552,
+     "ムラ": null,
+     "元締め": 1,
+     "稼ぎ": 2
+    },
+    "key": "46c3d81593f1"
+   },
+   {
+    "id": "4:152",
+    "word": "元締め",
+    "reading": "もとじめ",
+    "line": "その元締めが例の、マキムラはんやろが。",
+    "target": "元締め",
+    "untaught": [
+     "いやん",
+     "こや",
+     "そんな",
+     "稼ぎ"
+    ],
+    "taught_in": {
+     "いやん": null,
+     "こや": null,
+     "そんな": 1431,
+     "稼ぎ": 1
+    },
+    "key": "73516b90f839"
+   }
+  ]
+ },
+ {
+  "box": "01022280#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いやいや、バイトっちゅうことは、つまり誰かから依頼されてやっとるわけやろ？その元締めが例の、マキムラはんやろが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやいや、バイトっちゅうことは、"
+     },
+     {
+      "line": "つまり誰かから依頼されてやっとるわけやろ？",
+      "literal": "In other words, you're doing it because someone asked you to, right?",
+      "official": "So somebody's askin' ya to do it."
+     },
+     {
+      "line": "その元締めが例の、マキムラはんやろが。",
+      "literal": "And the one running the whole thing is that Makimura-han, isn't it?",
+      "official": "I thought the guy runnin' the show was Makimura-han?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "聞いた話やと女子大生にテレクラで男捕まえさせて、その稼ぎをかっさらっとるらしいやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "聞いた話やと女子大生にテレクラで男捕まえさせて、"
+     },
+     {
+      "line": "その稼ぎをかっさらっとるらしいやないか。",
+      "literal": "And I hear he's been snatching up your earnings, hasn't he?",
+      "official": "then he sweeps in and grabs their take."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はぁ!?　マコトさんはそんな人とちゃうし！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁ!?　マコトさんはそんな人とちゃうし！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:153",
+    "word": "稼ぎ",
+    "reading": "かせぎ",
+    "line": "その稼ぎをかっさらっとるらしいやないか。",
+    "target": "稼ぎ",
+    "untaught": [
+     "そんな",
+     "マキ",
+     "ムラ"
+    ],
+    "taught_in": {
+     "そんな": 1430,
+     "マキ": 1550,
+     "ムラ": null
+    },
+    "key": "1e97d127e700"
+   }
+  ]
+ },
+ {
+  "box": "01022280#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ウチらほとんど男の人にご飯とかおごってもらうだけやし、マコトさんも稼ぎよこせなんて言わへんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウチらほとんど男の人にご飯とか"
+     },
+     {
+      "line": "おごってもらうだけやし、"
+     },
+     {
+      "line": "マコトさんも稼ぎよこせなんて言わへんよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あん？　っちゅうことは、アッコちゃん、ウリとかしてへんの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あん？　っちゅうことは、アッコちゃん、"
+     },
+     {
+      "line": "ウリとかしてへんの？",
+      "literal": "You're not selling yourself or anything?",
+      "official": "Wait, sorry, so you're not sellin' the goods, Akko-chan?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "当たり前やん！　……ひょっとしてゴローさん、ホンマは取材なんて嘘で、初めからやらしいことが目当てやったとか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "当たり前やん！　……ひょっとしてゴローさん、"
+     },
+     {
+      "line": "ホンマは取材なんて嘘で、初めからやらしいことが",
+      "literal": "The interview thing was really a lie, and from the start you were after something dirty...",
+      "official": "Say, Goro-san, you're not tellin' me that interview bit was a lie and you're just here hoping to get some action, are you?"
+     },
+     {
+      "line": "目当てやったとか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:154",
+    "word": "ウリ",
+    "reading": "ウリ",
+    "line": "ウリとかしてへんの？",
+    "target": "ウリ",
+    "untaught": [
+     "あん",
+     "取材"
+    ],
+    "taught_in": {
+     "あん": null,
+     "取材": 1
+    },
+    "key": "3e97ae68146b"
+   }
+  ]
+ },
+ {
+  "box": "01022280#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あん？　っちゅうことは、アッコちゃん、ウリとかしてへんの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あん？　っちゅうことは、アッコちゃん、"
+     },
+     {
+      "line": "ウリとかしてへんの？",
+      "literal": "You're not selling yourself or anything?",
+      "official": "Wait, sorry, so you're not sellin' the goods, Akko-chan?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "当たり前やん！　……ひょっとしてゴローさん、ホンマは取材なんて嘘で、初めからやらしいことが目当てやったとか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "当たり前やん！　……ひょっとしてゴローさん、"
+     },
+     {
+      "line": "ホンマは取材なんて嘘で、初めからやらしいことが",
+      "literal": "The interview thing was really a lie, and from the start you were after something dirty...",
+      "official": "Say, Goro-san, you're not tellin' me that interview bit was a lie and you're just here hoping to get some action, are you?"
+     },
+     {
+      "line": "目当てやったとか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやったら、悪いけどなんぼ奢ってもろても、ホテルとかついていかんで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったら、悪いけどなんぼ奢ってもろても、"
+     },
+     {
+      "line": "ホテルとかついていかんで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:155",
+    "word": "取材",
+    "reading": "しゅざい",
+    "line": "ホンマは取材なんて嘘で、初めからやらしいことが",
+    "target": "取材",
+    "untaught": [
+     "あん"
+    ],
+    "taught_in": {
+     "あん": null
+    },
+    "key": "7d066cddd241"
+   }
+  ]
+ },
+ {
+  "box": "01022280#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、ちゃうって！　そういうつもりとちゃうねん！ただ、俺はそういう噂を耳にしたもんやったから……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ちゃうって！　そういうつもりとちゃうねん！"
+     },
+     {
+      "line": "ただ、俺はそういう噂を耳にしたもんやったから……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ホンマにぃ？　まぁ、それが賢明やね。ウチに何かあったら、無事で済まへんから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホンマにぃ？　まぁ、それが賢明やね。",
+      "literal": "Really? Well, that's the smart thing to do.",
+      "official": null
+     },
+     {
+      "line": "ウチに何かあったら、無事で済まへんから。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ？　そら一体どういう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？　そら一体どういう……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:156",
+    "word": "賢明",
+    "reading": "けんめい",
+    "line": "ホンマにぃ？　まぁ、それが賢明やね。",
+    "target": "賢明",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fab9dd059e22"
+   }
+  ]
+ },
+ {
+  "box": "01022280#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ？　そら一体どういう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ？　そら一体どういう……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "はい、コハダ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はい、コハダ！",
+      "literal": "Here you go, gizzard shad!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "きゃ～、美味しそ～♪ほないただきま～す！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "きゃ～、美味しそ～♪",
+      "literal": "Eee, that looks so yummy!",
+      "official": null
+     },
+     {
+      "line": "ほないただきま～す！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:157",
+    "word": "コハダ",
+    "reading": "こはだ",
+    "line": "はい、コハダ！",
+    "target": "コハダ",
+    "untaught": [
+     "しそ",
+     "美味"
+    ],
+    "taught_in": {
+     "しそ": null,
+     "美味": null
+    },
+    "key": "09404109a0e7"
+   }
+  ]
+ },
+ {
+  "box": "01022288#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、まぁざっとこんなもんや！……それで、マキムラはんのことなんやけど。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、まぁざっとこんなもんや！"
+     },
+     {
+      "line": "……それで、マキムラはんのことなんやけど。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "え～？　こないなところで、立ち話すんの？どこか落ち着いて話せるとこがええわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え～？　こないなところで、立ち話すんの？",
+      "literal": "Huh? You're gonna stand around talking in a place like this?",
+      "official": "Ehh, you wanna stand around talkin' in a place like this?"
+     },
+     {
+      "line": "どこか落ち着いて話せるとこがええわ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ま、それもそうやな……ほな、出よか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ま、それもそうやな……"
+     },
+     {
+      "line": "ほな、出よか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:160",
+    "word": "立ち話",
+    "reading": "たちばなし",
+    "line": "え～？　こないなところで、立ち話すんの？",
+    "target": "立ち話",
+    "untaught": [
+     "ざっと",
+     "まぁ"
+    ],
+    "taught_in": {
+     "ざっと": null,
+     "まぁ": null
+    },
+    "key": "6e6f6154be32"
+   }
+  ]
+ },
+ {
+  "box": "01022288#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ～、もうアカンやん！ゴローさん、もっとしっかりしてぇや～。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ～、もうアカンやん！"
+     },
+     {
+      "line": "ゴローさん、もっとしっかりしてぇや～。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ウ～ム、思った以上に手強いのう。……どうするもう一度やるか？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ウ～ム、思った以上に手強いのう。",
+      "literal": "Hmm, this is tougher than I thought.",
+      "official": "(Hrm, thing's harder than I thought.)"
+     },
+     {
+      "line": "……どうするもう一度やるか？）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アカン、こないなヤツは得意とちゃうねん……これはまた今度にして、他のにせんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アカン、こないなヤツは得意とちゃうねん……",
+      "literal": "Damn, I'm no good at this kind of thing...",
+      "official": "Sorry, things like this ain't really my department."
+     },
+     {
+      "line": "これはまた今度にして、他のにせんか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:161",
+    "word": "手強い",
+    "reading": "てごわい",
+    "line": "ウ～ム、思った以上に手強いのう。",
+    "target": "手強い",
+    "untaught": [
+     "得意"
+    ],
+    "taught_in": {
+     "得意": 1
+    },
+    "key": "c27d5dbe168d"
+   }
+  ]
+ },
+ {
+  "box": "01022288#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ウ～ム、思った以上に手強いのう。……どうするもう一度やるか？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ウ～ム、思った以上に手強いのう。",
+      "literal": "Hmm, this is tougher than I thought.",
+      "official": "(Hrm, thing's harder than I thought.)"
+     },
+     {
+      "line": "……どうするもう一度やるか？）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アカン、こないなヤツは得意とちゃうねん……これはまた今度にして、他のにせんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アカン、こないなヤツは得意とちゃうねん……",
+      "literal": "Damn, I'm no good at this kind of thing...",
+      "official": "Sorry, things like this ain't really my department."
+     },
+     {
+      "line": "これはまた今度にして、他のにせんか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はぁ……　ま、お寿司美味しかったからええけど。ぬいぐるみ、欲しかったわぁ～……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁ……　ま、お寿司美味しかったからええけど。"
+     },
+     {
+      "line": "ぬいぐるみ、欲しかったわぁ～……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:162",
+    "word": "得意",
+    "reading": "とくい",
+    "line": "アカン、こないなヤツは得意とちゃうねん……",
+    "target": "得意",
+    "untaught": [
+     "ま"
+    ],
+    "taught_in": {
+     "ま": null
+    },
+    "key": "ab47e2241ba2"
+   }
+  ]
+ },
+ {
+  "box": "01022288#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はぁ……　ま、お寿司美味しかったからええけど。ぬいぐるみ、欲しかったわぁ～……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁ……　ま、お寿司美味しかったからええけど。"
+     },
+     {
+      "line": "ぬいぐるみ、欲しかったわぁ～……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "コツは大体わかった……次は取れるんとちゃうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "コツは大体わかった……",
+      "literal": "I've pretty much got the knack of it...",
+      "official": "I got the hang of it now."
+     },
+     {
+      "line": "次は取れるんとちゃうか。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、ほら、アレや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ほら、アレや！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:163",
+    "word": "コツ",
+    "reading": "こつ",
+    "line": "コツは大体わかった……",
+    "target": "コツ",
+    "untaught": [
+     "ま"
+    ],
+    "taught_in": {
+     "ま": null
+    },
+    "key": "c85d9cb39e9b"
+   }
+  ]
+ },
+ {
+  "box": "01022288#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、ほら、アレや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ほら、アレや！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ＵＦＯキャッチャー……？なんやこれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ＵＦＯキャッチャー……？",
+      "literal": "UFO Catcher...?",
+      "official": "\"UFO Catcher\"? ...The hell's that?"
+     },
+     {
+      "line": "なんやこれ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "このボタンで中のクレーンを操作してな、ぬいぐるみを穴まで運んだらもらえるねん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このボタンで中のクレーンを操作してな、"
+     },
+     {
+      "line": "ぬいぐるみを穴まで運んだらもらえるねん！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:164",
+    "word": "ＵＦＯキャッチャー",
+    "reading": "ユーフォー",
+    "line": "ＵＦＯキャッチャー……？",
+    "target": "ＵＦＯキャッチャー",
+    "untaught": [
+     "穴"
+    ],
+    "taught_in": {
+     "穴": 695
+    },
+    "key": "b3fb41996802"
+   }
+  ]
+ },
+ {
+  "box": "01022288#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何言うてんのや。よそで売ってないからここで取らなアカンのやない。お金で何でも買える思たら大間違いやで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何言うてんのや。よそで売ってないから"
+     },
+     {
+      "line": "ここで取らなアカンのやない。"
+     },
+     {
+      "line": "お金で何でも買える思たら大間違いやで？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "っていうか、お金はウチが払うから、ゴローさん代わりにやってや。ウチ、こういうの苦手やねん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "っていうか、お金はウチが払うから、"
+     },
+     {
+      "line": "ゴローさん代わりにやってや。"
+     },
+     {
+      "line": "ウチ、こういうの苦手やねん。",
+      "literal": "I'm bad at this kind of thing.",
+      "official": "I'm terrible at stuff like this."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はぁ？　何で俺が……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁ？　何で俺が……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:165",
+    "word": "苦手",
+    "reading": "にがて",
+    "line": "ウチ、こういうの苦手やねん。",
+    "target": "苦手",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fad0ac757d61"
+   }
+  ]
+ },
+ {
+  "box": "01022288#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "マコトさんのこと、聞きたいんとちゃうの？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マコトさんのこと、聞きたいんとちゃうの？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "しゃあないなぁ……ほな、いっちょやったろやないか！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しゃあないなぁ……"
+     },
+     {
+      "line": "ほな、いっちょやったろやないか！",
+      "literal": "Alright then, let's give it a go!",
+      "official": "Alright, fine... Get ready, 'cause I'm doin' this!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:166",
+    "word": "いっちょ",
+    "reading": "いっちょ",
+    "line": "ほな、いっちょやったろやないか！",
+    "target": "いっちょ",
+    "untaught": [
+     "しゃあない"
+    ],
+    "taught_in": {
+     "しゃあない": null
+    },
+    "key": "0208ad09398c"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ちょっと、放してぇな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょっと、放してぇな！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やっと見つけたでぇ……！自分の出入りしそうなトコ、片っ端から張ってたらいつか会えると思ってたわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっと見つけたでぇ……！"
+     },
+     {
+      "line": "自分の出入りしそうなトコ、片っ端から張ってたら",
+      "literal": "I staked out every place you were likely to show up, one after another, and",
+      "official": "I been keepin' watch at all the places you seem to turn up in, just hopin' to run into you again."
+     },
+     {
+      "line": "いつか会えると思ってたわ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "な、なに？　ウチに一体何の用や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "な、なに？　ウチに一体何の用や？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:167",
+    "word": "張る",
+    "reading": "はる",
+    "line": "自分の出入りしそうなトコ、片っ端から張ってたら",
+    "target": "張ってたら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e1448d8aeca5"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "とぼけても無駄やで。この前の礼、させてもらお思てなぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とぼけても無駄やで。"
+     },
+     {
+      "line": "この前の礼、させてもらお思てなぁ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺にさんざん奢らせた挙句、そろそろホテルに行く頃やっちゅう時に、ごっつい男呼んで俺をボコボコにしてくれたやんなぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺にさんざん奢らせた挙句、そろそろホテルに",
+      "literal": "After making me pay for you over and over, right when it was time to head to a hotel...",
+      "official": "You drag me all around town makin' me foot the bill, then when it comes time to hit a hotel,"
+     },
+     {
+      "line": "行く頃やっちゅう時に、ごっつい男呼んで"
+     },
+     {
+      "line": "俺をボコボコにしてくれたやんなぁ……",
+      "literal": "You had me beaten to a pulp, didn't you...",
+      "official": "ya call yer roided-up buddy to come beat the shit outta me!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アンタが悪いんやろ！　ウチ、見たんやで？アンタが呑みもんに睡眠薬混ぜてたの。そんな男についてくハズないやん！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタが悪いんやろ！　ウチ、見たんやで？"
+     },
+     {
+      "line": "アンタが呑みもんに睡眠薬混ぜてたの。",
+      "literal": "You were slipping sleeping pills into my drink.",
+      "official": "Don't think I didn't see you put that pill in my drink."
+     },
+     {
+      "line": "そんな男についてくハズないやん！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:168",
+    "word": "ボコボコ",
+    "reading": "ボコボコ",
+    "line": "俺をボコボコにしてくれたやんなぁ……",
+    "target": "ボコボコ",
+    "untaught": [
+     "いやん",
+     "さんざん",
+     "そんな",
+     "挙句",
+     "睡眠薬"
+    ],
+    "taught_in": {
+     "いやん": null,
+     "さんざん": 106,
+     "そんな": 1416,
+     "挙句": 107,
+     "睡眠薬": 108
+    },
+    "key": "3fc5ad5dbb03"
+   },
+   {
+    "id": "4:282",
+    "word": "さんざん",
+    "reading": "さんざん",
+    "line": "俺にさんざん奢らせた挙句、そろそろホテルに",
+    "target": "さんざん",
+    "untaught": [
+     "いやん",
+     "そんな",
+     "睡眠薬"
+    ],
+    "taught_in": {
+     "いやん": null,
+     "そんな": 1310,
+     "睡眠薬": 2
+    },
+    "key": "7ed6c1b3ac0f"
+   },
+   {
+    "id": "4:283",
+    "word": "挙句",
+    "reading": "あげく",
+    "line": "俺にさんざん奢らせた挙句、そろそろホテルに",
+    "target": "挙句",
+    "untaught": [
+     "いやん",
+     "そんな",
+     "睡眠薬"
+    ],
+    "taught_in": {
+     "いやん": null,
+     "そんな": 1309,
+     "睡眠薬": 1
+    },
+    "key": "c2356c815dc5"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんや、今日はこの前の男はおらんのか？おらんのやったら呼んでもかまへんで。そん代わりこっちも人連れてきとるからなぁ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんや、今日はこの前の男はおらんのか？"
+     },
+     {
+      "line": "おらんのやったら呼んでもかまへんで。"
+     },
+     {
+      "line": "そん代わりこっちも人連れてきとるからなぁ……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アンタ、最低やな……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタ、最低やな……！",
+      "literal": "You're the absolute worst...!",
+      "official": "You're a real scumbag!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんとでも言えや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんとでも言えや……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:169",
+    "word": "最低",
+    "reading": "さいてい",
+    "line": "アンタ、最低やな……！",
+    "target": "最低",
+    "untaught": [],
+    "taught_in": {},
+    "key": "70cc0a7a129d"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんやワレ……自分もこのアマのお守りなんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやワレ……"
+     },
+     {
+      "line": "自分もこのアマのお守りなんか？",
+      "literal": "You one of this bitch's babysitters too?",
+      "official": "The hell're you? Another one a' this bitch's bodyguards?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ハッ、何勘違いしとるんや……俺はそない女のことなんて全然知らへんで？ただ、お前らが邪魔やから言うとるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッ、何勘違いしとるんや……",
+      "literal": "Hah, what are you getting the wrong idea about...",
+      "official": "Hah, you crazy?"
+     },
+     {
+      "line": "俺はそない女のことなんて全然知らへんで？"
+     },
+     {
+      "line": "ただ、お前らが邪魔やから言うとるんや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何やとぉ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何やとぉ……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:170",
+    "word": "勘違い",
+    "reading": "かんちがい",
+    "line": "ハッ、何勘違いしとるんや……",
+    "target": "勘違い",
+    "untaught": [
+     "お守り",
+     "このアマ"
+    ],
+    "taught_in": {
+     "お守り": 108,
+     "このアマ": 107
+    },
+    "key": "3fcb9b53a04b"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ディスコ言うたら踊る場所やろが。女ナンパしたいんやったら、ダンスでええとこ見せたらええやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ディスコ言うたら踊る場所やろが。"
+     },
+     {
+      "line": "女ナンパしたいんやったら、"
+     },
+     {
+      "line": "ダンスでええとこ見せたらええやないか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今から俺が手本見せてやるさかい、そこ退いて場所空けや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今から俺が手本見せてやるさかい、",
+      "literal": "I'll show you how it's done right now, so",
+      "official": "I'll show ya how it's done."
+     },
+     {
+      "line": "そこ退いて場所空けや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アホぬかすのも大概にしとけや、このボケ……！そない踊りたいんやったら、踊らしたるわ。ただし、俺らのサンドバッグとしてな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アホぬかすのも大概にしとけや、このボケ……！",
+      "literal": "Quit spouting that stupid crap, you moron...!",
+      "official": null
+     },
+     {
+      "line": "そない踊りたいんやったら、踊らしたるわ。"
+     },
+     {
+      "line": "ただし、俺らのサンドバッグとしてな！",
+      "literal": "But as our punching bag!",
+      "official": "Hope ya like breakdancin', pal, 'cause you're gettin' broke!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:171",
+    "word": "手本",
+    "reading": "てほん",
+    "line": "今から俺が手本見せてやるさかい、",
+    "target": "手本",
+    "untaught": [
+     "ぬかす",
+     "サンドバッグ",
+     "ボケ",
+     "大概",
+     "踊らし"
+    ],
+    "taught_in": {
+     "ぬかす": 108,
+     "サンドバッグ": 1,
+     "ボケ": 110,
+     "大概": 109,
+     "踊らし": null
+    },
+    "key": "a9652021df28"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今から俺が手本見せてやるさかい、そこ退いて場所空けや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今から俺が手本見せてやるさかい、",
+      "literal": "I'll show you how it's done right now, so",
+      "official": "I'll show ya how it's done."
+     },
+     {
+      "line": "そこ退いて場所空けや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アホぬかすのも大概にしとけや、このボケ……！そない踊りたいんやったら、踊らしたるわ。ただし、俺らのサンドバッグとしてな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アホぬかすのも大概にしとけや、このボケ……！",
+      "literal": "Quit spouting that stupid crap, you moron...!",
+      "official": null
+     },
+     {
+      "line": "そない踊りたいんやったら、踊らしたるわ。"
+     },
+     {
+      "line": "ただし、俺らのサンドバッグとしてな！",
+      "literal": "But as our punching bag!",
+      "official": "Hope ya like breakdancin', pal, 'cause you're gettin' broke!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ちょうどええ機会や……　さっき橋の上で見たブレイクダンスいうのを真似した動き、いっちょ試してみようやないか！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ちょうどええ機会や……　さっき橋の上で見た"
+     },
+     {
+      "line": "ブレイクダンスいうのを真似した動き、",
+      "literal": "Moves copied from that thing they call breakdancing...",
+      "official": "I was hopin' I'd get a chance to try out that breakdancin' shit I saw on the bridge."
+     },
+     {
+      "line": "いっちょ試してみようやないか！）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:173",
+    "word": "サンドバッグ",
+    "reading": "サンドバッグ",
+    "line": "ただし、俺らのサンドバッグとしてな！",
+    "target": "サンドバッグ",
+    "untaught": [
+     "ちょうど",
+     "ぬかす",
+     "ブレイクダンス",
+     "ボケ",
+     "大概",
+     "踊らし"
+    ],
+    "taught_in": {
+     "ちょうど": null,
+     "ぬかす": 107,
+     "ブレイクダンス": 110,
+     "ボケ": 109,
+     "大概": 108,
+     "踊らし": null
+    },
+    "key": "38219af2a671"
+   },
+   {
+    "id": "4:288",
+    "word": "ぬかす",
+    "reading": "ぬかす",
+    "line": "アホぬかすのも大概にしとけや、このボケ……！",
+    "target": "ぬかす",
+    "untaught": [
+     "ちょうど",
+     "ブレイクダンス",
+     "踊らし"
+    ],
+    "taught_in": {
+     "ちょうど": null,
+     "ブレイクダンス": 3,
+     "踊らし": null
+    },
+    "key": "d1e340f88481"
+   },
+   {
+    "id": "4:289",
+    "word": "大概",
+    "reading": "たいがい",
+    "line": "アホぬかすのも大概にしとけや、このボケ……！",
+    "target": "大概",
+    "untaught": [
+     "ちょうど",
+     "ブレイクダンス",
+     "踊らし"
+    ],
+    "taught_in": {
+     "ちょうど": null,
+     "ブレイクダンス": 2,
+     "踊らし": null
+    },
+    "key": "1671c409a0e3"
+   },
+   {
+    "id": "4:290",
+    "word": "ボケ",
+    "reading": "ぼけ",
+    "line": "アホぬかすのも大概にしとけや、このボケ……！",
+    "target": "ボケ",
+    "untaught": [
+     "ちょうど",
+     "ブレイクダンス",
+     "踊らし"
+    ],
+    "taught_in": {
+     "ちょうど": null,
+     "ブレイクダンス": 1,
+     "踊らし": null
+    },
+    "key": "80ae5047c429"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おう表出ろや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう表出ろや！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "うわ～、なんかめっちゃセレブって感じするわ～！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うわ～、なんかめっちゃセレブって感じするわ～！",
+      "literal": "Wow, this totally feels so celebrity!",
+      "official": "Wow, I totally feel like such a celeb in here!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いうても、２人で来たってしゃあないやろが。こないなとこは、もっと大人数でシャンパン開けてパーっと楽しむもんやで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いうても、２人で来たってしゃあないやろが。"
+     },
+     {
+      "line": "こないなとこは、もっと大人数で"
+     },
+     {
+      "line": "シャンパン開けてパーっと楽しむもんやで？",
+      "literal": "You're supposed to pop champagne and live it up, you know?",
+      "official": "Ain't the whole point of a room like this to bring a big ol' party, pop some corks, an' cut loose?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:174",
+    "word": "セレブ",
+    "reading": "セレブ",
+    "line": "うわ～、なんかめっちゃセレブって感じするわ～！",
+    "target": "セレブ",
+    "untaught": [
+     "しゃあない",
+     "パーっと"
+    ],
+    "taught_in": {
+     "しゃあない": null,
+     "パーっと": 1
+    },
+    "key": "8a43afb14126"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "うわ～、なんかめっちゃセレブって感じするわ～！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うわ～、なんかめっちゃセレブって感じするわ～！",
+      "literal": "Wow, this totally feels so celebrity!",
+      "official": "Wow, I totally feel like such a celeb in here!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いうても、２人で来たってしゃあないやろが。こないなとこは、もっと大人数でシャンパン開けてパーっと楽しむもんやで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いうても、２人で来たってしゃあないやろが。"
+     },
+     {
+      "line": "こないなとこは、もっと大人数で"
+     },
+     {
+      "line": "シャンパン開けてパーっと楽しむもんやで？",
+      "literal": "You're supposed to pop champagne and live it up, you know?",
+      "official": "Ain't the whole point of a room like this to bring a big ol' party, pop some corks, an' cut loose?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんな友達おらんもん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな友達おらんもん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:175",
+    "word": "パーっと",
+    "reading": "ぱーっと",
+    "line": "シャンパン開けてパーっと楽しむもんやで？",
+    "target": "パーっと",
+    "untaught": [
+     "しゃあない",
+     "そんな"
+    ],
+    "taught_in": {
+     "しゃあない": null,
+     "そんな": 1410
+    },
+    "key": "54887b792951"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんな友達おらんもん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな友達おらんもん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうなんか？　そら意外やなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんか？　そら意外やなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "親と喧嘩して家出するような不良娘と仲良うして泊めてくれる子は滅多におらんし、おってもその子の親に追い返されるし。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "親と喧嘩して家出するような不良娘と仲良うして",
+      "literal": "Getting close with a delinquent girl who fought with her parents and ran away from home,",
+      "official": "Not many girls out there are keen on pallin' around with a kid who ran away from home."
+     },
+     {
+      "line": "泊めてくれる子は滅多におらんし、",
+      "literal": "There's hardly any girls who'll let me stay over,",
+      "official": "Not many girls out there are keen on pallin' around with a kid who ran away from home. Or letting her couch surf."
+     },
+     {
+      "line": "おってもその子の親に追い返されるし。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:1325",
+    "word": "意外",
+    "reading": "いがい",
+    "line": "そうなんか？　そら意外やなぁ。",
+    "target": "意外",
+    "untaught": [
+     "そんな",
+     "不良",
+     "仲良う",
+     "滅多"
+    ],
+    "taught_in": {
+     "そんな": 1409,
+     "不良": 1,
+     "仲良う": null,
+     "滅多": 37
+    },
+    "key": "1b3c798faeab"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうなんか？　そら意外やなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなんか？　そら意外やなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "親と喧嘩して家出するような不良娘と仲良うして泊めてくれる子は滅多におらんし、おってもその子の親に追い返されるし。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "親と喧嘩して家出するような不良娘と仲良うして",
+      "literal": "Getting close with a delinquent girl who fought with her parents and ran away from home,",
+      "official": "Not many girls out there are keen on pallin' around with a kid who ran away from home."
+     },
+     {
+      "line": "泊めてくれる子は滅多におらんし、",
+      "literal": "There's hardly any girls who'll let me stay over,",
+      "official": "Not many girls out there are keen on pallin' around with a kid who ran away from home. Or letting her couch surf."
+     },
+     {
+      "line": "おってもその子の親に追い返されるし。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今のバイトで知り合うた子とかもおるけど、普段から連絡取って遊ぶような友達とちゃうし。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今のバイトで知り合うた子とかもおるけど、"
+     },
+     {
+      "line": "普段から連絡取って遊ぶような友達とちゃうし。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:176",
+    "word": "不良",
+    "reading": "ふりょう",
+    "line": "親と喧嘩して家出するような不良娘と仲良うして",
+    "target": "不良",
+    "untaught": [
+     "滅多"
+    ],
+    "taught_in": {
+     "滅多": 36
+    },
+    "key": "f2089de350ab"
+   },
+   {
+    "id": "4:215",
+    "word": "泊める",
+    "reading": "とめる",
+    "line": "泊めてくれる子は滅多におらんし、",
+    "target": "泊めてくれる",
+    "untaught": [
+     "仲良う"
+    ],
+    "taught_in": {
+     "仲良う": null
+    },
+    "key": "2df7aca9cd1b"
+   }
+  ]
+ },
+ {
+  "box": "0102228f#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやけど中には危ない客もおるやろが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやけど中には危ない客もおるやろが。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せやから、そないな人に会うた時は、すぐにマコトさんのポケベルに連絡入れんねん。そしたらすぐに飛んできてくれはるから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやから、そないな人に会うた時は、"
+     },
+     {
+      "line": "すぐにマコトさんのポケベルに連絡入れんねん。"
+     },
+     {
+      "line": "そしたらすぐに飛んできてくれはるから。",
+      "literal": "Then he comes rushing right over.",
+      "official": "He sees that, then comes runnin' to the rescue in no time flat."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あん？　そういえば、さっきもそないなことを言うとったな。マキムラっちゅうんは、そない喧嘩が強いんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あん？　そういえば、さっきもそないなことを"
+     },
+     {
+      "line": "言うとったな。マキムラっちゅうんは、"
+     },
+     {
+      "line": "そない喧嘩が強いんか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:177",
+    "word": "飛ぶ",
+    "reading": "とぶ",
+    "line": "そしたらすぐに飛んできてくれはるから。",
+    "target": "飛んできてくれ",
+    "untaught": [
+     "あん",
+     "マキ",
+     "ムラ"
+    ],
+    "taught_in": {
+     "あん": null,
+     "マキ": 1527,
+     "ムラ": null
+    },
+    "key": "c42f4ad49ced"
+   }
+  ]
+ },
+ {
+  "box": "0102229a#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アッコちゃん、今日はおおきにな。ホンマに助かったわ。ほな、こっから先は本人に取材してみるわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アッコちゃん、今日はおおきにな。"
+     },
+     {
+      "line": "ホンマに助かったわ。"
+     },
+     {
+      "line": "ほな、こっから先は本人に取材してみるわ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あっ！　ウチが言うたってこと、内緒にしてな！ゴローさんええ人やから特別に教えたけど、ホンマはマコトさんのこと、内緒なんやから！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あっ！　ウチが言うたってこと、内緒にしてな！"
+     },
+     {
+      "line": "ゴローさんええ人やから特別に教えたけど、",
+      "literal": "I told you as a special favor because you're a good guy, Goro-san, but",
+      "official": "You seem nice so I made a special exception,"
+     },
+     {
+      "line": "ホンマはマコトさんのこと、内緒なんやから！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "わかってるわかってる。……せやけど、ホンマ信頼しとるんやなぁ、マキムラはんのこと。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかってるわかってる。"
+     },
+     {
+      "line": "……せやけど、ホンマ信頼しとるんやなぁ、",
+      "literal": "...But you really do trust him, huh,",
+      "official": "You really trust this Makimura-han, don't ya?"
+     },
+     {
+      "line": "マキムラはんのこと。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:178",
+    "word": "特別",
+    "reading": "とくべつ",
+    "line": "ゴローさんええ人やから特別に教えたけど、",
+    "target": "特別",
+    "untaught": [
+     "信頼"
+    ],
+    "taught_in": {
+     "信頼": 1
+    },
+    "key": "23c530f77b0e"
+   }
+  ]
+ },
+ {
+  "box": "0102229a#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あっ！　ウチが言うたってこと、内緒にしてな！ゴローさんええ人やから特別に教えたけど、ホンマはマコトさんのこと、内緒なんやから！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あっ！　ウチが言うたってこと、内緒にしてな！"
+     },
+     {
+      "line": "ゴローさんええ人やから特別に教えたけど、",
+      "literal": "I told you as a special favor because you're a good guy, Goro-san, but",
+      "official": "You seem nice so I made a special exception,"
+     },
+     {
+      "line": "ホンマはマコトさんのこと、内緒なんやから！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "わかってるわかってる。……せやけど、ホンマ信頼しとるんやなぁ、マキムラはんのこと。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかってるわかってる。"
+     },
+     {
+      "line": "……せやけど、ホンマ信頼しとるんやなぁ、",
+      "literal": "...But you really do trust him, huh,",
+      "official": "You really trust this Makimura-han, don't ya?"
+     },
+     {
+      "line": "マキムラはんのこと。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そらそうやん。あの人おらんかったら、ウチも今頃どうなってたかわからへんもん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そらそうやん。あの人おらんかったら、"
+     },
+     {
+      "line": "ウチも今頃どうなってたかわからへんもん。",
+      "literal": "I don't know what would've happened to me by now either.",
+      "official": "If not for him, there's no tellin' what coulda happened to me by now."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:179",
+    "word": "信頼",
+    "reading": "しんらい",
+    "line": "……せやけど、ホンマ信頼しとるんやなぁ、",
+    "target": "信頼",
+    "untaught": [
+     "今頃"
+    ],
+    "taught_in": {
+     "今頃": 1
+    },
+    "key": "84535acf0890"
+   }
+  ]
+ },
+ {
+  "box": "0102229a#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "わかってるわかってる。……せやけど、ホンマ信頼しとるんやなぁ、マキムラはんのこと。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかってるわかってる。"
+     },
+     {
+      "line": "……せやけど、ホンマ信頼しとるんやなぁ、",
+      "literal": "...But you really do trust him, huh,",
+      "official": "You really trust this Makimura-han, don't ya?"
+     },
+     {
+      "line": "マキムラはんのこと。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そらそうやん。あの人おらんかったら、ウチも今頃どうなってたかわからへんもん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そらそうやん。あの人おらんかったら、"
+     },
+     {
+      "line": "ウチも今頃どうなってたかわからへんもん。",
+      "literal": "I don't know what would've happened to me by now either.",
+      "official": "If not for him, there's no tellin' what coulda happened to me by now."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そら、さすがに褒めすぎとちゃうか？女に優しゅうするのも、案外下心あってのことかも知れへんやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そら、さすがに褒めすぎとちゃうか？"
+     },
+     {
+      "line": "女に優しゅうするのも、案外下心あってのことかも",
+      "literal": "Being nice to women might actually come with an ulterior motive,",
+      "official": "'Sides, who can say what kinda ulterior motives a guy has for bein' so nice to so many girls?"
+     },
+     {
+      "line": "知れへんやないか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:180",
+    "word": "今頃",
+    "reading": "いまごろ",
+    "line": "ウチも今頃どうなってたかわからへんもん。",
+    "target": "今頃",
+    "untaught": [
+     "下心"
+    ],
+    "taught_in": {
+     "下心": 1
+    },
+    "key": "16585b84bf68"
+   }
+  ]
+ },
+ {
+  "box": "0102229a#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そらそうやん。あの人おらんかったら、ウチも今頃どうなってたかわからへんもん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そらそうやん。あの人おらんかったら、"
+     },
+     {
+      "line": "ウチも今頃どうなってたかわからへんもん。",
+      "literal": "I don't know what would've happened to me by now either.",
+      "official": "If not for him, there's no tellin' what coulda happened to me by now."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そら、さすがに褒めすぎとちゃうか？女に優しゅうするのも、案外下心あってのことかも知れへんやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そら、さすがに褒めすぎとちゃうか？"
+     },
+     {
+      "line": "女に優しゅうするのも、案外下心あってのことかも",
+      "literal": "Being nice to women might actually come with an ulterior motive,",
+      "official": "'Sides, who can say what kinda ulterior motives a guy has for bein' so nice to so many girls?"
+     },
+     {
+      "line": "知れへんやないか。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんなん絶対ないって！蒼天堀にはマコトさんに救われたって子、めっちゃ多いんやから！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなん絶対ないって！"
+     },
+     {
+      "line": "蒼天堀にはマコトさんに救われたって子、"
+     },
+     {
+      "line": "めっちゃ多いんやから！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:181",
+    "word": "下心",
+    "reading": "したごころ",
+    "line": "女に優しゅうするのも、案外下心あってのことかも",
+    "target": "下心",
+    "untaught": [
+     "そんな"
+    ],
+    "taught_in": {
+     "そんな": 1403
+    },
+    "key": "68c58c4dcfe8"
+   }
+  ]
+ },
+ {
+  "box": "0102229a#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そんなん絶対ないって！蒼天堀にはマコトさんに救われたって子、めっちゃ多いんやから！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんなん絶対ないって！"
+     },
+     {
+      "line": "蒼天堀にはマコトさんに救われたって子、"
+     },
+     {
+      "line": "めっちゃ多いんやから！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "男に騙されて、酷い目遭わされて、自殺寸前のところを救ってもらったって子もおったし。ウチらにとって、ホンマ神様みたいな人やねん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "男に騙されて、酷い目遭わされて、",
+      "literal": "Girls who got tricked by men, put through awful things,",
+      "official": "Girls who got tricked by terrible men, girls who been through all kinds of hell,"
+     },
+     {
+      "line": "自殺寸前のところを救ってもらったって子もおったし。",
+      "literal": "There was even a girl he saved when she was on the verge of suicide.",
+      "official": "girls on the verge of suicide..."
+     },
+     {
+      "line": "ウチらにとって、ホンマ神様みたいな人やねん。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あないええ人疑ったら、罰当たるわ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あないええ人疑ったら、罰当たるわ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "4:182",
+    "word": "寸前",
+    "reading": "すんぜん",
+    "line": "自殺寸前のところを救ってもらったって子もおったし。",
+    "target": "寸前",
+    "untaught": [
+     "あない",
+     "そんな",
+     "神様",
+     "遭わさ",
+     "騙さ"
+    ],
+    "taught_in": {
+     "あない": null,
+     "そんな": 1402,
+     "神様": null,
+     "遭わさ": 107,
+     "騙さ": 106
+    },
+    "key": "4f121a4b5fb8"
+   },
+   {
+    "id": "4:297",
+    "word": "騙す",
+    "reading": "だます",
+    "line": "男に騙されて、酷い目遭わされて、",
+    "target": "騙されて",
+    "untaught": [
+     "あない",
+     "そんな",
+     "神様"
+    ],
+    "taught_in": {
+     "あない": null,
+     "そんな": 1296,
+     "神様": null
+    },
+    "key": "20d63410f270"
+   },
+   {
+    "id": "4:298",
+    "word": "遭わす",
+    "reading": "あわす",
+    "line": "男に騙されて、酷い目遭わされて、",
+    "target": "遭わされて",
+    "untaught": [
+     "あない",
+     "そんな",
+     "神様"
+    ],
+    "taught_in": {
+     "あない": null,
+     "そんな": 1295,
+     "神様": null
+    },
+    "key": "f6d0cebda69c"
+   }
+  ]
+ }
+]
