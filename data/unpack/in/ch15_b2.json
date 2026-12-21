@@ -1,0 +1,611 @@
+[
+ {
+  "box": "01331470#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ホンマなんか、その話。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホンマなんか、その話。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……３時間くらい前だ。彼女の兄貴が殺された直後、行方が……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……３時間くらい前だ。"
+     },
+     {
+      "line": "彼女の兄貴が殺された直後、行方が……",
+      "literal": "Right after her brother was killed, she went missing...",
+      "official": "Right after her brother was killed, she--"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ちょっと待て。なんなんやマコトの兄貴っちゅうんは？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょっと待て。"
+     },
+     {
+      "line": "なんなんやマコトの兄貴っちゅうんは？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:38",
+    "word": "直後",
+    "reading": "ちょくご",
+    "line": "彼女の兄貴が殺された直後、行方が……",
+    "target": "直後",
+    "untaught": [],
+    "taught_in": {},
+    "key": "88aa63dbd030"
+   }
+  ]
+ },
+ {
+  "box": "01331470#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "２人は中国残留孤児の二世で、１０年前に中国で生き別れている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "２人は中国残留孤児の二世で、"
+     },
+     {
+      "line": "１０年前に中国で生き別れている。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "１人で日本に密航してきた立華は、後から妹も来日してたと知って彼女を探してた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "１人で日本に密航してきた立華は、"
+     },
+     {
+      "line": "後から妹も来日してたと知って彼女を探してた。",
+      "literal": "He later learned his sister had come to Japan too, and he'd been looking for her.",
+      "official": "Once he heard she'd come here too, he started looking for her."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "マキムラマコトの方もずっと兄貴を探していたらしい。彼女が蒼天堀にいたのは、そこに立華がいると思ってたからだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マキムラマコトの方もずっと兄貴を探していたらしい。"
+     },
+     {
+      "line": "彼女が蒼天堀にいたのは、そこに立華がいると"
+     },
+     {
+      "line": "思ってたからだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:39",
+    "word": "来日",
+    "reading": "らいにち",
+    "line": "後から妹も来日してたと知って彼女を探してた。",
+    "target": "来日",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e80e25de2bb9"
+   }
+  ]
+ },
+ {
+  "box": "01331470#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……最後に女見たんはどこや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……最後に女見たんはどこや？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "西公園の、ホームレス街。そこに連れ帰った後に、あの娘は消えた……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西公園の、ホームレス街。"
+     },
+     {
+      "line": "そこに連れ帰った後に、あの娘は消えた……",
+      "literal": "After we brought her back there, the girl disappeared...",
+      "official": "We brought her back there, then she disappeared."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そしたら……今頃街を出歩いてるかもしれんっちゅうことか？あの娘はヤクザがぎょうさん狙っとるんやぞ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そしたら……"
+     },
+     {
+      "line": "今頃街を出歩いてるかもしれんっちゅうことか？"
+     },
+     {
+      "line": "あの娘はヤクザがぎょうさん狙っとるんやぞ!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:40",
+    "word": "連れ帰る",
+    "reading": "つれかえる",
+    "line": "そこに連れ帰った後に、あの娘は消えた……",
+    "target": "連れ帰った",
+    "untaught": [],
+    "taught_in": {},
+    "key": "896f7b2daba7"
+   }
+  ]
+ },
+ {
+  "box": "01331470#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だったら……　あんたも探してくれ。あの娘になにかあったら……俺も桐生も死んだ立華に合わせる顔がねえ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だったら……　あんたも探してくれ。"
+     },
+     {
+      "line": "あの娘になにかあったら……"
+     },
+     {
+      "line": "俺も桐生も死んだ立華に合わせる顔がねえ……！",
+      "literal": "Neither Kiryu nor I could ever face Tachibana, dead as he is...!",
+      "official": "If anything happens to her, Tachibana will beat the shit outta me and Kiryu from the afterlife!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "くそ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くそ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:41",
+    "word": "合わせる",
+    "reading": "あわせる",
+    "line": "俺も桐生も死んだ立華に合わせる顔がねえ……！",
+    "target": "合わせる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dd743a65782f"
+   }
+  ]
+ },
+ {
+  "box": "01331445#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どういうこっちゃ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういうこっちゃ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マキムラマコトの一件は……近江連合の上層部と嶋野の“共同作戦”なんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マキムラマコトの一件は……"
+     },
+     {
+      "line": "近江連合の上層部と嶋野の“共同作戦”なんだよ。",
+      "literal": "It's a \"joint operation\" between the Omi Alliance's upper ranks and Shimano.",
+      "official": "This business with Makoto Makimura's a joint operation between the Omi Alliance brass and Shimano."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "近江連合には嶋野から「カラの一坪」を１００億で買いとる用意がある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "近江連合には嶋野から「カラの一坪」を"
+     },
+     {
+      "line": "１００億で買いとる用意がある。",
+      "literal": "They're prepared to buy it out for ten billion yen.",
+      "official": "The Omi's got a deal to buy the Empty Lot from Shimano for ten billion."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:42",
+    "word": "上層部",
+    "reading": "じょうそうぶ",
+    "line": "近江連合の上層部と嶋野の“共同作戦”なんだよ。",
+    "target": "上層部",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8d66a269020a"
+   },
+   {
+    "id": "15:43",
+    "word": "共同",
+    "reading": "きょうどう",
+    "line": "近江連合の上層部と嶋野の“共同作戦”なんだよ。",
+    "target": "共同",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9e2264e02187"
+   },
+   {
+    "id": "15:44",
+    "word": "作戦",
+    "reading": "さくせん",
+    "line": "近江連合の上層部と嶋野の“共同作戦”なんだよ。",
+    "target": "作戦",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3dc1eb5fc3ee"
+   }
+  ]
+ },
+ {
+  "box": "01331445#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "近江の東京進出を許す見返りに兄弟は東城会のトップになれる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "近江の東京進出を許す見返りに",
+      "literal": "In return for letting the Omi expand into Tokyo,",
+      "official": "He gives the Omi a slice of Tokyo in exchange for getting to sit on the Tojo Clan throne."
+     },
+     {
+      "line": "兄弟は東城会のトップになれる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そん時、嶋野と近江連合は神室町の取り分を話し合うことになる。だから俺が今、嶋野に弱みを見せたらそこにつけこまれちまうってわけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そん時、嶋野と近江連合は神室町の取り分を話し合う",
+      "literal": "When that time comes, Shimano and the Omi Alliance will sit down and discuss their shares of Kamurocho.",
+      "official": "When the time comes, Shimano and the Omi will have to work out how they split Kamurocho."
+     },
+     {
+      "line": "ことになる。だから俺が今、嶋野に弱みを見せたら"
+     },
+     {
+      "line": "そこにつけこまれちまうってわけ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もっとも、女殺す役にお前を指名したのは嶋野だ。女に逃げられた責任はあいつにもあると思うけど。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もっとも、女殺す役にお前を指名したのは嶋野だ。"
+     },
+     {
+      "line": "女に逃げられた責任はあいつにもあると思うけど。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:45",
+    "word": "取り分",
+    "reading": "とりぶん",
+    "line": "そん時、嶋野と近江連合は神室町の取り分を話し合う",
+    "target": "取り分",
+    "untaught": [
+     "もっとも"
+    ],
+    "taught_in": {
+     "もっとも": null
+    },
+    "key": "149a085d4eec"
+   },
+   {
+    "id": "15:46",
+    "word": "話し合う",
+    "reading": "はなしあう",
+    "line": "そん時、嶋野と近江連合は神室町の取り分を話し合う",
+    "target": "話し合う",
+    "untaught": [
+     "もっとも"
+    ],
+    "taught_in": {
+     "もっとも": null
+    },
+    "key": "1ddd6f2919fd"
+   }
+  ]
+ },
+ {
+  "box": "01331445#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやったら、あんたへの見返りはなんや？この件であんたにも得はあるんやろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったら、あんたへの見返りはなんや？"
+     },
+     {
+      "line": "この件であんたにも得はあるんやろ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ……　へへ。神室町の支配者の座さ。……近江連合側のね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ……　へへ。"
+     },
+     {
+      "line": "神室町の支配者の座さ。……近江連合側のね。",
+      "literal": "The seat of ruler over Kamurocho. ...On the Omi Alliance's side, that is.",
+      "official": "Kamurocho is my prize. Or the Omi half of it, anyway."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あんた、嶋野の親父から何も聞かされとらん言うてなかったか？　ずいぶん話がちゃうやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんた、嶋野の親父から何も聞かされとらん"
+     },
+     {
+      "line": "言うてなかったか？　ずいぶん話がちゃうやないか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:47",
+    "word": "支配",
+    "reading": "しはい",
+    "line": "神室町の支配者の座さ。……近江連合側のね。",
+    "target": "支配",
+    "untaught": [
+     "らん"
+    ],
+    "taught_in": {
+     "らん": null
+    },
+    "key": "9194d351aad7"
+   }
+  ]
+ },
+ {
+  "box": "01331469#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "こない化けモンが、風間組にはおったんか……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こない化けモンが、風間組にはおったんか……",
+      "literal": "So the Kazama Family had a monster like this in it...",
+      "official": "Who knew the Kazama Family was breedin' monsters like this..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "か、柏木さん……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "か、柏木さん……!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:51",
+    "word": "化けモン",
+    "reading": "ばけもの",
+    "line": "こない化けモンが、風間組にはおったんか……",
+    "target": "化けモン",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c4df03174a96"
+   },
+   {
+    "id": "15:52",
+    "word": "はおる",
+    "reading": "はおる",
+    "line": "こない化けモンが、風間組にはおったんか……",
+    "target": "はおった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "78c0db555fdd"
+   }
+  ]
+ },
+ {
+  "box": "01331469#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "う……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "う……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さっさと答えんと、コイツの左目えぐるで。俺と揃いにしたる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっさと答えんと、コイツの左目えぐるで。",
+      "literal": "Answer me quick, or I'll gouge out this guy's left eye.",
+      "official": "Stay tongue tied, and I'll dig out your buddy's left eye."
+     },
+     {
+      "line": "俺と揃いにしたる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺にそんな真似さすな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺にそんな真似さすな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:53",
+    "word": "左目",
+    "reading": "ひだりめ",
+    "line": "さっさと答えんと、コイツの左目えぐるで。",
+    "target": "左目",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e31a2c81adac"
+   },
+   {
+    "id": "15:54",
+    "word": "えぐる",
+    "reading": "えぐる",
+    "line": "さっさと答えんと、コイツの左目えぐるで。",
+    "target": "えぐる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "77f2420e5efb"
+   }
+  ]
+ },
+ {
+  "box": "01331470#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺がこの世界に入る前、嶋野組に真島って人がいたらしい。下手打って左目えぐられたって聞いてるよ。それ以来、街から姿消したってさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺がこの世界に入る前、嶋野組に真島って人が"
+     },
+     {
+      "line": "いたらしい。下手打って左目えぐられたって",
+      "literal": "...there was one, apparently. They say he screwed up and got his left eye gouged out",
+      "official": "I hear he screwed up so royally, they carved out an eye and erased him."
+     },
+     {
+      "line": "聞いてるよ。それ以来、街から姿消したってさ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:55",
+    "word": "打つ",
+    "reading": "うつ",
+    "line": "いたらしい。下手打って左目えぐられたって",
+    "target": "打って",
+    "untaught": [
+     "以来"
+    ],
+    "taught_in": {
+     "以来": null
+    },
+    "key": "a633ca0c41cc"
+   }
+  ]
+ }
+]

@@ -1,0 +1,2654 @@
+{
+ "10:213": {
+  "key": "56513806f374",
+  "span": "そうでーす、ぼくらガキの未成年でぇす。",
+  "start": 0,
+  "bold": [
+   12,
+   15
+  ],
+  "literal": "That's riiight, we're just underage brats.",
+  "official": null,
+  "unpacked": "そうです、ぼくらガキの<b>未成年</b>です。",
+  "untaught_in_span": []
+ },
+ "10:0": {
+  "key": "99ff0b911e7e",
+  "span": "もうやり残したことはねえか？",
+  "start": 29,
+  "bold": [
+   2,
+   7
+  ],
+  "literal": "Is there anything you've left undone?",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:1": {
+  "key": "c389482366cf",
+  "span": "凍え死ななけりゃなんでもいい。",
+  "start": 29,
+  "bold": [
+   0,
+   8
+  ],
+  "literal": "Anything's fine, as long as I don't freeze to death.",
+  "official": null,
+  "unpacked": "<b>凍え死ななければ</b>なんでもいい。",
+  "untaught_in_span": []
+ },
+ "10:2": {
+  "key": "696a05fd52fb",
+  "span": "俺はそっちのケはねんだ。",
+  "start": 35,
+  "bold": [
+   6,
+   7
+  ],
+  "literal": "I'm not into that sort of thing.",
+  "official": "I don't swing that way.",
+  "unpacked": "俺はそっちの<b>ケ</b>はないのだ。",
+  "untaught_in_span": []
+ },
+ "10:3": {
+  "key": "8a53da46016b",
+  "span": "今から留置場に案内したるけど、",
+  "start": 0,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "I'll show you to the holding cells now, but...",
+  "official": "I'm good to take you to the holdin' cells whenever.",
+  "unpacked": "今から<b>留置場</b>に案内してやるけど、",
+  "untaught_in_span": []
+ },
+ "10:4": {
+  "key": "d5255905bf10",
+  "span": "あの扉からしか先へは進めないな……",
+  "start": 0,
+  "bold": [
+   2,
+   3
+  ],
+  "literal": "I can't get any further except through that door...",
+  "official": "(Looks like that door's my only way through...)",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:5": {
+  "key": "b0099aad6547",
+  "span": "尾田と立華は無事に逃れたようだな",
+  "start": 0,
+  "bold": [
+   9,
+   12
+  ],
+  "literal": "Looks like Oda and Tachibana escaped safely.",
+  "official": "(Looks like Oda and Tachibana made it out okay.)",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:6": {
+  "key": "7f2dd47ef983",
+  "span": "やっぱり、すんなり正面から帰してはくれそうにないか……",
+  "start": 0,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "Just as I thought, they don't look like they'll let us walk out the front door easily...",
+  "official": "Well, forget walking out the front door...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:7": {
+  "key": "366c8226bcad",
+  "span": "初めからリスクを承知で飛び込んできたはずですよ。",
+  "start": 11,
+  "bold": [
+   11,
+   18
+  ],
+  "literal": "We should have jumped into this knowing the risks from the start.",
+  "official": "Are you so surprised? I thought we both came here knowing the risks.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:8": {
+  "key": "38f5b60fb322",
+  "span": "これくらいの修羅場なら、今までに何度も経験してきたじゃないですか。",
+  "start": 0,
+  "bold": [
+   6,
+   9
+  ],
+  "literal": "Haven't we been through plenty of messes like this before?",
+  "official": "We have weathered worse storms together numerous times.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:9": {
+  "key": "69c2a1b76143",
+  "span": "それじゃいっちょ、ビシっとやりますか！",
+  "start": 11,
+  "bold": [
+   9,
+   13
+  ],
+  "literal": "All right then, shall we do this properly?",
+  "official": "All right, then let's do this thing!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:10": {
+  "key": "c9c7a1f8d5c5",
+  "span": "新人に頼りっぱなしじゃ、先輩の沽券に関わる。",
+  "start": 30,
+  "bold": [
+   15,
+   21
+  ],
+  "literal": "If I keep relying on the new guy, it'll hurt my dignity as his senior.",
+  "official": "Can't let the rookie think he's the only one pulling his weight here.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:11": {
+  "key": "f2bfca06a3e1",
+  "span": "出口はあっちだ。急ごう。",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "The exit's over there. Let's hurry.",
+  "official": "Exit's that way. Let's go.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:12": {
+  "key": "cf3ca4b2d3f9",
+  "span": "くそっ……向こう側から塞がれているな",
+  "start": 0,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "Damn... it's blocked from the other side.",
+  "official": "(Damn. Blocked from the other side.)",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:13": {
+  "key": "b8aaeaa8d591",
+  "span": "他に行く道は無さそうだ、あの窓に跳び移ってみるか？",
+  "start": 0,
+  "bold": [
+   16,
+   18
+  ],
+  "literal": "There doesn't seem to be another way, so should I try jumping over to that window?",
+  "official": "(Guess I'll have to jump it.)",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:14": {
+  "key": "b4fd2bbd42ab",
+  "span": "……チッ、殺し損ねたか。",
+  "start": 0,
+  "bold": [
+   7,
+   10
+  ],
+  "literal": "...Tch, I failed to kill him.",
+  "official": "Damn. Still alive.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:15": {
+  "key": "404a89eb93b7",
+  "span": "俺を殺したければ１億円揃えてまた来やがれ。",
+  "start": 9,
+  "bold": [
+   11,
+   14
+  ],
+  "literal": "If you want to kill me, scrape together 100 million yen and come back.",
+  "official": "If you want me dead, put together another 100 million yen and try again.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:16": {
+  "key": "86e93ba47d51",
+  "span": "あっ！　アンタ、この前の妖刀の客の時の……",
+  "start": 0,
+  "bold": [
+   12,
+   14
+  ],
+  "literal": "Ah! You're the one from the time with that demon-sword customer the other day...",
+  "official": "Hey! It's the guy who was fixing to sell that sword.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:17": {
+  "key": "125f8c37c3e0",
+  "span": "お前のせいで俺は大損だ……",
+  "start": 0,
+  "bold": [
+   8,
+   10
+  ],
+  "literal": "Because of you, I took a huge loss...",
+  "official": "I lost a lot of money thanks to you.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:18": {
+  "key": "007612a81ed6",
+  "span": "この落とし前、どうつけてくれんだよ？",
+  "start": 13,
+  "bold": [
+   2,
+   6
+  ],
+  "literal": "How are you going to make amends for this?",
+  "official": "How are you going to make this right?",
+  "unpacked": "この<b>落とし前</b>、どうつけてくれるのだよ？",
+  "untaught_in_span": []
+ },
+ "10:1220": {
+  "key": "a5af95c01c2f",
+  "span": "いちいちカンに障る野郎だ……",
+  "start": 0,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "He's a guy who grates on my nerves at every turn...",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:19": {
+  "key": "f0bc80ff2278",
+  "span": "こうなったら正面切って血祭りにあげてやるよ。",
+  "start": 14,
+  "bold": [
+   11,
+   14
+  ],
+  "literal": "Now that it's come to this, I'll face you head-on and make a bloody example of you.",
+  "official": "Fine, I'll just have to take care of you myself.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:20": {
+  "key": "971c9ff1afbd",
+  "span": "そろそろ誰かを殴り倒したい気分だったんだ。",
+  "start": 29,
+  "bold": [
+   7,
+   13
+  ],
+  "literal": "I was just getting in the mood to knock someone down.",
+  "official": "Punching someone would be great right now.",
+  "unpacked": "そろそろ誰かを<b>殴り倒したい</b>気分だったのだ。",
+  "untaught_in_span": []
+ },
+ "10:21": {
+  "key": "265e966e59d4",
+  "span": "敵の隙を突いて連続攻撃をねじ込む",
+  "start": 14,
+  "bold": [
+   12,
+   16
+  ],
+  "literal": "Exploit an opening in the enemy and force in a combo attack.",
+  "official": "Exploit a gap in the enemy's defenses to unleash a combo attack.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:22": {
+  "key": "ca0767fffaf6",
+  "span": "驚き怯んだ状態の敵にボタンを入力。",
+  "start": 50,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Press the button on an enemy that is startled and flinching.",
+  "official": "Press near a frightened enemy.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:169": {
+  "key": "ea6385743b89",
+  "span": "「旋回砲火の極み」を習得した",
+  "start": 0,
+  "bold": [
+   1,
+   3
+  ],
+  "literal": "Learned \"Essence of Revolving Gunfire.\"",
+  "official": "You learned the Essence of Relentless Barrage.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:170": {
+  "key": "505bda413837",
+  "span": "「旋回砲火の極み」を習得した",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Learned \"Essence of Revolving Gunfire.\"",
+  "official": "You learned the Essence of Relentless Barrage.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:171": {
+  "key": "33cd6236aeda",
+  "span": "「旋回砲火の極み」を習得した",
+  "start": 0,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "Learned \"Essence of Revolving Gunfire.\"",
+  "official": "You learned the Essence of Relentless Barrage.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:172": {
+  "key": "0118fa08b93c",
+  "span": "フェイントを織り交ぜたテクニカルな一撃。",
+  "start": 30,
+  "bold": [
+   0,
+   5
+  ],
+  "literal": "A technical strike woven together with feints.",
+  "official": "This technical move also incorporates feints.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:173": {
+  "key": "16dd6b3f89d1",
+  "span": "フェイントを織り交ぜたテクニカルな一撃。",
+  "start": 30,
+  "bold": [
+   6,
+   11
+  ],
+  "literal": "A technical strike woven together with feints.",
+  "official": "This technical move also incorporates feints.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:174": {
+  "key": "9659a80bb927",
+  "span": "フェイントを織り交ぜたテクニカルな一撃。",
+  "start": 30,
+  "bold": [
+   11,
+   16
+  ],
+  "literal": "A technical strike woven together with feints.",
+  "official": "This technical move also incorporates feints.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:175": {
+  "key": "e93d1a18ae4c",
+  "span": "フェイントを織り交ぜたテクニカルな一撃。",
+  "start": 30,
+  "bold": [
+   17,
+   19
+  ],
+  "literal": "A technical strike woven together with feints.",
+  "official": "This technical move also incorporates feints.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:23": {
+  "key": "70849c01908b",
+  "span": "カモジ、お前は表向きだけじゃなくて、ちゃんとアドバイスをくれる立派な師匠だったぜ。",
+  "start": 2,
+  "bold": [
+   7,
+   10
+  ],
+  "literal": "Kamoji, you weren't just a master on the surface; you were a fine teacher who gave me proper advice.",
+  "official": "You're a good teacher, Kamoji.",
+  "unpacked": "",
+  "untaught_in_span": [
+   "アドバイス"
+  ]
+ },
+ "10:24": {
+  "key": "512646548afa",
+  "span": "カモジ、お前は表向きだけじゃなくて、ちゃんとアドバイスをくれる立派な師匠だったぜ。",
+  "start": 2,
+  "bold": [
+   22,
+   27
+  ],
+  "literal": "Kamoji, you weren't just a master on the surface; you were a fine teacher who gave me proper advice.",
+  "official": "You're a good teacher, Kamoji.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:25": {
+  "key": "65369282edab",
+  "span": "こんな素早そうな男でも斬れちゃうんですよ!?",
+  "start": 6,
+  "bold": [
+   3,
+   7
+  ],
+  "literal": "It can cut even a guy who looks this quick, see!?",
+  "official": "The guy was pretty quick, but you still sliced him up good!",
+  "unpacked": "こんな<b>素早そう</b>な男でも斬れてしまうのですよ!?",
+  "untaught_in_span": []
+ },
+ "10:26": {
+  "key": "8c2105ce261c",
+  "span": "真っ二つになるかとドキドキしてたんですが……",
+  "start": 0,
+  "bold": [
+   9,
+   13
+  ],
+  "literal": "My heart was pounding, thinking he'd be cut in two, but...",
+  "official": "I was hoping the sword could slice him in two.",
+  "unpacked": "真っ二つになるかと<b>ドキドキ</b>していたのですが……",
+  "untaught_in_span": []
+ },
+ "10:27": {
+  "key": "e6fe4e407696",
+  "span": "斬り倒せなかった……",
+  "start": 0,
+  "bold": [
+   0,
+   8
+  ],
+  "literal": "I couldn't cut him down...",
+  "official": "I couldn't cut him down.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:28": {
+  "key": "d89a293dad23",
+  "span": "セコい商売しようとした報いだ。",
+  "start": 15,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "That's what you get for trying to run a cheap scam.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:178": {
+  "key": "a196fbf8605b",
+  "span": "……俺を恨むのはお門違いだろ？",
+  "start": 0,
+  "bold": [
+   4,
+   6
+  ],
+  "literal": "...Holding a grudge against me is barking up the wrong tree, isn't it?",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:179": {
+  "key": "b6f57c685bf9",
+  "span": "……俺を恨むのはお門違いだろ？",
+  "start": 0,
+  "bold": [
+   8,
+   12
+  ],
+  "literal": "...Holding a grudge against me is barking up the wrong tree, isn't it?",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:29": {
+  "key": "c5a4fc722960",
+  "span": "妖刀どころか、斬れ味の悪い刀だったな。",
+  "start": 0,
+  "bold": [
+   7,
+   10
+  ],
+  "literal": "Far from a demon sword, that was a blade that didn't even cut well.",
+  "official": "No. In fact, it had mostly lost its edge.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:180": {
+  "key": "169ca6a34193",
+  "span": "安物の刀を高額で売りつけようとしてたんだろうな。",
+  "start": 19,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "He was probably trying to palm off a cheap sword at a high price.",
+  "official": "He was probably just trying to get a better price for that junk.",
+  "unpacked": "<b>安物</b>の刀を高額で売りつけようとしていたのだろうな。",
+  "untaught_in_span": []
+ },
+ "10:181": {
+  "key": "b56ddddcf73b",
+  "span": "安物の刀を高額で売りつけようとしてたんだろうな。",
+  "start": 19,
+  "bold": [
+   8,
+   14
+  ],
+  "literal": "He was probably trying to palm off a cheap sword at a high price.",
+  "official": "He was probably just trying to get a better price for that junk.",
+  "unpacked": "安物の刀を高額で<b>売りつけよう</b>としていたのだろうな。",
+  "untaught_in_span": []
+ },
+ "10:30": {
+  "key": "12691c0ff89a",
+  "span": "しかし……　１０００万円をポンと出せる人は",
+  "start": 16,
+  "bold": [
+   13,
+   15
+  ],
+  "literal": "Still... someone who can casually plunk down ten million yen",
+  "official": "Who can afford to slap down ten million like that, anyway?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:31": {
+  "key": "2f7f625107f3",
+  "span": "やっぱおかしな感覚の人なんだぁね。",
+  "start": 37,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "must have a pretty strange sense of things after all.",
+  "official": "Must have his priorities all wrong.",
+  "unpacked": "やっぱおかしな<b>感覚</b>の人なのだね。",
+  "untaught_in_span": []
+ },
+ "10:32": {
+  "key": "0dcf02d6b573",
+  "span": "どうしても避けきれなくて危ない時には、手を使って相手を捌くのもいい方法だぁよ。",
+  "start": 0,
+  "bold": [
+   27,
+   29
+  ],
+  "literal": "When you really can't avoid it and it's dangerous, using your hands to handle the opponent is a good method too.",
+  "official": null,
+  "unpacked": "どうしても避けきれなくて危ない時には、手を使って相手を<b>捌く</b>のもいい方法だよ。",
+  "untaught_in_span": []
+ },
+ "10:182": {
+  "key": "c6f8fc9b08fe",
+  "span": "それから相手の背後に回り込むんだぁ！",
+  "start": 39,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "Then you circle around behind your opponent!",
+  "official": "Then you move around behind them!",
+  "unpacked": "それから相手の<b>背後</b>に回り込むのだ！",
+  "untaught_in_span": []
+ },
+ "10:183": {
+  "key": "f457f5e48042",
+  "span": "それから相手の背後に回り込むんだぁ！",
+  "start": 39,
+  "bold": [
+   10,
+   14
+  ],
+  "literal": "Then you circle around behind your opponent!",
+  "official": "Then you move around behind them!",
+  "unpacked": "それから相手の背後に<b>回り込む</b>のだ！",
+  "untaught_in_span": []
+ },
+ "10:34": {
+  "key": "ec2b7a3288dc",
+  "span": "敵と自分の位置を入れ替えるような回避技",
+  "start": 16,
+  "bold": [
+   8,
+   13
+  ],
+  "literal": "An evasive technique that swaps your position with the enemy's.",
+  "official": "This lets you evade and switch places with the enemy.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:1221": {
+  "key": "835a3874fb84",
+  "span": "敵と自分の位置を入れ替えるような回避技",
+  "start": 16,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "An evasive technique that swaps your position with the enemy's.",
+  "official": "This lets you evade and switch places with the enemy.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:35": {
+  "key": "167c3f13d29c",
+  "span": "で構えた状態で敵の攻撃に合わせてを入力。",
+  "start": 35,
+  "bold": [
+   1,
+   4
+  ],
+  "literal": "While in your stance, press the button in time with the enemy's attack.",
+  "official": "Hold to enter a fighting stance, then in time with an enemy's attack.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:36": {
+  "key": "d65e62edc538",
+  "span": "全部で１５００万円バックだぁよ。",
+  "start": 41,
+  "bold": [
+   9,
+   12
+  ],
+  "literal": "That's 15 million yen back to you in total.",
+  "official": "That makes it 15 million yen for you.",
+  "unpacked": "全部で１５００万円<b>バック</b>だよ。",
+  "untaught_in_span": []
+ },
+ "10:38": {
+  "key": "c669e84c73e2",
+  "span": "アガリを納めてもたっぷりお釣りが出る。",
+  "start": 16,
+  "bold": [
+   4,
+   7
+  ],
+  "literal": "Even after I pay in my cut, there'll be plenty left over.",
+  "official": "That'll cover what I need to deliver to the family, and leave plenty of change.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:39": {
+  "key": "e049916d4e02",
+  "span": "残りはパッと使うかぁ！",
+  "start": 35,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Guess I'll blow the rest in one go!",
+  "official": "Time to paint the town!",
+  "unpacked": "<b>残り</b>はパッと使うか！",
+  "untaught_in_span": []
+ },
+ "10:40": {
+  "key": "a2b2ab006566",
+  "span": "……桐生さん、もうちょっと頑張ってくだせぇ。",
+  "start": 0,
+  "bold": [
+   17,
+   20
+  ],
+  "literal": "...Kiryu-san, please try a little harder.",
+  "official": "You gots to put in a little more effort, Kiryu-san.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:185": {
+  "key": "96fd4e2e867b",
+  "span": "常に距離を取って正面に立たないようにすればちゃんと避けるだぁよ？",
+  "start": 22,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "If you always keep your distance and avoid standing in front of them, you'll dodge properly, right?",
+  "official": null,
+  "unpacked": "常に<b>距離</b>を取って正面に立たないようにすればちゃんと避けるだよ？",
+  "untaught_in_span": []
+ },
+ "10:41": {
+  "key": "6891f0913dfe",
+  "span": "……桐生さん、これに懲りずに頑張るだぁよ！",
+  "start": 0,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "...Kiryu-san, don't let this put you off, keep at it!",
+  "official": "Don't get discouraged, Kiryu-san! You can do this!",
+  "unpacked": "……桐生さん、これに<b>懲りず</b>に頑張るだよ！",
+  "untaught_in_span": []
+ },
+ "10:42": {
+  "key": "b12c3adb2be2",
+  "span": "く……　当たらねェ！",
+  "start": 0,
+  "bold": [
+   4,
+   9
+  ],
+  "literal": "Ngh... I can't land a hit!",
+  "official": "Damn, you're hard to pin down!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:43": {
+  "key": "ae7c3381cc34",
+  "span": "いやぁ、強烈なパンチ持った相手だったなぁ！",
+  "start": 15,
+  "bold": [
+   4,
+   6
+  ],
+  "literal": "Wow, that opponent had a powerful punch!",
+  "official": "That guy sure packed a punch, didn't he?",
+  "unpacked": "いやぁ、<b>強烈</b>なパンチを持った相手だったな！",
+  "untaught_in_span": []
+ },
+ "10:44": {
+  "key": "67f1d479962d",
+  "span": "そこからさらに後ろに下がれれば……",
+  "start": 11,
+  "bold": [
+   10,
+   15
+  ],
+  "literal": "If I could step back even further from there...",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:46": {
+  "key": "8540d4969af0",
+  "span": "フッ、折半しても結構な額だな……",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Heh, even split in half, that's a decent amount...",
+  "official": "Heh, even half the winnings is a nice prize.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:47": {
+  "key": "578924982f86",
+  "span": "へへ……　賞金いただきだ。",
+  "start": 0,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "Heh heh... The prize money's mine.",
+  "official": "Heh heh. I'll be taking that prize money.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:48": {
+  "key": "de6143eca44c",
+  "span": "敵を正面に捉えつつスウェイが使えます。",
+  "start": 7,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "You can use Sway while keeping the enemy in front of you.",
+  "official": "Hold to enter a fighting stance, then to Quickstep while still facing the enemy.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:49": {
+  "key": "cbd0e002d666",
+  "span": "いやぁ、見事な避けっぷりでしたなぁ？",
+  "start": 15,
+  "bold": [
+   4,
+   6
+  ],
+  "literal": "Wow, that was some splendid dodging, eh?",
+  "official": "Good work, Kiryu-san! You was quick as the wind there!",
+  "unpacked": "いやぁ、<b>見事</b>な避けっぷりでしたな？",
+  "untaught_in_span": []
+ },
+ "10:50": {
+  "key": "2af75edf7720",
+  "span": "ああ……　ただの酔っ払いよりもスリルがあったぜ。",
+  "start": 0,
+  "bold": [
+   15,
+   18
+  ],
+  "literal": "Yeah... It was more of a thrill than just some drunk.",
+  "official": "Well, it was a better challenge than a drunk at least.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:53": {
+  "key": "5482f605789f",
+  "span": "挑戦料の１０万円を折半で、桐生さんから預かった１０万円は返すから……",
+  "start": 15,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "We split the 100,000 yen challenge fee, and I'll return the 100,000 yen I took from you, Kiryu-san...",
+  "official": "About the winnings, we split the ¥100,000 entry fee, and I'll give you back your stake.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:55": {
+  "key": "8585ee59166c",
+  "span": "でもちょっと動いてスッキリしたぜ、ありがとうよ。",
+  "start": 25,
+  "bold": [
+   9,
+   13
+  ],
+  "literal": "But moving around a bit cleared my head. Thanks.",
+  "official": "Still, the exercise did me good. Thanks.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:56": {
+  "key": "cef76d01e428",
+  "span": "残念でしたね、次回の挑戦、お待ちすてます！",
+  "start": 12,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "Too bad! We'll be waiting for your next challenge!",
+  "official": "Nice effort there! Always happy to do a rematch!",
+  "unpacked": "残念でしたね、<b>次回</b>の挑戦、お待ちしています！",
+  "untaught_in_span": []
+ },
+ "10:57": {
+  "key": "953b546ed8e2",
+  "span": "お客さんも大満足みたいでよかっただぁよ。",
+  "start": 33,
+  "bold": [
+   5,
+   8
+  ],
+  "literal": "Good thing the customer seems really satisfied too.",
+  "official": "The challenger seemed satisfied, too.",
+  "unpacked": "お客さんも<b>大満足</b>みたいでよかっただよ。",
+  "untaught_in_span": []
+ },
+ "10:1216": {
+  "key": "806e1d6736a1",
+  "span": "あれで満足してくれるってのも不思議なもんだな。",
+  "start": 12,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Funny how that's enough to satisfy them.",
+  "official": null,
+  "unpacked": "あれで<b>満足</b>してくれるってのも不思議なものだな。",
+  "untaught_in_span": []
+ },
+ "10:59": {
+  "key": "0cb42ffc1606",
+  "span": "次はもっとギリギリで避けてみると良いと思うだよ。",
+  "start": 0,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "Next time I think you should try dodging at the very last moment.",
+  "official": "One thing you can try is evading at the last possible moment.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:60": {
+  "key": "67ec255f9e0d",
+  "span": "「スワロウ スピリット」を習得した",
+  "start": 0,
+  "bold": [
+   6,
+   11
+  ],
+  "literal": "You learned \"Swallow Spirit.\"",
+  "official": "You learned Swallow Spirit.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:63": {
+  "key": "0d5a97ebb89a",
+  "span": "２勝ですね。",
+  "start": 0,
+  "bold": [
+   1,
+   2
+  ],
+  "literal": "That's two wins.",
+  "official": "You won two rounds.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:64": {
+  "key": "895aba5d764e",
+  "span": "オラの職場だぁよ。",
+  "start": 5,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "This is my workplace.",
+  "official": "That's my job.",
+  "unpacked": "オラの<b>職場</b>だよ。",
+  "untaught_in_span": []
+ },
+ "10:65": {
+  "key": "7be216b93ce3",
+  "span": "賞金は挑戦料の倍額。",
+  "start": 0,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "The prize money is double the challenge fee.",
+  "official": "Prize is double the stakes.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:66": {
+  "key": "eae566e00f30",
+  "span": "オラたちはもう半分を負担すればいい。",
+  "start": 23,
+  "bold": [
+   10,
+   12
+  ],
+  "literal": "We only have to cover the other half.",
+  "official": "Half of that's the up-front fee, so we only needs to fork over the other half.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:67": {
+  "key": "4c5742d94ded",
+  "span": "動きが直線的で避けやすいし、パンチが甘ぇし。",
+  "start": 20,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "Their movements are in a straight line so they're easy to dodge, and their punches are weak.",
+  "official": "Come at you in a nice, straight line, easy to dodge. Punches are garbage, too.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:1217": {
+  "key": "9bcccc18595e",
+  "span": "意識して声を掛けるようにしてるだぁよ。",
+  "start": 42,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "I make a point of calling out to 'em on purpose, see.",
+  "official": null,
+  "unpacked": "<b>意識</b>して声を掛けるようにしているだよ。",
+  "untaught_in_span": []
+ },
+ "10:193": {
+  "key": "9d9865cc905e",
+  "span": "ムシャクシャしてる酔っ払いが狙い目だぁ。",
+  "start": 0,
+  "bold": [
+   0,
+   6
+  ],
+  "literal": "Drunks who are all worked up are the ones to go after.",
+  "official": "Frustrated drunks, they's your best bet.",
+  "unpacked": "<b>ムシャクシャ</b>している酔っ払いが狙い目だ。",
+  "untaught_in_span": []
+ },
+ "10:194": {
+  "key": "2025fb28493f",
+  "span": "ムシャクシャしてる酔っ払いが狙い目だぁ。",
+  "start": 0,
+  "bold": [
+   14,
+   17
+  ],
+  "literal": "Drunks who are all worked up are the ones to go after.",
+  "official": "Frustrated drunks, they's your best bet.",
+  "unpacked": "ムシャクシャしている酔っ払いが<b>狙い目</b>だ。",
+  "untaught_in_span": []
+ },
+ "10:68": {
+  "key": "786d0d1a0443",
+  "span": "つまり、賞金目当ての腕自慢というよりも",
+  "start": 0,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "So rather than tough guys proud of their strength who are after the prize money,",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:69": {
+  "key": "96757c828fa1",
+  "span": "そのことが広まり過ぎちまったみてぇでな。",
+  "start": 21,
+  "bold": [
+   5,
+   8
+  ],
+  "literal": "Seems word of that has spread a little too far.",
+  "official": "Word's getting around, so I get more gawkers and less challengers.",
+  "unpacked": "そのことが<b>広まり</b>過ぎてしまったみたいでな。",
+  "untaught_in_span": []
+ },
+ "10:70": {
+  "key": "11adade7b6f3",
+  "span": "そこにオラの弟子が登場したらどうなる？",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "What would happen if my apprentice showed up there?",
+  "official": "But with an apprentice, I reckon that'd change.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:71": {
+  "key": "08d2ce668ac1",
+  "span": "みんな弟子の方なら勝てるかも知んねぇって考えて、挑戦者がたくさん集まってくる、って寸法よ。",
+  "start": 19,
+  "bold": [
+   41,
+   43
+  ],
+  "literal": "Everyone thinks they might be able to win against the apprentice, so tons of challengers come flocking in, that's the idea.",
+  "official": "They'd want to see if they could take you on, so I'd get tons of challengers again.",
+  "unpacked": "みんな弟子の方なら勝てるかも知らねぇって考えて、挑戦者がたくさん集まってくる、って<b>寸法</b>よ。",
+  "untaught_in_span": []
+ },
+ "10:72": {
+  "key": "c0433612fe40",
+  "span": "それは一理あるが……　バッカスのオッサンといい、他人に弟子呼ばわりされるのはどうも好きじゃねぇ。",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "I see your point, but... like old man Bacchus, I just don't like other people calling me their apprentice.",
+  "official": "Makes sense, but... I told Bacchus the same. I don't take too kindly to being made anyone's apprentice or pupil.",
+  "unpacked": "",
+  "untaught_in_span": [
+   "呼ばわり"
+  ]
+ },
+ "10:73": {
+  "key": "630434f8846c",
+  "span": "他人に弟子呼ばわりされるのはどうも好きじゃねぇ。",
+  "start": 24,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "I just don't like other people calling me their apprentice.",
+  "official": "I don't take too kindly to being made anyone's apprentice or pupil.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:74": {
+  "key": "1617cd0184b3",
+  "span": "妙な男だが、カモジの実力は本物だ。",
+  "start": 0,
+  "bold": [
+   10,
+   12
+  ],
+  "literal": "He's a strange guy, but Kamoji's skill is the real thing.",
+  "official": "Strange guy, but this Kamoji seems like the real deal.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:195": {
+  "key": "f5462591e691",
+  "span": "この前思いついたスタイルの手本になるかもな",
+  "start": 17,
+  "bold": [
+   3,
+   8
+  ],
+  "literal": "He might make a good model for that style I came up with the other day.",
+  "official": "I could learn more about that fighting style.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:75": {
+  "key": "dcf292f83cc2",
+  "span": "ずいぶん高額なのもあるんだな。",
+  "start": 0,
+  "bold": [
+   4,
+   6
+  ],
+  "literal": "Some of these are pretty expensive.",
+  "official": "Some of these are pretty pricey.",
+  "unpacked": "ずいぶん<b>高額</b>なのもあるのだな。",
+  "untaught_in_span": []
+ },
+ "10:76": {
+  "key": "8643cff5a01a",
+  "span": "とりあえず桐生さんはコレで稼ぐ気が無いみだいだし",
+  "start": 0,
+  "bold": [
+   19,
+   21
+  ],
+  "literal": "Anyway, Kiryu-san, it looks like you've got no interest in earning money this way,",
+  "official": "Anyways, you don't seem keen to earn that way,",
+  "unpacked": "とりあえず桐生さんはコレで稼ぐ気が無い<b>みた</b>いだし",
+  "untaught_in_span": []
+ },
+ "10:77": {
+  "key": "2e1e89b59323",
+  "span": "バッカスさんが提案した方法でやってみるだぁね。",
+  "start": 24,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "so let's try it the way Bacchus-san suggested.",
+  "official": "so Bacchus's plan sounds best.",
+  "unpacked": "バッカスさんが<b>提案</b>した方法でやってみるだね。",
+  "untaught_in_span": []
+ },
+ "10:78": {
+  "key": "12f2cf50f303",
+  "span": "まずは１万円でお客さんの募集を始めて、そのお客さんの攻撃が避けきれたら１０万円の募集。",
+  "start": 0,
+  "bold": [
+   12,
+   14
+  ],
+  "literal": "First we start recruiting customers at 10,000 yen, and if you can dodge that customer's attacks, we recruit at 100,000 yen.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:79": {
+  "key": "75a64346bd7a",
+  "span": "トレーニングも欠かしちゃダメだぁよ？",
+  "start": 40,
+  "bold": [
+   7,
+   12
+  ],
+  "literal": "And don't you go skipping your training, okay?",
+  "official": "Don't slack off with your training, neither.",
+  "unpacked": "トレーニングも<b>欠かしては</b>ダメだよ？",
+  "untaught_in_span": []
+ },
+ "10:80": {
+  "key": "e3727210054a",
+  "span": "社長はずいぶん前から腎臓をやられてんだ。",
+  "start": 15,
+  "bold": [
+   10,
+   12
+  ],
+  "literal": "The boss has had bad kidneys for a long time now.",
+  "official": "Keep this quiet, but the boss's kidneys have been shot for years.",
+  "unpacked": "社長はずいぶん前から<b>腎臓</b>をやられているのだ。",
+  "untaught_in_span": []
+ },
+ "10:81": {
+  "key": "195fa6d76900",
+  "span": "俺らはその頃まだ不動産屋でもない、ごろつきでさ。",
+  "start": 6,
+  "bold": [
+   17,
+   21
+  ],
+  "literal": "Back then we weren't even a real estate firm yet. We were just thugs.",
+  "official": "We weren't a real estate firm back then. Just a band of punks.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:82": {
+  "key": "7dffeced5b7a",
+  "span": "社長は１日おきに人工透析を受けなきゃなんなくなった。",
+  "start": 7,
+  "bold": [
+   8,
+   12
+  ],
+  "literal": "The boss has ended up having to undergo artificial dialysis every other day.",
+  "official": "Ever since, he's needed dialysis every other day.",
+  "unpacked": "社長は１日おきに<b>人工透析</b>を受けなければならなくなった。",
+  "untaught_in_span": []
+ },
+ "10:83": {
+  "key": "73810e2679af",
+  "span": "……立華は、そんな身体で東城会を敵に回してきたのか……？",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "...Tachibana has been taking on the Tojo Clan with a body like that?",
+  "official": "Tachibana's picking a fight with the Tojo Clan with a body like that?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:84": {
+  "key": "4c24911dfab0",
+  "span": "堂島組から身を隠すにはうってつけの場所だよ。",
+  "start": 21,
+  "bold": [
+   11,
+   16
+  ],
+  "literal": "It's the perfect place to hide from the Dojima Family.",
+  "official": "Perfect place to hide from the Dojima Family.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:85": {
+  "key": "c88ff50f726d",
+  "span": "俺たちはもともと、在日中国マフィアだ。",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "We were originally Chinese mafia based in Japan.",
+  "official": "We ex-Chinese mafia living in Japan.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:87": {
+  "key": "203943d793da",
+  "span": "今まで立華不動産が東城会にシッポつかませなかったのも、この亜細亜街って聖域があったからだ。",
+  "start": 5,
+  "bold": [
+   35,
+   37
+  ],
+  "literal": "The reason Tachibana Real Estate has never let the Tojo Clan catch its tail until now is that we had this sanctuary called Little Asia.",
+  "official": "the only reason Tachibana Real Estate's managed to play keep-away with the Tojo Clan this long is because of this place. Little Asia's sacred ground.",
+  "unpacked": "今まで立華不動産が東城会にシッポをつかませなかったのも、この亜細亜街って<b>聖域</b>があったからだ。",
+  "untaught_in_span": []
+ },
+ "10:88": {
+  "key": "5ca1b1a803f4",
+  "span": "外国人同士つつましくやっている。",
+  "start": 24,
+  "bold": [
+   5,
+   10
+  ],
+  "literal": "we foreigners get by modestly together.",
+  "official": "our little ghetto here can keep eking out a humble living.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:89": {
+  "key": "329280407210",
+  "span": "そうやってる分には、東城会も亜細亜街を黙認するとさ。",
+  "start": 0,
+  "bold": [
+   19,
+   21
+  ],
+  "literal": "As long as they keep doing that, the Tojo Clan will tacitly allow Little Asia, so the deal goes.",
+  "official": "the Tojo Clan turns a blind eye. That's the deal.",
+  "unpacked": "そうやっている分には、東城会も亜細亜街を<b>黙認</b>するとさ。",
+  "untaught_in_span": []
+ },
+ "10:90": {
+  "key": "306568960620",
+  "span": "ここに俺らが出入りしていると知れば、亜細亜街は東城会の怒りを買うってことか？",
+  "start": 6,
+  "bold": [
+   27,
+   29
+  ],
+  "literal": "If they find out we've been coming and going here, Little Asia would incur the Tojo Clan's anger?",
+  "official": "If they knew, wouldn't the Tojo Clan come down on this place?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:91": {
+  "key": "ce10ae799e41",
+  "span": "けど、ウチはここの顔役にリスク以上の金を払ってる。",
+  "start": 9,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "But we pay the local boss here more than the risk is worth.",
+  "official": null,
+  "unpacked": "けど、ウチはここの<b>顔役</b>にリスク以上の金を払っている。",
+  "untaught_in_span": [
+   "リスク"
+  ]
+ },
+ "10:1218": {
+  "key": "2e7fcd281b9e",
+  "span": "けど、ウチはここの顔役にリスク以上の金を払ってる。",
+  "start": 9,
+  "bold": [
+   12,
+   15
+  ],
+  "literal": "But we pay the local boss here more than the risk is worth.",
+  "official": null,
+  "unpacked": "けど、ウチはここの顔役に<b>リスク</b>以上の金を払っている。",
+  "untaught_in_span": []
+ },
+ "10:214": {
+  "key": "efb78e6a8dcd",
+  "span": "さっきいった顔役の使いだ。",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "He's a messenger from the bigshot I mentioned earlier.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:92": {
+  "key": "d117ff32c21e",
+  "span": "ただ……　あまり歓迎ムードじゃねえようだ。",
+  "start": 0,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "Still it doesn't look like they're in a welcoming mood.",
+  "official": "Gotta admit... Doesn't sound like he's throwing you a party.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:93": {
+  "key": "a34b4b534b10",
+  "span": "幸い、杉田ビルのオフィスもすぐ近くだ。",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Luckily, the Sugita Building office is close by too.",
+  "official": "Thankfully the Sugita Building's close.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:94": {
+  "key": "9b7d43cc4c66",
+  "span": "二代目代行が約束通り手ぇ回してくれたと見える。",
+  "start": 19,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Looks like the Acting Second Chairman pulled the strings for us, just like he promised.",
+  "official": "Seems the Tojo Chairman pulled those strings, as promised.",
+  "unpacked": "二代目<b>代行</b>が約束通り手を回してくれたと見える。",
+  "untaught_in_span": []
+ },
+ "10:95": {
+  "key": "1a91cb00837e",
+  "span": "私も、あの陳さんがここまで堂島組を恐れているとは思っていませんでした。",
+  "start": 13,
+  "bold": [
+   17,
+   22
+  ],
+  "literal": "Even I didn't realize Chen-san feared the Dojima Family this much.",
+  "official": "I underestimated Chen-san's fear of the Dojima Family.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:96": {
+  "key": "e1337568f873",
+  "span": "……それにしても、今は逃げ回るので手一杯だな。",
+  "start": 5,
+  "bold": [
+   11,
+   15
+  ],
+  "literal": "...Still, right now I've got my hands full just running around trying to get away.",
+  "official": "But I feel like all I'm doing is hiding.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:97": {
+  "key": "3878d3f2b963",
+  "span": "西公園に行ったら、今夜だけはそこでしのいでください。",
+  "start": 15,
+  "bold": [
+   17,
+   25
+  ],
+  "literal": "Once you get to West Park, please make do there, just for tonight.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:98": {
+  "key": "75d75bbaf9b7",
+  "span": "ただ、どちらにしろ大阪は近江連合のお膝元……長い時間匿えるものじゃありません。",
+  "start": 0,
+  "bold": [
+   17,
+   20
+  ],
+  "literal": "Still, either way, Osaka is the Omi Alliance's home turf... it's not a place where we can hide out for long.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:99": {
+  "key": "353b66de3404",
+  "span": "ですから、「カラの一坪」の所有者を、我々がいかに目立たないよう蒼天堀から連れ出せるかがカギになります。",
+  "start": 0,
+  "bold": [
+   36,
+   41
+  ],
+  "literal": "So the key is how inconspicuously we can get the owner of the \"Empty Plot\" out of Sotenbori.",
+  "official": "The success of our plan lies in how quietly we are able to extract the Lot's owner from the city, and how quickly.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:1222": {
+  "key": "9a9e2cdf2228",
+  "span": "この役は、やはりあなた方にしか任せられません。",
+  "start": 5,
+  "bold": [
+   2,
+   3
+  ],
+  "literal": "As expected, this role can only be entrusted to you two.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:100": {
+  "key": "e93a447bab20",
+  "span": "陳先生。日本人の客人です。",
+  "start": 1,
+  "bold": [
+   8,
+   10
+  ],
+  "literal": "Elder Chen. This is our Japanese guest.",
+  "official": "Elder Chen, this is our Japanese guest.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:101": {
+  "key": "17935cca4804",
+  "span": "立華不動産の情報網には、この方のネットワークも大きなウェイトを占めている。",
+  "start": 20,
+  "bold": [
+   16,
+   22
+  ],
+  "literal": "In Tachibana Real Estate's information network, this man's network also carries a great deal of weight.",
+  "official": "His network is a major part of how Tachibana Real Estate stays informed.",
+  "unpacked": "",
+  "untaught_in_span": [
+   "ウェイト",
+   "占め"
+  ]
+ },
+ "10:102": {
+  "key": "9ee81d605b99",
+  "span": "立華不動産の情報網には、この方のネットワークも大きなウェイトを占めている。",
+  "start": 20,
+  "bold": [
+   26,
+   30
+  ],
+  "literal": "In Tachibana Real Estate's information network, this man's network also carries a great deal of weight.",
+  "official": "His network is a major part of how Tachibana Real Estate stays informed.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:1223": {
+  "key": "e58a8cce65d8",
+  "span": "立華不動産の情報網には、この方のネットワークも大きなウェイトを占めている。",
+  "start": 20,
+  "bold": [
+   31,
+   36
+  ],
+  "literal": "In Tachibana Real Estate's information network, this man's network also carries a great deal of weight.",
+  "official": "His network is a major part of how Tachibana Real Estate stays informed.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:201": {
+  "key": "5e8c6957879b",
+  "span": "陳先生は在日華僑に３人いる長老の１人だ。",
+  "start": 0,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "Chen-sensei is one of the three elders of the overseas Chinese community in Japan.",
+  "official": "Chen-san is one of the three elders leading the Chinese immigrant population in Japan.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:202": {
+  "key": "8e3dd28302fe",
+  "span": "陳先生は在日華僑に３人いる長老の１人だ。",
+  "start": 0,
+  "bold": [
+   13,
+   15
+  ],
+  "literal": "Chen-sensei is one of the three elders of the overseas Chinese community in Japan.",
+  "official": "Chen-san is one of the three elders leading the Chinese immigrant population in Japan.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:103": {
+  "key": "c8c3c31389c9",
+  "span": "大したお構いもできず申し訳ない。",
+  "start": 30,
+  "bold": [
+   10,
+   15
+  ],
+  "literal": "I'm sorry we can't offer you much in the way of hospitality.",
+  "official": "I'm sorry we can't offer much in the way of hospitality.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:215": {
+  "key": "985bf11f5562",
+  "span": "大したお構いもできず申し訳ない。",
+  "start": 30,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "I'm sorry we can't offer you much in the way of hospitality.",
+  "official": "I'm sorry we can't offer much in the way of hospitality.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:104": {
+  "key": "50cfb7d2e555",
+  "span": "しかしそれをあなたのボス……堂島宗兵や風間新太郎が力でおさえつけた。",
+  "start": 0,
+  "bold": [
+   10,
+   12
+  ],
+  "literal": "But your bosses... Sohei Dojima and Shintaro Kazama held it down by force.",
+  "official": "That was until your bosses, Sohei Dojima and Shintaro Kazama, broke that balance with force.",
+  "unpacked": "",
+  "untaught_in_span": [
+   "おさえつけ"
+  ]
+ },
+ "10:105": {
+  "key": "f071928f97f5",
+  "span": "堂島宗兵や風間新太郎が力でおさえつけた。",
+  "start": 14,
+  "bold": [
+   13,
+   19
+  ],
+  "literal": "Sohei Dojima and Shintaro Kazama held it down by force.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:106": {
+  "key": "8fd2fba06651",
+  "span": "やがて我々は地下に押し込められた。",
+  "start": 14,
+  "bold": [
+   9,
+   16
+  ],
+  "literal": "Eventually we were shoved underground.",
+  "official": "In the end, we were all driven underground.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:107": {
+  "key": "dec922be8c49",
+  "span": "無論、承知している。ただの世間話だよ。",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Of course, I'm aware of that. It's just small talk.",
+  "official": "I am aware, obviously. Just making small talk.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:108": {
+  "key": "4316c48f9d28",
+  "span": "亜細亜街は同胞を見捨てることはしない。",
+  "start": 0,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "Little Asia does not abandon its own countrymen.",
+  "official": "Little Asia does not turn away its own.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:109": {
+  "key": "c532fdf325b3",
+  "span": "……突発的なことでやむを得ませんでした。",
+  "start": 0,
+  "bold": [
+   2,
+   5
+  ],
+  "literal": "...It was sudden, so it couldn't be helped.",
+  "official": "It was an emergency, sir. We had no other choice.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:110": {
+  "key": "957cc9fb7fb5",
+  "span": "取引は対等なものだった。",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Our dealings were on equal terms.",
+  "official": "Mutually beneficial, as you say.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:111": {
+  "key": "4dfafc872a0f",
+  "span": "こちらも金に見合うだけの情報は提供してきたはずだよ。",
+  "start": 12,
+  "bold": [
+   15,
+   17
+  ],
+  "literal": "We, too, have provided information worth every bit of the money.",
+  "official": "We have provided you with information equivalent to the price you've paid...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:112": {
+  "key": "a2ddadf0a1f1",
+  "span": "尾田さん……　陳さんは一度下した決断を変える方じゃありません。",
+  "start": 0,
+  "bold": [
+   16,
+   18
+  ],
+  "literal": "Oda-san... Chen-san is not the sort to change a decision once he has made it.",
+  "official": "Oda-san. Chen-san is not the sort to reverse a decision once made.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:113": {
+  "key": "a83cf5d4c974",
+  "span": "いえ……　お気遣いなく。",
+  "start": 0,
+  "bold": [
+   6,
+   9
+  ],
+  "literal": "No... please don't trouble yourself.",
+  "official": "No thanks. I won't put you out.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:114": {
+  "key": "d8b3e6599265",
+  "span": "尾田……　あんたが迎えの人間か。",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "Oda... you're the one who came to pick me up?",
+  "official": "Oda? What, you're my ride?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:115": {
+  "key": "d6430e57ba2c",
+  "span": "いや。いい宿が見つかったんでな。",
+  "start": 0,
+  "bold": [
+   5,
+   6
+  ],
+  "literal": "No. I found a nice place to stay.",
+  "official": "It was fine. At least I had a roof over my head.",
+  "unpacked": "いや。いい<b>宿</b>が見つかったのでな。",
+  "untaught_in_span": []
+ },
+ "10:116": {
+  "key": "e2aa1320106d",
+  "span": "俺たちは貸し借りにうるさいんだ。",
+  "start": 29,
+  "bold": [
+   4,
+   8
+  ],
+  "literal": "We're strict about owing and being owed.",
+  "official": "We take our debts seriously here.",
+  "unpacked": "俺たちは<b>貸し借り</b>にうるさいのだ。",
+  "untaught_in_span": []
+ },
+ "10:117": {
+  "key": "411970471048",
+  "span": "へいへいへいへーい！",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Hey, hey, hey, heyyy!",
+  "official": "Hey, hey, hey, heyyy!",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:118": {
+  "key": "9e739d4665fe",
+  "span": "ここにいんだから同罪だよ、同罪。",
+  "start": 9,
+  "bold": [
+   8,
+   10
+  ],
+  "literal": "He's here, so he's just as guilty. Just as guilty.",
+  "official": "He's hanging out here, so he's just more garbage.",
+  "unpacked": "ここにいるのだから<b>同罪</b>だよ、同罪。",
+  "untaught_in_span": []
+ },
+ "10:1224": {
+  "key": "cd801b669ab5",
+  "span": "まだ日が暮れるまで時間もある。",
+  "start": 0,
+  "bold": [
+   4,
+   7
+  ],
+  "literal": "There's still time before the sun sets.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:120": {
+  "key": "879f4d2ce197",
+  "span": "公園に野宿までして隠れてたんだ。",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "I even slept out in the park to stay hidden.",
+  "official": "After spending the night under a tarp in the park,",
+  "unpacked": "公園に<b>野宿</b>までして隠れていたのだ。",
+  "untaught_in_span": []
+ },
+ "10:121": {
+  "key": "7499bd2b5769",
+  "span": "それで？　今から行くのは新しい隠れ家ってことか？",
+  "start": 0,
+  "bold": [
+   15,
+   18
+  ],
+  "literal": "So? Is where we're going now a new hideout?",
+  "official": "So, where we headed? You guys find a new hideout?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:122": {
+  "key": "2017fbc5341b",
+  "span": "あれもいつか……　化ける男なのかもしれねえな。",
+  "start": 0,
+  "bold": [
+   9,
+   12
+  ],
+  "literal": "Someday he too... might turn into something else entirely.",
+  "official": "He too, may turn into a real monster one day.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:123": {
+  "key": "79910535a2d5",
+  "span": "東日本における極道社会の……　最高権力者。",
+  "start": 27,
+  "bold": [
+   15,
+   20
+  ],
+  "literal": "the highest authority in the yakuza world of eastern Japan.",
+  "official": "The highest authority within Japanese yakuza organizations.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:216": {
+  "key": "44949a474417",
+  "span": "東日本における極道社会の……　最高権力者。",
+  "start": 27,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "the highest authority in the yakuza world of eastern Japan.",
+  "official": "The highest authority within Japanese yakuza organizations.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:124": {
+  "key": "4aa58e65715d",
+  "span": "お前が桐生か。なるほど、その目つき……",
+  "start": 0,
+  "bold": [
+   14,
+   17
+  ],
+  "literal": "So you're Kiryu. I see, that look in your eyes...",
+  "official": "So, you're Kiryu. I see. The look in your eyes...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:125": {
+  "key": "3139f6282bdc",
+  "span": "適当に座っていいぞ。",
+  "start": 0,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Sit wherever you like.",
+  "official": "Sit wherever you like.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:126": {
+  "key": "0d74fe89e4c6",
+  "span": "私の望みはウチと東城会さんの神室町での共存です。",
+  "start": 15,
+  "bold": [
+   19,
+   21
+  ],
+  "literal": "What I want is for my company and the Tojo Clan to coexist in Kamurocho.",
+  "official": "my goal is for my company and the Tojo Clan to coexist peacefully in Kamurocho.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:127": {
+  "key": "afeee1727f63",
+  "span": "ウチはあの街にどんな人間が来ても受け入れる。",
+  "start": 0,
+  "bold": [
+   16,
+   21
+  ],
+  "literal": "We accept any kind of person who comes to that town.",
+  "official": "We welcome anyone who wants to come to Kamurocho.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:128": {
+  "key": "0cdd5d1f6494",
+  "span": "それを許しているからこそ、神室町は発展してきた。",
+  "start": 22,
+  "bold": [
+   17,
+   19
+  ],
+  "literal": "It's precisely because we allow that that Kamurocho has developed.",
+  "official": "That's a large part of why our city's grown as it has.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:129": {
+  "key": "0479fb384808",
+  "span": "あんたんとこの商売はそのルールからはみ出している。",
+  "start": 23,
+  "bold": [
+   17,
+   24
+  ],
+  "literal": "Your business is stepping outside that rule.",
+  "official": "The business you've been doing flies in the face of that one rule.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:130": {
+  "key": "caa68a4a0aee",
+  "span": "私は東城会の恐ろしさをわかっているつもりです。",
+  "start": 0,
+  "bold": [
+   6,
+   9
+  ],
+  "literal": "I believe I understand how frightening the Tojo Clan is.",
+  "official": "I assure you I understand precisely how fearsome the Tojo Clan can be.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:131": {
+  "key": "3fabb87d09bb",
+  "span": "何か手土産があるということか？",
+  "start": 0,
+  "bold": [
+   2,
+   5
+  ],
+  "literal": "You mean you've brought some kind of gift?",
+  "official": "So you've come bearing gifts, have you?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:132": {
+  "key": "c663f2851ddb",
+  "span": "堂島組に、桐生さんから手を引くよう東城会本家から働きかけてください。",
+  "start": 0,
+  "bold": [
+   24,
+   33
+  ],
+  "literal": "Please have the Tojo Clan head family press the Dojima Family to pull their hands off Kiryu-san.",
+  "official": "Please issue an order as Tojo Clan Chairman instructing the Dojima Family to pursue Kiryu-san no further.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:133": {
+  "key": "4f55cbb08d28",
+  "span": "堂島組は……東城会で稼ぎ頭だとか？",
+  "start": 9,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "The Dojima Family... I hear they're the biggest earner in the Tojo Clan?",
+  "official": "am I correct in my understanding that the Dojima Family is your top earner?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:134": {
+  "key": "aec8245fe520",
+  "span": "……堂島は、本家に莫大なアガリを納めている、",
+  "start": 0,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "...Dojima pays an enormous cut to the head family,",
+  "official": "...Dojima tithes a massive amount to the clan.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:135": {
+  "key": "8b37f105ebb8",
+  "span": "東城会に絶対的な独裁者が現れることになるでしょう。",
+  "start": 0,
+  "bold": [
+   8,
+   11
+  ],
+  "literal": "It would mean an absolute dictator emerging in the Tojo Clan.",
+  "official": "It would mean the rise of an absolute autocrat within the Tojo Clan.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:136": {
+  "key": "86af2e653966",
+  "span": "そうなった人間は、目上の者にも敬意を払わなくなるものです。",
+  "start": 25,
+  "bold": [
+   15,
+   17
+  ],
+  "literal": "A man who has become like that stops showing respect even to his superiors.",
+  "official": "Men of that sort seldom remember to pay deference to those still above them.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:137": {
+  "key": "60f6626fc4ef",
+  "span": "つまり、あなたは会長代行までのぼりつめながら、",
+  "start": 0,
+  "bold": [
+   8,
+   10
+  ],
+  "literal": "In other words, even after climbing all the way to Acting Chairman,",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:207": {
+  "key": "9d1ad4fb4c8e",
+  "span": "その老後は劇的にみじめなものになる。",
+  "start": 23,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "Your old age will become dramatically miserable.",
+  "official": "your long years spent climbing to the top will only earn you a retirement spent impotent and forgotten.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:208": {
+  "key": "19a087055ad0",
+  "span": "その老後は劇的にみじめなものになる。",
+  "start": 23,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "Your old age will become dramatically miserable.",
+  "official": "your long years spent climbing to the top will only earn you a retirement spent impotent and forgotten.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:138": {
+  "key": "e9c395d567a2",
+  "span": "そんな目先の話にとらわれてるようでは、トップは務まりませんよ……",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "If you're caught up in such short-sighted matters, you can't handle being at the top...",
+  "official": "Anyone blinded by such short-term concerns is unfit to lead such a grand operation...",
+  "unpacked": "そんな<b>目先</b>の話にとらわれているようでは、トップは務まりませんよ……",
+  "untaught_in_span": []
+ },
+ "10:139": {
+  "key": "a23d9d80118a",
+  "span": "久しぶりの休息です。",
+  "start": 0,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "It's my first rest in a long time.",
+  "official": "This is my first moment of rest in a long while.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:140": {
+  "key": "ea6e49c3b3dd",
+  "span": "あれだけ極道相手に暴れまわれりゃ十分だ。",
+  "start": 5,
+  "bold": [
+   9,
+   16
+  ],
+  "literal": "If you can rampage against yakuza like that, that's plenty.",
+  "official": "If you can hold your own against a pack of yakuza that size, you're doing all right.",
+  "unpacked": "あれだけ極道相手に<b>暴れまわれば</b>十分だ。",
+  "untaught_in_span": []
+ },
+ "10:141": {
+  "key": "247fdf33ffb4",
+  "span": "ただ死に物狂いだっただけですよ。",
+  "start": 0,
+  "bold": [
+   2,
+   7
+  ],
+  "literal": "I was simply fighting like a madman, that's all.",
+  "official": "I was desperate then, that's all.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:142": {
+  "key": "9ea956bd1e1a",
+  "span": "おまけに東城会本家にカリまで作っちまった。",
+  "start": 21,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "On top of that, I even went and put myself in debt to Tojo Clan headquarters.",
+  "official": "And wind up owing Tojo HQ a favor on top of that.",
+  "unpacked": "<b>おまけ</b>に東城会本家にカリまで作ってしまった。",
+  "untaught_in_span": []
+ },
+ "10:143": {
+  "key": "26e6576df05a",
+  "span": "だとしたら、なんであんたはそんな身体を張ってまで",
+  "start": 0,
+  "bold": [
+   19,
+   22
+  ],
+  "literal": "If that's the case, why would you go so far as to put your body on the line like that...",
+  "official": "And if so, why risk your neck for the Empty Lot like this?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:144": {
+  "key": "a08ad60e7eea",
+  "span": "それについては企業秘密……",
+  "start": 0,
+  "bold": [
+   7,
+   11
+  ],
+  "literal": "On that point, it's a trade secret...",
+  "official": "That's... a trade secret.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:145": {
+  "key": "d62e507805b8",
+  "span": "昨晩……ようやく「カラの一坪」の所有者を押さえました。",
+  "start": 8,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "Last night... I finally got hold of the owner of the \"Empty Lot.\"",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": [
+   "ようやく"
+  ]
+ },
+ "10:146": {
+  "key": "44efcfd30a6b",
+  "span": "ようやく「カラの一坪」の所有者を押さえました。",
+  "start": 12,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "I finally got hold of the owner of the \"Empty Lot.\"",
+  "official": "I was at last able to locate the owner of the Empty Lot.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:1219": {
+  "key": "486b5c152dcd",
+  "span": "その近江連合もどれだけの規模で動いているかわかりません。",
+  "start": 3,
+  "bold": [
+   12,
+   14
+  ],
+  "literal": "I don't know on what scale that Omi Alliance is moving, either.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:147": {
+  "key": "a1460b18b49f",
+  "span": "少なくとももっと状況が把握できるまで",
+  "start": 0,
+  "bold": [
+   11,
+   13
+  ],
+  "literal": "At least until we can get a better grasp of the situation,",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:148": {
+  "key": "bfd5601f2d68",
+  "span": "行動は控えるべきでしょう。",
+  "start": 18,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "we should hold back from taking action.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:149": {
+  "key": "c37cb1e096d8",
+  "span": "ビジネスにリスクは付き物だってな。",
+  "start": 10,
+  "bold": [
+   9,
+   12
+  ],
+  "literal": "Risk comes with the territory in business, he said.",
+  "official": null,
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:150": {
+  "key": "eb54cbc34f26",
+  "span": "だが俺は、逃げ回るだけなのはもう御免だ。",
+  "start": 0,
+  "bold": [
+   16,
+   18
+  ],
+  "literal": "But I'm done with just running away.",
+  "official": "But I've had enough of just running around.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:151": {
+  "key": "c3e8ca72d3d0",
+  "span": "安全策だけじゃ後手に回ります。",
+  "start": 33,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "If we only play it safe, we'll fall behind.",
+  "official": "If we play it safe, we'll be late to the party.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:152": {
+  "key": "b9112a7ae011",
+  "span": "ですからなにかあっても……　労災は出ませんよ？",
+  "start": 16,
+  "bold": [
+   14,
+   16
+  ],
+  "literal": "So even if something happens... you won't get any workers' comp, you know?",
+  "official": "so whatever happens... don't expect any workman's comp.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:153": {
+  "key": "0ff2b142f2b9",
+  "span": "次はいよいよ賞金１億円だぁ！",
+  "start": 0,
+  "bold": [
+   2,
+   6
+  ],
+  "literal": "Next up, at last, is the 100 million yen prize!",
+  "official": null,
+  "unpacked": "次は<b>いよいよ</b>賞金１億円だ！",
+  "untaught_in_span": []
+ },
+ "10:154": {
+  "key": "669c01cd1e91",
+  "span": "この寒空に野宿か。",
+  "start": 2,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "Sleeping outdoors under this cold sky, huh.",
+  "official": "Didn't think I'd be sleeping outside in this cold.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:155": {
+  "key": "429009fdd1bf",
+  "span": "あのブルーシートのやつだ。好きに使ってくれ。",
+  "start": 16,
+  "bold": [
+   2,
+   8
+  ],
+  "literal": "It's that one with the blue tarp. Use it however you like.",
+  "official": "Under the blue tarp. Make yourself comfortable.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:157": {
+  "key": "c7f99f7c0082",
+  "span": "それでハジキまで持ちだして、意趣返しってわけか？",
+  "start": 0,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "So you went as far as pulling out a gun to get your revenge?",
+  "official": "That's why you sent a guy at me with a gun?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:158": {
+  "key": "60f6161bb48d",
+  "span": "それでハジキまで持ちだして、意趣返しってわけか？",
+  "start": 0,
+  "bold": [
+   8,
+   13
+  ],
+  "literal": "So you went as far as pulling out a gun to get your revenge?",
+  "official": "That's why you sent a guy at me with a gun?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:159": {
+  "key": "df32ca8bc58f",
+  "span": "それでハジキまで持ちだして、意趣返しってわけか？",
+  "start": 0,
+  "bold": [
+   14,
+   18
+  ],
+  "literal": "So you went as far as pulling out a gun to get your revenge?",
+  "official": "That's why you sent a guy at me with a gun?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:161": {
+  "key": "7987e0f09e61",
+  "span": "今こそ修行の成果を見せつける時だぁ！",
+  "start": 23,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Now's the time to show off the fruits of your training!",
+  "official": "Now you can put all you've learned to the test!",
+  "unpacked": "今こそ<b>修行</b>の成果を見せつける時だ！",
+  "untaught_in_span": []
+ },
+ "10:162": {
+  "key": "a13404327074",
+  "span": "今こそ修行の成果を見せつける時だぁ！",
+  "start": 23,
+  "bold": [
+   6,
+   8
+  ],
+  "literal": "Now's the time to show off the fruits of your training!",
+  "official": "Now you can put all you've learned to the test!",
+  "unpacked": "今こそ修行の<b>成果</b>を見せつける時だ！",
+  "untaught_in_span": []
+ },
+ "10:163": {
+  "key": "6a89cd19fcab",
+  "span": "今こそ修行の成果を見せつける時だぁ！",
+  "start": 23,
+  "bold": [
+   9,
+   14
+  ],
+  "literal": "Now's the time to show off the fruits of your training!",
+  "official": "Now you can put all you've learned to the test!",
+  "unpacked": "今こそ修行の成果を<b>見せつける</b>時だ！",
+  "untaught_in_span": []
+ },
+ "10:164": {
+  "key": "823b642de633",
+  "span": "相手を完膚なきまで叩きのめすには、まずは相手の攻撃をキレイに避けるんだぁ！",
+  "start": 0,
+  "bold": [
+   3,
+   9
+  ],
+  "literal": "To beat your opponent down so thoroughly they can't get up, first dodge their attacks cleanly!",
+  "official": null,
+  "unpacked": "相手を<b>完膚なきまで</b>叩きのめすには、まずは相手の攻撃をキレイに避けるのだ！",
+  "untaught_in_span": []
+ },
+ "10:165": {
+  "key": "89e1435dcf38",
+  "span": "相手を完膚なきまで叩きのめすには、まずは相手の攻撃をキレイに避けるんだぁ！",
+  "start": 0,
+  "bold": [
+   9,
+   14
+  ],
+  "literal": "To beat your opponent down so thoroughly they can't get up, first dodge their attacks cleanly!",
+  "official": null,
+  "unpacked": "相手を完膚なきまで<b>叩きのめす</b>には、まずは相手の攻撃をキレイに避けるのだ！",
+  "untaught_in_span": []
+ },
+ "10:166": {
+  "key": "345c449e7e74",
+  "span": "思いの丈をビシビシと打ち込むんだ！",
+  "start": 13,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "Pound 'em relentlessly with everything you've got!",
+  "official": "then smash their face in to your heart's content!",
+  "unpacked": "<b>思いの丈</b>をビシビシと打ち込むのだ！",
+  "untaught_in_span": []
+ },
+ "10:167": {
+  "key": "ed4fd7cfe66b",
+  "span": "思いの丈をビシビシと打ち込むんだ！",
+  "start": 13,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "Pound 'em relentlessly with everything you've got!",
+  "official": "then smash their face in to your heart's content!",
+  "unpacked": "思いの丈を<b>ビシビシ</b>と打ち込むのだ！",
+  "untaught_in_span": []
+ },
+ "10:168": {
+  "key": "8c4f6c17979f",
+  "span": "思いの丈をビシビシと打ち込むんだ！",
+  "start": 13,
+  "bold": [
+   10,
+   14
+  ],
+  "literal": "Pound 'em relentlessly with everything you've got!",
+  "official": "then smash their face in to your heart's content!",
+  "unpacked": "思いの丈をビシビシと<b>打ち込む</b>のだ！",
+  "untaught_in_span": []
+ },
+ "10:176": {
+  "key": "6d50f75e9db4",
+  "span": "折角の儲け話をフイにしやがって……",
+  "start": 14,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "You went and blew my big moneymaking chance...",
+  "official": "Well thanks to you, I just lost out on a big payday.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:177": {
+  "key": "96c0aa29bd80",
+  "span": "折角の儲け話をフイにしやがって……",
+  "start": 14,
+  "bold": [
+   7,
+   15
+  ],
+  "literal": "You went and blew my big moneymaking chance...",
+  "official": "Well thanks to you, I just lost out on a big payday.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:186": {
+  "key": "30eae074cd82",
+  "span": "入力すると、立て直し距離を取る。",
+  "start": 28,
+  "bold": [
+   6,
+   10
+  ],
+  "literal": "Press the input to recover and put some distance between you.",
+  "official": "Press after your guard is broken to move away and put up your guard again.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:190": {
+  "key": "4c00f80b850c",
+  "span": "オラをダウンさせたりノックアウトできたら賞金を出すルールだぁ。",
+  "start": 0,
+  "bold": [
+   10,
+   16
+  ],
+  "literal": "The rule is, if you can knock me down or knock me out, I pay out prize money.",
+  "official": "You knock me down or knock me out, and the prize money's yours.",
+  "unpacked": "オラをダウンさせたり<b>ノックアウト</b>できたら賞金を出すルールだ。",
+  "untaught_in_span": []
+ },
+ "10:191": {
+  "key": "358d61a86f61",
+  "span": "・挑戦料と同額の金をあらかじめカモジに預ける",
+  "start": 0,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "- Deposit an amount equal to the challenge fee with Kamoji in advance.",
+  "official": "Pay Kamoji an amount equal to the entry fee in advance.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:192": {
+  "key": "f0cc1d06b5b5",
+  "span": "・挑戦料と同額の金をあらかじめカモジに預ける",
+  "start": 0,
+  "bold": [
+   10,
+   15
+  ],
+  "literal": "- Deposit an amount equal to the challenge fee with Kamoji in advance.",
+  "official": "Pay Kamoji an amount equal to the entry fee in advance.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:197": {
+  "key": "c4abfe63d645",
+  "span": "輸血するまでにだいぶ手間取ってな。",
+  "start": 13,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "It took a long time before they could get him a transfusion.",
+  "official": "Took too long to get a transfusion.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:198": {
+  "key": "ef1c0299b9a6",
+  "span": "輸血するまでにだいぶ手間取ってな。",
+  "start": 13,
+  "bold": [
+   10,
+   15
+  ],
+  "literal": "It took a long time before they could get him a transfusion.",
+  "official": "Took too long to get a transfusion.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:199": {
+  "key": "2b578948c2ac",
+  "span": "それで陳さんとの間に温度差があったようだ。",
+  "start": 24,
+  "bold": [
+   10,
+   13
+  ],
+  "literal": "So it seems he and Chen-san felt differently about it.",
+  "official": "I guess that's why it's a deeper wound for Chen-san.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:203": {
+  "key": "6863ef7dbc60",
+  "span": "その後、力を失った我々は、時代と共に日本人の金回りがよくなるのをずっと横目に見ていた。",
+  "start": 0,
+  "bold": [
+   22,
+   25
+  ],
+  "literal": "After that, we who had lost our power watched from the sidelines the whole time as the Japanese grew richer with the times.",
+  "official": "we have been left in this gutter to watch as the changing times brought wealth to the Japanese",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:204": {
+  "key": "bb2a3888fb9d",
+  "span": "その後、力を失った我々は、時代と共に日本人の金回りがよくなるのをずっと横目に見ていた。",
+  "start": 0,
+  "bold": [
+   35,
+   37
+  ],
+  "literal": "After that, we who had lost our power watched from the sidelines the whole time as the Japanese grew richer with the times.",
+  "official": "we have been left in this gutter to watch as the changing times brought wealth to the Japanese",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:205": {
+  "key": "1ee5d8aea2c9",
+  "span": "ここに匿えば禍（わざわい）の種になる。",
+  "start": 21,
+  "bold": [
+   6,
+   13
+  ],
+  "literal": "If we hide him here, he'll become the seed of disaster.",
+  "official": "Hiding him here invites disaster upon us.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "10:206": {
+  "key": "a72e6828e613",
+  "span": "ここに匿えば禍（わざわい）の種になる。",
+  "start": 21,
+  "bold": [
+   14,
+   15
+  ],
+  "literal": "If we hide him here, he'll become the seed of disaster.",
+  "official": "Hiding him here invites disaster upon us.",
+  "unpacked": "",
+  "untaught_in_span": []
+ }
+}

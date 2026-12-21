@@ -1,0 +1,2268 @@
+[
+ {
+  "box": "01331583#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アホか！ここは俺が前から目ェ付けとったんや！先に踊ってたからって偉そうにすんなや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アホか！"
+     },
+     {
+      "line": "ここは俺が前から目ェ付けとったんや！"
+     },
+     {
+      "line": "先に踊ってたからって偉そうにすんなや！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんや喧嘩か？　邪魔くさいのぅこれじゃあディスコに行かれへん……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（なんや喧嘩か？　邪魔くさいのぅ",
+      "literal": "What's this, a fight? What a pain.",
+      "official": null
+     },
+     {
+      "line": "これじゃあディスコに行かれへん……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おお、真島！ここにおったか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おお、真島！"
+     },
+     {
+      "line": "ここにおったか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:286",
+    "word": "邪魔くさい",
+    "reading": "じゃまくさい",
+    "line": "なんや喧嘩か？　邪魔くさいのぅ",
+    "target": "邪魔くさい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "77a552f050c3"
+   }
+  ]
+ },
+ {
+  "box": "01331583#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "遊びちゃう！　オレらはダンスで天下取るため、毎日ああしてストリートで技磨いてんのや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "遊びちゃう！　オレらはダンスで天下取るため、"
+     },
+     {
+      "line": "毎日ああしてストリートで技磨いてんのや！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そら結構な意気込みやけどな。どないしたら道端で踊ってるだけで天下が取れるっちゅうんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そら結構な意気込みやけどな。",
+      "literal": "Well, that's some fine enthusiasm, but...",
+      "official": null
+     },
+     {
+      "line": "どないしたら道端で踊ってるだけで"
+     },
+     {
+      "line": "天下が取れるっちゅうんや？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "蒼天堀にはいろんな人が来とる。そん中には芸能関係者もおるはずや。そないな人の目に留まれば……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "蒼天堀にはいろんな人が来とる。"
+     },
+     {
+      "line": "そん中には芸能関係者もおるはずや。"
+     },
+     {
+      "line": "そないな人の目に留まれば……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:285",
+    "word": "意気込み",
+    "reading": "いきごみ",
+    "line": "そら結構な意気込みやけどな。",
+    "target": "意気込み",
+    "untaught": [],
+    "taught_in": {},
+    "key": "384417ccfbfe"
+   }
+  ]
+ },
+ {
+  "box": "01331576#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "…… バッカス、久しぶりね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "…… バッカス、久しぶりね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "姐さん、相変わらず強いネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "姐さん、相変わらず強いネ！",
+      "literal": "Big sis, strong as ever!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アンタに言われるほどじゃないよ。……で、アタシを助けてくれたこの男は？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタに言われるほどじゃないよ。"
+     },
+     {
+      "line": "……で、アタシを助けてくれたこの男は？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:284",
+    "word": "姐さん",
+    "reading": "ねえさん",
+    "line": "姐さん、相変わらず強いネ！",
+    "target": "姐さん",
+    "untaught": [],
+    "taught_in": {},
+    "key": "86c4096674e9"
+   }
+  ]
+ },
+ {
+  "box": "01331531#103",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いかにも！　お主にはまだ強さが眠っておる。その才覚、眠らせたままにしておくのは惜しい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いかにも！　お主にはまだ強さが眠っておる。"
+     },
+     {
+      "line": "その才覚、眠らせたままにしておくのは惜しい！",
+      "literal": "It'd be a waste to leave that talent of yours sleeping!",
+      "official": "A deeper strength sleeps within you. I refuse to let it lie dormant and unused any longer!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……アホくさ。一文の得にもならん話すんなや。俺は今忙しいんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……アホくさ。一文の得にもならん話すんなや。",
+      "literal": "...What a joke. Don't talk to me about stuff that won't earn a single yen.",
+      "official": null
+     },
+     {
+      "line": "俺は今忙しいんや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "商売人の皮を被っても無駄じゃ。ワシにはわかる。そんな真っ当な生業をしていても、お主の中におる“鬼”は全く満足しておるまい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "商売人の皮を被っても無駄じゃ。"
+     },
+     {
+      "line": "ワシにはわかる。そんな真っ当な生業をしていても、",
+      "literal": "I can tell. Even if you make an honest living like that,",
+      "official": "Whatever honest life you make a show of living,"
+     },
+     {
+      "line": "お主の中におる“鬼”は全く満足しておるまい。",
+      "literal": "the \"demon\" inside you can't be satisfied in the least.",
+      "official": "I can see the demon gnawing at you inside."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:283",
+    "word": "アホくさ",
+    "reading": "あほくさ",
+    "line": "……アホくさ。一文の得にもならん話すんなや。",
+    "target": "アホくさ",
+    "untaught": [
+     "お主",
+     "まま",
+     "才覚",
+     "生業",
+     "皮",
+     "鬼"
+    ],
+    "taught_in": {
+     "お主": 85,
+     "まま": null,
+     "才覚": 132,
+     "生業": null,
+     "皮": 133,
+     "鬼": 135
+    },
+    "key": "6f125c8d67a6"
+   }
+  ]
+ },
+ {
+  "box": "01331531#107",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……で？アンタがその強者って言いたいんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で？"
+     },
+     {
+      "line": "アンタがその強者って言いたいんか？",
+      "literal": "You sayin' you're that strong guy?",
+      "official": "And you're tellin' me you're that strong guy?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフフ、そういうことじゃ。これで拳を交わす理由はわかったな？それでは喧嘩を押し売りさせてもらうぞ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフフ、そういうことじゃ。"
+     },
+     {
+      "line": "これで拳を交わす理由はわかったな？",
+      "literal": "Now do you understand why we have to trade blows?",
+      "official": "Now do you see a reason to face me?"
+     },
+     {
+      "line": "それでは喧嘩を押し売りさせてもらうぞ！",
+      "literal": "Then I'll force this fight on you whether you like it or not!",
+      "official": "Not that it will stay my hand either way."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "話の通じんオッサンやな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "話の通じんオッサンやな……",
+      "literal": "You just can't get through to this old guy...",
+      "official": "There's no talkin' sense to you, is there?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:282",
+    "word": "交わす",
+    "reading": "かわす",
+    "line": "これで拳を交わす理由はわかったな？",
+    "target": "交わす",
+    "untaught": [
+     "強者",
+     "押し売り"
+    ],
+    "taught_in": {
+     "強者": 136,
+     "押し売り": 137
+    },
+    "key": "8503adf64fbd"
+   },
+   {
+    "id": "17:132",
+    "word": "押し売り",
+    "reading": "おしうり",
+    "line": "それでは喧嘩を押し売りさせてもらうぞ！",
+    "target": "押し売り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2eaf01923e17"
+   }
+  ]
+ },
+ {
+  "box": "003314d0#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "これが最終決戦に向かう前の、最後の自由時間となります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これが最終決戦に向かう前の、",
+      "literal": "This is, before heading into the final decisive battle,",
+      "official": "This is your last chance to move about freely before the final battle begins."
+     },
+     {
+      "line": "最後の自由時間となります。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "錦山に話し掛けると選択肢が表示されるので、その際、「真島に切り替える」を選択すると、プレイヤーキャラクターを切り替えられます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦山に話し掛けると選択肢が表示されるので、"
+     },
+     {
+      "line": "その際、「真島に切り替える」を選択すると、"
+     },
+     {
+      "line": "プレイヤーキャラクターを切り替えられます。",
+      "literal": "You can switch the player character.",
+      "official": "Choose \"Switch to Majima\" from that list to change protagonists."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "一度真島に切り替えた後でも、再びプレイヤーキャラクターを桐生に戻すことが可能ですので、しっかりと準備をしておきましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一度真島に切り替えた後でも、"
+     },
+     {
+      "line": "再びプレイヤーキャラクターを桐生に戻すことが",
+      "literal": "You'll be able to switch the player character back to Kiryu again...",
+      "official": "you will have the opportunity to return to Kiryu"
+     },
+     {
+      "line": "可能ですので、しっかりと準備をしておきましょう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:0",
+    "word": "プレイヤーキャラクター",
+    "reading": "プレイヤーキャラクター",
+    "line": "プレイヤーキャラクターを切り替えられます。",
+    "target": "プレイヤーキャラクター",
+    "untaught": [
+     "再び",
+     "最終",
+     "決戦"
+    ],
+    "taught_in": {
+     "再び": 1,
+     "最終": 208,
+     "決戦": 209
+    },
+    "key": "2d5acc8941a1"
+   }
+  ]
+ },
+ {
+  "box": "003314d0#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "錦山に話し掛けると選択肢が表示されるので、その際、「真島に切り替える」を選択すると、プレイヤーキャラクターを切り替えられます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦山に話し掛けると選択肢が表示されるので、"
+     },
+     {
+      "line": "その際、「真島に切り替える」を選択すると、"
+     },
+     {
+      "line": "プレイヤーキャラクターを切り替えられます。",
+      "literal": "You can switch the player character.",
+      "official": "Choose \"Switch to Majima\" from that list to change protagonists."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "一度真島に切り替えた後でも、再びプレイヤーキャラクターを桐生に戻すことが可能ですので、しっかりと準備をしておきましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一度真島に切り替えた後でも、"
+     },
+     {
+      "line": "再びプレイヤーキャラクターを桐生に戻すことが",
+      "literal": "You'll be able to switch the player character back to Kiryu again...",
+      "official": "you will have the opportunity to return to Kiryu"
+     },
+     {
+      "line": "可能ですので、しっかりと準備をしておきましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "念のため、このタイミングでセーブデータを作成して保存しておくことをおすすめいたします。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "念のため、このタイミングで"
+     },
+     {
+      "line": "セーブデータを作成して保存しておくことを"
+     },
+     {
+      "line": "おすすめいたします。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1",
+    "word": "再び",
+    "reading": "ふたたび",
+    "line": "再びプレイヤーキャラクターを桐生に戻すことが",
+    "target": "再び",
+    "untaught": [
+     "セーブデータ",
+     "念のため"
+    ],
+    "taught_in": {
+     "セーブデータ": null,
+     "念のため": null
+    },
+    "key": "41688f39db1c"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その封印を、解いちまったんだよ。堂島組は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その封印を、解いちまったんだよ。堂島組は……",
+      "literal": "We went and broke that seal. The Dojima Family did...",
+      "official": "And we went and broke the seal. The Dojima Family did this."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だがお前の他にもうひとり……そいつも今、本物の極道になろうと必死にもがいている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だがお前の他にもうひとり……"
+     },
+     {
+      "line": "そいつも今、本物の極道になろうと"
+     },
+     {
+      "line": "必死にもがいている。",
+      "literal": "...is struggling desperately.",
+      "official": "There's another guy... fighting to become a real yakuza right now."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……日侠連に行け、桐生。そこにやつが……　渋澤がいる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……日侠連に行け、桐生。"
+     },
+     {
+      "line": "そこにやつが……　渋澤がいる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:2",
+    "word": "もがく",
+    "reading": "もがく",
+    "line": "必死にもがいている。",
+    "target": "もがいている",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a9cf39146c09"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "渋澤は、殺し屋に女を撃たせるとき、わざと死なねえようにしたらしい。まだ堂島の親父にさえ報告してねえらしいがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渋澤は、殺し屋に女を撃たせるとき、"
+     },
+     {
+      "line": "わざと死なねえようにしたらしい。"
+     },
+     {
+      "line": "まだ堂島の親父にさえ報告してねえらしいがな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あいつは日侠連に女をかこわせて……連中を泳がせたんだ。そのアジトを突き止めるためにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あいつは日侠連に女をかこわせて……",
+      "literal": "He let the Nikkyo Consortium keep the woman hidden away...",
+      "official": "He let the Consortium take her... watched how they moved."
+     },
+     {
+      "line": "連中を泳がせたんだ。"
+     },
+     {
+      "line": "そのアジトを突き止めるためにな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんだと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだと……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:3",
+    "word": "かこう",
+    "reading": "かこう",
+    "line": "あいつは日侠連に女をかこわせて……",
+    "target": "かこわせて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7d0c56860c80"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだと……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "女も世良も、お前も……風間のカシラの息がかかっている人間は全員根絶やしにする……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "女も世良も、お前も……"
+     },
+     {
+      "line": "風間のカシラの息がかかっている人間は"
+     },
+     {
+      "line": "全員根絶やしにする……",
+      "literal": "He's going to wipe out every last one of you...",
+      "official": "He needs all of you gone..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうやって渋澤は……はじめて堂島の若頭になれる。本物の極道に……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうやって渋澤は……"
+     },
+     {
+      "line": "はじめて堂島の若頭になれる。本物の極道に……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:4",
+    "word": "根絶やし",
+    "reading": "ねだやし",
+    "line": "全員根絶やしにする……",
+    "target": "根絶やし",
+    "untaught": [
+     "息がかかっ"
+    ],
+    "taught_in": {
+     "息がかかっ": null
+    },
+    "key": "6681e5301426"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ。全部、覚悟の上です……久瀬の兄貴。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。全部、覚悟の上です……"
+     },
+     {
+      "line": "久瀬の兄貴。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "組の人間はひかせた。てめえとやり合うのに余計な茶々入れられたくねえんでな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組の人間はひかせた。てめえとやり合うのに"
+     },
+     {
+      "line": "余計な茶々入れられたくねえんでな。",
+      "literal": "Because I don't want anybody butting in where they don't belong.",
+      "official": "No jackasses standin' in the way now of you and me doing this for real."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……まだ風間組には手ぇ出しちゃいねえよ。錦山も事務所ん中だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まだ風間組には手ぇ出しちゃいねえよ。"
+     },
+     {
+      "line": "錦山も事務所ん中だ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:6",
+    "word": "茶々",
+    "reading": "ちゃちゃ",
+    "line": "余計な茶々入れられたくねえんでな。",
+    "target": "茶々",
+    "untaught": [],
+    "taught_in": {},
+    "key": "750cc482b4b6"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "始末するに決まってんだろ。風間組もお前も……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "始末するに決まってんだろ。"
+     },
+     {
+      "line": "風間組もお前も……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、今その指揮執ってんのは渋澤だがな、誰がやったってさほど難しい仕事じゃねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、今その指揮執ってんのは渋澤だがな、",
+      "literal": "Heh, the one in command of it now is Shibusawa, but...",
+      "official": "Heh, it's Shibusawa calling the shots now,"
+     },
+     {
+      "line": "誰がやったってさほど難しい仕事じゃねえ。",
+      "literal": "No matter who's doing it, it's not that hard a job.",
+      "official": "but whoever's in charge has a simple enough job."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島組はもう東城会ごと下におさめちまおうっちゅう勢いだからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組はもう東城会ごと"
+     },
+     {
+      "line": "下におさめちまおうっちゅう勢いだからな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:7",
+    "word": "指揮",
+    "reading": "しき",
+    "line": "フッ、今その指揮執ってんのは渋澤だがな、",
+    "target": "指揮",
+    "untaught": [
+     "さほど"
+    ],
+    "taught_in": {
+     "さほど": 1
+    },
+    "key": "e878995af77c"
+   },
+   {
+    "id": "17:8",
+    "word": "さほど",
+    "reading": "さほど",
+    "line": "誰がやったってさほど難しい仕事じゃねえ。",
+    "target": "さほど",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3b071f6618ac"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前らをぶっ殺すまでいくらでも兵隊を送り込めるってことだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前らをぶっ殺すまで"
+     },
+     {
+      "line": "いくらでも兵隊を送り込めるってことだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうかもな。だが俺は……　雑魚がいくらかかってきたとこで今のあんたほど手ごわいとは思わねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうかもな。"
+     },
+     {
+      "line": "だが俺は……　雑魚がいくらかかってきたとこで",
+      "literal": "But me... no matter how many small fry come at me...",
+      "official": "But I'd rather fight a hundred Tojo punks than go one-on-one with you right now."
+     },
+     {
+      "line": "今のあんたほど手ごわいとは思わねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:9",
+    "word": "雑魚",
+    "reading": "ざこ",
+    "line": "だが俺は……　雑魚がいくらかかってきたとこで",
+    "target": "雑魚",
+    "untaught": [
+     "ぶっ殺す"
+    ],
+    "taught_in": {
+     "ぶっ殺す": null
+    },
+    "key": "35f737025f6a"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたは……　俺をぶちのめすためだけにここにいる。何の損得もねえところで命張る男ほど厄介な相手はいねえ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたは……　俺をぶちのめすためだけに",
+      "literal": "You... came here just to beat me down...",
+      "official": "You're here for one reason... to break me."
+     },
+     {
+      "line": "ここにいる。何の損得もねえところで命張る男ほど"
+     },
+     {
+      "line": "厄介な相手はいねえ……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よくわかってんじゃねえか。……俺を今動かしてるのはな、男の意地ってやつだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よくわかってんじゃねえか。"
+     },
+     {
+      "line": "……俺を今動かしてるのはな、男の意地ってやつだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:10",
+    "word": "ぶちのめす",
+    "reading": "ぶちのめす",
+    "line": "あんたは……　俺をぶちのめすためだけに",
+    "target": "ぶちのめす",
+    "untaught": [],
+    "taught_in": {},
+    "key": "eb5bc921cd70"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺とお前……　どっちの意地が上にいくか、見物だな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺とお前……　どっちの意地が上にいくか、見物だな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……決着つけさせてもらいます、久瀬の兄貴。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……決着つけさせてもらいます、久瀬の兄貴。",
+      "literal": "...I'm going to settle this with you, Kuze-aniki.",
+      "official": "...Let's settle this for good, sir."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "言うねぇ、上出来だよ。いつでもいいぜ。……殺す気でかかってこいやあ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "言うねぇ、上出来だよ。いつでもいいぜ。"
+     },
+     {
+      "line": "……殺す気でかかってこいやあ!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:11",
+    "word": "決着",
+    "reading": "けっちゃく",
+    "line": "……決着つけさせてもらいます、久瀬の兄貴。",
+    "target": "決着",
+    "untaught": [],
+    "taught_in": {},
+    "key": "78a813c1b1f1"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "渋澤が……　堂島組の次期若頭に決まったらしい。やつは風間の親っさんの勢力を根こそぎやる気だ。俺もお前もマトになってるはずだぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渋澤が……　堂島組の次期若頭に決まったらしい。"
+     },
+     {
+      "line": "やつは風間の親っさんの勢力を根こそぎやる気だ。"
+     },
+     {
+      "line": "俺もお前もマトになってるはずだぜ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "号令かけてんのは、渋澤ってことか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "号令かけてんのは、渋澤ってことか。",
+      "literal": "So the one giving the orders is Shibusawa.",
+      "official": "The order's coming from Shibusawa, right?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "すぐ街ん中、堂島組であふれる。俺ら街を出るしかねえぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すぐ街ん中、堂島組であふれる。"
+     },
+     {
+      "line": "俺ら街を出るしかねえぞ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:12",
+    "word": "号令",
+    "reading": "ごうれい",
+    "line": "号令かけてんのは、渋澤ってことか。",
+    "target": "号令",
+    "untaught": [
+     "次期"
+    ],
+    "taught_in": {
+     "次期": null
+    },
+    "key": "7b26ad90e3d6"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おい、いたぞ！　桐生と錦山だ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おい、いたぞ！　桐生と錦山だ!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "錦。マキムラマコトは日侠連の世良が保護してた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦。マキムラマコトは日侠連の世良が保護してた。",
+      "literal": "Nishiki. Makoto Makimura was being protected by Sera of the Nikkyo Consortium.",
+      "official": "Nishiki. Makoto is with Sera from the Nikkyo Consortium."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "え……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:13",
+    "word": "保護",
+    "reading": "ほご",
+    "line": "錦。マキムラマコトは日侠連の世良が保護してた。",
+    "target": "保護",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3d351c47a207"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組は彼女を殺して「カラの一坪」にカタがついたと思っているんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組は彼女を殺して「カラの一坪」に"
+     },
+     {
+      "line": "カタがついたと思っているんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だが彼女が生きている限り「カラの一坪」は世良と風間の親っさんの切り札になる。堂島組を押さえつけることができるはずだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが彼女が生きている限り「カラの一坪」は"
+     },
+     {
+      "line": "世良と風間の親っさんの切り札になる。",
+      "literal": "It'll be the trump card for Sera and Pops Kazama.",
+      "official": "as long as she stays that way, that lot is Sera and Kazama's ace in the hole."
+     },
+     {
+      "line": "堂島組を押さえつけることができるはずだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "この場をしのいで時間をかせげば状況は変わるかもしれねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この場をしのいで時間をかせげば",
+      "literal": "If we get through this and buy some time...",
+      "official": "If we can just get through this and buy some time, hopefully things will change."
+     },
+     {
+      "line": "状況は変わるかもしれねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:14",
+    "word": "切り札",
+    "reading": "きりふだ",
+    "line": "世良と風間の親っさんの切り札になる。",
+    "target": "切り札",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e98264b33236"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だが彼女が生きている限り「カラの一坪」は世良と風間の親っさんの切り札になる。堂島組を押さえつけることができるはずだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが彼女が生きている限り「カラの一坪」は"
+     },
+     {
+      "line": "世良と風間の親っさんの切り札になる。",
+      "literal": "It'll be the trump card for Sera and Pops Kazama.",
+      "official": "as long as she stays that way, that lot is Sera and Kazama's ace in the hole."
+     },
+     {
+      "line": "堂島組を押さえつけることができるはずだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "この場をしのいで時間をかせげば状況は変わるかもしれねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この場をしのいで時間をかせげば",
+      "literal": "If we get through this and buy some time...",
+      "official": "If we can just get through this and buy some time, hopefully things will change."
+     },
+     {
+      "line": "状況は変わるかもしれねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "つまり……　どうしろってんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "つまり……　どうしろってんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:15",
+    "word": "かせぐ",
+    "reading": "かせぐ",
+    "line": "この場をしのいで時間をかせげば",
+    "target": "かせげば",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4cb4c19d9d2c"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#56",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前らの相手はこの俺だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前らの相手はこの俺だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、風間の使いっ走りがでけえ口たたくんじゃねえ。お前らは全員皆殺しだ。恨むなら風間を恨めや!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、風間の使いっ走りが"
+     },
+     {
+      "line": "でけえ口たたくんじゃねえ。お前らは全員皆殺しだ。",
+      "literal": "Don't talk so big. Every last one of you is getting slaughtered.",
+      "official": "Heh, big talk from Kazama's little errand boy. Every last one of you is getting buried."
+     },
+     {
+      "line": "恨むなら風間を恨めや!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……もう俺にできることは何もねえってことか。一旦、錦と合流するか……西公園に行けば、そのうち会えるだろう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……もう俺にできることは何もねえってことか。"
+     },
+     {
+      "line": "一旦、錦と合流するか……"
+     },
+     {
+      "line": "西公園に行けば、そのうち会えるだろう）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:16",
+    "word": "皆殺し",
+    "reading": "みなごろし",
+    "line": "でけえ口たたくんじゃねえ。お前らは全員皆殺しだ。",
+    "target": "皆殺し",
+    "untaught": [
+     "一旦"
+    ],
+    "taught_in": {
+     "一旦": null
+    },
+    "key": "feb296211e9a"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#67",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……名前だけは聞いたことがある。そいつがどうかしたのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……名前だけは聞いたことがある。"
+     },
+     {
+      "line": "そいつがどうかしたのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そいつも彼女を探している。風間組の事務所に押し入って柏木さんを１人でたたきのめしたらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そいつも彼女を探している。"
+     },
+     {
+      "line": "風間組の事務所に押し入って",
+      "literal": "He forced his way into the Kazama Family office and...",
+      "official": "He stormed the Kazama Family office"
+     },
+     {
+      "line": "柏木さんを１人でたたきのめしたらしい。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの柏木さんを……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの柏木さんを……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:17",
+    "word": "押し入る",
+    "reading": "おしいる",
+    "line": "風間組の事務所に押し入って",
+    "target": "押し入って",
+    "untaught": [],
+    "taught_in": {},
+    "key": "86b6df118319"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華さんは残念だった。最期にひとめでも妹と会わせてやりたかったな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華さんは残念だった。"
+     },
+     {
+      "line": "最期にひとめでも妹と会わせてやりたかったな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あんたが必死に助けようとしたことはわかっている。亜細亜街に住む中国人を代表して礼を言う。……ありがとう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんたが必死に助けようとしたことはわかっている。"
+     },
+     {
+      "line": "亜細亜街に住む中国人を代表して礼を言う。",
+      "literal": "On behalf of the Chinese people who live in Little Asia, I thank you.",
+      "official": "I speak for all Little Asia's residents when I say thank you."
+     },
+     {
+      "line": "……ありがとう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よしてくれ。……俺は何もできなかった。礼を言われる資格なんかねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よしてくれ。……俺は何もできなかった。"
+     },
+     {
+      "line": "礼を言われる資格なんかねえ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:18",
+    "word": "代表",
+    "reading": "だいひょう",
+    "line": "亜細亜街に住む中国人を代表して礼を言う。",
+    "target": "代表",
+    "untaught": [
+     "ひとめ"
+    ],
+    "taught_in": {
+     "ひとめ": null
+    },
+    "key": "4748f4aa2094"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "な……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "な……!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "一応峠は越えたがまだ危険な状態が続いている。意識不明のままだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一応峠は越えたがまだ危険な状態が続いている。",
+      "literal": "She's made it past the critical point for now, but she's still in a dangerous condition.",
+      "official": "She's past the worst of it, post-surgery, but her condition's still unstable."
+     },
+     {
+      "line": "意識不明のままだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何が、あったんです……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何が、あったんです……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:19",
+    "word": "峠",
+    "reading": "とうげ",
+    "line": "一応峠は越えたがまだ危険な状態が続いている。",
+    "target": "峠",
+    "untaught": [
+     "まま",
+     "意識不明"
+    ],
+    "taught_in": {
+     "まま": null,
+     "意識不明": null
+    },
+    "key": "05d4e727e245"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "少し光を感じる程度だがな……　それより幸い、堂島組はもう彼女を殺せたものと思っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "少し光を感じる程度だがな……　それより幸い、",
+      "literal": "She can only sense a little light... but more fortunately,",
+      "official": "Her eyes can detect light and shadow, not much more. Better news is though,"
+     },
+     {
+      "line": "堂島組はもう彼女を殺せたものと思っている。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "早速、神室町再開発計画の本格着手に動き出した。しばらく彼女に危険はないだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "早速、神室町再開発計画の本格着手に動き出した。",
+      "literal": "They've wasted no time and started moving to get the Kamurocho redevelopment project underway in earnest.",
+      "official": "They're back to work on the Kamurocho Revitalization Project in earnest now."
+     },
+     {
+      "line": "しばらく彼女に危険はないだろう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でも、真島って男は彼女が生きていると知っているんですよね？　信用できるんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、真島って男は彼女が生きていると"
+     },
+     {
+      "line": "知っているんですよね？　信用できるんですか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:20",
+    "word": "着手",
+    "reading": "ちゃくしゅ",
+    "line": "早速、神室町再開発計画の本格着手に動き出した。",
+    "target": "着手",
+    "untaught": [
+     "光"
+    ],
+    "taught_in": {
+     "光": 192
+    },
+    "key": "e38a0b14ca86"
+   },
+   {
+    "id": "17:287",
+    "word": "本格",
+    "reading": "ほんかく",
+    "line": "早速、神室町再開発計画の本格着手に動き出した。",
+    "target": "本格",
+    "untaught": [
+     "光"
+    ],
+    "taught_in": {
+     "光": 191
+    },
+    "key": "12458450ac1d"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "でも、真島って男は彼女が生きていると知っているんですよね？　信用できるんですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、真島って男は彼女が生きていると"
+     },
+     {
+      "line": "知っているんですよね？　信用できるんですか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おそらくな。あいつはもともと嶋野の命令でマキムラマコトを殺すように動いていた男だが……今は心底彼女を守ろうとしている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おそらくな。あいつはもともと嶋野の命令で"
+     },
+     {
+      "line": "マキムラマコトを殺すように動いていた男だが……"
+     },
+     {
+      "line": "今は心底彼女を守ろうとしている。",
+      "literal": "Now he's trying to protect her from the bottom of his heart.",
+      "official": "but now... I believe he sincerely wants to keep her safe."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ただこの先どう動くかはっきりはわからん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただこの先どう動くかはっきりはわからん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:21",
+    "word": "心底",
+    "reading": "しんそこ",
+    "line": "今は心底彼女を守ろうとしている。",
+    "target": "心底",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d9e4c1ded2ce"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それより堂島組だ。若頭補佐の渋澤が、堂島組の次期若頭に決まったらしい。これから実質的に堂島組を動かすのは渋澤になる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それより堂島組だ。若頭補佐の渋澤が、"
+     },
+     {
+      "line": "堂島組の次期若頭に決まったらしい。"
+     },
+     {
+      "line": "これから実質的に堂島組を動かすのは渋澤になる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やつはこれまで表に出るタイプじゃなかったが、筋を通し耐え忍びながら力を蓄えていた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やつはこれまで表に出るタイプじゃなかったが、"
+     },
+     {
+      "line": "筋を通し耐え忍びながら力を蓄えていた。",
+      "literal": "He played by the rules and patiently endured while building up his strength.",
+      "official": "He's kept quiet and built up his forces, patient and thorough."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だが渋澤組は若い組織。久瀬拳王会や阿波野の泰平一家の上に立つには強い力を示す必要がある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが渋澤組は若い組織。"
+     },
+     {
+      "line": "久瀬拳王会や阿波野の泰平一家の上に立つには"
+     },
+     {
+      "line": "強い力を示す必要がある。",
+      "literal": "They need to demonstrate real strength.",
+      "official": "they need a show of strength."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:22",
+    "word": "蓄える",
+    "reading": "たくわえる",
+    "line": "筋を通し耐え忍びながら力を蓄えていた。",
+    "target": "蓄えていた",
+    "untaught": [
+     "次期",
+     "王",
+     "示す"
+    ],
+    "taught_in": {
+     "次期": null,
+     "王": null,
+     "示す": 1
+    },
+    "key": "bd5461300481"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やつはこれまで表に出るタイプじゃなかったが、筋を通し耐え忍びながら力を蓄えていた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やつはこれまで表に出るタイプじゃなかったが、"
+     },
+     {
+      "line": "筋を通し耐え忍びながら力を蓄えていた。",
+      "literal": "He played by the rules and patiently endured while building up his strength.",
+      "official": "He's kept quiet and built up his forces, patient and thorough."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だが渋澤組は若い組織。久瀬拳王会や阿波野の泰平一家の上に立つには強い力を示す必要がある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが渋澤組は若い組織。"
+     },
+     {
+      "line": "久瀬拳王会や阿波野の泰平一家の上に立つには"
+     },
+     {
+      "line": "強い力を示す必要がある。",
+      "literal": "They need to demonstrate real strength.",
+      "official": "they need a show of strength."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "となれば真っ先にやるのは……“旧風間派”の徹底的な排除。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "となれば真っ先にやるのは……"
+     },
+     {
+      "line": "“旧風間派”の徹底的な排除。",
+      "literal": "A thorough elimination of the \"old Kazama faction.\"",
+      "official": "the first thing on his list's a thorough purge of Kazama's old guard."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:23",
+    "word": "示す",
+    "reading": "しめす",
+    "line": "強い力を示す必要がある。",
+    "target": "示す",
+    "untaught": [
+     "徹底的",
+     "王"
+    ],
+    "taught_in": {
+     "徹底的": 1,
+     "王": null
+    },
+    "key": "a0996daecbfa"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だが渋澤組は若い組織。久瀬拳王会や阿波野の泰平一家の上に立つには強い力を示す必要がある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが渋澤組は若い組織。"
+     },
+     {
+      "line": "久瀬拳王会や阿波野の泰平一家の上に立つには"
+     },
+     {
+      "line": "強い力を示す必要がある。",
+      "literal": "They need to demonstrate real strength.",
+      "official": "they need a show of strength."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "となれば真っ先にやるのは……“旧風間派”の徹底的な排除。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "となれば真っ先にやるのは……"
+     },
+     {
+      "line": "“旧風間派”の徹底的な排除。",
+      "literal": "A thorough elimination of the \"old Kazama faction.\"",
+      "official": "the first thing on his list's a thorough purge of Kazama's old guard."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "特にお前は目の敵にされるぞ。それに殺しの濡れ衣も晴れてない以上、サツもお前を追っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "特にお前は目の敵にされるぞ。",
+      "literal": "You in particular will be their number one target.",
+      "official": "You're his poster boy."
+     },
+     {
+      "line": "それに殺しの濡れ衣も晴れてない以上、"
+     },
+     {
+      "line": "サツもお前を追っている。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:24",
+    "word": "徹底的",
+    "reading": "てっていてき",
+    "line": "“旧風間派”の徹底的な排除。",
+    "target": "徹底的",
+    "untaught": [
+     "王",
+     "目の敵にさ"
+    ],
+    "taught_in": {
+     "王": null,
+     "目の敵にさ": 1
+    },
+    "key": "0f366df47759"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "となれば真っ先にやるのは……“旧風間派”の徹底的な排除。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "となれば真っ先にやるのは……"
+     },
+     {
+      "line": "“旧風間派”の徹底的な排除。",
+      "literal": "A thorough elimination of the \"old Kazama faction.\"",
+      "official": "the first thing on his list's a thorough purge of Kazama's old guard."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "特にお前は目の敵にされるぞ。それに殺しの濡れ衣も晴れてない以上、サツもお前を追っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "特にお前は目の敵にされるぞ。",
+      "literal": "You in particular will be their number one target.",
+      "official": "You're his poster boy."
+     },
+     {
+      "line": "それに殺しの濡れ衣も晴れてない以上、"
+     },
+     {
+      "line": "サツもお前を追っている。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前は神室町を出てしばらく身を隠せ。時間さえ稼げればまだ希望はある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は神室町を出てしばらく身を隠せ。"
+     },
+     {
+      "line": "時間さえ稼げればまだ希望はある。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:25",
+    "word": "目の敵にする",
+    "reading": "めのかたきにする",
+    "line": "特にお前は目の敵にされるぞ。",
+    "target": "目の敵にされる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cef870c45deb"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだと……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの人は、いま堂島組の拡大を止められる唯一の対抗勢力として俺の日侠連に白羽の矢を立てた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの人は、いま堂島組の拡大を止められる",
+      "literal": "That man... [chose us as the ones who] can stop the Dojima Family's expansion now...",
+      "official": "He wants to prevent the Dojima Family from growing any more powerful, and he chose me and the Nikkyo Consortium as the counterbalance."
+     },
+     {
+      "line": "唯一の対抗勢力として"
+     },
+     {
+      "line": "俺の日侠連に白羽の矢を立てた。",
+      "literal": "He singled out my Nikkyo Consortium.",
+      "official": "he chose me and the Nikkyo Consortium as the counterbalance."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立華も「カラの一坪」を日侠連に渡そうと動いていた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華も「カラの一坪」を"
+     },
+     {
+      "line": "日侠連に渡そうと動いていた。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:26",
+    "word": "拡大",
+    "reading": "かくだい",
+    "line": "あの人は、いま堂島組の拡大を止められる",
+    "target": "拡大",
+    "untaught": [
+     "白羽の矢を立て"
+    ],
+    "taught_in": {
+     "白羽の矢を立て": 186
+    },
+    "key": "c58663f38854"
+   },
+   {
+    "id": "17:211",
+    "word": "白羽の矢を立てる",
+    "reading": "しらはのやをたてる",
+    "line": "俺の日侠連に白羽の矢を立てた。",
+    "target": "白羽の矢を立てた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3205ca9c785d"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華も「カラの一坪」を日侠連に渡そうと動いていた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華も「カラの一坪」を"
+     },
+     {
+      "line": "日侠連に渡そうと動いていた。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "すべてはこの俺を……　堂島宗兵に代わる東城会の跡目に据えるためだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すべてはこの俺を……　堂島宗兵に代わる"
+     },
+     {
+      "line": "東城会の跡目に据えるためだ。",
+      "literal": "It's so he could install me as the Tojo Clan's successor.",
+      "official": "The ultimate goal was to thwart Sohei Dojima by establishing me as the Tojo Clan's successor instead of him."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それじゃ……　親っさんはあなたに東城会を託したってことですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ……　親っさんはあなたに東城会を託した"
+     },
+     {
+      "line": "ってことですか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:27",
+    "word": "据える",
+    "reading": "すえる",
+    "line": "東城会の跡目に据えるためだ。",
+    "target": "据える",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4d35f0925673"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺もお前ほどじゃないが風間さんには世話んなってきた。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺もお前ほどじゃないが"
+     },
+     {
+      "line": "風間さんには世話んなってきた。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺に極道のイロハを仕込んでくれたのはあの人だ。足を向けては寝られない……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺に極道のイロハを仕込んでくれたのはあの人だ。",
+      "literal": "He's the one who taught me the ABCs of being a yakuza.",
+      "official": "He was the one who first showed me the ropes as a yakuza."
+     },
+     {
+      "line": "足を向けては寝られない……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "桐生……　お前のことも風間さんからくれぐれもと頼まれている。殺しの濡れ衣の件もいずれ俺が必ずなんとかする。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生……　お前のことも風間さんから"
+     },
+     {
+      "line": "くれぐれもと頼まれている。"
+     },
+     {
+      "line": "殺しの濡れ衣の件もいずれ俺が必ずなんとかする。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:28",
+    "word": "仕込む",
+    "reading": "しこむ",
+    "line": "俺に極道のイロハを仕込んでくれたのはあの人だ。",
+    "target": "仕込んでくれた",
+    "untaught": [
+     "くれぐれ"
+    ],
+    "taught_in": {
+     "くれぐれ": null
+    },
+    "key": "42a180865907"
+   }
+  ]
+ },
+ {
+  "box": "013314bd#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "彼女は、今どこに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼女は、今どこに？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "病院からは移動させた。芝浦に停泊している船に匿っている。彼女が生きていることが堂島組に知れたらマズいんでな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "病院からは移動させた。芝浦に停泊している",
+      "literal": "I had her moved from the hospital. [She's on a ship] moored at Shibaura...",
+      "official": "I had her moved from the hospital. I have a ship docked in Tokyo Bay, at Shibaura. She's there."
+     },
+     {
+      "line": "船に匿っている。彼女が生きていることが"
+     },
+     {
+      "line": "堂島組に知れたらマズいんでな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "芝浦……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "芝浦……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:29",
+    "word": "停泊",
+    "reading": "ていはく",
+    "line": "病院からは移動させた。芝浦に停泊している",
+    "target": "停泊",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0fd96ff55e34"
+   }
+  ]
+ },
+ {
+  "box": "013314d4#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "……俺も多分、今日までの命や。何の未練もないようにしとかな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……俺も多分、今日までの命や。"
+     },
+     {
+      "line": "何の未練もないようにしとかな……）",
+      "literal": "Gotta make sure I've got no lingering regrets...",
+      "official": "Gotta make sure I go out with nothin' left undone."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:30",
+    "word": "未練",
+    "reading": "みれん",
+    "line": "何の未練もないようにしとかな……",
+    "target": "未練",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d56f17335fff"
+   }
+  ]
+ },
+ {
+  "box": "013314d5#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "……俺はもうやり残したことないんか？ほんまに思い残したことはないな？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……俺はもうやり残したことないんか？"
+     },
+     {
+      "line": "ほんまに思い残したことはないな？）",
+      "literal": "You really got nothin' left you'd regret, right?",
+      "official": "Nothin' left on the bucket list?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……全部、俺がしまいにしたる。見とれよ、マコト……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……全部、俺がしまいにしたる。"
+     },
+     {
+      "line": "見とれよ、マコト……！）",
+      "literal": "Just watch me, Makoto...!",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:31",
+    "word": "思い残す",
+    "reading": "おもいのこす",
+    "line": "ほんまに思い残したことはないな？",
+    "target": "思い残した",
+    "untaught": [
+     "見とれよ"
+    ],
+    "taught_in": {
+     "見とれよ": 1
+    },
+    "key": "2cc7aa7c78a9"
+   }
+  ]
+ },
+ {
+  "box": "013314d5#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……俺はもうやり残したことないんか？ほんまに思い残したことはないな？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……俺はもうやり残したことないんか？"
+     },
+     {
+      "line": "ほんまに思い残したことはないな？）",
+      "literal": "You really got nothin' left you'd regret, right?",
+      "official": "Nothin' left on the bucket list?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……全部、俺がしまいにしたる。見とれよ、マコト……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……全部、俺がしまいにしたる。"
+     },
+     {
+      "line": "見とれよ、マコト……！）",
+      "literal": "Just watch me, Makoto...!",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……まだや。何の未練もないようにしとかな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……まだや。何の未練もないようにしとかな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:32",
+    "word": "見とれる",
+    "reading": "みとれる",
+    "line": "見とれよ、マコト……！",
+    "target": "見とれよ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3771bb190ffd"
+   }
+  ]
+ }
+]

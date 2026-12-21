@@ -1,0 +1,982 @@
+[
+ {
+  "box": "00331490#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "たこ焼き……　おいしかったね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たこ焼き……　おいしかったね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。食欲があるんはええことや。また買うてきたるから、ちょお待っとけや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。食欲があるんはええことや。",
+      "literal": "Yeah. Having an appetite's a good thing.",
+      "official": "Yeah. And a big appetite's a good sign."
+     },
+     {
+      "line": "また買うてきたるから、ちょお待っとけや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ごめんね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ごめんね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:0",
+    "word": "食欲",
+    "reading": "しょくよく",
+    "line": "ああ。食欲があるんはええことや。",
+    "target": "食欲",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7399b685a699"
+   }
+  ]
+ },
+ {
+  "box": "00331498#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いらっしゃい！……あら？　さっきのお兄さんじゃないの。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いらっしゃい！"
+     },
+     {
+      "line": "……あら？　さっきのお兄さんじゃないの。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "たこ焼き、ごっつ美味かったで。もう１個くれや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "たこ焼き、ごっつ美味かったで。",
+      "literal": "That takoyaki was damn tasty.",
+      "official": "That was some damn fine takoyaki."
+     },
+     {
+      "line": "もう１個くれや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ホントかい？　嬉しいこと言ってくれるねぇ！もう好きなだけ持ってっちゃっていいよ！全部タダにしてあげる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホントかい？　嬉しいこと言ってくれるねぇ！"
+     },
+     {
+      "line": "もう好きなだけ持ってっちゃっていいよ！"
+     },
+     {
+      "line": "全部タダにしてあげる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:1",
+    "word": "美味い",
+    "reading": "うまい",
+    "line": "たこ焼き、ごっつ美味かったで。",
+    "target": "美味かった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0b1a84118fc8"
+   }
+  ]
+ },
+ {
+  "box": "00331498#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「アツアツのたこ焼き」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「アツアツのたこ焼き」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "よっしゃ、アツアツのたこ焼きを手に入れたで。ほな、冷めへんうちに急いで児童公園に戻らな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（よっしゃ、アツアツのたこ焼きを手に入れたで。"
+     },
+     {
+      "line": "ほな、冷めへんうちに急いで児童公園に戻らな）",
+      "literal": "Right, gotta hurry back to the Children's Park before it gets cold.",
+      "official": "Now to get it back to the Children's Park before it gets cold."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:2",
+    "word": "児童公園",
+    "reading": "じどうこうえん",
+    "line": "ほな、冷めへんうちに急いで児童公園に戻らな",
+    "target": "児童公園",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7d7c8e4b24ff"
+   }
+  ]
+ },
+ {
+  "box": "01331488#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "早よ言えや……　言わな他のモンに聞く。その前にお前には死んでもらうけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "早よ言えや……　言わな他のモンに聞く。"
+     },
+     {
+      "line": "その前にお前には死んでもらうけどな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……早よ言えやあ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……早よ言えやあ!!",
+      "literal": "...Spit it out already!!",
+      "official": "I said TALK!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ろ、六本木……　セバスチャンビルの……展望テラスだ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ろ、六本木……　セバスチャンビルの……"
+     },
+     {
+      "line": "展望テラスだ……",
+      "literal": "The observation terrace...",
+      "official": "rooftop terrace."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:3",
+    "word": "早",
+    "reading": "はや",
+    "line": "……早よ言えやあ!!",
+    "target": "早",
+    "untaught": [
+     "ろ",
+     "テラス",
+     "展望"
+    ],
+    "taught_in": {
+     "ろ": null,
+     "テラス": 17,
+     "展望": 16
+    },
+    "key": "b83053a0bae4"
+   }
+  ]
+ },
+ {
+  "box": "01331488#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ろ、六本木……　セバスチャンビルの……展望テラスだ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ろ、六本木……　セバスチャンビルの……"
+     },
+     {
+      "line": "展望テラスだ……",
+      "literal": "The observation terrace...",
+      "official": "rooftop terrace."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どこほっつき歩いとんねん。マコト……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どこほっつき歩いとんねん。マコト……",
+      "literal": "Where the hell are you wandering around, Makoto...?",
+      "official": "Where the hell'd you go wanderin' off to, Makoto?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……どういうこっちゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……どういうこっちゃ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:4",
+    "word": "ほっつき歩く",
+    "reading": "ほっつきあるく",
+    "line": "どこほっつき歩いとんねん。マコト……",
+    "target": "ほっつき歩いとん",
+    "untaught": [
+     "ろ",
+     "テラス",
+     "展望"
+    ],
+    "taught_in": {
+     "ろ": null,
+     "テラス": 16,
+     "展望": 15
+    },
+    "key": "6659a24ba390"
+   }
+  ]
+ },
+ {
+  "box": "01331488#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "マコトは、どないした？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マコトは、どないした？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの女からウチの親父に土地を譲りてえって連絡が入ってな。丁重にお迎えしてやったよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの女からウチの親父に土地を譲りてえって",
+      "literal": "That woman told our boss she wanted to hand the land over to him.",
+      "official": "She reached out to our boss saying she wanted him to take that land off her hands."
+     },
+     {
+      "line": "連絡が入ってな。"
+     },
+     {
+      "line": "丁重にお迎えしてやったよ。",
+      "literal": "We gave her a very courteous welcome.",
+      "official": "We gave her a warm welcome."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんやと……？　あの娘が、自分から渋澤に連絡したっちゅうんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやと……？　あの娘が、自分から"
+     },
+     {
+      "line": "渋澤に連絡したっちゅうんか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:6",
+    "word": "譲る",
+    "reading": "ゆずる",
+    "line": "あの女からウチの親父に土地を譲りてえって",
+    "target": "譲りてえ",
+    "untaught": [
+     "丁重"
+    ],
+    "taught_in": {
+     "丁重": 1
+    },
+    "key": "a6bf1fbb98d3"
+   },
+   {
+    "id": "16:7",
+    "word": "丁重",
+    "reading": "ていちょう",
+    "line": "丁重にお迎えしてやったよ。",
+    "target": "丁重",
+    "untaught": [],
+    "taught_in": {},
+    "key": "47b978137f41"
+   }
+  ]
+ },
+ {
+  "box": "01331488#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "しかし女ってのはわかんねえもんだな。あいつはわざわざお前がここにいるって俺らに教えてくれたよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし女ってのはわかんねえもんだな。"
+     },
+     {
+      "line": "あいつはわざわざお前がここにいるって"
+     },
+     {
+      "line": "俺らに教えてくれたよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "しつこくつきまとってくるから追い払ってくれってよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しつこくつきまとってくるから",
+      "literal": "Since you kept following her around so persistently.",
+      "official": "Said she was tired of you followin' her around like a lost puppy."
+     },
+     {
+      "line": "追い払ってくれってよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島組長と女はどこで会うんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組長と女はどこで会うんや？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:8",
+    "word": "つきまとう",
+    "reading": "つきまとう",
+    "line": "しつこくつきまとってくるから",
+    "target": "つきまとってくる",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "02dc56a79965"
+   }
+  ]
+ },
+ {
+  "box": "01331488#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組長と女はどこで会うんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組長と女はどこで会うんや？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "関係ねえだろ。……お前の行く先は、あの世なんだからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "関係ねえだろ。……お前の行く先は、"
+     },
+     {
+      "line": "あの世なんだからな。",
+      "literal": "Since you're headed for the next world anyway.",
+      "official": "The only place you're going is off this roof and into a little box."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの娘は、俺を呼んどるんや。……せやからお前らをここに寄越した。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの娘は、俺を呼んどるんや。"
+     },
+     {
+      "line": "……せやからお前らをここに寄越した。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:9",
+    "word": "あの世",
+    "reading": "あのよ",
+    "line": "あの世なんだからな。",
+    "target": "あの世",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6defdc502643"
+   }
+  ]
+ },
+ {
+  "box": "01331488#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "この先でマコトが待っとるはずや……あの娘ともう一度会わな何も始まらん。とにかく行くしかない",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（この先でマコトが待っとるはずや……"
+     },
+     {
+      "line": "あの娘ともう一度会わな何も始まらん。"
+     },
+     {
+      "line": "とにかく行くしかない）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "迷ってる暇はない、行くで……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（迷ってる暇はない、行くで……！）",
+      "literal": "(No time to hesitate. Let's go...!)",
+      "official": "(No time to stand here thinkin'!)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの娘と会って、それでどないする……？……気持ちの整理つけとかなアカンか",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（あの娘と会って、それでどないする……？"
+     },
+     {
+      "line": "……気持ちの整理つけとかなアカンか）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:11",
+    "word": "迷う",
+    "reading": "まよう",
+    "line": "（迷ってる暇はない、行くで……！）",
+    "target": "迷ってる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0d2bdf6d38ea"
+   }
+  ]
+ },
+ {
+  "box": "0133149b#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "昨夜、どういうつもりで消えたんか知らんが、わざわざ時間を指定して呼び出すからには何か考えがあるはずや",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（昨夜、どういうつもりで消えたんか知らんが、"
+     },
+     {
+      "line": "わざわざ時間を指定して呼び出すからには",
+      "literal": "If she went out of her way to call me out at a set time,",
+      "official": null
+     },
+     {
+      "line": "何か考えがあるはずや）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "このまま１人にしておくわけにもいかんし、会いに行ったろやないか……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（このまま１人にしておくわけにもいかんし、"
+     },
+     {
+      "line": "会いに行ったろやないか……！）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:12",
+    "word": "指定",
+    "reading": "してい",
+    "line": "わざわざ時間を指定して呼び出すからには",
+    "target": "指定",
+    "untaught": [
+     "昨夜"
+    ],
+    "taught_in": {
+     "昨夜": null
+    },
+    "key": "15dfa1228183"
+   }
+  ]
+ },
+ {
+  "box": "013314ae#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華から連絡が来た時のことを考えると、神室町から離れるわけにはいかないな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（立華から連絡が来た時のことを考えると、"
+     },
+     {
+      "line": "神室町から離れるわけにはいかないな……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "乗車賃が払えそうにない。４７０円稼ぐか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（乗車賃が払えそうにない。",
+      "literal": "(It doesn't look like I can pay the fare.)",
+      "official": "(I can't pay the taxi fare.)"
+     },
+     {
+      "line": "４７０円稼ぐか……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "初乗り料金４７０円になります。どちらまで行かれますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "初乗り料金４７０円になります。",
+      "literal": "The base fare is 470 yen.",
+      "official": "The taxi fare starts at \\470."
+     },
+     {
+      "line": "どちらまで行かれますか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:13",
+    "word": "乗車賃",
+    "reading": "じょうしゃちん",
+    "line": "乗車賃が払えそうにない。",
+    "target": "乗車賃",
+    "untaught": [
+     "初乗り料金"
+    ],
+    "taught_in": {
+     "初乗り料金": 1
+    },
+    "key": "9dc04b2f9d4f"
+   }
+  ]
+ },
+ {
+  "box": "013314ae#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "乗車賃が払えそうにない。４７０円稼ぐか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（乗車賃が払えそうにない。",
+      "literal": "(It doesn't look like I can pay the fare.)",
+      "official": "(I can't pay the taxi fare.)"
+     },
+     {
+      "line": "４７０円稼ぐか……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "初乗り料金４７０円になります。どちらまで行かれますか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "初乗り料金４７０円になります。",
+      "literal": "The base fare is 470 yen.",
+      "official": "The taxi fare starts at \\470."
+     },
+     {
+      "line": "どちらまで行かれますか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島組本部へ向かおう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（堂島組本部へ向かおう……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:14",
+    "word": "初乗り料金",
+    "reading": "はつのりりょうきん",
+    "line": "初乗り料金４７０円になります。",
+    "target": "初乗り料金",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c5afda4dce2e"
+   }
+  ]
+ },
+ {
+  "box": "013314ae#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組本部へ向かおう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（堂島組本部へ向かおう……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "すまないが、急用を思い出した。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すまないが、急用を思い出した。",
+      "literal": "Sorry, but I just remembered some urgent business.",
+      "official": "Sorry, I changed my mind."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "またよろしくお願いします。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "またよろしくお願いします。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:15",
+    "word": "急用",
+    "reading": "きゅうよう",
+    "line": "すまないが、急用を思い出した。",
+    "target": "急用",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c37d04011bde"
+   }
+  ]
+ },
+ {
+  "box": "013314ae#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "また、よろしくお願いしますね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "また、よろしくお願いしますね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "他の都市ですと１０万円掛かりますが、よろしいでしょうか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "他の都市ですと１０万円掛かりますが、",
+      "literal": "Going to another city costs 100,000 yen, but...",
+      "official": "If we're going to another city, the fare will be \\100,000."
+     },
+     {
+      "line": "よろしいでしょうか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "金が足りないな。１０万稼いでくるか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（金が足りないな。"
+     },
+     {
+      "line": "１０万稼いでくるか……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:16",
+    "word": "都市",
+    "reading": "とし",
+    "line": "他の都市ですと１０万円掛かりますが、",
+    "target": "都市",
+    "untaught": [],
+    "taught_in": {},
+    "key": "72ab03679b47"
+   }
+  ]
+ },
+ {
+  "box": "013314b0#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前らにかまってるヒマはないんや。道あけな血ぃ見るだけやで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前らにかまってるヒマはないんや。"
+     },
+     {
+      "line": "道あけな血ぃ見るだけやで。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さっさとどかんかい、ボケがあ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっさとどかんかい、ボケがあ!!",
+      "literal": "Get outta the way already, you idiots!!",
+      "official": "I said step aside, assholes!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:18",
+    "word": "どかん",
+    "reading": "どかん",
+    "line": "さっさとどかんかい、ボケがあ!!",
+    "target": "どかん",
+    "untaught": [
+     "あけ"
+    ],
+    "taught_in": {
+     "あけ": null
+    },
+    "key": "274c7034c34b"
+   }
+  ]
+ },
+ {
+  "box": "00331498#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええんか？　ほな、１個だけな。きっとまた食べに来るわ。おおきに。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええんか？　ほな、１個だけな。"
+     },
+     {
+      "line": "きっとまた食べに来るわ。おおきに。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "毎度あり！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "毎度あり！",
+      "literal": "Thanks, come again!",
+      "official": "Any time, dear!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「アツアツのたこ焼き」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「アツアツのたこ焼き」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:21",
+    "word": "毎度あり",
+    "reading": "まいどあり",
+    "line": "毎度あり！",
+    "target": "毎度あり",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3e8772bd80f6"
+   }
+  ]
+ },
+ {
+  "box": "01331488#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……早よ言えやあ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……早よ言えやあ!!",
+      "literal": "...Spit it out already!!",
+      "official": "I said TALK!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ろ、六本木……　セバスチャンビルの……展望テラスだ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ろ、六本木……　セバスチャンビルの……"
+     },
+     {
+      "line": "展望テラスだ……",
+      "literal": "The observation terrace...",
+      "official": "rooftop terrace."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どこほっつき歩いとんねん。マコト……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どこほっつき歩いとんねん。マコト……",
+      "literal": "Where the hell are you wandering around, Makoto...?",
+      "official": "Where the hell'd you go wanderin' off to, Makoto?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "16:23",
+    "word": "展望",
+    "reading": "てんぼう",
+    "line": "展望テラスだ……",
+    "target": "展望",
+    "untaught": [
+     "ろ"
+    ],
+    "taught_in": {
+     "ろ": null
+    },
+    "key": "8ee0066eaccf"
+   },
+   {
+    "id": "16:24",
+    "word": "テラス",
+    "reading": "テラス",
+    "line": "展望テラスだ……",
+    "target": "テラス",
+    "untaught": [
+     "ろ"
+    ],
+    "taught_in": {
+     "ろ": null
+    },
+    "key": "27016b64e3cc"
+   }
+  ]
+ }
+]

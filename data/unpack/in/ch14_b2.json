@@ -1,0 +1,2111 @@
+[
+ {
+  "box": "00331696#55",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「スタミナンロイヤル」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スタミナンロイヤル」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「プラチナの皿」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「プラチナの皿」を貰った",
+      "literal": "Received a \"Platinum Plate.\"",
+      "official": "You got a Platinum Plate."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "着替え衣装「N-3B」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「N-3B」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:34",
+    "word": "プラチナ",
+    "reading": "プラチナ",
+    "line": "「プラチナの皿」を貰った",
+    "target": "プラチナ",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "d2c9630b67c6"
+   }
+  ]
+ },
+ {
+  "box": "00331696#65",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「ウルトラバレルタイヤ」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ウルトラバレルタイヤ」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「スーパー神速ギア」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スーパー神速ギア」を貰った",
+      "literal": "Received \"Super Godspeed Gears.\"",
+      "official": "You got Godspeed Gears Plus."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「極・クイックフィン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「極・クイックフィン」を貰った",
+      "literal": "You got an \"Ultimate Quick Fin.\"",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:35",
+    "word": "神速",
+    "reading": "しんそく",
+    "line": "「スーパー神速ギア」を貰った",
+    "target": "神速",
+    "untaught": [
+     "クイック",
+     "フィン"
+    ],
+    "taught_in": {
+     "クイック": 93,
+     "フィン": 83
+    },
+    "key": "230e5b07e2e5"
+   }
+  ]
+ },
+ {
+  "box": "00331696#67",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「極・クイックフィン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「極・クイックフィン」を貰った",
+      "literal": "You got an \"Ultimate Quick Fin.\"",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「カジキ砲」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カジキ砲」を貰った",
+      "literal": "Received a \"Marlin Cannon.\"",
+      "official": "You got a Marlin Cannon."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「ダイヤモンドの皿」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ダイヤモンドの皿」を貰った",
+      "literal": "Received a \"Diamond Plate.\"",
+      "official": "You got a Diamond Plate."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:36",
+    "word": "カジキ",
+    "reading": "かじき",
+    "line": "「カジキ砲」を貰った",
+    "target": "カジキ",
+    "untaught": [
+     "クイック",
+     "ダイヤモンド",
+     "フィン"
+    ],
+    "taught_in": {
+     "クイック": 92,
+     "ダイヤモンド": 1,
+     "フィン": 82
+    },
+    "key": "9d7b91a6cb51"
+   }
+  ]
+ },
+ {
+  "box": "00331696#68",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「カジキ砲」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カジキ砲」を貰った",
+      "literal": "Received a \"Marlin Cannon.\"",
+      "official": "You got a Marlin Cannon."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「ダイヤモンドの皿」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ダイヤモンドの皿」を貰った",
+      "literal": "Received a \"Diamond Plate.\"",
+      "official": "You got a Diamond Plate."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "着替え衣装「新米サラリーマン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「新米サラリーマン」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:37",
+    "word": "ダイヤモンド",
+    "reading": "ダイヤモンド",
+    "line": "「ダイヤモンドの皿」を貰った",
+    "target": "ダイヤモンド",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "cdf0646a735a"
+   }
+  ]
+ },
+ {
+  "box": "00331696#70",
+  "context": [
+   {
+    "pos": -1,
+    "text": "着替え衣装「新米サラリーマン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「新米サラリーマン」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「金塊」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「金塊」を貰った",
+      "literal": "Received a \"Gold Ingot.\"",
+      "official": "You got a Gold Ingot."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「銀塊」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「銀塊」を貰った",
+      "literal": "Received a \"Silver Ingot.\"",
+      "official": "You got a Silver Ingot."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:38",
+    "word": "金塊",
+    "reading": "きんかい",
+    "line": "「金塊」を貰った",
+    "target": "金塊",
+    "untaught": [
+     "着替え",
+     "銀塊"
+    ],
+    "taught_in": {
+     "着替え": null,
+     "銀塊": 1
+    },
+    "key": "30c2211d3a27"
+   }
+  ]
+ },
+ {
+  "box": "00331696#71",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「金塊」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「金塊」を貰った",
+      "literal": "Received a \"Gold Ingot.\"",
+      "official": "You got a Gold Ingot."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「銀塊」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「銀塊」を貰った",
+      "literal": "Received a \"Silver Ingot.\"",
+      "official": "You got a Silver Ingot."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「龍の涙」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「龍の涙」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:39",
+    "word": "銀塊",
+    "reading": "ぎんかい",
+    "line": "「銀塊」を貰った",
+    "target": "銀塊",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2c8a40db010e"
+   }
+  ]
+ },
+ {
+  "box": "00331696#77",
+  "context": [
+   {
+    "pos": -1,
+    "text": "着替えはアジトの電話にアクセスすれば行えるが、「堂島の龍パック」か「蒼天堀エンジョイパック」がないとダメだぜ。遠慮せずに全部もらっていけよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替えはアジトの電話にアクセスすれば行えるが、"
+     },
+     {
+      "line": "「堂島の龍パック」か「蒼天堀エンジョイパック」が"
+     },
+     {
+      "line": "ないとダメだぜ。遠慮せずに全部もらっていけよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それからアイテムパックをくれてやるのは１度だけだ。大事にしておけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それからアイテムパックをくれてやるのは１度だけだ。",
+      "literal": "Also, I'm only giving you the item pack once.",
+      "official": "You're only getting this once, so take good care of it."
+     },
+     {
+      "line": "大事にしておけ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "遠慮しなくてもいいんだぜ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "遠慮しなくてもいいんだぜ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:40",
+    "word": "パック",
+    "reading": "パック",
+    "line": "それからアイテムパックをくれてやるのは１度だけだ。",
+    "target": "パック",
+    "untaught": [
+     "エンジョイ"
+    ],
+    "taught_in": {
+     "エンジョイ": 1
+    },
+    "key": "539530eb5b42"
+   }
+  ]
+ },
+ {
+  "box": "003316a2#76",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「ダイヤモンドの皿」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ダイヤモンドの皿」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "着替えはアジトの電話にアクセスすれば行えるが、「堂島の龍パック」か「蒼天堀エンジョイパック」がないとダメだぜ。遠慮せずに全部もらっていけよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替えはアジトの電話にアクセスすれば行えるが、"
+     },
+     {
+      "line": "「堂島の龍パック」か「蒼天堀エンジョイパック」が",
+      "literal": "the \"Dragon of Dojima Pack\" or the \"Sotenbori Enjoy Pack\"...",
+      "official": "if you have the Dragon of Dojima Pack or Sotenbori Fun Pack"
+     },
+     {
+      "line": "ないとダメだぜ。遠慮せずに全部もらっていけよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それからアイテムパックをくれてやるのは１度だけだ。大事にしておけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それからアイテムパックをくれてやるのは１度だけだ。"
+     },
+     {
+      "line": "大事にしておけ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:41",
+    "word": "エンジョイ",
+    "reading": "エンジョイ",
+    "line": "「堂島の龍パック」か「蒼天堀エンジョイパック」が",
+    "target": "エンジョイ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "54466f8b78ac"
+   }
+  ]
+ },
+ {
+  "box": "0033188b#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それが……　今度の標的は、風間組みたいです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それが……　今度の標的は、風間組みたいです。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんだと!?　内部抗争も遂にそこまできちまったか。結果によっては堂島組はもちろん、東城会の勢力図が大きく塗り替えられることになるかも知れないな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだと!?　内部抗争も遂にそこまできちまったか。",
+      "literal": "What!? So the internal feud has finally gone that far.",
+      "official": "You serious!? I didn't know the infighting had gotten that bad."
+     },
+     {
+      "line": "結果によっては堂島組はもちろん、東城会の勢力図が",
+      "literal": "Depending on how it turns out, not just the Dojima Family but the Tojo Clan's whole balance of power",
+      "official": "Depending on how this shakes out, it could mean big changes in the Dojima power structure. Or the Tojo's..."
+     },
+     {
+      "line": "大きく塗り替えられることになるかも知れないな……",
+      "literal": "might end up getting drastically redrawn...",
+      "official": "it could mean big changes in the Dojima power structure. Or the Tojo's..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "とばっちりを受けるのはゴメンだ。すぐにウチの組の人間、天下一通り一帯から引き上げさせろ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とばっちりを受けるのはゴメンだ。"
+     },
+     {
+      "line": "すぐにウチの組の人間、天下一通り一帯から"
+     },
+     {
+      "line": "引き上げさせろ！",
+      "literal": "Pull them out!",
+      "official": "Tell all our men to clear out of the Tenkaichi Street area!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:45",
+    "word": "勢力図",
+    "reading": "せいりょくず",
+    "line": "結果によっては堂島組はもちろん、東城会の勢力図が",
+    "target": "勢力図",
+    "untaught": [
+     "内部抗争",
+     "塗り替え",
+     "標的"
+    ],
+    "taught_in": {
+     "内部抗争": 51,
+     "塗り替え": 1,
+     "標的": null
+    },
+    "key": "bf408e279942"
+   },
+   {
+    "id": "14:46",
+    "word": "塗り替える",
+    "reading": "ぬりかえる",
+    "line": "大きく塗り替えられることになるかも知れないな……",
+    "target": "塗り替えられる",
+    "untaught": [
+     "内部抗争",
+     "標的"
+    ],
+    "taught_in": {
+     "内部抗争": 50,
+     "標的": null
+    },
+    "key": "5902c8dd8172"
+   },
+   {
+    "id": "14:96",
+    "word": "内部抗争",
+    "reading": "ないぶこうそう",
+    "line": "なんだと!?　内部抗争も遂にそこまできちまったか。",
+    "target": "内部抗争",
+    "untaught": [
+     "標的"
+    ],
+    "taught_in": {
+     "標的": null
+    },
+    "key": "7efe03dba03e"
+   }
+  ]
+ },
+ {
+  "box": "0033188b#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだと!?　内部抗争も遂にそこまできちまったか。結果によっては堂島組はもちろん、東城会の勢力図が大きく塗り替えられることになるかも知れないな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだと!?　内部抗争も遂にそこまできちまったか。",
+      "literal": "What!? So the internal feud has finally gone that far.",
+      "official": "You serious!? I didn't know the infighting had gotten that bad."
+     },
+     {
+      "line": "結果によっては堂島組はもちろん、東城会の勢力図が",
+      "literal": "Depending on how it turns out, not just the Dojima Family but the Tojo Clan's whole balance of power",
+      "official": "Depending on how this shakes out, it could mean big changes in the Dojima power structure. Or the Tojo's..."
+     },
+     {
+      "line": "大きく塗り替えられることになるかも知れないな……",
+      "literal": "might end up getting drastically redrawn...",
+      "official": "it could mean big changes in the Dojima power structure. Or the Tojo's..."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "とばっちりを受けるのはゴメンだ。すぐにウチの組の人間、天下一通り一帯から引き上げさせろ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とばっちりを受けるのはゴメンだ。"
+     },
+     {
+      "line": "すぐにウチの組の人間、天下一通り一帯から"
+     },
+     {
+      "line": "引き上げさせろ！",
+      "literal": "Pull them out!",
+      "official": "Tell all our men to clear out of the Tenkaichi Street area!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "は、はい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は、はい！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:47",
+    "word": "引き上げ",
+    "reading": "ひきあげ",
+    "line": "引き上げさせろ！",
+    "target": "引き上げ",
+    "untaught": [
+     "内部抗争"
+    ],
+    "taught_in": {
+     "内部抗争": 49
+    },
+    "key": "d6efd91e8743"
+   }
+  ]
+ },
+ {
+  "box": "0033188d#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ!?　そんなおおごとなの？そりゃさすがに警察だって黙っちゃいないだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ!?　そんなおおごとなの？"
+     },
+     {
+      "line": "そりゃさすがに警察だって黙っちゃいないだろう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "形振り構っていられないってことなんじゃないの？なんにせよ、抗争が終われば街も静かになるさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "形振り構っていられないってことなんじゃないの？"
+     },
+     {
+      "line": "なんにせよ、抗争が終われば街も静かになるさ。",
+      "literal": "Whatever happens, once the gang war's over, the town will quiet down.",
+      "official": "Whoever wins, things'll quiet down once it's over."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なに呑気なこと言ってんだよ……俺も怖いから天下一通りの方には近づかないようにしなくちゃな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに呑気なこと言ってんだよ……",
+      "literal": "How can you say something so carefree...",
+      "official": "How can you be so relaxed about it?"
+     },
+     {
+      "line": "俺も怖いから天下一通りの方には"
+     },
+     {
+      "line": "近づかないようにしなくちゃな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:48",
+    "word": "抗争",
+    "reading": "こうそう",
+    "line": "なんにせよ、抗争が終われば街も静かになるさ。",
+    "target": "抗争",
+    "untaught": [
+     "おおごと",
+     "そんな",
+     "呑気"
+    ],
+    "taught_in": {
+     "おおごと": null,
+     "そんな": 2,
+     "呑気": 1
+    },
+    "key": "e8ebee676d57"
+   }
+  ]
+ },
+ {
+  "box": "0033188d#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "形振り構っていられないってことなんじゃないの？なんにせよ、抗争が終われば街も静かになるさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "形振り構っていられないってことなんじゃないの？"
+     },
+     {
+      "line": "なんにせよ、抗争が終われば街も静かになるさ。",
+      "literal": "Whatever happens, once the gang war's over, the town will quiet down.",
+      "official": "Whoever wins, things'll quiet down once it's over."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なに呑気なこと言ってんだよ……俺も怖いから天下一通りの方には近づかないようにしなくちゃな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに呑気なこと言ってんだよ……",
+      "literal": "How can you say something so carefree...",
+      "official": "How can you be so relaxed about it?"
+     },
+     {
+      "line": "俺も怖いから天下一通りの方には"
+     },
+     {
+      "line": "近づかないようにしなくちゃな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:49",
+    "word": "呑気",
+    "reading": "のんき",
+    "line": "なに呑気なこと言ってんだよ……",
+    "target": "呑気",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4932c7c2ee0d"
+   }
+  ]
+ },
+ {
+  "box": "01331425#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "わかった。……２人とも状況を説明させてくれ。少し長げえ話になるがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "わかった。……２人とも状況を説明させてくれ。"
+     },
+     {
+      "line": "少し長げえ話になるがな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……兄が、堂島組にさらわれた？　そんな!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……兄が、堂島組にさらわれた？　そんな!?",
+      "literal": "...My brother was kidnapped by the Dojima Family? No way!?",
+      "official": "No... The Dojima Family's got my brother!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "兄って、立華？え？　この子「カラの一坪」の持ち主だろ？その２人が兄妹って、どうなってんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "兄って、立華？"
+     },
+     {
+      "line": "え？　この子「カラの一坪」の持ち主だろ？"
+     },
+     {
+      "line": "その２人が兄妹って、どうなってんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:50",
+    "word": "そんな",
+    "reading": "そんな",
+    "line": "……兄が、堂島組にさらわれた？　そんな!?",
+    "target": "そんな",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d5cb3739b002"
+   }
+  ]
+ },
+ {
+  "box": "01331425#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組は兄じゃなく……私の居場所を探してるんですよね？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組は兄じゃなく……"
+     },
+     {
+      "line": "私の居場所を探してるんですよね？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "すまない。俺が、あいつを守ってやれなかった。でも必ず連れ戻す。……俺が、命にかえても。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "すまない。俺が、あいつを守ってやれなかった。"
+     },
+     {
+      "line": "でも必ず連れ戻す。……俺が、命にかえても。",
+      "literal": "But I'll bring him back for sure... even if it costs me my life.",
+      "official": "but I swear I'll bring him back to you... even if it kills me."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "亜細亜街の顔役からだ。……電話してくる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "亜細亜街の顔役からだ。……電話してくる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:51",
+    "word": "連れ戻す",
+    "reading": "つれもどす",
+    "line": "でも必ず連れ戻す。……俺が、命にかえても。",
+    "target": "連れ戻す",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5fab5795e77c"
+   }
+  ]
+ },
+ {
+  "box": "01331425#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……立華、なんで連絡がつかねんだ。とにかく亜細亜街に直接行くしかねえ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……立華、なんで連絡がつかねんだ。"
+     },
+     {
+      "line": "とにかく亜細亜街に直接行くしかねえ）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの……　本当にむさくるしいところですが。特ににおいとか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの……　本当にむさくるしいところですが。",
+      "literal": "Um... it really is a shabby place, but...",
+      "official": "Er... Sorry the place ain't anything fit to show a lady."
+     },
+     {
+      "line": "特ににおいとか。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "大丈夫です。すみません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大丈夫です。すみません。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:52",
+    "word": "むさくるしい",
+    "reading": "むさくるしい",
+    "line": "あの……　本当にむさくるしいところですが。",
+    "target": "むさくるしい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "19615b6140dc"
+   }
+  ]
+ },
+ {
+  "box": "01331429#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ほんと、負ける気がしねえよ。お前と一緒なら。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ほんと、負ける気がしねえよ。お前と一緒なら。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、そいつはこっちの台詞だ。……兄弟。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、そいつはこっちの台詞だ。……兄弟。",
+      "literal": "Heh, that's my line... brother.",
+      "official": "Heh, the feeling's mutual... bro."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……桐生！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:53",
+    "word": "台詞",
+    "reading": "せりふ",
+    "line": "フッ、そいつはこっちの台詞だ。……兄弟。",
+    "target": "台詞",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4aae517eddd6"
+   }
+  ]
+ },
+ {
+  "box": "01331429#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島組か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組か……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "探したぜ？　……お前もいい加減目障りだって上からのお達しでな。見つけ次第始末しろとさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "探したぜ？　……お前もいい加減目障りだって"
+     },
+     {
+      "line": "上からのお達しでな。見つけ次第始末しろとさ。",
+      "literal": "Orders from up top. They said to take you out as soon as we find you.",
+      "official": "The men upstairs decided they're tired of dealing with your crap. Kill on sight, they said."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ぅぐ……　　くそ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ぅぐ……　　くそ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:54",
+    "word": "お達し",
+    "reading": "おたっし",
+    "line": "上からのお達しでな。見つけ次第始末しろとさ。",
+    "target": "お達し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "df61f04e30db"
+   }
+  ]
+ },
+ {
+  "box": "01331429#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ったくよぉ……いつまでしぶとく生きてやがんだ、お前？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ったくよぉ……"
+     },
+     {
+      "line": "いつまでしぶとく生きてやがんだ、お前？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今、どんな気分だ？　……あ？立華にそそのかされて堂島に喧嘩売った挙句、ハシゴはずされてよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今、どんな気分だ？　……あ？"
+     },
+     {
+      "line": "立華にそそのかされて堂島に喧嘩売った挙句、",
+      "literal": "After Tachibana egged you into picking a fight with Dojima,",
+      "official": "You let Tachibana talk you into picking a fight with Dojima,"
+     },
+     {
+      "line": "ハシゴはずされてよ。",
+      "literal": "they went and kicked the ladder out from under you.",
+      "official": "then got the rug pulled out from under you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、あいつも今頃、おっ死んでるかもな。な？　そうだろ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、あいつも今頃、おっ死んでるかもな。"
+     },
+     {
+      "line": "な？　そうだろ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:55",
+    "word": "そそのかす",
+    "reading": "そそのかす",
+    "line": "立華にそそのかされて堂島に喧嘩売った挙句、",
+    "target": "そそのかされて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cb18b80ba1e2"
+   },
+   {
+    "id": "14:56",
+    "word": "ハシゴ",
+    "reading": "はしご",
+    "line": "ハシゴはずされてよ。",
+    "target": "ハシゴ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fd6859b52728"
+   }
+  ]
+ },
+ {
+  "box": "01331429#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華は今どこだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華は今どこだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺ら下っ端には知らされてない。もし知ってても教えられねえ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺ら下っ端には知らされてない。",
+      "literal": "Low-level guys like us haven't been told.",
+      "official": "They're not telling us rank-and-file guys."
+     },
+     {
+      "line": "もし知ってても教えられねえ……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "へへ……　よぉ、面白くなってきたなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へへ……　よぉ、面白くなってきたなぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:57",
+    "word": "知らす",
+    "reading": "しらす",
+    "line": "俺ら下っ端には知らされてない。",
+    "target": "知らされてない",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f2256abcbc2b"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……立華さんが堂島組に連れ去られてから、３時間というところだ。今、亜細亜街の人間に行方を探らせている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……立華さんが堂島組に連れ去られてから、"
+     },
+     {
+      "line": "３時間というところだ。"
+     },
+     {
+      "line": "今、亜細亜街の人間に行方を探らせている。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "渋澤という堂島組の幹部が、ここで立華さんが透析を受けていたことを知っていた。尾田が情報を漏らしていたらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渋澤という堂島組の幹部が、ここで立華さんが"
+     },
+     {
+      "line": "透析を受けていたことを知っていた。"
+     },
+     {
+      "line": "尾田が情報を漏らしていたらしい。",
+      "literal": "It seems Oda had been leaking information.",
+      "official": "It seems that Oda was leaking information to him."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "渋澤は……　今まで立華のことを泳がせていたってことか……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渋澤は……　今まで立華のことを泳がせていた"
+     },
+     {
+      "line": "ってことか……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:58",
+    "word": "漏らす",
+    "reading": "もらす",
+    "line": "尾田が情報を漏らしていたらしい。",
+    "target": "漏らしていた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "96c44bd5f508"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "渋澤は……　今まで立華のことを泳がせていたってことか……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渋澤は……　今まで立華のことを泳がせていた"
+     },
+     {
+      "line": "ってことか……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "尾田は渋澤のイヌだった。……立華さんにマキムラマコトを探させて横取りするつもりだったのだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "尾田は渋澤のイヌだった。"
+     },
+     {
+      "line": "……立華さんにマキムラマコトを探させて"
+     },
+     {
+      "line": "横取りするつもりだったのだろう。",
+      "literal": "He probably meant to swoop in and snatch her away.",
+      "official": "I assume his plan was to let Tachibana-san do the work of finding Makoto Makimura, then swoop in and take her."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "私が渋澤という男ならそうする。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私が渋澤という男ならそうする。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:59",
+    "word": "横取り",
+    "reading": "よこどり",
+    "line": "横取りするつもりだったのだろう。",
+    "target": "横取り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ae511edc06f2"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ん……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "彼は戦後になって土地を手放さざるを得なかったらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼は戦後になって土地を手放さざるを",
+      "literal": "After the war, he was forced to give up his land...",
+      "official": "After the war, hard times forced him to sell off most of his property."
+     },
+     {
+      "line": "得なかったらしい。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だが、記録によれば一度に４人の買い手と交渉してわざわざ土地をバラバラに分割して売っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが、記録によれば一度に４人の買い手と交渉して",
+      "literal": "But according to the records, he negotiated with four buyers at once",
+      "official": "But records show that he negotiated with four different buyers"
+     },
+     {
+      "line": "わざわざ土地をバラバラに分割して売っている。",
+      "literal": "and went out of his way to split the land into pieces and sell it.",
+      "official": "to deliberately sell the land off in small parcels."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:62",
+    "word": "戦後",
+    "reading": "せんご",
+    "line": "彼は戦後になって土地を手放さざるを",
+    "target": "戦後",
+    "untaught": [
+     "分割",
+     "記録"
+    ],
+    "taught_in": {
+     "分割": 2,
+     "記録": 1
+    },
+    "key": "253b377f9c78"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "彼は戦後になって土地を手放さざるを得なかったらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼は戦後になって土地を手放さざるを",
+      "literal": "After the war, he was forced to give up his land...",
+      "official": "After the war, hard times forced him to sell off most of his property."
+     },
+     {
+      "line": "得なかったらしい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だが、記録によれば一度に４人の買い手と交渉してわざわざ土地をバラバラに分割して売っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが、記録によれば一度に４人の買い手と交渉して",
+      "literal": "But according to the records, he negotiated with four buyers at once",
+      "official": "But records show that he negotiated with four different buyers"
+     },
+     {
+      "line": "わざわざ土地をバラバラに分割して売っている。",
+      "literal": "and went out of his way to split the land into pieces and sell it.",
+      "official": "to deliberately sell the land off in small parcels."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おそらく、意図的に一坪だけ自分の手元に残るようにするためだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おそらく、意図的に一坪だけ",
+      "literal": "Most likely, he did it intentionally so that just one tsubo",
+      "official": "Most likely, in order to retain the rights to one small sliver of it."
+     },
+     {
+      "line": "自分の手元に残るようにするためだろう。",
+      "literal": "would stay in his own hands.",
+      "official": "Most likely, in order to retain the rights to one small sliver of it."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:63",
+    "word": "記録",
+    "reading": "きろく",
+    "line": "だが、記録によれば一度に４人の買い手と交渉して",
+    "target": "記録",
+    "untaught": [
+     "分割",
+     "意図的",
+     "手元"
+    ],
+    "taught_in": {
+     "分割": 1,
+     "意図的": 2,
+     "手元": 3
+    },
+    "key": "1f4fca129a98"
+   },
+   {
+    "id": "14:64",
+    "word": "分割",
+    "reading": "ぶんかつ",
+    "line": "わざわざ土地をバラバラに分割して売っている。",
+    "target": "分割",
+    "untaught": [
+     "意図的",
+     "手元"
+    ],
+    "taught_in": {
+     "意図的": 1,
+     "手元": 2
+    },
+    "key": "026681ab3139"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だが、記録によれば一度に４人の買い手と交渉してわざわざ土地をバラバラに分割して売っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが、記録によれば一度に４人の買い手と交渉して",
+      "literal": "But according to the records, he negotiated with four buyers at once",
+      "official": "But records show that he negotiated with four different buyers"
+     },
+     {
+      "line": "わざわざ土地をバラバラに分割して売っている。",
+      "literal": "and went out of his way to split the land into pieces and sell it.",
+      "official": "to deliberately sell the land off in small parcels."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おそらく、意図的に一坪だけ自分の手元に残るようにするためだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おそらく、意図的に一坪だけ",
+      "literal": "Most likely, he did it intentionally so that just one tsubo",
+      "official": "Most likely, in order to retain the rights to one small sliver of it."
+     },
+     {
+      "line": "自分の手元に残るようにするためだろう。",
+      "literal": "would stay in his own hands.",
+      "official": "Most likely, in order to retain the rights to one small sliver of it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どういうことだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういうことだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:65",
+    "word": "意図的",
+    "reading": "いとてき",
+    "line": "おそらく、意図的に一坪だけ",
+    "target": "意図的",
+    "untaught": [
+     "手元"
+    ],
+    "taught_in": {
+     "手元": 1
+    },
+    "key": "641e0907249b"
+   },
+   {
+    "id": "14:66",
+    "word": "手元",
+    "reading": "てもと",
+    "line": "自分の手元に残るようにするためだろう。",
+    "target": "手元",
+    "untaught": [],
+    "taught_in": {},
+    "key": "580c9838f719"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どういうことだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういうことだ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "このとき、牧村源三には中国で生き別れた娘がいた。立華さんの母親にあたる人だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このとき、牧村源三には中国で生き別れた娘がいた。",
+      "literal": "At that time, Genzo Makimura had a daughter he'd been separated from in China.",
+      "official": "At the time, Genzo Makimura had a daughter living in China, though they were separated."
+     },
+     {
+      "line": "立華さんの母親にあたる人だ。",
+      "literal": "She is Tachibana-san's mother.",
+      "official": "That was Tachibana-san's mother."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "牧村は、彼女がもし自分を日本まで探しに来たとき、そのたった一坪の土地が再会の目印になると思ったんじゃないだろうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "牧村は、彼女がもし自分を日本まで探しに来たとき、"
+     },
+     {
+      "line": "そのたった一坪の土地が再会の目印になると",
+      "literal": "that that single tsubo of land would serve as a landmark for their reunion",
+      "official": "Perhaps he hoped that one sliver of land would serve as a beacon to help her find him"
+     },
+     {
+      "line": "思ったんじゃないだろうか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:67",
+    "word": "生き別れる",
+    "reading": "いきわかれる",
+    "line": "このとき、牧村源三には中国で生き別れた娘がいた。",
+    "target": "生き別れた",
+    "untaught": [
+     "再会",
+     "母親",
+     "目印"
+    ],
+    "taught_in": {
+     "再会": 69,
+     "母親": 1,
+     "目印": 70
+    },
+    "key": "216803933c62"
+   },
+   {
+    "id": "14:68",
+    "word": "母親",
+    "reading": "ははおや",
+    "line": "立華さんの母親にあたる人だ。",
+    "target": "母親",
+    "untaught": [
+     "再会",
+     "目印"
+    ],
+    "taught_in": {
+     "再会": 68,
+     "目印": 69
+    },
+    "key": "7a13410d4f16"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今頃堂島組は、立華さんを拷問にかけているはずだ。マキムラマコトを捕えるために。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今頃堂島組は、立華さんを拷問にかけているはずだ。"
+     },
+     {
+      "line": "マキムラマコトを捕えるために。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "しかし、だからといって我々が堂島組に直接手を出せば、亜細亜街はもはや東城会から存在を許されない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし、だからといって我々が堂島組に"
+     },
+     {
+      "line": "直接手を出せば、亜細亜街はもはや東城会から",
+      "literal": "If we were to act directly, Little Asia would no longer be tolerated by the Tojo Clan",
+      "official": "Yet if we were to take direct action against Dojima, the Tojo Clan would doubtless no longer suffer Little Asia to exist."
+     },
+     {
+      "line": "存在を許されない。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "場所さえわかれば俺が行く。俺が必ず、立華を救い出す……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "場所さえわかれば俺が行く。"
+     },
+     {
+      "line": "俺が必ず、立華を救い出す……！",
+      "literal": "I'll rescue Tachibana, no matter what...!",
+      "official": "I'll get Tachibana out, whatever it takes!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:69",
+    "word": "もはや",
+    "reading": "もはや",
+    "line": "直接手を出せば、亜細亜街はもはや東城会から",
+    "target": "もはや",
+    "untaught": [
+     "しかし",
+     "救い出す"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "救い出す": 1
+    },
+    "key": "94c3b6fc0f8a"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "しかし、だからといって我々が堂島組に直接手を出せば、亜細亜街はもはや東城会から存在を許されない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし、だからといって我々が堂島組に"
+     },
+     {
+      "line": "直接手を出せば、亜細亜街はもはや東城会から",
+      "literal": "If we were to act directly, Little Asia would no longer be tolerated by the Tojo Clan",
+      "official": "Yet if we were to take direct action against Dojima, the Tojo Clan would doubtless no longer suffer Little Asia to exist."
+     },
+     {
+      "line": "存在を許されない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "場所さえわかれば俺が行く。俺が必ず、立華を救い出す……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "場所さえわかれば俺が行く。"
+     },
+     {
+      "line": "俺が必ず、立華を救い出す……！",
+      "literal": "I'll rescue Tachibana, no matter what...!",
+      "official": "I'll get Tachibana out, whatever it takes!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そのためにあなたを手当てした。どれだけ傷が痛もうが……　あなたにやってもらうほかない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのためにあなたを手当てした。どれだけ傷が"
+     },
+     {
+      "line": "痛もうが……　あなたにやってもらうほかない。",
+      "literal": "Even if it hurts... we have no choice but to leave it to you.",
+      "official": "However badly they may still hurt, you must assist us in this task."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:70",
+    "word": "救い出す",
+    "reading": "すくいだす",
+    "line": "俺が必ず、立華を救い出す……！",
+    "target": "救い出す",
+    "untaught": [
+     "しかし",
+     "痛もう"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "痛もう": 1
+    },
+    "key": "0c5329373044"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "場所さえわかれば俺が行く。俺が必ず、立華を救い出す……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "場所さえわかれば俺が行く。"
+     },
+     {
+      "line": "俺が必ず、立華を救い出す……！",
+      "literal": "I'll rescue Tachibana, no matter what...!",
+      "official": "I'll get Tachibana out, whatever it takes!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そのためにあなたを手当てした。どれだけ傷が痛もうが……　あなたにやってもらうほかない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのためにあなたを手当てした。どれだけ傷が"
+     },
+     {
+      "line": "痛もうが……　あなたにやってもらうほかない。",
+      "literal": "Even if it hurts... we have no choice but to leave it to you.",
+      "official": "However badly they may still hurt, you must assist us in this task."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……望むところだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……望むところだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:71",
+    "word": "痛む",
+    "reading": "いたむ",
+    "line": "痛もうが……　あなたにやってもらうほかない。",
+    "target": "痛もう",
+    "untaught": [],
+    "taught_in": {},
+    "key": "69ec99e5ee3c"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……立華。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……立華。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "前にくらべて身体が弱ってるね。２日くらい一時的に容態が悪くなったんだけど……さっき目を覚まして、やっと落ち着いたとこだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "前にくらべて身体が弱ってるね。",
+      "literal": "His body has gotten weaker compared to before.",
+      "official": "He's weaker than before."
+     },
+     {
+      "line": "２日くらい一時的に容態が悪くなったんだけど……",
+      "literal": "His condition temporarily took a turn for the worse for about two days, but...",
+      "official": "His condition got pretty bad for a couple of days..."
+     },
+     {
+      "line": "さっき目を覚まして、やっと落ち着いたとこだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "連絡、とれなくてすみませんでした、桐生さん。もう……　大丈夫です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "連絡、とれなくてすみませんでした、桐生さん。"
+     },
+     {
+      "line": "もう……　大丈夫です。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:72",
+    "word": "弱る",
+    "reading": "よわる",
+    "line": "前にくらべて身体が弱ってるね。",
+    "target": "弱ってる",
+    "untaught": [
+     "一時的",
+     "容態"
+    ],
+    "taught_in": {
+     "一時的": null,
+     "容態": 1
+    },
+    "key": "fe0fce466072"
+   },
+   {
+    "id": "14:73",
+    "word": "容態",
+    "reading": "ようたい",
+    "line": "２日くらい一時的に容態が悪くなったんだけど……",
+    "target": "容態",
+    "untaught": [
+     "身体"
+    ],
+    "taught_in": {
+     "身体": null
+    },
+    "key": "c3f3b3f71c09"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……尾田さんから、聞いたんですね？彼女が、私の妹だと。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……尾田さんから、聞いたんですね？"
+     },
+     {
+      "line": "彼女が、私の妹だと。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お詫びします……　あなたにはすべて片付いてから打ち明けるつもりでした。尾田さんにもそう言っといたんですが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お詫びします……　あなたにはすべて片付いてから",
+      "literal": "I apologize... I meant to tell you once everything was settled.",
+      "official": "Then I owe you a second apology. I was planning to tell you everything once this was settled."
+     },
+     {
+      "line": "打ち明けるつもりでした。"
+     },
+     {
+      "line": "尾田さんにもそう言っといたんですが……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立華。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:74",
+    "word": "詫び",
+    "reading": "わび",
+    "line": "お詫びします……　あなたにはすべて片付いてから",
+    "target": "詫び",
+    "untaught": [
+     "打ち明ける"
+    ],
+    "taught_in": {
+     "打ち明ける": null
+    },
+    "key": "03df0c88f33d"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……１０年前。私は己の運命と戦わず、ただ逃げました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……１０年前。私は己の運命と戦わず、"
+     },
+     {
+      "line": "ただ逃げました。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そのせいで母と妹は、人生を狂わされたんです。……今、尾田さんをも巻き込んで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのせいで母と妹は、人生を狂わされたんです。",
+      "literal": "Because of that, my mother and sister had their lives thrown into turmoil.",
+      "official": "That choice threw both my mother's and sister's lives into chaos..."
+     },
+     {
+      "line": "……今、尾田さんをも巻き込んで。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立華……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:75",
+    "word": "狂わす",
+    "reading": "くるわす",
+    "line": "そのせいで母と妹は、人生を狂わされたんです。",
+    "target": "狂わされた",
+    "untaught": [
+     "己"
+    ],
+    "taught_in": {
+     "己": null
+    },
+    "key": "5a508ffd2689"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#51",
+  "context": [
+   {
+    "pos": -1,
+    "text": "私は……　周囲の人々に常に怯え、やがて中国から逃げ出したんです。……母と妹を見捨てて。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は……　周囲の人々に常に怯え、",
+      "literal": "I... was constantly afraid of the people around me,",
+      "official": "I grew up fearing everyone around me"
+     },
+     {
+      "line": "やがて中国から逃げ出したんです。"
+     },
+     {
+      "line": "……母と妹を見捨てて。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その後、中国で日本人とさげすまれた私は、今度は日本で中国人と呼ばれました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その後、中国で日本人とさげすまれた私は、",
+      "literal": "After that, I, scorned as Japanese in China,",
+      "official": "After growing up hated for being a Japanese boy in China"
+     },
+     {
+      "line": "今度は日本で中国人と呼ばれました。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "蒼天堀に来てからは生きること、そして自分の身を守ることに必死でした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "蒼天堀に来てからは生きること、"
+     },
+     {
+      "line": "そして自分の身を守ることに必死でした。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:77",
+    "word": "さげすむ",
+    "reading": "さげすむ",
+    "line": "その後、中国で日本人とさげすまれた私は、",
+    "target": "さげすまれた",
+    "untaught": [
+     "周囲"
+    ],
+    "taught_in": {
+     "周囲": 64
+    },
+    "key": "fd1f7b6b07ad"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#53",
+  "context": [
+   {
+    "pos": -1,
+    "text": "蒼天堀に来てからは生きること、そして自分の身を守ることに必死でした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "蒼天堀に来てからは生きること、"
+     },
+     {
+      "line": "そして自分の身を守ることに必死でした。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "一度“黒”の世界に足を踏み入れた者は、周りを喰らい、のし上がり続けることでしか生き残れません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "一度“黒”の世界に足を踏み入れた者は、",
+      "literal": "Once someone has set foot in the \"black\" world,",
+      "official": "Once a person sets foot in the underworld,"
+     },
+     {
+      "line": "周りを喰らい、のし上がり続けることでしか"
+     },
+     {
+      "line": "生き残れません。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "少しでも弱みを見せれば周りに喰われることになります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "少しでも弱みを見せれば"
+     },
+     {
+      "line": "周りに喰われることになります。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:78",
+    "word": "足を踏み入れる",
+    "reading": "あしをふみいれる",
+    "line": "一度“黒”の世界に足を踏み入れた者は、",
+    "target": "足を踏み入れた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7cec8a2f9565"
+   }
+  ]
+ }
+]

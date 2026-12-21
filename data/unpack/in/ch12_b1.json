@@ -1,0 +1,1921 @@
+[
+ {
+  "box": "003313e6#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "それじゃ椿園に行くぞ。連中も警戒してるはずだ。半端な覚悟じゃ返り討ちに遭うかも知れねぇ……準備は大丈夫か？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ椿園に行くぞ。連中も警戒してるはずだ。"
+     },
+     {
+      "line": "半端な覚悟じゃ返り討ちに遭うかも知れねぇ……",
+      "literal": "If you go in half-hearted, you might just end up getting cut down yourself...",
+      "official": "They'll be expecting company--go into this half-assed and you're gonna end up more than half dead."
+     },
+     {
+      "line": "準備は大丈夫か？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "大丈夫や。早いとこ案内してくれや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大丈夫や。早いとこ案内してくれや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:0",
+    "word": "返り討ち",
+    "reading": "かえりうち",
+    "line": "半端な覚悟じゃ返り討ちに遭うかも知れねぇ……",
+    "target": "返り討ち",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6527f5911979"
+   }
+  ]
+ },
+ {
+  "box": "003313e6#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "大丈夫や。早いとこ案内してくれや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大丈夫や。早いとこ案内してくれや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、やる気じゃねぇか……今度こそ、俺を失望させないでくれよ？真島ちゃん……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、やる気じゃねぇか……"
+     },
+     {
+      "line": "今度こそ、俺を失望させないでくれよ？",
+      "literal": "This time, don't disappoint me, okay?",
+      "official": "Try not to disappoint me this time, yeah, Majima-chan?"
+     },
+     {
+      "line": "真島ちゃん……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よし、出発だ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よし、出発だ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:1",
+    "word": "失望",
+    "reading": "しつぼう",
+    "line": "今度こそ、俺を失望させないでくれよ？",
+    "target": "失望",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f52f0a4e1fc4"
+   }
+  ]
+ },
+ {
+  "box": "003313e6#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ちょっと待っとくれ。日侠連のアジトに行くんやったら、まだ準備が必要や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょっと待っとくれ。"
+     },
+     {
+      "line": "日侠連のアジトに行くんやったら、"
+     },
+     {
+      "line": "まだ準備が必要や。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうした？　臆病風に吹かれたのか？……まぁいい。焦ってヘマこかれるよりはマシだ。待っててやるから、しっかり準備してこいよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうした？　臆病風に吹かれたのか？",
+      "literal": "What's the matter? Got cold feet?",
+      "official": "What, you getting cold feet now?"
+     },
+     {
+      "line": "……まぁいい。焦ってヘマこかれるよりはマシだ。"
+     },
+     {
+      "line": "待っててやるから、しっかり準備してこいよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:2",
+    "word": "臆病風に吹かれる",
+    "reading": "おくびょうかぜにふかれる",
+    "line": "どうした？　臆病風に吹かれたのか？",
+    "target": "臆病風に吹かれ",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "25535bcd18e2"
+   }
+  ]
+ },
+ {
+  "box": "013313e5#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せや……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "西谷相手に上出来だな。奴からここまで聞き出すには、相当エグい拷問でもしたんだろ？え？　どんなことしたんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "西谷相手に上出来だな。奴からここまで"
+     },
+     {
+      "line": "聞き出すには、相当エグい拷問でもしたんだろ？",
+      "literal": "To get that out of him, you must have used some pretty brutal torture, right?",
+      "official": "You must've really put it to him with some sick torture shit, yeah?"
+     },
+     {
+      "line": "え？　どんなことしたんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いろいろや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いろいろや……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:3",
+    "word": "エグい",
+    "reading": "えぐい",
+    "line": "聞き出すには、相当エグい拷問でもしたんだろ？",
+    "target": "エグい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "edc94df13ef6"
+   }
+  ]
+ },
+ {
+  "box": "013313e5#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いろいろや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いろいろや……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ふうん……　で、東城会からモテモテのマコトちゃんは、今どこにいるんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふうん……　で、東城会からモテモテの",
+      "literal": "Hmm... So, the girl who's so popular with the Tojo Clan...",
+      "official": "Uh huh... So, we know Makoto-chan's popular with all the Tojo boys. Where is she now?"
+     },
+     {
+      "line": "マコトちゃんは、今どこにいるんだ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "椿園の中の“弁天屋”って料亭や。そこに日侠連がアジト構えとるらしい……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "椿園の中の“弁天屋”って料亭や。"
+     },
+     {
+      "line": "そこに日侠連がアジト構えとるらしい……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:4",
+    "word": "モテモテ",
+    "reading": "もてもて",
+    "line": "ふうん……　で、東城会からモテモテの",
+    "target": "モテモテ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ef301d1fa4dd"
+   }
+  ]
+ },
+ {
+  "box": "013313e5#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どういう意味や……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういう意味や……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そりゃあお前、マキムラマコトみてえな女の子が、泣いて歩いてても違和感ねえからなぁ、椿園は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そりゃあお前、マキムラマコトみてえな女の子が、"
+     },
+     {
+      "line": "泣いて歩いてても違和感ねえからなぁ、椿園は……",
+      "literal": "Because in the Camellia Grove, nobody would find it odd even if she walked around crying...",
+      "official": "A girl like Makoto Makimura shuffling around wailing and sobbing's not gonna get a second look in the Grove."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "行ってみりゃ分かるって。……それじゃ、早速行くとするか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "行ってみりゃ分かるって。"
+     },
+     {
+      "line": "……それじゃ、早速行くとするか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:5",
+    "word": "違和感",
+    "reading": "いわかん",
+    "line": "泣いて歩いてても違和感ねえからなぁ、椿園は……",
+    "target": "違和感",
+    "untaught": [],
+    "taught_in": {},
+    "key": "44d3020d93e6"
+   }
+  ]
+ },
+ {
+  "box": "013313e5#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あん……？　なんや、アンタも行くんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あん……？　なんや、アンタも行くんか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "犬をひとりで散歩に行かせる飼い主がいるか？いねぇだろ？　お前が蒼天堀から出る時ゃ、俺も一緒なの。わかった？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "犬をひとりで散歩に行かせる飼い主がいるか？",
+      "literal": "What owner sends his dog out for a walk on its own?",
+      "official": "You see a lot of people send their dog out to walk itself?"
+     },
+     {
+      "line": "いねぇだろ？　お前が蒼天堀から出る時ゃ、"
+     },
+     {
+      "line": "俺も一緒なの。わかった？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フン……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フン……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:6",
+    "word": "飼い主",
+    "reading": "かいぬし",
+    "line": "犬をひとりで散歩に行かせる飼い主がいるか？",
+    "target": "飼い主",
+    "untaught": [
+     "あん"
+    ],
+    "taught_in": {
+     "あん": null
+    },
+    "key": "c5906f35cd7b"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……神室町!?マコトは神室町に連れてかれたんか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……神室町!?"
+     },
+     {
+      "line": "マコトは神室町に連れてかれたんか!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ……　今、「カラの一坪」を誰が手に入れるかで、東城会が大きく揺れている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　今、「カラの一坪」を"
+     },
+     {
+      "line": "誰が手に入れるかで、東城会が大きく揺れている。",
+      "literal": "The Tojo Clan is being badly shaken over who will get their hands on it.",
+      "official": "And right now, the future of the Tojo Clan hangs on who acquires that land."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "土地の１０億なんてのは目先の金に過ぎない。「カラの一坪」は神室町の再開発に絡んで、莫大な金と権力をもたらす鍵なんだ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "土地の１０億なんてのは目先の金に過ぎない。"
+     },
+     {
+      "line": "「カラの一坪」は神室町の再開発に絡んで、"
+     },
+     {
+      "line": "莫大な金と権力をもたらす鍵なんだ……",
+      "literal": "It's the key that will bring enormous money and power...",
+      "official": "That plot is the key to the Kamurocho Revitalization Project. The money and power at stake are immeasurable."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:7",
+    "word": "揺れる",
+    "reading": "ゆれる",
+    "line": "誰が手に入れるかで、東城会が大きく揺れている。",
+    "target": "揺れている",
+    "untaught": [
+     "もたらす",
+     "権力"
+    ],
+    "taught_in": {
+     "もたらす": 1,
+     "権力": null
+    },
+    "key": "6dfc91359a01"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ……　今、「カラの一坪」を誰が手に入れるかで、東城会が大きく揺れている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　今、「カラの一坪」を"
+     },
+     {
+      "line": "誰が手に入れるかで、東城会が大きく揺れている。",
+      "literal": "The Tojo Clan is being badly shaken over who will get their hands on it.",
+      "official": "And right now, the future of the Tojo Clan hangs on who acquires that land."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "土地の１０億なんてのは目先の金に過ぎない。「カラの一坪」は神室町の再開発に絡んで、莫大な金と権力をもたらす鍵なんだ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "土地の１０億なんてのは目先の金に過ぎない。"
+     },
+     {
+      "line": "「カラの一坪」は神室町の再開発に絡んで、"
+     },
+     {
+      "line": "莫大な金と権力をもたらす鍵なんだ……",
+      "literal": "It's the key that will bring enormous money and power...",
+      "official": "That plot is the key to the Kamurocho Revitalization Project. The money and power at stake are immeasurable."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それで極道が非力な女から、力尽くで土地取り上げようとしてるっちゅうことか……　ちょっと留守にしとる間に東城会も堕ちたもんやな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それで極道が非力な女から、力尽くで土地取り上げ",
+      "literal": "So yakuza are taking the land away from a powerless woman by force",
+      "official": "So it takes an army of yakuza to pry the deed outta the hands of a blind girl by force?"
+     },
+     {
+      "line": "ようとしてるっちゅうことか……　ちょっと留守に"
+     },
+     {
+      "line": "しとる間に東城会も堕ちたもんやな……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:8",
+    "word": "もたらす",
+    "reading": "もたらす",
+    "line": "莫大な金と権力をもたらす鍵なんだ……",
+    "target": "もたらす",
+    "untaught": [
+     "非力"
+    ],
+    "taught_in": {
+     "非力": 20
+    },
+    "key": "af6e1a8ec164"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "普通の不動産屋とはワケが違う。彼らの手に守られているうちは安全だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "普通の不動産屋とはワケが違う。"
+     },
+     {
+      "line": "彼らの手に守られているうちは安全だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "不動産屋ごときにマコトが守れるわけないやろが！その不動産屋の名前と行先を教えんかい!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "不動産屋ごときにマコトが守れるわけないやろが！"
+     },
+     {
+      "line": "その不動産屋の名前と行先を教えんかい!!",
+      "literal": "Tell me that real estate agent's name and where they took her!!",
+      "official": "Now gimme that name and an address!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "教えてどうする？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "教えてどうする？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:10",
+    "word": "行先",
+    "reading": "いきさき",
+    "line": "その不動産屋の名前と行先を教えんかい!!",
+    "target": "行先",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a3555e567a03"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "奴は必ずマキムラマコトを殺そうとするだろう。お前が神室町に来るということは、危険を持ち込むことになるんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "奴は必ずマキムラマコトを殺そうとするだろう。"
+     },
+     {
+      "line": "お前が神室町に来るということは、"
+     },
+     {
+      "line": "危険を持ち込むことになるんだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "本当に彼女を思うなら、蒼天堀に留まり、佐川を食い止めることが最良なんじゃないのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本当に彼女を思うなら、蒼天堀に留まり、"
+     },
+     {
+      "line": "佐川を食い止めることが最良なんじゃないのか？",
+      "literal": "Wouldn't holding Sagawa back be the best thing you could do?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……不動産屋が絶対にマコトを守れる保証はあんのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……不動産屋が絶対にマコトを守れる保証は"
+     },
+     {
+      "line": "あんのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:11",
+    "word": "最良",
+    "reading": "さいりょう",
+    "line": "佐川を食い止めることが最良なんじゃないのか？",
+    "target": "最良",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7a14aae440d2"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "覚悟やと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "覚悟やと……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "知っての通り、日侠連以外にもマキムラマコトを狙っている組織がある。その殆どが俺の予想の範疇だったが、ひとつだけ思いもよらぬ展開になった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "知っての通り、日侠連以外にもマキムラマコトを"
+     },
+     {
+      "line": "狙っている組織がある。その殆どが俺の予想の範疇",
+      "literal": "There are organizations after her. Nearly all of them fall within the scope of what I predicted",
+      "official": "You are aware that the Nikkyo Consortium is not the only group interested in Makoto Makimura? Most are operating just as I'd expect them to"
+     },
+     {
+      "line": "だったが、ひとつだけ思いもよらぬ展開になった……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それが真島……　お前の存在だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それが真島……　お前の存在だ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:12",
+    "word": "範疇",
+    "reading": "はんちゅう",
+    "line": "狙っている組織がある。その殆どが俺の予想の範疇",
+    "target": "範疇",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9e0de0ad7b18"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それが真島……　お前の存在だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それが真島……　お前の存在だ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "３年前、忽然と嶋野組から消えた組員が、なぜ今、蒼天堀にいるのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "３年前、忽然と嶋野組から消えた組員が、",
+      "literal": "A member who suddenly vanished from the Shimano Family three years ago,",
+      "official": "Three years ago, a Shimano Family man vanished without a trace."
+     },
+     {
+      "line": "なぜ今、蒼天堀にいるのか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そして、なぜマキムラマコトに関わっているのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして、なぜマキムラマコトに関わっているのか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:13",
+    "word": "忽然",
+    "reading": "こつぜん",
+    "line": "３年前、忽然と嶋野組から消えた組員が、",
+    "target": "忽然",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f2c5f6a70178"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "俺はマコトの価値なんか……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺はマコトの価値なんか……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……そう。お前は知らない。じゃあ、なぜ危険を冒してまで、ここに辿り着いた？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そう。お前は知らない。"
+     },
+     {
+      "line": "じゃあ、なぜ危険を冒してまで、ここに辿り着いた？",
+      "literal": "Then why go as far as risking danger to make it here?",
+      "official": "So, why risk your life getting here?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの女に惚れたってことか？　まさかなぁ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの女に惚れたってことか？　まさかなぁ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:14",
+    "word": "冒す",
+    "reading": "おかす",
+    "line": "じゃあ、なぜ危険を冒してまで、ここに辿り着いた？",
+    "target": "冒して",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e3961aee8500"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前が俺の何を知っとんねん!?俺が人、助けたらアカンのか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前が俺の何を知っとんねん!?"
+     },
+     {
+      "line": "俺が人、助けたらアカンのか!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうカッカするな。何であれ彼女を助けたい一心なのは分かった。お前の気持ちを踏みにじる気はない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうカッカするな。",
+      "literal": "Don't get so worked up.",
+      "official": "No need to get defensive."
+     },
+     {
+      "line": "何であれ彼女を助けたい一心なのは分かった。",
+      "literal": "Whatever the reason, I can see your one thought is to help her.",
+      "official": "Whatever the reason, your desire to keep her safe is clear,"
+     },
+     {
+      "line": "お前の気持ちを踏みにじる気はない。",
+      "literal": "I have no intention of trampling on your feelings.",
+      "official": "I have no intention of denigrating that desire."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だが今は東城会の未来を左右する重要な事態だ。既に多くの血も流れてる……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが今は東城会の未来を左右する重要な事態だ。"
+     },
+     {
+      "line": "既に多くの血も流れてる……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:15",
+    "word": "カッカ",
+    "reading": "かっか",
+    "line": "そうカッカするな。",
+    "target": "カッカ",
+    "untaught": [
+     "一心",
+     "事態",
+     "踏みにじる"
+    ],
+    "taught_in": {
+     "一心": 1,
+     "事態": null,
+     "踏みにじる": 2
+    },
+    "key": "fe8966ba3010"
+   },
+   {
+    "id": "12:16",
+    "word": "一心",
+    "reading": "いっしん",
+    "line": "何であれ彼女を助けたい一心なのは分かった。",
+    "target": "一心",
+    "untaught": [
+     "事態",
+     "踏みにじる"
+    ],
+    "taught_in": {
+     "事態": null,
+     "踏みにじる": 1
+    },
+    "key": "4096c0cae58f"
+   },
+   {
+    "id": "12:17",
+    "word": "踏みにじる",
+    "reading": "ふみにじる",
+    "line": "お前の気持ちを踏みにじる気はない。",
+    "target": "踏みにじる",
+    "untaught": [
+     "事態"
+    ],
+    "taught_in": {
+     "事態": null
+    },
+    "key": "5759ea327578"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#52",
+  "context": [
+   {
+    "pos": -1,
+    "text": "随分物騒なやり方やのう。……で、確かめた結果はどないやねん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "随分物騒なやり方やのう。"
+     },
+     {
+      "line": "……で、確かめた結果はどないやねん？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺は慎重派でね。結論を出すには、やはり自分の手で確かめないと気が済まないんだ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺は慎重派でね。結論を出すには、"
+     },
+     {
+      "line": "やはり自分の手で確かめないと気が済まないんだ……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "真島、もしも命をかけてマキムラマコトを守る覚悟があるなら俺を倒してみろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島、もしも命をかけてマキムラマコトを守る覚悟が"
+     },
+     {
+      "line": "あるなら俺を倒してみろ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:1039",
+    "word": "慎重",
+    "reading": "しんちょう",
+    "line": "俺は慎重派でね。結論を出すには、",
+    "target": "慎重",
+    "untaught": [
+     "気が済まない"
+    ],
+    "taught_in": {
+     "気が済まない": null
+    },
+    "key": "0431b0f062f6"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#54",
+  "context": [
+   {
+    "pos": -1,
+    "text": "真島、もしも命をかけてマキムラマコトを守る覚悟があるなら俺を倒してみろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島、もしも命をかけてマキムラマコトを守る覚悟が"
+     },
+     {
+      "line": "あるなら俺を倒してみろ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そしたらマコトの行方を教えてくれるんやな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そしたらマコトの行方を教えてくれるんやな？",
+      "literal": "So then you'll tell me where Makoto is?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。二言は無い……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。二言は無い……",
+      "literal": "Yes. I won't go back on my word...",
+      "official": "I will. You have my word."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:1038",
+    "word": "行方",
+    "reading": "ゆくえ",
+    "line": "そしたらマコトの行方を教えてくれるんやな？",
+    "target": "行方",
+    "untaught": [
+     "二言"
+    ],
+    "taught_in": {
+     "二言": 1
+    },
+    "key": "6792182bb432"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#55",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そしたらマコトの行方を教えてくれるんやな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そしたらマコトの行方を教えてくれるんやな？",
+      "literal": "So then you'll tell me where Makoto is?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。二言は無い……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。二言は無い……",
+      "literal": "Yes. I won't go back on my word...",
+      "official": "I will. You have my word."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アンタのやり方に従うんは癪やが、俺も手っ取り早いんは言葉より拳や。ええやろ……　やったるわ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタのやり方に従うんは癪やが、",
+      "literal": "It gets under my skin to go along with your way of doing things, but",
+      "official": "Pisses me off that I gotta play by your rules,"
+     },
+     {
+      "line": "俺も手っ取り早いんは言葉より拳や。"
+     },
+     {
+      "line": "ええやろ……　やったるわ!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:18",
+    "word": "二言",
+    "reading": "にごん",
+    "line": "ああ。二言は無い……",
+    "target": "二言",
+    "untaught": [
+     "癪"
+    ],
+    "taught_in": {
+     "癪": 1
+    },
+    "key": "166249d3f1b9"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#56",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。二言は無い……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。二言は無い……",
+      "literal": "Yes. I won't go back on my word...",
+      "official": "I will. You have my word."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アンタのやり方に従うんは癪やが、俺も手っ取り早いんは言葉より拳や。ええやろ……　やったるわ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタのやり方に従うんは癪やが、",
+      "literal": "It gets under my skin to go along with your way of doing things, but",
+      "official": "Pisses me off that I gotta play by your rules,"
+     },
+     {
+      "line": "俺も手っ取り早いんは言葉より拳や。"
+     },
+     {
+      "line": "ええやろ……　やったるわ!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どっちから行く？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どっちから行く？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:19",
+    "word": "癪",
+    "reading": "しゃく",
+    "line": "アンタのやり方に従うんは癪やが、",
+    "target": "癪",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fb2ed4c761c9"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#58",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どっちから行く？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どっちから行く？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まどろっこしいのは止そうぜ。俺は左、真島ちゃんは右。二手に分かれて女探すぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まどろっこしいのは止そうぜ。",
+      "literal": "Let's cut out the slow, roundabout stuff.",
+      "official": "Let's get this over quick."
+     },
+     {
+      "line": "俺は左、真島ちゃんは右。"
+     },
+     {
+      "line": "二手に分かれて女探すぞ。",
+      "literal": "We'll split into two groups and look for the girl.",
+      "official": "We split up and find the girl."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "佐川はんひとりで大丈夫なんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "佐川はんひとりで大丈夫なんか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:20",
+    "word": "まどろっこしい",
+    "reading": "まどろっこしい",
+    "line": "まどろっこしいのは止そうぜ。",
+    "target": "まどろっこしい",
+    "untaught": [
+     "二手"
+    ],
+    "taught_in": {
+     "二手": 17
+    },
+    "key": "d90695a9b4f5"
+   },
+   {
+    "id": "12:37",
+    "word": "二手",
+    "reading": "ふたて",
+    "line": "二手に分かれて女探すぞ。",
+    "target": "二手",
+    "untaught": [],
+    "taught_in": {},
+    "key": "81ba7257f653"
+   },
+   {
+    "id": "12:38",
+    "word": "分かれる",
+    "reading": "わかれる",
+    "line": "二手に分かれて女探すぞ。",
+    "target": "分かれて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "efaf3ef0412d"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#65",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやったら何やねん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったら何やねん？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "世良の親父は貴方を殺さずに事を収めたいと思っています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "世良の親父は貴方を殺さずに事を収めたいと",
+      "literal": "Boss Sera wants to settle this matter without killing you",
+      "official": "President Sera has no desire to claim your life."
+     },
+     {
+      "line": "思っています。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "東城会の情けをかけられてるうちに、この件から身を引いて下さい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の情けをかけられてるうちに、",
+      "literal": "While the Tojo Clan is still showing you mercy,",
+      "official": "Please see yourself out and drop this matter while you're still in the Tojo Clan's good graces."
+     },
+     {
+      "line": "この件から身を引いて下さい。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:21",
+    "word": "収める",
+    "reading": "おさめる",
+    "line": "世良の親父は貴方を殺さずに事を収めたいと",
+    "target": "収めたい",
+    "untaught": [
+     "情け"
+    ],
+    "taught_in": {
+     "情け": 1
+    },
+    "key": "5abf878b44a4"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#66",
+  "context": [
+   {
+    "pos": -1,
+    "text": "世良の親父は貴方を殺さずに事を収めたいと思っています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "世良の親父は貴方を殺さずに事を収めたいと",
+      "literal": "Boss Sera wants to settle this matter without killing you",
+      "official": "President Sera has no desire to claim your life."
+     },
+     {
+      "line": "思っています。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "東城会の情けをかけられてるうちに、この件から身を引いて下さい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の情けをかけられてるうちに、",
+      "literal": "While the Tojo Clan is still showing you mercy,",
+      "official": "Please see yourself out and drop this matter while you're still in the Tojo Clan's good graces."
+     },
+     {
+      "line": "この件から身を引いて下さい。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "代紋隠してコソコソうろつくような男に、情けかけられる覚えなんかないで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "代紋隠してコソコソうろつくような男に、",
+      "literal": "To a man who sneaks around hiding his clan crest,",
+      "official": "How good can those graces be, comin' from a troop of weasels that won't even raise the clan flag?"
+     },
+     {
+      "line": "情けかけられる覚えなんかないで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:22",
+    "word": "情け",
+    "reading": "なさけ",
+    "line": "東城会の情けをかけられてるうちに、",
+    "target": "情け",
+    "untaught": [
+     "うろつく"
+    ],
+    "taught_in": {
+     "うろつく": 1
+    },
+    "key": "16d92a067e9b"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#67",
+  "context": [
+   {
+    "pos": -1,
+    "text": "東城会の情けをかけられてるうちに、この件から身を引いて下さい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会の情けをかけられてるうちに、",
+      "literal": "While the Tojo Clan is still showing you mercy,",
+      "official": "Please see yourself out and drop this matter while you're still in the Tojo Clan's good graces."
+     },
+     {
+      "line": "この件から身を引いて下さい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "代紋隠してコソコソうろつくような男に、情けかけられる覚えなんかないで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "代紋隠してコソコソうろつくような男に、",
+      "literal": "To a man who sneaks around hiding his clan crest,",
+      "official": "How good can those graces be, comin' from a troop of weasels that won't even raise the clan flag?"
+     },
+     {
+      "line": "情けかけられる覚えなんかないで。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "聞く耳を持って下さい。これ以上奥へ進もうとすれば、生きて帰すことは出来ません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "聞く耳を持って下さい。これ以上奥へ進もうと"
+     },
+     {
+      "line": "すれば、生きて帰すことは出来ません。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:23",
+    "word": "うろつく",
+    "reading": "うろつく",
+    "line": "代紋隠してコソコソうろつくような男に、",
+    "target": "うろつく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9aff439e20a0"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#71",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうしても引く気は無いってことでいいんですね？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうしても引く気は無いってことでいいんですね？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "当たり前やろが!!　くどくど言っとらんで、マコト返すか俺に殴られるか決めんかい!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "当たり前やろが!!　くどくど言っとらんで、",
+      "literal": "Damn right I do!! Instead of going on and on about it,",
+      "official": "Goddamn right, I refuse! Now quit flappin' your lips"
+     },
+     {
+      "line": "マコト返すか俺に殴られるか決めんかい!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どちらもお断りします。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どちらもお断りします。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:24",
+    "word": "くどくど",
+    "reading": "くどくど",
+    "line": "当たり前やろが!!　くどくど言っとらんで、",
+    "target": "くどくど",
+    "untaught": [],
+    "taught_in": {},
+    "key": "729771898822"
+   }
+  ]
+ },
+ {
+  "box": "013313e5#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "椿園の中の“弁天屋”って料亭や。そこに日侠連がアジト構えとるらしい……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "椿園の中の“弁天屋”って料亭や。"
+     },
+     {
+      "line": "そこに日侠連がアジト構えとるらしい……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "椿園ねぇ……　日侠連って連中も、目の付け所がオツじゃないの……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "椿園ねぇ……　日侠連って連中も、"
+     },
+     {
+      "line": "目の付け所がオツじゃないの……",
+      "literal": "They've got a pretty classy eye for picking places...",
+      "official": "Savvy pick. Gotta hand it to these Nikkyo gents, they've got good taste."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どういう意味や……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういう意味や……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:25",
+    "word": "付け所",
+    "reading": "つけどころ",
+    "line": "目の付け所がオツじゃないの……",
+    "target": "付け所",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ddea5856146a"
+   },
+   {
+    "id": "12:26",
+    "word": "オツ",
+    "reading": "おつ",
+    "line": "目の付け所がオツじゃないの……",
+    "target": "オツ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ad7595ef14d5"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "土地の１０億なんてのは目先の金に過ぎない。「カラの一坪」は神室町の再開発に絡んで、莫大な金と権力をもたらす鍵なんだ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "土地の１０億なんてのは目先の金に過ぎない。"
+     },
+     {
+      "line": "「カラの一坪」は神室町の再開発に絡んで、"
+     },
+     {
+      "line": "莫大な金と権力をもたらす鍵なんだ……",
+      "literal": "It's the key that will bring enormous money and power...",
+      "official": "That plot is the key to the Kamurocho Revitalization Project. The money and power at stake are immeasurable."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それで極道が非力な女から、力尽くで土地取り上げようとしてるっちゅうことか……　ちょっと留守にしとる間に東城会も堕ちたもんやな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それで極道が非力な女から、力尽くで土地取り上げ",
+      "literal": "So yakuza are taking the land away from a powerless woman by force",
+      "official": "So it takes an army of yakuza to pry the deed outta the hands of a blind girl by force?"
+     },
+     {
+      "line": "ようとしてるっちゅうことか……　ちょっと留守に"
+     },
+     {
+      "line": "しとる間に東城会も堕ちたもんやな……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "信用してくれ。俺は決して彼女に危害を加えていない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "信用してくれ。"
+     },
+     {
+      "line": "俺は決して彼女に危害を加えていない。",
+      "literal": "I have never done anything to harm her.",
+      "official": "I have absolutely no intention of allowing the girl to come to harm."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:27",
+    "word": "非力",
+    "reading": "ひりき",
+    "line": "それで極道が非力な女から、力尽くで土地取り上げ",
+    "target": "非力",
+    "untaught": [
+     "加え",
+     "危害",
+     "権力"
+    ],
+    "taught_in": {
+     "加え": null,
+     "危害": 2,
+     "権力": null
+    },
+    "key": "691d4ee98f64"
+   },
+   {
+    "id": "12:28",
+    "word": "取り上げ",
+    "reading": "とりあげ",
+    "line": "それで極道が非力な女から、力尽くで土地取り上げ",
+    "target": "取り上げ",
+    "untaught": [
+     "加え",
+     "危害",
+     "権力"
+    ],
+    "taught_in": {
+     "加え": null,
+     "危害": 1,
+     "権力": null
+    },
+    "key": "1d5fe5b2cb06"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それで極道が非力な女から、力尽くで土地取り上げようとしてるっちゅうことか……　ちょっと留守にしとる間に東城会も堕ちたもんやな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それで極道が非力な女から、力尽くで土地取り上げ",
+      "literal": "So yakuza are taking the land away from a powerless woman by force",
+      "official": "So it takes an army of yakuza to pry the deed outta the hands of a blind girl by force?"
+     },
+     {
+      "line": "ようとしてるっちゅうことか……　ちょっと留守に"
+     },
+     {
+      "line": "しとる間に東城会も堕ちたもんやな……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "信用してくれ。俺は決して彼女に危害を加えていない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "信用してくれ。"
+     },
+     {
+      "line": "俺は決して彼女に危害を加えていない。",
+      "literal": "I have never done anything to harm her.",
+      "official": "I have absolutely no intention of allowing the girl to come to harm."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前がそうやったとしても、他の連中がマコトを奪いに来るやろ！現に車ごと爆破される寸前やったんやで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前がそうやったとしても、"
+     },
+     {
+      "line": "他の連中がマコトを奪いに来るやろ！"
+     },
+     {
+      "line": "現に車ごと爆破される寸前やったんやで！",
+      "literal": "In fact, I was this close to getting blown up along with the car!",
+      "official": "Already came a ball's hair away from gettin' lit up in a damn car bomb!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:29",
+    "word": "危害",
+    "reading": "きがい",
+    "line": "俺は決して彼女に危害を加えていない。",
+    "target": "危害",
+    "untaught": [
+     "爆破",
+     "現に"
+    ],
+    "taught_in": {
+     "爆破": 3,
+     "現に": 2
+    },
+    "key": "53d959a819cf"
+   },
+   {
+    "id": "12:30",
+    "word": "危害を加える",
+    "reading": "きがいをくわえる",
+    "line": "俺は決して彼女に危害を加えていない。",
+    "target": "危害を加えていない",
+    "untaught": [
+     "爆破",
+     "現に"
+    ],
+    "taught_in": {
+     "爆破": 2,
+     "現に": 1
+    },
+    "key": "f83a5f5616a3"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "信用してくれ。俺は決して彼女に危害を加えていない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "信用してくれ。"
+     },
+     {
+      "line": "俺は決して彼女に危害を加えていない。",
+      "literal": "I have never done anything to harm her.",
+      "official": "I have absolutely no intention of allowing the girl to come to harm."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前がそうやったとしても、他の連中がマコトを奪いに来るやろ！現に車ごと爆破される寸前やったんやで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前がそうやったとしても、"
+     },
+     {
+      "line": "他の連中がマコトを奪いに来るやろ！"
+     },
+     {
+      "line": "現に車ごと爆破される寸前やったんやで！",
+      "literal": "In fact, I was this close to getting blown up along with the car!",
+      "official": "Already came a ball's hair away from gettin' lit up in a damn car bomb!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやのに不動産屋に渡したやと？マコトを奪ってくれ言うてるようなもんやないか!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやのに不動産屋に渡したやと？"
+     },
+     {
+      "line": "マコトを奪ってくれ言うてるようなもんやないか!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:31",
+    "word": "現に",
+    "reading": "げんに",
+    "line": "現に車ごと爆破される寸前やったんやで！",
+    "target": "現に",
+    "untaught": [],
+    "taught_in": {},
+    "key": "59ab179ee70b"
+   },
+   {
+    "id": "12:32",
+    "word": "爆破",
+    "reading": "ばくは",
+    "line": "現に車ごと爆破される寸前やったんやで！",
+    "target": "爆破",
+    "untaught": [],
+    "taught_in": {},
+    "key": "52c6f35eef68"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "世良……!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "世良……!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "日侠連を相手にここまで辿り着くとは、さすがは嶋野組で鳴らした男だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "日侠連を相手にここまで辿り着くとは、"
+     },
+     {
+      "line": "さすがは嶋野組で鳴らした男だ。",
+      "literal": "Just what I'd expect from a man who made a name for himself in the Shimano Family.",
+      "official": "I can see why you were one of Shimano's favorites."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "マコトは……　マキムラマコトはどこや!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マコトは……　マキムラマコトはどこや!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:33",
+    "word": "さすが",
+    "reading": "さすが",
+    "line": "さすがは嶋野組で鳴らした男だ。",
+    "target": "さすが",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3fd18a173b3a"
+   },
+   {
+    "id": "12:34",
+    "word": "鳴らす",
+    "reading": "ならす",
+    "line": "さすがは嶋野組で鳴らした男だ。",
+    "target": "鳴らした",
+    "untaught": [],
+    "taught_in": {},
+    "key": "94aca3cdae28"
+   }
+  ]
+ },
+ {
+  "box": "013313e9#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だが今は東城会の未来を左右する重要な事態だ。既に多くの血も流れてる……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが今は東城会の未来を左右する重要な事態だ。"
+     },
+     {
+      "line": "既に多くの血も流れてる……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もしも、生半可なヒーロー気取りで首を突っ込んでるなら、受け入れがたい。お前の覚悟を知っておく必要があってな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もしも、生半可なヒーロー気取りで",
+      "literal": "If, playing at being some half-baked hero,",
+      "official": "If you plan to charge into this predicament guns blazing, out of some half-baked notion to be her hero,"
+     },
+     {
+      "line": "首を突っ込んでるなら、受け入れがたい。"
+     },
+     {
+      "line": "お前の覚悟を知っておく必要があってな……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "随分物騒なやり方やのう。……で、確かめた結果はどないやねん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "随分物騒なやり方やのう。"
+     },
+     {
+      "line": "……で、確かめた結果はどないやねん？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "12:35",
+    "word": "ヒーロー",
+    "reading": "ヒーロー",
+    "line": "もしも、生半可なヒーロー気取りで",
+    "target": "ヒーロー",
+    "untaught": [
+     "事態"
+    ],
+    "taught_in": {
+     "事態": null
+    },
+    "key": "6ab7ebc69fdb"
+   },
+   {
+    "id": "12:36",
+    "word": "気取り",
+    "reading": "きどり",
+    "line": "もしも、生半可なヒーロー気取りで",
+    "target": "気取り",
+    "untaught": [
+     "事態"
+    ],
+    "taught_in": {
+     "事態": null
+    },
+    "key": "8da1982b7308"
+   }
+  ]
+ }
+]

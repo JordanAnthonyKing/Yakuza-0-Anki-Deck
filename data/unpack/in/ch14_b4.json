@@ -1,0 +1,725 @@
+[
+ {
+  "box": "00331696#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「身代わり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「身代わり石」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "着替え衣装「ＴＶプロデューサー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「ＴＶプロデューサー」を貰った",
+      "literal": "You got the \"TV Producer\" outfit.",
+      "official": "You got the Producer outfit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「お祭り大うちわ」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「お祭り大うちわ」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:125",
+    "word": "ＴＶ",
+    "reading": "ティー・ブイ",
+    "line": "着替え衣装「ＴＶプロデューサー」を貰った",
+    "target": "ＴＶ",
+    "untaught": [
+     "うちわ",
+     "石"
+    ],
+    "taught_in": {
+     "うちわ": null,
+     "石": null
+    },
+    "key": "46fd0c6674cf"
+   },
+   {
+    "id": "14:126",
+    "word": "プロデューサー",
+    "reading": "プロデューサー",
+    "line": "着替え衣装「ＴＶプロデューサー」を貰った",
+    "target": "プロデューサー",
+    "untaught": [
+     "うちわ",
+     "石"
+    ],
+    "taught_in": {
+     "うちわ": null,
+     "石": null
+    },
+    "key": "eeaef2ffe41c"
+   }
+  ]
+ },
+ {
+  "box": "00331696#57",
+  "context": [
+   {
+    "pos": -1,
+    "text": "着替え衣装「N-3B」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「N-3B」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「凍った鰯」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「凍った鰯」を貰った",
+      "literal": "You got \"Frozen Sardines.\"",
+      "official": "You got Frozen Sardines."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「タフネスエンペラー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「タフネスエンペラー」を貰った",
+      "literal": "You got a \"Toughness Emperor.\"",
+      "official": "You got a Toughness Emperor."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:127",
+    "word": "凍る",
+    "reading": "こおる",
+    "line": "「凍った鰯」を貰った",
+    "target": "凍った",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "8b68b5ca26d3"
+   },
+   {
+    "id": "14:128",
+    "word": "鰯",
+    "reading": "いわし",
+    "line": "「凍った鰯」を貰った",
+    "target": "鰯",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "69eb7fe554a8"
+   }
+  ]
+ },
+ {
+  "box": "00331696#66",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「スーパー神速ギア」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スーパー神速ギア」を貰った",
+      "literal": "Received \"Super Godspeed Gears.\"",
+      "official": "You got Godspeed Gears Plus."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「極・クイックフィン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「極・クイックフィン」を貰った",
+      "literal": "You got an \"Ultimate Quick Fin.\"",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「カジキ砲」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カジキ砲」を貰った",
+      "literal": "Received a \"Marlin Cannon.\"",
+      "official": "You got a Marlin Cannon."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:129",
+    "word": "クイック",
+    "reading": "クイック",
+    "line": "「極・クイックフィン」を貰った",
+    "target": "クイック",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e371a079a0c1"
+   }
+  ]
+ },
+ {
+  "box": "00331870#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "さっきの子、きっととってもお腹減ってたのね。たこ焼きの屋台の方を、遠巻きにぼ～っと見てたし。すぐにどこか行っちゃったけどね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっきの子、きっととってもお腹減ってたのね。"
+     },
+     {
+      "line": "たこ焼きの屋台の方を、遠巻きにぼ～っと見てたし。",
+      "literal": "She was staring blankly at the takoyaki stand from a distance.",
+      "official": "She just stood there a little ways off from the takoyaki stand, staring all sad at it."
+     },
+     {
+      "line": "すぐにどこか行っちゃったけどね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:130",
+    "word": "屋台",
+    "reading": "やたい",
+    "line": "たこ焼きの屋台の方を、遠巻きにぼ～っと見てたし。",
+    "target": "屋台",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6ab1f7e13826"
+   },
+   {
+    "id": "14:131",
+    "word": "遠巻き",
+    "reading": "とおまき",
+    "line": "たこ焼きの屋台の方を、遠巻きにぼ～っと見てたし。",
+    "target": "遠巻き",
+    "untaught": [],
+    "taught_in": {},
+    "key": "de53d0c95ef8"
+   }
+  ]
+ },
+ {
+  "box": "00331871#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "さっきの女の子、大丈夫かな？妙にフラフラした足取りで歩いてたけど……あっちの方は物騒だから心配だな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さっきの女の子、大丈夫かな？"
+     },
+     {
+      "line": "妙にフラフラした足取りで歩いてたけど……",
+      "literal": "She was walking with a strangely unsteady gait, though...",
+      "official": "She was pretty shaky on her feet"
+     },
+     {
+      "line": "あっちの方は物騒だから心配だな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:132",
+    "word": "フラフラ",
+    "reading": "ふらふら",
+    "line": "妙にフラフラした足取りで歩いてたけど……",
+    "target": "フラフラ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a786dd68b73d"
+   },
+   {
+    "id": "14:133",
+    "word": "足取り",
+    "reading": "あしどり",
+    "line": "妙にフラフラした足取りで歩いてたけど……",
+    "target": "足取り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8c3dbc3760e7"
+   }
+  ]
+ },
+ {
+  "box": "0033188d#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "何とかって組の事務所があったろ？あそこでヤクザがドンパチやらかしてるらしいよ。流れ弾に当たった一般人もいるとかいないとか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何とかって組の事務所があったろ？"
+     },
+     {
+      "line": "あそこでヤクザがドンパチやらかしてるらしいよ。"
+     },
+     {
+      "line": "流れ弾に当たった一般人もいるとかいないとか。",
+      "literal": "Rumor has it some ordinary people got hit by stray bullets, though who knows.",
+      "official": "Some people are saying bystanders have gotten hit by stray bullets."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ええ!?　そんなおおごとなの？そりゃさすがに警察だって黙っちゃいないだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ!?　そんなおおごとなの？"
+     },
+     {
+      "line": "そりゃさすがに警察だって黙っちゃいないだろう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:134",
+    "word": "流れ弾",
+    "reading": "ながれだま",
+    "line": "流れ弾に当たった一般人もいるとかいないとか。",
+    "target": "流れ弾",
+    "untaught": [
+     "おおごと"
+    ],
+    "taught_in": {
+     "おおごと": null
+    },
+    "key": "d0ee25a41227"
+   },
+   {
+    "id": "14:135",
+    "word": "一般人",
+    "reading": "いっぱんじん",
+    "line": "流れ弾に当たった一般人もいるとかいないとか。",
+    "target": "一般人",
+    "untaught": [
+     "おおごと"
+    ],
+    "taught_in": {
+     "おおごと": null
+    },
+    "key": "54c33fefae4b"
+   }
+  ]
+ },
+ {
+  "box": "01331429#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "へへ……　よぉ、面白くなってきたなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へへ……　よぉ、面白くなってきたなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おし！　俺らが見届け人になってやる。てめえら２人、ここでどっちか死ぬまで殺り合えや……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おし！　俺らが見届け人になってやる。",
+      "literal": "All right! We'll be your witnesses.",
+      "official": "Fantastic! We'll be the witnesses."
+     },
+     {
+      "line": "てめえら２人、ここでどっちか死ぬまで"
+     },
+     {
+      "line": "殺り合えや……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんだと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだと……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:137",
+    "word": "見届ける",
+    "reading": "みとどける",
+    "line": "おし！　俺らが見届け人になってやる。",
+    "target": "見届け",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b984cca6d89d"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "このとき、牧村源三には中国で生き別れた娘がいた。立華さんの母親にあたる人だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このとき、牧村源三には中国で生き別れた娘がいた。",
+      "literal": "At that time, Genzo Makimura had a daughter he'd been separated from in China.",
+      "official": "At the time, Genzo Makimura had a daughter living in China, though they were separated."
+     },
+     {
+      "line": "立華さんの母親にあたる人だ。",
+      "literal": "She is Tachibana-san's mother.",
+      "official": "That was Tachibana-san's mother."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "牧村は、彼女がもし自分を日本まで探しに来たとき、そのたった一坪の土地が再会の目印になると思ったんじゃないだろうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "牧村は、彼女がもし自分を日本まで探しに来たとき、"
+     },
+     {
+      "line": "そのたった一坪の土地が再会の目印になると",
+      "literal": "that that single tsubo of land would serve as a landmark for their reunion",
+      "official": "Perhaps he hoped that one sliver of land would serve as a beacon to help her find him"
+     },
+     {
+      "line": "思ったんじゃないだろうか。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "これは、私の想像に過ぎんがね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これは、私の想像に過ぎんがね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:138",
+    "word": "再会",
+    "reading": "さいかい",
+    "line": "そのたった一坪の土地が再会の目印になると",
+    "target": "再会",
+    "untaught": [],
+    "taught_in": {},
+    "key": "71eae0c0ca7f"
+   },
+   {
+    "id": "14:139",
+    "word": "目印",
+    "reading": "めじるし",
+    "line": "そのたった一坪の土地が再会の目印になると",
+    "target": "目印",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c37539831a7c"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……日本人の血を引く私は、中国で“日本鬼子”（リーベンクゥイズ）と呼ばれていました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……日本人の血を引く私は、"
+     },
+     {
+      "line": "中国で“日本鬼子”（リーベンクゥイズ）と"
+     },
+     {
+      "line": "呼ばれていました。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その表現は日本人への憎しみが込められたものです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その表現は日本人への憎しみが込められたものです。",
+      "literal": "That expression was charged with hatred toward the Japanese.",
+      "official": "Behind that term was a war's worth of venom against Japan."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "私は……　周囲の人々に常に怯え、やがて中国から逃げ出したんです。……母と妹を見捨てて。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は……　周囲の人々に常に怯え、",
+      "literal": "I... was constantly afraid of the people around me,",
+      "official": "I grew up fearing everyone around me"
+     },
+     {
+      "line": "やがて中国から逃げ出したんです。"
+     },
+     {
+      "line": "……母と妹を見捨てて。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:140",
+    "word": "表現",
+    "reading": "ひょうげん",
+    "line": "その表現は日本人への憎しみが込められたものです。",
+    "target": "表現",
+    "untaught": [
+     "周囲",
+     "鬼子"
+    ],
+    "taught_in": {
+     "周囲": 2,
+     "鬼子": null
+    },
+    "key": "cdee2f2ce7c0"
+   },
+   {
+    "id": "14:141",
+    "word": "憎しみ",
+    "reading": "にくしみ",
+    "line": "その表現は日本人への憎しみが込められたものです。",
+    "target": "憎しみ",
+    "untaught": [
+     "周囲",
+     "鬼子"
+    ],
+    "taught_in": {
+     "周囲": 1,
+     "鬼子": null
+    },
+    "key": "e7cc6fd9896a"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その表現は日本人への憎しみが込められたものです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その表現は日本人への憎しみが込められたものです。",
+      "literal": "That expression was charged with hatred toward the Japanese.",
+      "official": "Behind that term was a war's worth of venom against Japan."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私は……　周囲の人々に常に怯え、やがて中国から逃げ出したんです。……母と妹を見捨てて。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は……　周囲の人々に常に怯え、",
+      "literal": "I... was constantly afraid of the people around me,",
+      "official": "I grew up fearing everyone around me"
+     },
+     {
+      "line": "やがて中国から逃げ出したんです。"
+     },
+     {
+      "line": "……母と妹を見捨てて。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その後、中国で日本人とさげすまれた私は、今度は日本で中国人と呼ばれました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その後、中国で日本人とさげすまれた私は、",
+      "literal": "After that, I, scorned as Japanese in China,",
+      "official": "After growing up hated for being a Japanese boy in China"
+     },
+     {
+      "line": "今度は日本で中国人と呼ばれました。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:142",
+    "word": "周囲",
+    "reading": "しゅうい",
+    "line": "私は……　周囲の人々に常に怯え、",
+    "target": "周囲",
+    "untaught": [
+     "込め"
+    ],
+    "taught_in": {
+     "込め": null
+    },
+    "key": "0cb48e673651"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#55",
+  "context": [
+   {
+    "pos": -1,
+    "text": "少しでも弱みを見せれば周りに喰われることになります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "少しでも弱みを見せれば"
+     },
+     {
+      "line": "周りに喰われることになります。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そして日々の善悪を振り返る気も失せた、そんな頃でした。母と妹が日本、この神室町にいると知ったのは。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして日々の善悪を振り返る気も失せた、",
+      "literal": "and I lost even the will to look back on the right and wrong of each day,",
+      "official": "lost all sense of good or evil, or any interest in the difference..."
+     },
+     {
+      "line": "そんな頃でした。"
+     },
+     {
+      "line": "母と妹が日本、この神室町にいると知ったのは。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "私は彼女たちを探すため、蒼天堀を出ると、持てる力を使って神室町に“情報”の根を張りました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は彼女たちを探すため、蒼天堀を出ると、"
+     },
+     {
+      "line": "持てる力を使って神室町に“情報”の"
+     },
+     {
+      "line": "根を張りました。",
+      "literal": "I put down roots.",
+      "official": "used whatever power and influence I'd won to set down roots in Kamurocho."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:144",
+    "word": "日々",
+    "reading": "ひび",
+    "line": "そして日々の善悪を振り返る気も失せた、",
+    "target": "日々",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c831bbad9f0e"
+   },
+   {
+    "id": "14:145",
+    "word": "善悪",
+    "reading": "ぜんあく",
+    "line": "そして日々の善悪を振り返る気も失せた、",
+    "target": "善悪",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a41f8e42b876"
+   },
+   {
+    "id": "14:146",
+    "word": "振り返る",
+    "reading": "ふりかえる",
+    "line": "そして日々の善悪を振り返る気も失せた、",
+    "target": "振り返る",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ec0f6ba14e05"
+   },
+   {
+    "id": "14:147",
+    "word": "失せる",
+    "reading": "うせる",
+    "line": "そして日々の善悪を振り返る気も失せた、",
+    "target": "失せた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e429b6c1afd8"
+   }
+  ]
+ }
+]

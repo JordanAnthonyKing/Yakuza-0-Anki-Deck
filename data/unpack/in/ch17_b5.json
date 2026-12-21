@@ -1,0 +1,2071 @@
+[
+ {
+  "box": "0133153b#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "この店で主に取り扱っているのは、私自らが魂を込めて錬成した武器の数々。いわば、オーダーメイドの武器なのです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この店で主に取り扱っているのは、",
+      "literal": "What this shop mainly deals in is",
+      "official": "Most of the products we sell here are meticulously hand-forged by me."
+     },
+     {
+      "line": "私自らが魂を込めて錬成した武器の数々。",
+      "literal": "A whole array of weapons that I forged myself, pouring my soul into each one.",
+      "official": "Most of the products we sell here are meticulously hand-forged by me."
+     },
+     {
+      "line": "いわば、オーダーメイドの武器なのです。",
+      "literal": "They're made-to-order weapons, so to speak.",
+      "official": "Bespoke arms, you might call them."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なるほど……　アンタは武器商人やのうて、武器職人やったっちゅうわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど……　アンタは武器商人やのうて、",
+      "literal": "I see... So you're not an arms dealer, but",
+      "official": "Made-to-order, huh? So you ain't an arms trader, you're a smith, is what you're sayin'."
+     },
+     {
+      "line": "武器職人やったっちゅうわけか。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そういうことです。それでは早速ですが、ウチの武器の作り方をご紹介します。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういうことです。それでは早速ですが、"
+     },
+     {
+      "line": "ウチの武器の作り方をご紹介します。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:136",
+    "word": "武器商人",
+    "reading": "ぶきしょうにん",
+    "line": "なるほど……　アンタは武器商人やのうて、",
+    "target": "武器商人",
+    "untaught": [
+     "主",
+     "取り扱っ",
+     "数々",
+     "込め",
+     "錬成",
+     "魂"
+    ],
+    "taught_in": {
+     "主": null,
+     "取り扱っ": 8,
+     "数々": 107,
+     "込め": null,
+     "錬成": 106,
+     "魂": 105
+    },
+    "key": "0bd57b6e4b21"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そういうことです。それでは早速ですが、ウチの武器の作り方をご紹介します。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういうことです。それでは早速ですが、"
+     },
+     {
+      "line": "ウチの武器の作り方をご紹介します。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "龍虎飯店では、世界各地にいる「エージェント」と呼ばれる武具探索のプロに様々な仕事を依頼することができます。依頼の内容は、下記３種類あります。・「武具」の入手・「武具」作成方法（レシピ）の入手・「武具」を作成するための「素材」の入手",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "龍虎飯店では、世界各地にいる「エージェント」と呼ばれる",
+      "literal": "At the Dragon & Tiger, people called \"agents\" stationed all over the world...",
+      "official": "At the Dragon & Tiger, you can enlist a host of agents to locate weapons, gear, and other equipment."
+     },
+     {
+      "line": "武具探索のプロに様々な仕事を依頼することができます。",
+      "literal": "You can request various jobs from gear-searching professionals.",
+      "official": "At the Dragon & Tiger, you can enlist a host of agents to locate weapons, gear, and other equipment."
+     },
+     {
+      "line": "依頼の内容は、下記３種類あります。",
+      "literal": "There are three kinds of requests, listed below.",
+      "official": "They can be hired to hunt down the following three categories:"
+     },
+     {
+      "line": "・「武具」の入手"
+     },
+     {
+      "line": "・「武具」作成方法（レシピ）の入手",
+      "literal": "- Obtaining methods (recipes) for crafting \"gear\"",
+      "official": "-Recipes"
+     },
+     {
+      "line": "・「武具」を作成するための「素材」の入手"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "エージェントの力を駆使して世界中の強力な「武具」を手に入れましょう!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "エージェントの力を駆使して",
+      "literal": "Making full use of your agents' abilities,",
+      "official": "Put the agents' skills to use"
+     },
+     {
+      "line": "世界中の強力な「武具」を手に入れましょう!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:137",
+    "word": "探索",
+    "reading": "たんさく",
+    "line": "武具探索のプロに様々な仕事を依頼することができます。",
+    "target": "探索",
+    "untaught": [
+     "エージェント",
+     "下記",
+     "世界各地",
+     "作成方法（レシピ）",
+     "内容",
+     "強力",
+     "飯店",
+     "龍虎"
+    ],
+    "taught_in": {
+     "エージェント": 2,
+     "下記": 109,
+     "世界各地": 107,
+     "作成方法（レシピ）": 1,
+     "内容": 108,
+     "強力": null,
+     "飯店": 103,
+     "龍虎": 102
+    },
+    "key": "a3345791a6b7"
+   },
+   {
+    "id": "17:138",
+    "word": "レシピ",
+    "reading": "レシピ",
+    "line": "・「武具」作成方法（レシピ）の入手",
+    "target": "作成方法（レシピ）",
+    "untaught": [
+     "エージェント",
+     "下記",
+     "世界各地",
+     "内容",
+     "強力",
+     "飯店",
+     "龍虎"
+    ],
+    "taught_in": {
+     "エージェント": 1,
+     "下記": 108,
+     "世界各地": 106,
+     "内容": 107,
+     "強力": null,
+     "飯店": 102,
+     "龍虎": 101
+    },
+    "key": "c703c5a3b5b2"
+   },
+   {
+    "id": "17:248",
+    "word": "世界各地",
+    "reading": "せかいかくち",
+    "line": "龍虎飯店では、世界各地にいる「エージェント」と呼ばれる",
+    "target": "世界各地",
+    "untaught": [
+     "下記",
+     "内容",
+     "強力"
+    ],
+    "taught_in": {
+     "下記": 2,
+     "内容": 1,
+     "強力": null
+    },
+    "key": "1cdd0cedecc2"
+   },
+   {
+    "id": "17:249",
+    "word": "内容",
+    "reading": "ないよう",
+    "line": "依頼の内容は、下記３種類あります。",
+    "target": "内容",
+    "untaught": [
+     "強力"
+    ],
+    "taught_in": {
+     "強力": null
+    },
+    "key": "1772e8a4b5c5"
+   },
+   {
+    "id": "17:250",
+    "word": "下記",
+    "reading": "かき",
+    "line": "依頼の内容は、下記３種類あります。",
+    "target": "下記",
+    "untaught": [
+     "強力"
+    ],
+    "taught_in": {
+     "強力": null
+    },
+    "key": "45dbc937d23c"
+   },
+   {
+    "id": "17:251",
+    "word": "種類",
+    "reading": "しゅるい",
+    "line": "依頼の内容は、下記３種類あります。",
+    "target": "種類",
+    "untaught": [
+     "強力"
+    ],
+    "taught_in": {
+     "強力": null
+    },
+    "key": "c5c1b2ffebcf"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "龍虎飯店では、世界各地にいる「エージェント」と呼ばれる武具探索のプロに様々な仕事を依頼することができます。依頼の内容は、下記３種類あります。・「武具」の入手・「武具」作成方法（レシピ）の入手・「武具」を作成するための「素材」の入手",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "龍虎飯店では、世界各地にいる「エージェント」と呼ばれる",
+      "literal": "At the Dragon & Tiger, people called \"agents\" stationed all over the world...",
+      "official": "At the Dragon & Tiger, you can enlist a host of agents to locate weapons, gear, and other equipment."
+     },
+     {
+      "line": "武具探索のプロに様々な仕事を依頼することができます。",
+      "literal": "You can request various jobs from gear-searching professionals.",
+      "official": "At the Dragon & Tiger, you can enlist a host of agents to locate weapons, gear, and other equipment."
+     },
+     {
+      "line": "依頼の内容は、下記３種類あります。",
+      "literal": "There are three kinds of requests, listed below.",
+      "official": "They can be hired to hunt down the following three categories:"
+     },
+     {
+      "line": "・「武具」の入手"
+     },
+     {
+      "line": "・「武具」作成方法（レシピ）の入手",
+      "literal": "- Obtaining methods (recipes) for crafting \"gear\"",
+      "official": "-Recipes"
+     },
+     {
+      "line": "・「武具」を作成するための「素材」の入手"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "エージェントの力を駆使して世界中の強力な「武具」を手に入れましょう!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "エージェントの力を駆使して",
+      "literal": "Making full use of your agents' abilities,",
+      "official": "Put the agents' skills to use"
+     },
+     {
+      "line": "世界中の強力な「武具」を手に入れましょう!!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "エージェントに珍しい素材を取ってきてもらうんか。なかなか変わった趣向の店やな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "エージェントに珍しい素材を取ってきてもらうんか。"
+     },
+     {
+      "line": "なかなか変わった趣向の店やな。",
+      "literal": "This is a shop with a pretty unusual concept.",
+      "official": "That IS pretty different."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:139",
+    "word": "エージェント",
+    "reading": "エージェント",
+    "line": "エージェントの力を駆使して",
+    "target": "エージェント",
+    "untaught": [
+     "下記",
+     "世界各地",
+     "内容",
+     "強力",
+     "趣向",
+     "飯店",
+     "龍虎"
+    ],
+    "taught_in": {
+     "下記": 107,
+     "世界各地": 105,
+     "内容": 106,
+     "強力": null,
+     "趣向": 1,
+     "飯店": 101,
+     "龍虎": 100
+    },
+    "key": "8d78d9c123f0"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "エージェントの力を駆使して世界中の強力な「武具」を手に入れましょう!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "エージェントの力を駆使して",
+      "literal": "Making full use of your agents' abilities,",
+      "official": "Put the agents' skills to use"
+     },
+     {
+      "line": "世界中の強力な「武具」を手に入れましょう!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "エージェントに珍しい素材を取ってきてもらうんか。なかなか変わった趣向の店やな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "エージェントに珍しい素材を取ってきてもらうんか。"
+     },
+     {
+      "line": "なかなか変わった趣向の店やな。",
+      "literal": "This is a shop with a pretty unusual concept.",
+      "official": "That IS pretty different."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "世界各地の武器商人と太いパイプを作るのが私たちの目的なのですが、エージェントによってはジャングルにも行きます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "世界各地の武器商人と太いパイプを作るのが",
+      "literal": "Building a solid pipeline to arms dealers all over the world is...",
+      "official": "Our goal in all this is to develop a robust network with arms dealers the world over"
+     },
+     {
+      "line": "私たちの目的なのですが、"
+     },
+     {
+      "line": "エージェントによってはジャングルにも行きます。",
+      "literal": "Depending on the agent, some even go into the jungle.",
+      "official": "some agents' work takes them far from civilization."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:140",
+    "word": "趣向",
+    "reading": "しゅこう",
+    "line": "なかなか変わった趣向の店やな。",
+    "target": "趣向",
+    "untaught": [
+     "ジャングル",
+     "パイプ",
+     "世界各地",
+     "強力"
+    ],
+    "taught_in": {
+     "ジャングル": 1,
+     "パイプ": 108,
+     "世界各地": 104,
+     "強力": null
+    },
+    "key": "e418889f7d14"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "エージェントに珍しい素材を取ってきてもらうんか。なかなか変わった趣向の店やな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "エージェントに珍しい素材を取ってきてもらうんか。"
+     },
+     {
+      "line": "なかなか変わった趣向の店やな。",
+      "literal": "This is a shop with a pretty unusual concept.",
+      "official": "That IS pretty different."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "世界各地の武器商人と太いパイプを作るのが私たちの目的なのですが、エージェントによってはジャングルにも行きます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "世界各地の武器商人と太いパイプを作るのが",
+      "literal": "Building a solid pipeline to arms dealers all over the world is...",
+      "official": "Our goal in all this is to develop a robust network with arms dealers the world over"
+     },
+     {
+      "line": "私たちの目的なのですが、"
+     },
+     {
+      "line": "エージェントによってはジャングルにも行きます。",
+      "literal": "Depending on the agent, some even go into the jungle.",
+      "official": "some agents' work takes them far from civilization."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ジャングルにお宝探しかいな。……そら面白そうやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ジャングルにお宝探しかいな。",
+      "literal": "So it's a treasure hunt in the jungle, huh?",
+      "official": "So basically, you got these guys searchin' for treasure out in the jungle and shit?"
+     },
+     {
+      "line": "……そら面白そうやな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:141",
+    "word": "ジャングル",
+    "reading": "ジャングル",
+    "line": "エージェントによってはジャングルにも行きます。",
+    "target": "ジャングル",
+    "untaught": [
+     "パイプ",
+     "世界各地",
+     "宝探し"
+    ],
+    "taught_in": {
+     "パイプ": 107,
+     "世界各地": 103,
+     "宝探し": 1
+    },
+    "key": "f32fd10d5b67"
+   },
+   {
+    "id": "17:252",
+    "word": "パイプ",
+    "reading": "パイプ",
+    "line": "世界各地の武器商人と太いパイプを作るのが",
+    "target": "パイプ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8f3e0ac6bafb"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "世界各地の武器商人と太いパイプを作るのが私たちの目的なのですが、エージェントによってはジャングルにも行きます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "世界各地の武器商人と太いパイプを作るのが",
+      "literal": "Building a solid pipeline to arms dealers all over the world is...",
+      "official": "Our goal in all this is to develop a robust network with arms dealers the world over"
+     },
+     {
+      "line": "私たちの目的なのですが、"
+     },
+     {
+      "line": "エージェントによってはジャングルにも行きます。",
+      "literal": "Depending on the agent, some even go into the jungle.",
+      "official": "some agents' work takes them far from civilization."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ジャングルにお宝探しかいな。……そら面白そうやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ジャングルにお宝探しかいな。",
+      "literal": "So it's a treasure hunt in the jungle, huh?",
+      "official": "So basically, you got these guys searchin' for treasure out in the jungle and shit?"
+     },
+     {
+      "line": "……そら面白そうやな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そういった古代文明があった場所からは美しさを追求した武具が出てくる事もあります。私はそういう武具も取扱いたいと考えています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういった古代文明があった場所からは",
+      "literal": "From places where those ancient civilizations once stood...",
+      "official": "Indeed, remote archeological sites produce some of the most beautifully wrought and historically important weaponry."
+     },
+     {
+      "line": "美しさを追求した武具が出てくる事もあります。",
+      "literal": "Sometimes weapons crafted in the pursuit of beauty turn up.",
+      "official": "Indeed, remote archeological sites produce some of the most beautifully wrought and historically important weaponry."
+     },
+     {
+      "line": "私はそういう武具も取扱いたいと考えています。",
+      "literal": "I'd like to handle weapons like that as well.",
+      "official": "My shop is always on the lookout for such gems."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:142",
+    "word": "宝探し",
+    "reading": "たからさがし",
+    "line": "ジャングルにお宝探しかいな。",
+    "target": "宝探し",
+    "untaught": [
+     "パイプ",
+     "世界各地",
+     "取扱い",
+     "古代文明",
+     "追求"
+    ],
+    "taught_in": {
+     "パイプ": 106,
+     "世界各地": 102,
+     "取扱い": 2,
+     "古代文明": 107,
+     "追求": 1
+    },
+    "key": "2ca798ef7f50"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ジャングルにお宝探しかいな。……そら面白そうやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ジャングルにお宝探しかいな。",
+      "literal": "So it's a treasure hunt in the jungle, huh?",
+      "official": "So basically, you got these guys searchin' for treasure out in the jungle and shit?"
+     },
+     {
+      "line": "……そら面白そうやな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そういった古代文明があった場所からは美しさを追求した武具が出てくる事もあります。私はそういう武具も取扱いたいと考えています。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そういった古代文明があった場所からは",
+      "literal": "From places where those ancient civilizations once stood...",
+      "official": "Indeed, remote archeological sites produce some of the most beautifully wrought and historically important weaponry."
+     },
+     {
+      "line": "美しさを追求した武具が出てくる事もあります。",
+      "literal": "Sometimes weapons crafted in the pursuit of beauty turn up.",
+      "official": "Indeed, remote archeological sites produce some of the most beautifully wrought and historically important weaponry."
+     },
+     {
+      "line": "私はそういう武具も取扱いたいと考えています。",
+      "literal": "I'd like to handle weapons like that as well.",
+      "official": "My shop is always on the lookout for such gems."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それと……　ある程度投資してくださった場合、お礼として、私が武器の扱い方をお教えします。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それと……　ある程度投資してくださった場合、"
+     },
+     {
+      "line": "お礼として、私が武器の扱い方をお教えします。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:143",
+    "word": "追求",
+    "reading": "ついきゅう",
+    "line": "美しさを追求した武具が出てくる事もあります。",
+    "target": "追求",
+    "untaught": [
+     "取扱い",
+     "古代文明"
+    ],
+    "taught_in": {
+     "取扱い": 1,
+     "古代文明": 106
+    },
+    "key": "397f465b1b15"
+   },
+   {
+    "id": "17:144",
+    "word": "取り扱う",
+    "reading": "とりあつかう",
+    "line": "私はそういう武具も取扱いたいと考えています。",
+    "target": "取扱いたい",
+    "untaught": [
+     "古代文明"
+    ],
+    "taught_in": {
+     "古代文明": 105
+    },
+    "key": "6484c635bcb8"
+   },
+   {
+    "id": "17:253",
+    "word": "古代文明",
+    "reading": "こだいぶんめい",
+    "line": "そういった古代文明があった場所からは",
+    "target": "古代文明",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dc2037b06a89"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ここ、表向きは中国料理店なんやろ？なんかメシ食わせてくれや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ここ、表向きは中国料理店なんやろ？"
+     },
+     {
+      "line": "なんかメシ食わせてくれや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アイヤー、そっちの客でもあったカ。それじゃとびっきりのご馳走、用意するネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アイヤー、そっちの客でもあったカ。"
+     },
+     {
+      "line": "それじゃとびっきりのご馳走、用意するネ！",
+      "literal": "Then I'll get a top-notch feast ready for you!",
+      "official": "You wait, I fix you a feast!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:145",
+    "word": "とびっきり",
+    "reading": "とびっきり",
+    "line": "それじゃとびっきりのご馳走、用意するネ！",
+    "target": "とびっきり",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5163842399b2"
+   }
+  ]
+ },
+ {
+  "box": "0133154b#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "堂島組の手が及ばない区画、亜細亜街か……隠れ家としては絶好の場所だったが、連中が元堂島組の俺を拒絶するのも無理は無い",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（堂島組の手が及ばない区画、亜細亜街か……",
+      "literal": "A district beyond the Dojima Family's reach... Little Asia, huh...",
+      "official": "(Little Asia... A part of town out of Dojima's reach."
+     },
+     {
+      "line": "隠れ家としては絶好の場所だったが、",
+      "literal": "It was the perfect place for a hideout, but",
+      "official": "It would be the perfect place to hide,"
+     },
+     {
+      "line": "連中が元堂島組の俺を拒絶するのも無理は無い）",
+      "literal": "it's no wonder those people would reject me, a former Dojima Family man.",
+      "official": "but I can understand why they're not thrilled to have an ex-Dojima guy there.)"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "無理やり入ろうとすれば問題になるだろう。今はもう近寄らない方がいいな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（無理やり入ろうとすれば問題になるだろう。"
+     },
+     {
+      "line": "今はもう近寄らない方がいいな）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:146",
+    "word": "区画",
+    "reading": "くかく",
+    "line": "堂島組の手が及ばない区画、亜細亜街か……",
+    "target": "区画",
+    "untaught": [
+     "拒絶",
+     "絶好"
+    ],
+    "taught_in": {
+     "拒絶": 2,
+     "絶好": 1
+    },
+    "key": "4a94808dbac5"
+   },
+   {
+    "id": "17:147",
+    "word": "絶好",
+    "reading": "ぜっこう",
+    "line": "隠れ家としては絶好の場所だったが、",
+    "target": "絶好",
+    "untaught": [
+     "及ば",
+     "拒絶"
+    ],
+    "taught_in": {
+     "及ば": null,
+     "拒絶": 1
+    },
+    "key": "0b6395a81e14"
+   },
+   {
+    "id": "17:148",
+    "word": "拒絶",
+    "reading": "きょぜつ",
+    "line": "連中が元堂島組の俺を拒絶するのも無理は無い",
+    "target": "拒絶",
+    "untaught": [
+     "及ば"
+    ],
+    "taught_in": {
+     "及ば": null
+    },
+    "key": "2060d2600105"
+   }
+  ]
+ },
+ {
+  "box": "01331576#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……まだやるか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まだやるか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "クソッ！　せめてあのクソ生意気な女だけでも１発ぶん殴ってやらねぇと、気が収まらねぇ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クソッ！　せめてあのクソ生意気な女だけでも"
+     },
+     {
+      "line": "１発ぶん殴ってやらねぇと、気が収まらねぇ……！",
+      "literal": "I won't be satisfied until I land at least one punch on her...!",
+      "official": "Rrgh! I'm not leaving till I at least punch that uppity bitch out!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おやおや……　お前ら、あの男の仲間だね？昨日、一緒に呑み歩いてたのを見たよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おやおや……　お前ら、あの男の仲間だね？"
+     },
+     {
+      "line": "昨日、一緒に呑み歩いてたのを見たよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:149",
+    "word": "収まる",
+    "reading": "おさまる",
+    "line": "１発ぶん殴ってやらねぇと、気が収まらねぇ……！",
+    "target": "収まらねぇ",
+    "untaught": [
+     "やおや",
+     "生意気"
+    ],
+    "taught_in": {
+     "やおや": null,
+     "生意気": null
+    },
+    "key": "ae7237d4e9bf"
+   }
+  ]
+ },
+ {
+  "box": "01331576#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あっ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あっ……！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アタシの聞き違いかねぇ……今、女をぶん殴るとか言ってなかったかい？もし興味があるのなら、相手になってやるけど？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アタシの聞き違いかねぇ……",
+      "literal": "Maybe I misheard...",
+      "official": "But I must be hearing things."
+     },
+     {
+      "line": "今、女をぶん殴るとか言ってなかったかい？"
+     },
+     {
+      "line": "もし興味があるのなら、相手になってやるけど？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "い、いえ！　滅相もございません！女を殴るだなんて、そんなダセェことするヤツ、男の風上にも置けませんよねぇ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "い、いえ！　滅相もございません！"
+     },
+     {
+      "line": "女を殴るだなんて、そんなダセェことするヤツ、",
+      "literal": "Anyone who'd do something as lame as hitting a woman,",
+      "official": "What kind of man would punch a lady?"
+     },
+     {
+      "line": "男の風上にも置けませんよねぇ！",
+      "literal": "is a disgrace to all men, right!?",
+      "official": "So pathetic!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:151",
+    "word": "聞き違い",
+    "reading": "ききちがい",
+    "line": "アタシの聞き違いかねぇ……",
+    "target": "聞き違い",
+    "untaught": [
+     "ござい",
+     "ダセェ",
+     "風上"
+    ],
+    "taught_in": {
+     "ござい": null,
+     "ダセェ": 1,
+     "風上": 2
+    },
+    "key": "41a1caa67cff"
+   }
+  ]
+ },
+ {
+  "box": "01331576#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アタシの聞き違いかねぇ……今、女をぶん殴るとか言ってなかったかい？もし興味があるのなら、相手になってやるけど？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アタシの聞き違いかねぇ……",
+      "literal": "Maybe I misheard...",
+      "official": "But I must be hearing things."
+     },
+     {
+      "line": "今、女をぶん殴るとか言ってなかったかい？"
+     },
+     {
+      "line": "もし興味があるのなら、相手になってやるけど？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "い、いえ！　滅相もございません！女を殴るだなんて、そんなダセェことするヤツ、男の風上にも置けませんよねぇ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "い、いえ！　滅相もございません！"
+     },
+     {
+      "line": "女を殴るだなんて、そんなダセェことするヤツ、",
+      "literal": "Anyone who'd do something as lame as hitting a woman,",
+      "official": "What kind of man would punch a lady?"
+     },
+     {
+      "line": "男の風上にも置けませんよねぇ！",
+      "literal": "is a disgrace to all men, right!?",
+      "official": "So pathetic!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……なら、さっさと向こうでノビてるのを拾ってここから消え失せな！借金はキッチリ耳そろえて返してもらったからね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なら、さっさと向こうでノビてるのを拾って"
+     },
+     {
+      "line": "ここから消え失せな！",
+      "literal": "Get lost from here!",
+      "official": "Now pick up that sad sack lying over there and get the hell out of my sight!"
+     },
+     {
+      "line": "借金はキッチリ耳そろえて返してもらったからね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:152",
+    "word": "ダセェ",
+    "reading": "だせー",
+    "line": "女を殴るだなんて、そんなダセェことするヤツ、",
+    "target": "ダセェ",
+    "untaught": [
+     "ござい",
+     "消え失せ",
+     "風上"
+    ],
+    "taught_in": {
+     "ござい": null,
+     "消え失せ": 2,
+     "風上": 1
+    },
+    "key": "9749e30de76b"
+   },
+   {
+    "id": "17:153",
+    "word": "風上",
+    "reading": "かざかみ",
+    "line": "男の風上にも置けませんよねぇ！",
+    "target": "風上",
+    "untaught": [
+     "ござい",
+     "消え失せ"
+    ],
+    "taught_in": {
+     "ござい": null,
+     "消え失せ": 1
+    },
+    "key": "c5e3c14e70f5"
+   }
+  ]
+ },
+ {
+  "box": "01331576#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "い、いえ！　滅相もございません！女を殴るだなんて、そんなダセェことするヤツ、男の風上にも置けませんよねぇ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "い、いえ！　滅相もございません！"
+     },
+     {
+      "line": "女を殴るだなんて、そんなダセェことするヤツ、",
+      "literal": "Anyone who'd do something as lame as hitting a woman,",
+      "official": "What kind of man would punch a lady?"
+     },
+     {
+      "line": "男の風上にも置けませんよねぇ！",
+      "literal": "is a disgrace to all men, right!?",
+      "official": "So pathetic!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……なら、さっさと向こうでノビてるのを拾ってここから消え失せな！借金はキッチリ耳そろえて返してもらったからね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なら、さっさと向こうでノビてるのを拾って"
+     },
+     {
+      "line": "ここから消え失せな！",
+      "literal": "Get lost from here!",
+      "official": "Now pick up that sad sack lying over there and get the hell out of my sight!"
+     },
+     {
+      "line": "借金はキッチリ耳そろえて返してもらったからね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "は、はいぃ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "は、はいぃ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:154",
+    "word": "消え失せる",
+    "reading": "きえうせる",
+    "line": "ここから消え失せな！",
+    "target": "消え失せ",
+    "untaught": [
+     "ござい"
+    ],
+    "taught_in": {
+     "ござい": null
+    },
+    "key": "2e3a7090c6e7"
+   }
+  ]
+ },
+ {
+  "box": "01331576#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アンタに言われるほどじゃないよ。……で、アタシを助けてくれたこの男は？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタに言われるほどじゃないよ。"
+     },
+     {
+      "line": "……で、アタシを助けてくれたこの男は？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オー！ワタシが見つけたダイヤモンドの原石ヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オー！"
+     },
+     {
+      "line": "ワタシが見つけたダイヤモンドの原石ヨ！",
+      "literal": "He's a diamond in the rough that I found!",
+      "official": "This here's my latest find. A real diamond in the rough!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……桐生だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……桐生だ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:155",
+    "word": "原石",
+    "reading": "げんせき",
+    "line": "ワタシが見つけたダイヤモンドの原石ヨ！",
+    "target": "原石",
+    "untaught": [],
+    "taught_in": {},
+    "key": "43352d6e3e99"
+   }
+  ]
+ },
+ {
+  "box": "01331576#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ソウヨ！ボーイは未来のチャンピオン間違いないヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ソウヨ！"
+     },
+     {
+      "line": "ボーイは未来のチャンピオン間違いないヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ふふーん……　ちょっと読めたよ。アンタ、この桐生に稼いでもらう魂胆だね？アタシが貸した金返すの、待ってるよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふふーん……　ちょっと読めたよ。"
+     },
+     {
+      "line": "アンタ、この桐生に稼いでもらう魂胆だね？",
+      "literal": "You're scheming to have Kiryu here earn money for you, aren't you?",
+      "official": "You're thinking Kiryu here is your ticket to a fat stack of cash."
+     },
+     {
+      "line": "アタシが貸した金返すの、待ってるよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ソンナすぐに返せないヨ！……あ、そうダ！タツ姐、このボーイをトレーニングしないカ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ソンナすぐに返せないヨ！"
+     },
+     {
+      "line": "……あ、そうダ！"
+     },
+     {
+      "line": "タツ姐、このボーイをトレーニングしないカ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:156",
+    "word": "魂胆",
+    "reading": "こんたん",
+    "line": "アンタ、この桐生に稼いでもらう魂胆だね？",
+    "target": "魂胆",
+    "untaught": [],
+    "taught_in": {},
+    "key": "10fca42dbe4b"
+   }
+  ]
+ },
+ {
+  "box": "01331576#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ソンナすぐに返せないヨ！……あ、そうダ！タツ姐、このボーイをトレーニングしないカ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ソンナすぐに返せないヨ！"
+     },
+     {
+      "line": "……あ、そうダ！"
+     },
+     {
+      "line": "タツ姐、このボーイをトレーニングしないカ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……何をやぶから棒に!?アタシは人を世話するのは苦手なのさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……何をやぶから棒に!?",
+      "literal": "...What's this, all of a sudden, out of nowhere!?",
+      "official": "Wait, what?"
+     },
+     {
+      "line": "アタシは人を世話するのは苦手なのさ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ノー！　ボーイには強くなってもらう必要あるヨ！それでチャンピオンになって、ウハウハネ！それに姐さん、本当は世話焼きニョーボタイプネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノー！　ボーイには強くなってもらう必要あるヨ！"
+     },
+     {
+      "line": "それでチャンピオンになって、ウハウハネ！",
+      "literal": "Then he becomes champion, and we're all smiles!",
+      "official": "Once he's a champ, we'll be rolling in dough!"
+     },
+     {
+      "line": "それに姐さん、本当は世話焼きニョーボタイプネ！",
+      "literal": "Besides, sis, deep down you're the doting-wife type!",
+      "official": "Besides, I know you're secretly the doting type."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:157",
+    "word": "やぶから棒",
+    "reading": "やぶからぼう",
+    "line": "……何をやぶから棒に!?",
+    "target": "やぶから棒",
+    "untaught": [
+     "ウハウハ",
+     "世話焼き"
+    ],
+    "taught_in": {
+     "ウハウハ": 1,
+     "世話焼き": 2
+    },
+    "key": "cf97181f528f"
+   }
+  ]
+ },
+ {
+  "box": "01331576#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……何をやぶから棒に!?アタシは人を世話するのは苦手なのさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……何をやぶから棒に!?",
+      "literal": "...What's this, all of a sudden, out of nowhere!?",
+      "official": "Wait, what?"
+     },
+     {
+      "line": "アタシは人を世話するのは苦手なのさ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ノー！　ボーイには強くなってもらう必要あるヨ！それでチャンピオンになって、ウハウハネ！それに姐さん、本当は世話焼きニョーボタイプネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノー！　ボーイには強くなってもらう必要あるヨ！"
+     },
+     {
+      "line": "それでチャンピオンになって、ウハウハネ！",
+      "literal": "Then he becomes champion, and we're all smiles!",
+      "official": "Once he's a champ, we'll be rolling in dough!"
+     },
+     {
+      "line": "それに姐さん、本当は世話焼きニョーボタイプネ！",
+      "literal": "Besides, sis, deep down you're the doting-wife type!",
+      "official": "Besides, I know you're secretly the doting type."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "姐さんに鍛えてもらえば、ボーイは早くチャンピオンになれるヨ！そうなれば借金返して皆シアワセネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "姐さんに鍛えてもらえば、",
+      "literal": "If you train him, sis,",
+      "official": "He'll make champion a hell of a lot faster with you beating him into shape."
+     },
+     {
+      "line": "ボーイは早くチャンピオンになれるヨ！"
+     },
+     {
+      "line": "そうなれば借金返して皆シアワセネ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:158",
+    "word": "ウハウハ",
+    "reading": "ウハウハ",
+    "line": "それでチャンピオンになって、ウハウハネ！",
+    "target": "ウハウハ",
+    "untaught": [
+     "世話焼き",
+     "鍛え"
+    ],
+    "taught_in": {
+     "世話焼き": 1,
+     "鍛え": 2
+    },
+    "key": "7dd961173ab1"
+   },
+   {
+    "id": "17:288",
+    "word": "世話焼き",
+    "reading": "せわやき",
+    "line": "それに姐さん、本当は世話焼きニョーボタイプネ！",
+    "target": "世話焼き",
+    "untaught": [
+     "鍛え"
+    ],
+    "taught_in": {
+     "鍛え": 1
+    },
+    "key": "329d8121b3da"
+   }
+  ]
+ },
+ {
+  "box": "01331576#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ノー！　ボーイには強くなってもらう必要あるヨ！それでチャンピオンになって、ウハウハネ！それに姐さん、本当は世話焼きニョーボタイプネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノー！　ボーイには強くなってもらう必要あるヨ！"
+     },
+     {
+      "line": "それでチャンピオンになって、ウハウハネ！",
+      "literal": "Then he becomes champion, and we're all smiles!",
+      "official": "Once he's a champ, we'll be rolling in dough!"
+     },
+     {
+      "line": "それに姐さん、本当は世話焼きニョーボタイプネ！",
+      "literal": "Besides, sis, deep down you're the doting-wife type!",
+      "official": "Besides, I know you're secretly the doting type."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "姐さんに鍛えてもらえば、ボーイは早くチャンピオンになれるヨ！そうなれば借金返して皆シアワセネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "姐さんに鍛えてもらえば、",
+      "literal": "If you train him, sis,",
+      "official": "He'll make champion a hell of a lot faster with you beating him into shape."
+     },
+     {
+      "line": "ボーイは早くチャンピオンになれるヨ！"
+     },
+     {
+      "line": "そうなれば借金返して皆シアワセネ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……おい、バッカス。さっきから何の話をしている？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……おい、バッカス。"
+     },
+     {
+      "line": "さっきから何の話をしている？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:160",
+    "word": "鍛える",
+    "reading": "きたえる",
+    "line": "姐さんに鍛えてもらえば、",
+    "target": "鍛えてもらえば",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b5d565ee6421"
+   }
+  ]
+ },
+ {
+  "box": "01331576#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……おい、バッカス。さっきから何の話をしている？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……おい、バッカス。"
+     },
+     {
+      "line": "さっきから何の話をしている？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "姐さんにボーイをトレーニングしてもらう交渉ネ！この姐さんに鍛えてもらえば、チャンピオンへの近道になるヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "姐さんにボーイをトレーニングしてもらう交渉ネ！"
+     },
+     {
+      "line": "この姐さんに鍛えてもらえば、"
+     },
+     {
+      "line": "チャンピオンへの近道になるヨ！",
+      "literal": "it'll be a shortcut to becoming champion!",
+      "official": "He'll make champion a hell of a lot faster with you beating him into shape."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ふざけるな。俺は今、大変な状況なんだ。余計な世話を焼くのは勘弁してくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふざけるな。俺は今、大変な状況なんだ。"
+     },
+     {
+      "line": "余計な世話を焼くのは勘弁してくれ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:161",
+    "word": "近道",
+    "reading": "ちかみち",
+    "line": "チャンピオンへの近道になるヨ！",
+    "target": "近道",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6ff041e06c4b"
+   }
+  ]
+ },
+ {
+  "box": "01331576#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……はいはい、ストップ！色々おかしな話になってきてるよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……はいはい、ストップ！"
+     },
+     {
+      "line": "色々おかしな話になってきてるよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でも、バッカスの気持ちも分かったよ。チャンピオンの話はさておき、アンタ、本当にこの桐生が心配なんだね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、バッカスの気持ちも分かったよ。"
+     },
+     {
+      "line": "チャンピオンの話はさておき、",
+      "literal": "Setting aside the champion talk,",
+      "official": "Ditch the championship talk"
+     },
+     {
+      "line": "アンタ、本当にこの桐生が心配なんだね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まぁ、アタシは桐生に助けられた恩もあるし、バッカスの頼みを聞くことにするよ。確かに、アタシのトレーニングはお前の為になるね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ、アタシは桐生に助けられた恩もあるし、"
+     },
+     {
+      "line": "バッカスの頼みを聞くことにするよ。"
+     },
+     {
+      "line": "確かに、アタシのトレーニングはお前の為になるね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:162",
+    "word": "さておく",
+    "reading": "さておく",
+    "line": "チャンピオンの話はさておき、",
+    "target": "さておき",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "d190ec5e066b"
+   }
+  ]
+ },
+ {
+  "box": "01331576#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "まぁ、アタシは桐生に助けられた恩もあるし、バッカスの頼みを聞くことにするよ。確かに、アタシのトレーニングはお前の為になるね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ、アタシは桐生に助けられた恩もあるし、"
+     },
+     {
+      "line": "バッカスの頼みを聞くことにするよ。"
+     },
+     {
+      "line": "確かに、アタシのトレーニングはお前の為になるね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "気が向いたらタクシーでも拾って、埠頭（ふとう）までおいで。そこにアタシの特訓所があるからさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "気が向いたらタクシーでも拾って、"
+     },
+     {
+      "line": "埠頭（ふとう）までおいで。",
+      "literal": "Come on out to the pier.",
+      "official": "Hop a cab out to the pier sometime."
+     },
+     {
+      "line": "そこにアタシの特訓所があるからさ。",
+      "literal": "That's where my training ground is.",
+      "official": "I've got a training space there."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "特訓所？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "特訓所？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:163",
+    "word": "特訓",
+    "reading": "とっくん",
+    "line": "そこにアタシの特訓所があるからさ。",
+    "target": "特訓",
+    "untaught": [
+     "まぁ",
+     "埠頭（ふとう）"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "埠頭（ふとう）": 1
+    },
+    "key": "a6b6fd5bf5a1"
+   }
+  ]
+ },
+ {
+  "box": "01331576#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "特訓所？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "特訓所？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そう、埠頭の特訓所。そこはアタシのアジトでもある。どんな所かは来てみてのお楽しみさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そう、埠頭の特訓所。",
+      "literal": "That's right, my training ground at the pier.",
+      "official": "You got it."
+     },
+     {
+      "line": "そこはアタシのアジトでもある。"
+     },
+     {
+      "line": "どんな所かは来てみてのお楽しみさ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……さ、この街に用は無くなったし、そろそろ帰らせてもらうよ。桐生、埠頭だからね。 待ってるよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……さ、この街に用は無くなったし、"
+     },
+     {
+      "line": "そろそろ帰らせてもらうよ。"
+     },
+     {
+      "line": "桐生、埠頭だからね。 待ってるよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:164",
+    "word": "埠頭",
+    "reading": "ふとう",
+    "line": "そう、埠頭の特訓所。",
+    "target": "埠頭",
+    "untaught": [],
+    "taught_in": {},
+    "key": "10d5c139df6b"
+   }
+  ]
+ },
+ {
+  "box": "01331576#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "思わぬ面倒事に巻き込まれちまったが、収穫はあったな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（思わぬ面倒事に巻き込まれちまったが、"
+     },
+     {
+      "line": "収穫はあったな……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "さて、気を取り直して立華不動産に関する情報を集めるとするか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（さて、気を取り直して立華不動産に関する情報を",
+      "literal": "Now then, I'll pull myself together and [look for] information on Tachibana Real Estate.",
+      "official": "(Now, back to looking for leads on Tachibana Real Estate.)"
+     },
+     {
+      "line": "集めるとするか……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今の動きは……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今の動きは……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:165",
+    "word": "取り直す",
+    "reading": "とりなおす",
+    "line": "さて、気を取り直して立華不動産に関する情報を",
+    "target": "取り直して",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fdb97110e07b"
+   }
+  ]
+ },
+ {
+  "box": "01331576#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ホラ！　向こうからバッドガイのフレンドが来たみたいヨ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホラ！　向こうからバッドガイのフレンドが",
+      "literal": "Look! The bad guy's friends are coming from over there...",
+      "official": "Look over yonder! Looks like our bad guy here's got some friends."
+     },
+     {
+      "line": "来たみたいヨ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あーあ、ジン君、タコ殴りにされてんなぁ。まぁ、昨日もジン君におごってもらったし、あの女、皆で後ろからシメちまうか！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あーあ、ジン君、タコ殴りにされてんなぁ。",
+      "literal": "Aww, Jin-kun's getting beaten to a pulp.",
+      "official": "Aw, shit, Jin-kun's getting beat to hell."
+     },
+     {
+      "line": "まぁ、昨日もジン君におごってもらったし、"
+     },
+     {
+      "line": "あの女、皆で後ろからシメちまうか！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ボーイ、聞いたカ？　あのボンクラども、卑怯にもタツ姐を後ろからヤル気ヨ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ボーイ、聞いたカ？　あのボンクラども、"
+     },
+     {
+      "line": "卑怯にもタツ姐を後ろからヤル気ヨ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:166",
+    "word": "タコ",
+    "reading": "タコ",
+    "line": "あーあ、ジン君、タコ殴りにされてんなぁ。",
+    "target": "タコ",
+    "untaught": [
+     "まぁ",
+     "ガイ",
+     "バッド",
+     "フレンド"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "ガイ": 88,
+     "バッド": 87,
+     "フレンド": 89
+    },
+    "key": "d6e1e1aade5a"
+   }
+  ]
+ },
+ {
+  "box": "01331576#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……そうみたいだな。女相手にエモノ使うような男にはぴったりの素敵なお友達ってわけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そうみたいだな。"
+     },
+     {
+      "line": "女相手にエモノ使うような男にはぴったりの"
+     },
+     {
+      "line": "素敵なお友達ってわけだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ここはボーイがヤツらを懲らしめて、オトコの生き様を教えてやりなヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ここはボーイがヤツらを懲らしめて、"
+     },
+     {
+      "line": "オトコの生き様を教えてやりなヨ！",
+      "literal": "Go show them how a real man lives!",
+      "official": "Why don't you give 'em a little demo of what a man's supposed to be?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……まさか、ノーとは言わないヨネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まさか、ノーとは言わないヨネ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:167",
+    "word": "生き様",
+    "reading": "いきざま",
+    "line": "オトコの生き様を教えてやりなヨ！",
+    "target": "生き様",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b45da5dedce0"
+   }
+  ]
+ },
+ {
+  "box": "01331576#52",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……まさか、ノーとは言わないヨネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まさか、ノーとは言わないヨネ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "言わねぇよ……　いくらあのタツ姐ってのが強いといっても、あれじゃ多勢に無勢だ。助太刀させてもらうぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "言わねぇよ……　いくらあのタツ姐ってのが"
+     },
+     {
+      "line": "強いといっても、あれじゃ多勢に無勢だ。",
+      "literal": "She may be strong, but she's hopelessly outnumbered there.",
+      "official": "She can clearly defend herself, but there's a whole pack of them."
+     },
+     {
+      "line": "助太刀させてもらうぜ。",
+      "literal": "I'm gonna lend her a hand.",
+      "official": "I'm jumping in."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "さすがボーイね！　レディを救えて、ついでにトレーニングもできて１セキ４チョー！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "さすがボーイね！　レディを救えて、"
+     },
+     {
+      "line": "ついでにトレーニングもできて１セキ４チョー！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:168",
+    "word": "無勢",
+    "reading": "ぶぜい",
+    "line": "強いといっても、あれじゃ多勢に無勢だ。",
+    "target": "無勢",
+    "untaught": [
+     "レディ",
+     "助太刀"
+    ],
+    "taught_in": {
+     "レディ": null,
+     "助太刀": 1
+    },
+    "key": "ef5d746bee1f"
+   },
+   {
+    "id": "17:169",
+    "word": "助太刀",
+    "reading": "すけだち",
+    "line": "助太刀させてもらうぜ。",
+    "target": "助太刀",
+    "untaught": [
+     "レディ"
+    ],
+    "taught_in": {
+     "レディ": null
+    },
+    "key": "a285f7fda40c"
+   }
+  ]
+ },
+ {
+  "box": "01331576#55",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……なんだお前？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なんだお前？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "てめぇら、あの女を後ろから殴ろうって算段か？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "てめぇら、あの女を後ろから殴ろうって算段か？",
+      "literal": "You bastards scheming to hit that woman from behind?",
+      "official": "You guys planning to sucker punch that woman in the back?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "聞いてたのかよ？……当ったり前だろうが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "聞いてたのかよ？"
+     },
+     {
+      "line": "……当ったり前だろうが！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:170",
+    "word": "算段",
+    "reading": "さんだん",
+    "line": "てめぇら、あの女を後ろから殴ろうって算段か？",
+    "target": "算段",
+    "untaught": [
+     "当ったり前"
+    ],
+    "taught_in": {
+     "当ったり前": null
+    },
+    "key": "37b1854c64e5"
+   }
+  ]
+ }
+]

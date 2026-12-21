@@ -1,0 +1,2099 @@
+[
+ {
+  "box": "013314d8#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だが……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いいから行け！　あいつを止めねえと、風間の親っさんにも……死んだ立華にも顔向けできねえだろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいから行け！　あいつを止めねえと、"
+     },
+     {
+      "line": "風間の親っさんにも……"
+     },
+     {
+      "line": "死んだ立華にも顔向けできねえだろ。",
+      "literal": "We couldn't face Tachibana, who died, either.",
+      "official": "how are we ever gonna face Kazama-san again? ...Or Tachibana, when that time comes!?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "渋澤をブチのめすのは、やっぱりお前の役目だよ。だから必ず、あいつを止めろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渋澤をブチのめすのは、"
+     },
+     {
+      "line": "やっぱりお前の役目だよ。",
+      "literal": "It's your job after all.",
+      "official": "If Shibusawa's gonna get his face caved in, it's gotta be you."
+     },
+     {
+      "line": "だから必ず、あいつを止めろ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:33",
+    "word": "顔向け",
+    "reading": "かおむけ",
+    "line": "死んだ立華にも顔向けできねえだろ。",
+    "target": "顔向け",
+    "untaught": [
+     "めす",
+     "ブチ",
+     "役目"
+    ],
+    "taught_in": {
+     "めす": null,
+     "ブチ": null,
+     "役目": 1
+    },
+    "key": "33e2d3399fc0"
+   }
+  ]
+ },
+ {
+  "box": "013314d8#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いいから行け！　あいつを止めねえと、風間の親っさんにも……死んだ立華にも顔向けできねえだろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいから行け！　あいつを止めねえと、"
+     },
+     {
+      "line": "風間の親っさんにも……"
+     },
+     {
+      "line": "死んだ立華にも顔向けできねえだろ。",
+      "literal": "We couldn't face Tachibana, who died, either.",
+      "official": "how are we ever gonna face Kazama-san again? ...Or Tachibana, when that time comes!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "渋澤をブチのめすのは、やっぱりお前の役目だよ。だから必ず、あいつを止めろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "渋澤をブチのめすのは、"
+     },
+     {
+      "line": "やっぱりお前の役目だよ。",
+      "literal": "It's your job after all.",
+      "official": "If Shibusawa's gonna get his face caved in, it's gotta be you."
+     },
+     {
+      "line": "だから必ず、あいつを止めろ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……わかった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:35",
+    "word": "役目",
+    "reading": "やくめ",
+    "line": "やっぱりお前の役目だよ。",
+    "target": "役目",
+    "untaught": [
+     "めす",
+     "ブチ"
+    ],
+    "taught_in": {
+     "めす": null,
+     "ブチ": null
+    },
+    "key": "c7164a188a92"
+   }
+  ]
+ },
+ {
+  "box": "013314db#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "若頭補佐の阿波野ってもんだ。顔ぐらいは知ってるだろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "若頭補佐の阿波野ってもんだ。"
+     },
+     {
+      "line": "顔ぐらいは知ってるだろ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ……　お前ほどの男が、今は堂島組長の弾避けか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ……　お前ほどの男が、"
+     },
+     {
+      "line": "今は堂島組長の弾避けか。",
+      "literal": "So now you're Patriarch Dojima's bullet shield.",
+      "official": "Kinda sad to see a guy like you end up as a meat shield for a guy like Patriarch Dojima."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お前の目的は女の復讐か……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前の目的は女の復讐か……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:36",
+    "word": "弾",
+    "reading": "たま",
+    "line": "今は堂島組長の弾避けか。",
+    "target": "弾",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1d4cadad80e8"
+   }
+  ]
+ },
+ {
+  "box": "013314db#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前の目的は女の復讐か……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前の目的は女の復讐か……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、そのためだけにたった１人で堂島組をここまで攻め込んでくるとはな。……賢く生きるつもりはさらさらねえらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、そのためだけにたった１人で"
+     },
+     {
+      "line": "堂島組をここまで攻め込んでくるとはな。",
+      "literal": "I can't believe you fought your way this deep into the Dojima Family.",
+      "official": "You rolled up to the lion's den, punched your way through Dojima HQ just for that?"
+     },
+     {
+      "line": "……賢く生きるつもりはさらさらねえらしい。",
+      "literal": "...Seems you've got no intention whatsoever of living smart.",
+      "official": "Guess the thought of livin' wise never crossed your goddamn mind."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "極道が小賢しく生きる方がよっぽどアホらしいわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "極道が小賢しく生きる方が",
+      "literal": "A yakuza who lives the clever, calculating way is...",
+      "official": "A yakuza tryin' to live the safe and comfy life is the only dumbass in the room."
+     },
+     {
+      "line": "よっぽどアホらしいわ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:37",
+    "word": "攻め込む",
+    "reading": "せめこむ",
+    "line": "堂島組をここまで攻め込んでくるとはな。",
+    "target": "攻め込んでくる",
+    "untaught": [
+     "さらさら",
+     "小賢しく"
+    ],
+    "taught_in": {
+     "さらさら": 1,
+     "小賢しく": 2
+    },
+    "key": "78f2fb3e65ad"
+   },
+   {
+    "id": "17:38",
+    "word": "さらさら",
+    "reading": "さらさら",
+    "line": "……賢く生きるつもりはさらさらねえらしい。",
+    "target": "さらさら",
+    "untaught": [
+     "小賢しく"
+    ],
+    "taught_in": {
+     "小賢しく": 1
+    },
+    "key": "4f7030fd6942"
+   }
+  ]
+ },
+ {
+  "box": "013314db#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、そのためだけにたった１人で堂島組をここまで攻め込んでくるとはな。……賢く生きるつもりはさらさらねえらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、そのためだけにたった１人で"
+     },
+     {
+      "line": "堂島組をここまで攻め込んでくるとはな。",
+      "literal": "I can't believe you fought your way this deep into the Dojima Family.",
+      "official": "You rolled up to the lion's den, punched your way through Dojima HQ just for that?"
+     },
+     {
+      "line": "……賢く生きるつもりはさらさらねえらしい。",
+      "literal": "...Seems you've got no intention whatsoever of living smart.",
+      "official": "Guess the thought of livin' wise never crossed your goddamn mind."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "極道が小賢しく生きる方がよっぽどアホらしいわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "極道が小賢しく生きる方が",
+      "literal": "A yakuza who lives the clever, calculating way is...",
+      "official": "A yakuza tryin' to live the safe and comfy life is the only dumbass in the room."
+     },
+     {
+      "line": "よっぽどアホらしいわ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今は世の中、カネが支配する時代だ。その時代が求める極道の姿ってのがあんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今は世の中、カネが支配する時代だ。"
+     },
+     {
+      "line": "その時代が求める極道の姿ってのがあんだよ。",
+      "literal": "Every era has the kind of yakuza it calls for.",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:39",
+    "word": "小賢しい",
+    "reading": "こざかしい",
+    "line": "極道が小賢しく生きる方が",
+    "target": "小賢しく",
+    "untaught": [
+     "姿"
+    ],
+    "taught_in": {
+     "姿": 1
+    },
+    "key": "1c2419c9e344"
+   }
+  ]
+ },
+ {
+  "box": "013314db#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "極道が小賢しく生きる方がよっぽどアホらしいわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "極道が小賢しく生きる方が",
+      "literal": "A yakuza who lives the clever, calculating way is...",
+      "official": "A yakuza tryin' to live the safe and comfy life is the only dumbass in the room."
+     },
+     {
+      "line": "よっぽどアホらしいわ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今は世の中、カネが支配する時代だ。その時代が求める極道の姿ってのがあんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今は世の中、カネが支配する時代だ。"
+     },
+     {
+      "line": "その時代が求める極道の姿ってのがあんだよ。",
+      "literal": "Every era has the kind of yakuza it calls for.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "生き方の良し悪しじゃねえ。お前が時代に合ってねえってだけのことだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "生き方の良し悪しじゃねえ。",
+      "literal": "It's not about whether a way of living is right or wrong.",
+      "official": "Hardly matters if your philosophy or mine's the right one."
+     },
+     {
+      "line": "お前が時代に合ってねえってだけのことだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1289",
+    "word": "姿",
+    "reading": "すがた",
+    "line": "その時代が求める極道の姿ってのがあんだよ。",
+    "target": "姿",
+    "untaught": [
+     "良し悪し"
+    ],
+    "taught_in": {
+     "良し悪し": 1
+    },
+    "key": "5602340d38e5"
+   }
+  ]
+ },
+ {
+  "box": "013314db#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今は世の中、カネが支配する時代だ。その時代が求める極道の姿ってのがあんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今は世の中、カネが支配する時代だ。"
+     },
+     {
+      "line": "その時代が求める極道の姿ってのがあんだよ。",
+      "literal": "Every era has the kind of yakuza it calls for.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "生き方の良し悪しじゃねえ。お前が時代に合ってねえってだけのことだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "生き方の良し悪しじゃねえ。",
+      "literal": "It's not about whether a way of living is right or wrong.",
+      "official": "Hardly matters if your philosophy or mine's the right one."
+     },
+     {
+      "line": "お前が時代に合ってねえってだけのことだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "本気でそない思うとるんやったら……俺に言い訳する前にさっさとかかってきたらどないや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本気でそない思うとるんやったら……"
+     },
+     {
+      "line": "俺に言い訳する前にさっさとかかってきたら",
+      "literal": "Instead of making excuses to me, why don't you hurry up and come at me...",
+      "official": "If that's what ya really think, why don't ya come try me, 'stead of wastin' both our time with sorry excuses?"
+     },
+     {
+      "line": "どないや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:40",
+    "word": "良し悪し",
+    "reading": "よしあし",
+    "line": "生き方の良し悪しじゃねえ。",
+    "target": "良し悪し",
+    "untaught": [
+     "言い訳"
+    ],
+    "taught_in": {
+     "言い訳": 1
+    },
+    "key": "32a6c3258ee9"
+   }
+  ]
+ },
+ {
+  "box": "013314db#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "生き方の良し悪しじゃねえ。お前が時代に合ってねえってだけのことだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "生き方の良し悪しじゃねえ。",
+      "literal": "It's not about whether a way of living is right or wrong.",
+      "official": "Hardly matters if your philosophy or mine's the right one."
+     },
+     {
+      "line": "お前が時代に合ってねえってだけのことだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "本気でそない思うとるんやったら……俺に言い訳する前にさっさとかかってきたらどないや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本気でそない思うとるんやったら……"
+     },
+     {
+      "line": "俺に言い訳する前にさっさとかかってきたら",
+      "literal": "Instead of making excuses to me, why don't you hurry up and come at me...",
+      "official": "If that's what ya really think, why don't ya come try me, 'stead of wastin' both our time with sorry excuses?"
+     },
+     {
+      "line": "どないや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "自分のくだらん生き方をにやけヅラでごまかさんで済むで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自分のくだらん生き方を"
+     },
+     {
+      "line": "にやけヅラでごまかさんで済むで。",
+      "literal": "You won't have to cover it up with that smirking face.",
+      "official": "Save ya the trouble of justifyin' your weak-ass way of livin' through that smarmy-ass grin."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:41",
+    "word": "言い訳",
+    "reading": "いいわけ",
+    "line": "俺に言い訳する前にさっさとかかってきたら",
+    "target": "言い訳",
+    "untaught": [
+     "くだら",
+     "にやけ",
+     "ヅラ"
+    ],
+    "taught_in": {
+     "くだら": null,
+     "にやけ": 172,
+     "ヅラ": 173
+    },
+    "key": "621824cdf674"
+   }
+  ]
+ },
+ {
+  "box": "013314db#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "自分のくだらん生き方をにやけヅラでごまかさんで済むで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自分のくだらん生き方を"
+     },
+     {
+      "line": "にやけヅラでごまかさんで済むで。",
+      "literal": "You won't have to cover it up with that smirking face.",
+      "official": "Save ya the trouble of justifyin' your weak-ass way of livin' through that smarmy-ass grin."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なるほど、そうかもしれねえな。お前みてえな“熱”のある男にはついごまかそうって頭が働いちまう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど、そうかもしれねえな。"
+     },
+     {
+      "line": "お前みてえな“熱”のある男には"
+     },
+     {
+      "line": "ついごまかそうって頭が働いちまう……",
+      "literal": "my head just automatically starts working on how to talk my way around it...",
+      "official": "My brain starts spinning up the speeches."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "むぅ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "むぅ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:43",
+    "word": "つい",
+    "reading": "つい",
+    "line": "ついごまかそうって頭が働いちまう……",
+    "target": "つい",
+    "untaught": [
+     "くだら",
+     "にやけ",
+     "ヅラ"
+    ],
+    "taught_in": {
+     "くだら": null,
+     "にやけ": 171,
+     "ヅラ": 172
+    },
+    "key": "8935ecc86125"
+   }
+  ]
+ },
+ {
+  "box": "013314db#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "むぅ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "むぅ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ゴルフに女に高い酒……　全部くだらねえ戯言だ。そいつを漁ってるうちに俺の背中に背負った墨もえらく色褪せちまった……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ゴルフに女に高い酒……　全部くだらねえ戯言だ。",
+      "literal": "Golf, women, pricey booze... it's all worthless nonsense.",
+      "official": "Golf, women, expensive liquor... They're all bullshit."
+     },
+     {
+      "line": "そいつを漁ってるうちに俺の背中に背負った墨も",
+      "literal": "While I was busy chasing after all that, even the ink I carry on my back...",
+      "official": "The ink on my back's faded half to hell in the time I spent lost in the easy life."
+     },
+     {
+      "line": "えらく色褪せちまった……",
+      "literal": "...has faded something awful...",
+      "official": "The ink on my back's faded half to hell in the time I spent lost in the easy life."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……もともと俺は、人を殴んのが好きでなぁ。相手がムカツいたから殴るんじゃねえ。殴るのが好きだから殴った。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もともと俺は、人を殴んのが好きでなぁ。"
+     },
+     {
+      "line": "相手がムカツいたから殴るんじゃねえ。"
+     },
+     {
+      "line": "殴るのが好きだから殴った。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:44",
+    "word": "戯言",
+    "reading": "たわごと",
+    "line": "ゴルフに女に高い酒……　全部くだらねえ戯言だ。",
+    "target": "戯言",
+    "untaught": [
+     "墨",
+     "漁っ",
+     "背負っ",
+     "色褪せ"
+    ],
+    "taught_in": {
+     "墨": null,
+     "漁っ": null,
+     "背負っ": 173,
+     "色褪せ": 1
+    },
+    "key": "62ca9b4dd981"
+   },
+   {
+    "id": "17:45",
+    "word": "色褪せる",
+    "reading": "いろあせる",
+    "line": "えらく色褪せちまった……",
+    "target": "色褪せちまった",
+    "untaught": [
+     "くだら",
+     "墨",
+     "漁っ",
+     "背負っ"
+    ],
+    "taught_in": {
+     "くだら": null,
+     "墨": null,
+     "漁っ": null,
+     "背負っ": 172
+    },
+    "key": "ecdea8f49d51"
+   },
+   {
+    "id": "17:215",
+    "word": "漁る",
+    "reading": "あさる",
+    "line": "そいつを漁ってるうちに俺の背中に背負った墨も",
+    "target": "漁ってる",
+    "untaught": [
+     "くだら"
+    ],
+    "taught_in": {
+     "くだら": null
+    },
+    "key": "39667195793f"
+   },
+   {
+    "id": "17:216",
+    "word": "背負う",
+    "reading": "せおう",
+    "line": "そいつを漁ってるうちに俺の背中に背負った墨も",
+    "target": "背負った",
+    "untaught": [
+     "くだら"
+    ],
+    "taught_in": {
+     "くだら": null
+    },
+    "key": "0e8290112428"
+   }
+  ]
+ },
+ {
+  "box": "013314db#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……もともと俺は、人を殴んのが好きでなぁ。相手がムカツいたから殴るんじゃねえ。殴るのが好きだから殴った。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もともと俺は、人を殴んのが好きでなぁ。"
+     },
+     {
+      "line": "相手がムカツいたから殴るんじゃねえ。"
+     },
+     {
+      "line": "殴るのが好きだから殴った。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……根っからの極道のくせにいつからか、てめえの血流すのが億劫になってな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……根っからの極道のくせにいつからか、",
+      "literal": "...Even though I'm a yakuza to the core, at some point...",
+      "official": "I was the yakuza mint, but somewhere along the line,"
+     },
+     {
+      "line": "てめえの血流すのが億劫になってな……",
+      "literal": "spilling my own blood started to feel like a hassle...",
+      "official": "gettin' bloody started feeling like a pain in the ass."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "カネまみれの小賢しい極道を演じるのがラクだって気づいちまった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カネまみれの小賢しい極道を演じるのが",
+      "literal": "playing the role of a clever yakuza wallowing in cash was...",
+      "official": "I figured out that bein' the smart guy takin' baths in his cash was a helluva lot easier."
+     },
+     {
+      "line": "ラクだって気づいちまった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:46",
+    "word": "根",
+    "reading": "ね",
+    "line": "……根っからの極道のくせにいつからか、",
+    "target": "根",
+    "untaught": [
+     "億劫",
+     "演じる"
+    ],
+    "taught_in": {
+     "億劫": 1,
+     "演じる": 2
+    },
+    "key": "62b7709d05ec"
+   },
+   {
+    "id": "17:47",
+    "word": "億劫",
+    "reading": "おっくう",
+    "line": "てめえの血流すのが億劫になってな……",
+    "target": "億劫",
+    "untaught": [
+     "演じる"
+    ],
+    "taught_in": {
+     "演じる": 1
+    },
+    "key": "b2ac35a5076f"
+   }
+  ]
+ },
+ {
+  "box": "013314db#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……根っからの極道のくせにいつからか、てめえの血流すのが億劫になってな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……根っからの極道のくせにいつからか、",
+      "literal": "...Even though I'm a yakuza to the core, at some point...",
+      "official": "I was the yakuza mint, but somewhere along the line,"
+     },
+     {
+      "line": "てめえの血流すのが億劫になってな……",
+      "literal": "spilling my own blood started to feel like a hassle...",
+      "official": "gettin' bloody started feeling like a pain in the ass."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "カネまみれの小賢しい極道を演じるのがラクだって気づいちまった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "カネまみれの小賢しい極道を演じるのが",
+      "literal": "playing the role of a clever yakuza wallowing in cash was...",
+      "official": "I figured out that bein' the smart guy takin' baths in his cash was a helluva lot easier."
+     },
+     {
+      "line": "ラクだって気づいちまった。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もっとも……　ラクに生きるのが楽しいとは限らねえがな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もっとも……　ラクに生きるのが"
+     },
+     {
+      "line": "楽しいとは限らねえがな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:48",
+    "word": "演じる",
+    "reading": "えんじる",
+    "line": "カネまみれの小賢しい極道を演じるのが",
+    "target": "演じる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bcce15dd7d27"
+   }
+  ]
+ },
+ {
+  "box": "013314f6#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "タクシーの運転手も佐川の息がかかっとるかもしれへん。せっかく尾行も撒いたんやし、なるべく目立つ真似はよしとこか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（タクシーの運転手も佐川の息がかかっとるかも"
+     },
+     {
+      "line": "しれへん。せっかく尾行も撒いたんやし、"
+     },
+     {
+      "line": "なるべく目立つ真似はよしとこか……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ほぐし快館の隠し戸を通って、監視の目を欺かなアカン。寄り道しとる場合とちゃうで",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ほぐし快館の隠し戸を通って、監視の目を"
+     },
+     {
+      "line": "欺かなアカン。寄り道しとる場合とちゃうで）",
+      "literal": "Gotta throw 'em off my trail. This ain't the time for side trips.",
+      "official": "I gotta use Hogushi Kaikan's hidden door to lose whoever's tailing me first."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "乗車賃が払えそうにない。４７０円稼ぐか……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（乗車賃が払えそうにない。"
+     },
+     {
+      "line": "４７０円稼ぐか……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:50",
+    "word": "欺く",
+    "reading": "あざむく",
+    "line": "欺かなアカン。寄り道しとる場合とちゃうで",
+    "target": "欺かな",
+    "untaught": [
+     "息がかかっ",
+     "撒い"
+    ],
+    "taught_in": {
+     "息がかかっ": null,
+     "撒い": null
+    },
+    "key": "194e9773e414"
+   }
+  ]
+ },
+ {
+  "box": "01331504#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "いやぁ、実に豪快なばらまきだ！とても一般庶民とは思えないよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いやぁ、実に豪快なばらまきだ！",
+      "literal": "Wow, what a truly magnificent scattering of cash!",
+      "official": "Ohhh, truly magnificent money-blasting!"
+     },
+     {
+      "line": "とても一般庶民とは思えないよ。",
+      "literal": "I'd never take you for an ordinary commoner.",
+      "official": "For a moment I completely forgot you were merely another plebian."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……これが金持ちの世界ってヤツか。正直、あんまり気分のいいものとは言い難いな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……これが金持ちの世界ってヤツか。"
+     },
+     {
+      "line": "正直、あんまり気分のいいものとは言い難いな……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:51",
+    "word": "豪快",
+    "reading": "ごうかい",
+    "line": "いやぁ、実に豪快なばらまきだ！",
+    "target": "豪快",
+    "untaught": [
+     "一般庶民"
+    ],
+    "taught_in": {
+     "一般庶民": 1
+    },
+    "key": "3587de33c3e3"
+   },
+   {
+    "id": "17:52",
+    "word": "一般庶民",
+    "reading": "いっぱんしょみん",
+    "line": "とても一般庶民とは思えないよ。",
+    "target": "一般庶民",
+    "untaught": [
+     "ばらまき"
+    ],
+    "taught_in": {
+     "ばらまき": null
+    },
+    "key": "45aef0978af5"
+   }
+  ]
+ },
+ {
+  "box": "01331504#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……これが金持ちの世界ってヤツか。正直、あんまり気分のいいものとは言い難いな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……これが金持ちの世界ってヤツか。"
+     },
+     {
+      "line": "正直、あんまり気分のいいものとは言い難いな……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でも、急いでいる時とか、キミも争いに巻き込まれたくないと思うことがあるんじゃない？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも、急いでいる時とか、"
+     },
+     {
+      "line": "キミも争いに巻き込まれたくないと思うことが",
+      "literal": "Aren't there times when you don't want to get dragged into a fight either?",
+      "official": "aren't there times when you're far too hurried to be embroiled in the petty squabbles of the underclass?"
+     },
+     {
+      "line": "あるんじゃない？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そりゃあ……　まぁな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そりゃあ……　まぁな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:53",
+    "word": "争い",
+    "reading": "あらそい",
+    "line": "キミも争いに巻き込まれたくないと思うことが",
+    "target": "争い",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "0d490e975445"
+   }
+  ]
+ },
+ {
+  "box": "01331504#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "でしょ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でしょ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そもそも、ボクに言わせればタイム・イズ・マネーなんてのは嘘っぱちもいいところだ。時間はお金よりも貴重なのにね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そもそも、ボクに言わせればタイム・イズ・マネー",
+      "literal": "To begin with, if you ask me, \"time is money\"...",
+      "official": "Really, whoever said \"time is money\""
+     },
+     {
+      "line": "なんてのは嘘っぱちもいいところだ。",
+      "literal": "...is about as big a lie as there is.",
+      "official": "is an utter buffoon."
+     },
+     {
+      "line": "時間はお金よりも貴重なのにね。",
+      "literal": "When time is more precious than money.",
+      "official": "Time is the far more precious resource. It's finite."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほどな。あんたの言うことも一理ある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。あんたの言うことも一理ある。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:54",
+    "word": "タイム",
+    "reading": "タイム",
+    "line": "そもそも、ボクに言わせればタイム・イズ・マネー",
+    "target": "タイム",
+    "untaught": [
+     "嘘っぱち",
+     "貴重"
+    ],
+    "taught_in": {
+     "嘘っぱち": 1,
+     "貴重": 2
+    },
+    "key": "a4fc8f555cce"
+   },
+   {
+    "id": "17:55",
+    "word": "嘘っぱち",
+    "reading": "うそっぱち",
+    "line": "なんてのは嘘っぱちもいいところだ。",
+    "target": "嘘っぱち",
+    "untaught": [
+     "貴重"
+    ],
+    "taught_in": {
+     "貴重": 1
+    },
+    "key": "8c557333875d"
+   },
+   {
+    "id": "17:56",
+    "word": "貴重",
+    "reading": "きちょう",
+    "line": "時間はお金よりも貴重なのにね。",
+    "target": "貴重",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f328c9c1b41e"
+   }
+  ]
+ },
+ {
+  "box": "01331504#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なるほどな。あんたの言うことも一理ある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほどな。あんたの言うことも一理ある。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だからね。キミも無用な争いに巻き込まれそうになったらお金をばらまいてみるといいよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だからね。キミも無用な争いに"
+     },
+     {
+      "line": "巻き込まれそうになったら"
+     },
+     {
+      "line": "お金をばらまいてみるといいよ。",
+      "literal": "You should try scattering some money around.",
+      "official": "just let loose with a heaping helping of legal tender."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アンタ……　相当金を持っているらしいが、どうやってそんなに稼いだんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタ……　相当金を持っているらしいが、"
+     },
+     {
+      "line": "どうやってそんなに稼いだんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:57",
+    "word": "ばらまく",
+    "reading": "ばらまく",
+    "line": "お金をばらまいてみるといいよ。",
+    "target": "ばらまいてみる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6395346a79b0"
+   }
+  ]
+ },
+ {
+  "box": "01331504#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フフ、どうやらキミも金持ちの世界に興味が出てきたらしいね？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ、どうやらキミも金持ちの世界に"
+     },
+     {
+      "line": "興味が出てきたらしいね？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まぁな。できれば、手っ取り早く大金が稼げる方法なんてのがあると助かるんだが……贅沢を言っているのは重々承知だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁな。できれば、手っ取り早く大金が稼げる方法"
+     },
+     {
+      "line": "なんてのがあると助かるんだが……"
+     },
+     {
+      "line": "贅沢を言っているのは重々承知だ。",
+      "literal": "I'm fully aware I'm asking for a lot.",
+      "official": "Common sense tells me that's crazy to wish for, but I might as well ask."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あるよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あるよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:58",
+    "word": "重々",
+    "reading": "じゅうじゅう",
+    "line": "贅沢を言っているのは重々承知だ。",
+    "target": "重々",
+    "untaught": [
+     "まぁ",
+     "稼げる"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "稼げる": null
+    },
+    "key": "58eb872b9ffd"
+   }
+  ]
+ },
+ {
+  "box": "01331504#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アレ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アレ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "劇場前広場に行ってごらん。キミが真の金持ちなら、そこから先へ進むことができる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "劇場前広場に行ってごらん。キミが真の金持ちなら、",
+      "literal": "Try going to Theater Square. If you're truly rich...",
+      "official": "Head for Theater Square. If you're truly a man of means, you'll find your way from there."
+     },
+     {
+      "line": "そこから先へ進むことができる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そこに何があるんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そこに何があるんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:59",
+    "word": "ごらん",
+    "reading": "ごらん",
+    "line": "劇場前広場に行ってごらん。キミが真の金持ちなら、",
+    "target": "ごらん",
+    "untaught": [],
+    "taught_in": {},
+    "key": "84e2b2636348"
+   }
+  ]
+ },
+ {
+  "box": "01331504#19",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ま、もちろんビジネスは手広くやってるから、稼ぐ方法はそれだけじゃないんだけどね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ま、もちろんビジネスは手広くやってるから、"
+     },
+     {
+      "line": "稼ぐ方法はそれだけじゃないんだけどね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ボクは……　いや、ボクらは普段、あるちょっとした方法で資産を運用していてね。それで多額の利益を得ている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ボクは……　いや、ボクらは普段、"
+     },
+     {
+      "line": "あるちょっとした方法で資産を運用していてね。",
+      "literal": "I manage my assets with a certain little method.",
+      "official": null
+     },
+     {
+      "line": "それで多額の利益を得ている。",
+      "literal": "And with that I make large profits.",
+      "official": "I--or should I say, WE--put most of our capital to work in a certain system that gives rise to considerable profits."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そっちの方の話も聞きたくなったら「ヴィンセント」においで。大体いつもそこにいるから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっちの方の話も聞きたくなったら"
+     },
+     {
+      "line": "「ヴィンセント」においで。"
+     },
+     {
+      "line": "大体いつもそこにいるから。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1290",
+    "word": "資産",
+    "reading": "しさん",
+    "line": "あるちょっとした方法で資産を運用していてね。",
+    "target": "資産",
+    "untaught": [
+     "多額"
+    ],
+    "taught_in": {
+     "多額": 1
+    },
+    "key": "0681fd668861"
+   },
+   {
+    "id": "17:60",
+    "word": "多額",
+    "reading": "たがく",
+    "line": "それで多額の利益を得ている。",
+    "target": "多額",
+    "untaught": [],
+    "taught_in": {},
+    "key": "81c140b0eaef"
+   }
+  ]
+ },
+ {
+  "box": "01331504#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そっちの方の話も聞きたくなったら「ヴィンセント」においで。大体いつもそこにいるから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっちの方の話も聞きたくなったら"
+     },
+     {
+      "line": "「ヴィンセント」においで。"
+     },
+     {
+      "line": "大体いつもそこにいるから。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ヴィンセントか……　わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ヴィンセントか……　わかった。",
+      "literal": "Vincent, huh... Got it.",
+      "official": "Vincent... Got it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なかなか有意義な時間を過ごさせてもらったよ。それじゃあね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なかなか有意義な時間を過ごさせてもらったよ。",
+      "literal": "I've had quite a meaningful time.",
+      "official": "This has been a most stimulating use of my time."
+     },
+     {
+      "line": "それじゃあね。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:61",
+    "word": "ヴィン",
+    "reading": "バン",
+    "line": "ヴィンセントか……　わかった。",
+    "target": "ヴィン",
+    "untaught": [
+     "有意義"
+    ],
+    "taught_in": {
+     "有意義": 1
+    },
+    "key": "008ebb9cf7ed"
+   }
+  ]
+ },
+ {
+  "box": "01331504#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ヴィンセントか……　わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ヴィンセントか……　わかった。",
+      "literal": "Vincent, huh... Got it.",
+      "official": "Vincent... Got it."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なかなか有意義な時間を過ごさせてもらったよ。それじゃあね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なかなか有意義な時間を過ごさせてもらったよ。",
+      "literal": "I've had quite a meaningful time.",
+      "official": "This has been a most stimulating use of my time."
+     },
+     {
+      "line": "それじゃあね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "明日になれば立華から連絡が来るとはいえ、それで万事が解決するわけでもねぇ。今は少しでも資金を増やしておきたいところだ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（明日になれば立華から連絡が来るとはいえ、"
+     },
+     {
+      "line": "それで万事が解決するわけでもねぇ。",
+      "literal": "That doesn't mean everything will be resolved.",
+      "official": "but that doesn't mean everything will be over then."
+     },
+     {
+      "line": "今は少しでも資金を増やしておきたいところだ）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:62",
+    "word": "有意義",
+    "reading": "ゆういぎ",
+    "line": "なかなか有意義な時間を過ごさせてもらったよ。",
+    "target": "有意義",
+    "untaught": [
+     "セント",
+     "万事"
+    ],
+    "taught_in": {
+     "セント": null,
+     "万事": 1
+    },
+    "key": "2f2b040dd870"
+   }
+  ]
+ },
+ {
+  "box": "01331504#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なかなか有意義な時間を過ごさせてもらったよ。それじゃあね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なかなか有意義な時間を過ごさせてもらったよ。",
+      "literal": "I've had quite a meaningful time.",
+      "official": "This has been a most stimulating use of my time."
+     },
+     {
+      "line": "それじゃあね。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "明日になれば立華から連絡が来るとはいえ、それで万事が解決するわけでもねぇ。今は少しでも資金を増やしておきたいところだ",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（明日になれば立華から連絡が来るとはいえ、"
+     },
+     {
+      "line": "それで万事が解決するわけでもねぇ。",
+      "literal": "That doesn't mean everything will be resolved.",
+      "official": "but that doesn't mean everything will be over then."
+     },
+     {
+      "line": "今は少しでも資金を増やしておきたいところだ）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "劇場前広場に行けば、金を増やす方法がわかるらしい。行ってみよう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（劇場前広場に行けば、金を増やす方法が"
+     },
+     {
+      "line": "わかるらしい。行ってみよう……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:63",
+    "word": "万事",
+    "reading": "ばんじ",
+    "line": "それで万事が解決するわけでもねぇ。",
+    "target": "万事",
+    "untaught": [],
+    "taught_in": {},
+    "key": "209f92921e48"
+   }
+  ]
+ },
+ {
+  "box": "01331504#25",
+  "context": [
+   {
+    "pos": -1,
+    "text": "劇場前広場に行けば、金を増やす方法がわかるらしい。行ってみよう……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（劇場前広場に行けば、金を増やす方法が"
+     },
+     {
+      "line": "わかるらしい。行ってみよう……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おいおい兄ちゃん。ちょっと待てよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おいおい兄ちゃん。ちょっと待てよ。",
+      "literal": "Hey, hey, pal. Hold on a sec.",
+      "official": "Whoa there, buddy. Not so fast."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何黙って通りすぎようとしてんだ？ここを通りたかったら、通行料払ってもらおうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何黙って通りすぎようとしてんだ？",
+      "literal": "What're you doing trying to walk past without a word?",
+      "official": "You planning to just waltz past without a word?"
+     },
+     {
+      "line": "ここを通りたかったら、通行料払ってもらおうか。",
+      "literal": "If you wanna get through here, you're gonna have to pay a toll.",
+      "official": "You want through here, you gotta pay the toll."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:64",
+    "word": "おいおい",
+    "reading": "おいおい",
+    "line": "おいおい兄ちゃん。ちょっと待てよ。",
+    "target": "おいおい",
+    "untaught": [
+     "通りすぎよう",
+     "通行料"
+    ],
+    "taught_in": {
+     "通りすぎよう": 1,
+     "通行料": 2
+    },
+    "key": "ecfbd164dbb0"
+   }
+  ]
+ },
+ {
+  "box": "01331504#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おいおい兄ちゃん。ちょっと待てよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おいおい兄ちゃん。ちょっと待てよ。",
+      "literal": "Hey, hey, pal. Hold on a sec.",
+      "official": "Whoa there, buddy. Not so fast."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何黙って通りすぎようとしてんだ？ここを通りたかったら、通行料払ってもらおうか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何黙って通りすぎようとしてんだ？",
+      "literal": "What're you doing trying to walk past without a word?",
+      "official": "You planning to just waltz past without a word?"
+     },
+     {
+      "line": "ここを通りたかったら、通行料払ってもらおうか。",
+      "literal": "If you wanna get through here, you're gonna have to pay a toll.",
+      "official": "You want through here, you gotta pay the toll."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "カツアゲか……可哀想だが、今は関わっている場合じゃない",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（カツアゲか……"
+     },
+     {
+      "line": "可哀想だが、今は関わっている場合じゃない）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:65",
+    "word": "通りすぎる",
+    "reading": "とおりすぎる",
+    "line": "何黙って通りすぎようとしてんだ？",
+    "target": "通りすぎよう",
+    "untaught": [
+     "通行料"
+    ],
+    "taught_in": {
+     "通行料": 1
+    },
+    "key": "916f6986ede8"
+   },
+   {
+    "id": "17:66",
+    "word": "通行料",
+    "reading": "つうこうりょう",
+    "line": "ここを通りたかったら、通行料払ってもらおうか。",
+    "target": "通行料",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dcfa756ec599"
+   }
+  ]
+ },
+ {
+  "box": "01331504#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あっ、テメェ、それ俺が先触ったろうが！手ぇ出してんじゃねぇよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あっ、テメェ、それ俺が先触ったろうが！"
+     },
+     {
+      "line": "手ぇ出してんじゃねぇよ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "うるせぇ！　お前こそ、その足どけろ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うるせぇ！　お前こそ、その足どけろ！",
+      "literal": "Shut up! You're the one who needs to move that foot!",
+      "official": "Shut up! And move your freakin' leg!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "やれやれ……まったく貧乏人ってのは、あさましいもんだなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やれやれ……"
+     },
+     {
+      "line": "まったく貧乏人ってのは、あさましいもんだなぁ。",
+      "literal": "Honestly, poor people sure are a wretched bunch.",
+      "official": "My, my. Peasants truly are a sordid lot."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:67",
+    "word": "どける",
+    "reading": "どける",
+    "line": "うるせぇ！　お前こそ、その足どけろ！",
+    "target": "どけろ",
+    "untaught": [
+     "あさましい",
+     "テメェ",
+     "貧乏人"
+    ],
+    "taught_in": {
+     "あさましい": 1,
+     "テメェ": null,
+     "貧乏人": null
+    },
+    "key": "6a396fca6e2e"
+   }
+  ]
+ },
+ {
+  "box": "01331504#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "うるせぇ！　お前こそ、その足どけろ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うるせぇ！　お前こそ、その足どけろ！",
+      "literal": "Shut up! You're the one who needs to move that foot!",
+      "official": "Shut up! And move your freakin' leg!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やれやれ……まったく貧乏人ってのは、あさましいもんだなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やれやれ……"
+     },
+     {
+      "line": "まったく貧乏人ってのは、あさましいもんだなぁ。",
+      "literal": "Honestly, poor people sure are a wretched bunch.",
+      "official": "My, my. Peasants truly are a sordid lot."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ん？　なんだ、キミもお金が欲しいのかい？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ん？　なんだ、キミもお金が欲しいのかい？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:68",
+    "word": "あさましい",
+    "reading": "あさましい",
+    "line": "まったく貧乏人ってのは、あさましいもんだなぁ。",
+    "target": "あさましい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "764e018c28a8"
+   }
+  ]
+ },
+ {
+  "box": "01331504#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あのね、ボクみたいな「超！」お金持ちになるとね？お金なんて掃いて捨てるほど持ってるわけ！あんなはした金、いくら払っても痛くも痒くもない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あのね、ボクみたいな「超！」お金持ちになるとね？"
+     },
+     {
+      "line": "お金なんて掃いて捨てるほど持ってるわけ！"
+     },
+     {
+      "line": "あんなはした金、いくら払っても痛くも痒くもない。",
+      "literal": "A pittance like that doesn't hurt me in the slightest, no matter how much I pay.",
+      "official": "That was loose change. I won't miss it."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それよりも、ああいう連中と関わって時間をロスしちゃうことの方が痛いんだ。それを避けられるなら、いくらでも金を払うよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それよりも、ああいう連中と関わって"
+     },
+     {
+      "line": "時間をロスしちゃうことの方が痛いんだ。",
+      "literal": "Losing time hurts a lot more.",
+      "official": "having my precious time wasted by base ruffians like them is a serious loss."
+     },
+     {
+      "line": "それを避けられるなら、いくらでも金を払うよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "金持ち喧嘩せず、ってわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "金持ち喧嘩せず、ってわけか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:70",
+    "word": "ロス",
+    "reading": "ロス",
+    "line": "時間をロスしちゃうことの方が痛いんだ。",
+    "target": "ロス",
+    "untaught": [
+     "はした金",
+     "掃いて捨てるほど",
+     "痛くも痒くもない"
+    ],
+    "taught_in": {
+     "はした金": 153,
+     "掃いて捨てるほど": null,
+     "痛くも痒くもない": 154
+    },
+    "key": "b9dd73eeec2f"
+   }
+  ]
+ },
+ {
+  "box": "01331504#56",
+  "context": [
+   {
+    "pos": -1,
+    "text": "しかし、そうはいっても手持ちの金が……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし、そうはいっても手持ちの金が……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "大丈夫！今回に限り、特別サービスでボクがあげるよ。キミは思う存分、ばらまきを堪能するといい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大丈夫！"
+     },
+     {
+      "line": "今回に限り、特別サービスでボクがあげるよ。"
+     },
+     {
+      "line": "キミは思う存分、ばらまきを堪能するといい。",
+      "literal": "You should enjoy scattering money to your heart's content.",
+      "official": "You need focus only on enjoying the rush of flinging cash confetti."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……わかった。それじゃお言葉に甘えて、試させてもらうとしよう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……わかった。それじゃお言葉に甘えて、",
+      "literal": "...All right. Then I'll take you up on your kind offer,",
+      "official": "Okay, deal. If you're really going to pay for it, I'll give it a go."
+     },
+     {
+      "line": "試させてもらうとしよう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:71",
+    "word": "堪能",
+    "reading": "たんのう",
+    "line": "キミは思う存分、ばらまきを堪能するといい。",
+    "target": "堪能",
+    "untaught": [
+     "しかし",
+     "甘え"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "甘え": 1
+    },
+    "key": "ae77b8b8dea9"
+   }
+  ]
+ },
+ {
+  "box": "01331504#57",
+  "context": [
+   {
+    "pos": -1,
+    "text": "大丈夫！今回に限り、特別サービスでボクがあげるよ。キミは思う存分、ばらまきを堪能するといい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "大丈夫！"
+     },
+     {
+      "line": "今回に限り、特別サービスでボクがあげるよ。"
+     },
+     {
+      "line": "キミは思う存分、ばらまきを堪能するといい。",
+      "literal": "You should enjoy scattering money to your heart's content.",
+      "official": "You need focus only on enjoying the rush of flinging cash confetti."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……わかった。それじゃお言葉に甘えて、試させてもらうとしよう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……わかった。それじゃお言葉に甘えて、",
+      "literal": "...All right. Then I'll take you up on your kind offer,",
+      "official": "Okay, deal. If you're really going to pay for it, I'll give it a go."
+     },
+     {
+      "line": "試させてもらうとしよう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アドベンチャー中を押すと、所持金を消費して周囲にお金をばらまくことができます。\nその際、近くに人がいると、お金に反応して集まってきます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アドベンチャー中を押すと、所持金を消費して",
+      "literal": "Press it during adventure mode to spend some of your money and",
+      "official": "Press while walking around the city to take a handful of your money and fling it into the air."
+     },
+     {
+      "line": "周囲にお金をばらまくことができます。"
+     },
+     {
+      "line": "その際、近くに人がいると、"
+     },
+     {
+      "line": "お金に反応して集まってきます。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:72",
+    "word": "甘える",
+    "reading": "あまえる",
+    "line": "……わかった。それじゃお言葉に甘えて、",
+    "target": "甘えて",
+    "untaught": [
+     "ばらまき",
+     "消費"
+    ],
+    "taught_in": {
+     "ばらまき": null,
+     "消費": 1
+    },
+    "key": "bdbc15c42770"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1992 @@
+[
+ {
+  "box": "01331531#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……米木さん、私はその男が信用なりません。危険な雰囲気を感じます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……米木さん、私はその男が信用なりません。"
+     },
+     {
+      "line": "危険な雰囲気を感じます。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お主も固いことを言うのぉ!?……ほれ、さっさとこの男にも試験とやらをせんか！ワシの見立てでは、この男なら合格するぞい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お主も固いことを言うのぉ!?"
+     },
+     {
+      "line": "……ほれ、さっさとこの男にも試験とやらをせんか！",
+      "literal": "...Come on, hurry up and give this man that test of yours too!",
+      "official": "Delay no longer, and put him to the test."
+     },
+     {
+      "line": "ワシの見立てでは、この男なら合格するぞい。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はぁ!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁ!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:108",
+    "word": "試験",
+    "reading": "しけん",
+    "line": "……ほれ、さっさとこの男にも試験とやらをせんか！",
+    "target": "試験",
+    "untaught": [
+     "見立て"
+    ],
+    "taught_in": {
+     "見立て": null
+    },
+    "key": "1918b8b97e3f"
+   }
+  ]
+ },
+ {
+  "box": "01331531#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "真島、お主……　先ほどの２人の闘いを見て、何か思いついたような顔をしておったな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島、お主……　先ほどの２人の闘いを見て、"
+     },
+     {
+      "line": "何か思いついたような顔をしておったな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "図星か……つくづく闘いの才能がある男のようじゃな、お主は。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "図星か……",
+      "literal": "So I hit the mark...",
+      "official": "And now your silence speaks volumes of truth."
+     },
+     {
+      "line": "つくづく闘いの才能がある男のようじゃな、お主は。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……そんなんとちゃう。ただ、しょうもないこと思いついただけや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そんなんとちゃう。"
+     },
+     {
+      "line": "ただ、しょうもないこと思いついただけや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:109",
+    "word": "図星",
+    "reading": "ずぼし",
+    "line": "図星か……",
+    "target": "図星",
+    "untaught": [
+     "しょうもない"
+    ],
+    "taught_in": {
+     "しょうもない": null
+    },
+    "key": "302d8272cdcf"
+   }
+  ]
+ },
+ {
+  "box": "01331531#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……そんなんとちゃう。ただ、しょうもないこと思いついただけや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そんなんとちゃう。"
+     },
+     {
+      "line": "ただ、しょうもないこと思いついただけや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だがもし、そのしょうもない思いつきが、この武器の達人フェイフウに通じたとしたら？それはきっと、とんでもない思いつきに違いない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だがもし、そのしょうもない思いつきが、",
+      "literal": "But what if those silly ideas of yours",
+      "official": "Yes, but what if they were enough to match Fei Hu's skill?"
+     },
+     {
+      "line": "この武器の達人フェイフウに通じたとしたら？",
+      "literal": "What if it could hold up against Fei Hu, this master of weapons?",
+      "official": "Yes, but what if they were enough to match Fei Hu's skill?"
+     },
+     {
+      "line": "それはきっと、とんでもない思いつきに違いない。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "閃きを生かすも殺すもお主次第。どうじゃ？　試してみたくなったのではないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "閃きを生かすも殺すもお主次第。",
+      "literal": "Whether you make use of that flash of inspiration or kill it is up to you.",
+      "official": "Whether you give that revelation life or snuff it out is your choice."
+     },
+     {
+      "line": "どうじゃ？　試してみたくなったのではないか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:110",
+    "word": "思いつき",
+    "reading": "おもいつき",
+    "line": "だがもし、そのしょうもない思いつきが、",
+    "target": "思いつき",
+    "untaught": [
+     "達人",
+     "閃き"
+    ],
+    "taught_in": {
+     "達人": 93,
+     "閃き": 1
+    },
+    "key": "c2a3ae4ceecf"
+   },
+   {
+    "id": "17:199",
+    "word": "達人",
+    "reading": "たつじん",
+    "line": "この武器の達人フェイフウに通じたとしたら？",
+    "target": "達人",
+    "untaught": [
+     "しょうもない"
+    ],
+    "taught_in": {
+     "しょうもない": null
+    },
+    "key": "84e105e2fbbf"
+   }
+  ]
+ },
+ {
+  "box": "01331531#49",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だがもし、そのしょうもない思いつきが、この武器の達人フェイフウに通じたとしたら？それはきっと、とんでもない思いつきに違いない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だがもし、そのしょうもない思いつきが、",
+      "literal": "But what if those silly ideas of yours",
+      "official": "Yes, but what if they were enough to match Fei Hu's skill?"
+     },
+     {
+      "line": "この武器の達人フェイフウに通じたとしたら？",
+      "literal": "What if it could hold up against Fei Hu, this master of weapons?",
+      "official": "Yes, but what if they were enough to match Fei Hu's skill?"
+     },
+     {
+      "line": "それはきっと、とんでもない思いつきに違いない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "閃きを生かすも殺すもお主次第。どうじゃ？　試してみたくなったのではないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "閃きを生かすも殺すもお主次第。",
+      "literal": "Whether you make use of that flash of inspiration or kill it is up to you.",
+      "official": "Whether you give that revelation life or snuff it out is your choice."
+     },
+     {
+      "line": "どうじゃ？　試してみたくなったのではないか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フン……　今日は色々あってクタクタなんや。……さっさと終わらせるで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フン……　今日は色々あってクタクタなんや。",
+      "literal": "Hmph... A lot's happened today and I'm worn out.",
+      "official": "Feh... Listen, I've had a long-ass day, and I'm tired as a dog."
+     },
+     {
+      "line": "……さっさと終わらせるで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:111",
+    "word": "閃き",
+    "reading": "ひらめき",
+    "line": "閃きを生かすも殺すもお主次第。",
+    "target": "閃き",
+    "untaught": [
+     "しょうもない",
+     "クタクタ",
+     "達人"
+    ],
+    "taught_in": {
+     "しょうもない": null,
+     "クタクタ": 1,
+     "達人": 92
+    },
+    "key": "eba87562367a"
+   }
+  ]
+ },
+ {
+  "box": "01331531#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "閃きを生かすも殺すもお主次第。どうじゃ？　試してみたくなったのではないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "閃きを生かすも殺すもお主次第。",
+      "literal": "Whether you make use of that flash of inspiration or kill it is up to you.",
+      "official": "Whether you give that revelation life or snuff it out is your choice."
+     },
+     {
+      "line": "どうじゃ？　試してみたくなったのではないか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フン……　今日は色々あってクタクタなんや。……さっさと終わらせるで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フン……　今日は色々あってクタクタなんや。",
+      "literal": "Hmph... A lot's happened today and I'm worn out.",
+      "official": "Feh... Listen, I've had a long-ass day, and I'm tired as a dog."
+     },
+     {
+      "line": "……さっさと終わらせるで。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フェイフウ、お主も良いな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フェイフウ、お主も良いな？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:112",
+    "word": "クタクタ",
+    "reading": "くたくた",
+    "line": "フン……　今日は色々あってクタクタなんや。",
+    "target": "クタクタ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "5d71f787fb05"
+   }
+  ]
+ },
+ {
+  "box": "01331531#53",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あなたがそこまで推すなら……　いいでしょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あなたがそこまで推すなら……　いいでしょう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "決まりじゃ！　さぁ、お主は何を使う？相手は武具屋じゃ。きっと何でも揃っておるぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "決まりじゃ！　さぁ、お主は何を使う？",
+      "literal": "It's decided! Now, what will you use?",
+      "official": "It is settled, then! Now, what'll it be?"
+     },
+     {
+      "line": "相手は武具屋じゃ。きっと何でも揃っておるぞ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "俺は……　そこに捨ててあるバットでええ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺は……　そこに捨ててあるバットでええ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:113",
+    "word": "決まり",
+    "reading": "きまり",
+    "line": "決まりじゃ！　さぁ、お主は何を使う？",
+    "target": "決まり",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dcefae603651"
+   }
+  ]
+ },
+ {
+  "box": "01331531#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "こないデカい刀持ってカチコミかけるアホが、どこにおるっちゅうんや!?　ドスとかチャカとか、もっとマシな武器はないんかい!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こないデカい刀持ってカチコミかけるアホが、"
+     },
+     {
+      "line": "どこにおるっちゅうんや!?　ドスとかチャカとか、"
+     },
+     {
+      "line": "もっとマシな武器はないんかい!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その青龍刀の良さが分からないのか？……だからアンタには売る気が起こらないのだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その青龍刀の良さが分からないのか？",
+      "literal": "You can't appreciate the merits of that Chinese broadsword?",
+      "official": "You can't see the appeal of a Chinese broadsword?"
+     },
+     {
+      "line": "……だからアンタには売る気が起こらないのだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんやとぉ!?　密売人風情がナメやがって……客の望むモンを売るのが商売の基本やろが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやとぉ!?　密売人風情がナメやがって……",
+      "literal": "What'd you say!? A lowly black-market dealer looking down on me...",
+      "official": "You're makin' this about ME!? Awful cocky for a two-bit black market front."
+     },
+     {
+      "line": "客の望むモンを売るのが商売の基本やろが！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:114",
+    "word": "青龍",
+    "reading": "せいりょう",
+    "line": "その青龍刀の良さが分からないのか？",
+    "target": "青龍",
+    "untaught": [
+     "密売人"
+    ],
+    "taught_in": {
+     "密売人": 1
+    },
+    "key": "0e1b03be74e7"
+   }
+  ]
+ },
+ {
+  "box": "01331531#60",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その青龍刀の良さが分からないのか？……だからアンタには売る気が起こらないのだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その青龍刀の良さが分からないのか？",
+      "literal": "You can't appreciate the merits of that Chinese broadsword?",
+      "official": "You can't see the appeal of a Chinese broadsword?"
+     },
+     {
+      "line": "……だからアンタには売る気が起こらないのだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんやとぉ!?　密売人風情がナメやがって……客の望むモンを売るのが商売の基本やろが！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやとぉ!?　密売人風情がナメやがって……",
+      "literal": "What'd you say!? A lowly black-market dealer looking down on me...",
+      "official": "You're makin' this about ME!? Awful cocky for a two-bit black market front."
+     },
+     {
+      "line": "客の望むモンを売るのが商売の基本やろが！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうやら武器の取引をしとるみたいやな。面倒なトコに出くわしてしもたわ……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（どうやら武器の取引をしとるみたいやな。"
+     },
+     {
+      "line": "面倒なトコに出くわしてしもたわ……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:115",
+    "word": "密売人",
+    "reading": "みつばいにん",
+    "line": "なんやとぉ!?　密売人風情がナメやがって……",
+    "target": "密売人",
+    "untaught": [
+     "青龍"
+    ],
+    "taught_in": {
+     "青龍": null
+    },
+    "key": "fb50ec3f886e"
+   }
+  ]
+ },
+ {
+  "box": "01331531#64",
+  "context": [
+   {
+    "pos": -1,
+    "text": "試すやと……？　どういうこっちゃ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "試すやと……？　どういうこっちゃ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これから私と手合わせしてもらう。私を唸らせることができれば合格だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これから私と手合わせしてもらう。"
+     },
+     {
+      "line": "私を唸らせることができれば合格だ。",
+      "literal": "If you can make me groan in admiration, you pass.",
+      "official": "Defeat me, and you pass."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何が合格や……　偉そうに。……ほんなら望み通り相手したるわ！この刀使ても、文句はないな!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何が合格や……　偉そうに。"
+     },
+     {
+      "line": "……ほんなら望み通り相手したるわ！"
+     },
+     {
+      "line": "この刀使ても、文句はないな!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:116",
+    "word": "唸る",
+    "reading": "うなる",
+    "line": "私を唸らせることができれば合格だ。",
+    "target": "唸らせる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7e1eae9db35d"
+   }
+  ]
+ },
+ {
+  "box": "01331531#66",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何が合格や……　偉そうに。……ほんなら望み通り相手したるわ！この刀使ても、文句はないな!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何が合格や……　偉そうに。"
+     },
+     {
+      "line": "……ほんなら望み通り相手したるわ！"
+     },
+     {
+      "line": "この刀使ても、文句はないな!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……もちろんだ。武器の扱いを見るための試験だからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……もちろんだ。"
+     },
+     {
+      "line": "武器の扱いを見るための試験だからな。",
+      "literal": "After all, it's a test to see how you handle a weapon.",
+      "official": "Indeed, that's the point. This is a test of your proficiency with a weapon."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ハッ、腕なくしてから後悔しても遅いで!?死にさらせやぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッ、腕なくしてから後悔しても遅いで!?"
+     },
+     {
+      "line": "死にさらせやぁ!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:117",
+    "word": "扱い",
+    "reading": "あつかい",
+    "line": "武器の扱いを見るための試験だからな。",
+    "target": "扱い",
+    "untaught": [
+     "死"
+    ],
+    "taught_in": {
+     "死": null
+    },
+    "key": "81aeb27ccfeb"
+   }
+  ]
+ },
+ {
+  "box": "01331531#68",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ハッ、腕なくしてから後悔しても遅いで!?死にさらせやぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッ、腕なくしてから後悔しても遅いで!?"
+     },
+     {
+      "line": "死にさらせやぁ!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ふむ……　ワシの眼に狂いは無かったようじゃ。お主はいつかワシを超えるであろう逸材じゃな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふむ……　ワシの眼に狂いは無かったようじゃ。",
+      "literal": "Hmm... It seems my eye did not deceive me.",
+      "official": "Hmm. Glad to know I still have an eye for talent."
+     },
+     {
+      "line": "お主はいつかワシを超えるであろう逸材じゃな。",
+      "literal": "You are a rare talent who will surely surpass me someday.",
+      "official": "You will surpass me one day, I can promise you that."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……オッサン、いったいどんな事をして生きて来たんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……オッサン、"
+     },
+     {
+      "line": "いったいどんな事をして生きて来たんや？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:118",
+    "word": "狂い",
+    "reading": "くるい",
+    "line": "ふむ……　ワシの眼に狂いは無かったようじゃ。",
+    "target": "狂い",
+    "untaught": [
+     "死",
+     "逸材"
+    ],
+    "taught_in": {
+     "死": null,
+     "逸材": 111
+    },
+    "key": "f02c4e938cd5"
+   },
+   {
+    "id": "17:229",
+    "word": "超える",
+    "reading": "こえる",
+    "line": "お主はいつかワシを超えるであろう逸材じゃな。",
+    "target": "超える",
+    "untaught": [
+     "死"
+    ],
+    "taught_in": {
+     "死": null
+    },
+    "key": "9189654972bd"
+   },
+   {
+    "id": "17:230",
+    "word": "逸材",
+    "reading": "いつざい",
+    "line": "お主はいつかワシを超えるであろう逸材じゃな。",
+    "target": "逸材",
+    "untaught": [
+     "死"
+    ],
+    "taught_in": {
+     "死": null
+    },
+    "key": "f48d8779a0ca"
+   }
+  ]
+ },
+ {
+  "box": "01331531#70",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……オッサン、いったいどんな事をして生きて来たんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……オッサン、"
+     },
+     {
+      "line": "いったいどんな事をして生きて来たんや？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "かれこれ数十年、素手でのみの闘いで命のやりとりを繰り返してきたんじゃ。刀や拳銃を出してきた輩もおったがの。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "かれこれ数十年、素手でのみの闘いで",
+      "literal": "For some decades now, in fights with my bare hands alone,",
+      "official": "One of unarmed combat, wagering my life on my own bare fists for the last few decades."
+     },
+     {
+      "line": "命のやりとりを繰り返してきたんじゃ。",
+      "literal": "I've been putting my life on the line again and again.",
+      "official": "wagering my life on my own bare fists for the last few decades."
+     },
+     {
+      "line": "刀や拳銃を出してきた輩もおったがの。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……俺はこれからもっと強くなれるんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺はこれからもっと強くなれるんか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:119",
+    "word": "かれこれ",
+    "reading": "あれこれ",
+    "line": "かれこれ数十年、素手でのみの闘いで",
+    "target": "かれこれ",
+    "untaught": [
+     "やりとり",
+     "拳銃"
+    ],
+    "taught_in": {
+     "やりとり": 1,
+     "拳銃": null
+    },
+    "key": "515f5f0ba81d"
+   },
+   {
+    "id": "17:120",
+    "word": "やりとり",
+    "reading": "やりとり",
+    "line": "命のやりとりを繰り返してきたんじゃ。",
+    "target": "やりとり",
+    "untaught": [
+     "かれこれ",
+     "拳銃"
+    ],
+    "taught_in": {
+     "かれこれ": null,
+     "拳銃": null
+    },
+    "key": "6791a595ce5c"
+   }
+  ]
+ },
+ {
+  "box": "01331531#72",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……俺はこれからもっと強くなれるんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺はこれからもっと強くなれるんか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もちろんじゃ。現に、お主の内にも変化があったじゃろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろんじゃ。"
+     },
+     {
+      "line": "現に、お主の内にも変化があったじゃろ？",
+      "literal": "In fact, there's been a change inside you too, hasn't there?",
+      "official": "Much. Even now, I see there's been a change in you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ワシはお主と手合せし、全盛期を取り戻す。お主はワシと手合せし、未知の強さを得る。……どうじゃ、悪い取引ではなかろう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシはお主と手合せし、全盛期を取り戻す。",
+      "literal": "By sparring with you, I regain my prime.",
+      "official": "I spar with you and regain the strength I once had."
+     },
+     {
+      "line": "お主はワシと手合せし、未知の強さを得る。"
+     },
+     {
+      "line": "……どうじゃ、悪い取引ではなかろう？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:121",
+    "word": "変化",
+    "reading": "へんか",
+    "line": "現に、お主の内にも変化があったじゃろ？",
+    "target": "変化",
+    "untaught": [
+     "全盛期",
+     "未知"
+    ],
+    "taught_in": {
+     "全盛期": 1,
+     "未知": 3
+    },
+    "key": "ef35c1f042d8"
+   }
+  ]
+ },
+ {
+  "box": "01331531#73",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もちろんじゃ。現に、お主の内にも変化があったじゃろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろんじゃ。"
+     },
+     {
+      "line": "現に、お主の内にも変化があったじゃろ？",
+      "literal": "In fact, there's been a change inside you too, hasn't there?",
+      "official": "Much. Even now, I see there's been a change in you."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ワシはお主と手合せし、全盛期を取り戻す。お主はワシと手合せし、未知の強さを得る。……どうじゃ、悪い取引ではなかろう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシはお主と手合せし、全盛期を取り戻す。",
+      "literal": "By sparring with you, I regain my prime.",
+      "official": "I spar with you and regain the strength I once had."
+     },
+     {
+      "line": "お主はワシと手合せし、未知の強さを得る。"
+     },
+     {
+      "line": "……どうじゃ、悪い取引ではなかろう？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ああ、せやな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ああ、せやな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:122",
+    "word": "全盛期",
+    "reading": "ぜんせいき",
+    "line": "ワシはお主と手合せし、全盛期を取り戻す。",
+    "target": "全盛期",
+    "untaught": [
+     "未知"
+    ],
+    "taught_in": {
+     "未知": 2
+    },
+    "key": "1b4b586b5d2c"
+   },
+   {
+    "id": "17:1302",
+    "word": "未知",
+    "reading": "みち",
+    "line": "お主はワシと手合せし、未知の強さを得る。",
+    "target": "未知",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bde199aea1ca"
+   }
+  ]
+ },
+ {
+  "box": "01331531#83",
+  "context": [
+   {
+    "pos": -1,
+    "text": "じゃが、拳とは刀のようなもの。鞘にしまったまま錆び付かせてしまっては、いざという時、抜くに抜けなくなってしまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃが、拳とは刀のようなもの。"
+     },
+     {
+      "line": "鞘にしまったまま錆び付かせてしまっては、",
+      "literal": "If you keep it put away in its sheath and let it rust,",
+      "official": "Leave it in its sheath to rust, and you will not be able to draw it when it's needed."
+     },
+     {
+      "line": "いざという時、抜くに抜けなくなってしまう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "どうじゃ？　たまには思う存分、拳を振るってみるのも良いのではないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうじゃ？　たまには思う存分、"
+     },
+     {
+      "line": "拳を振るってみるのも良いのではないか？",
+      "literal": "Why not try putting those fists of yours to use?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ま、ええやろ。相手がしわがれたオッサンっちゅうのがどうにも気になるところやが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ま、ええやろ。"
+     },
+     {
+      "line": "相手がしわがれたオッサンっちゅうのが",
+      "literal": "The fact that my opponent's a croaky old man",
+      "official": "Not too big on the idea of openin' up a can on a creaky old guy like you, though."
+     },
+     {
+      "line": "どうにも気になるところやが。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1295",
+    "word": "振るう",
+    "reading": "ふるう",
+    "line": "拳を振るってみるのも良いのではないか？",
+    "target": "振るってみる",
+    "untaught": [
+     "しわがれ",
+     "まま",
+     "錆び付か",
+     "鞘"
+    ],
+    "taught_in": {
+     "しわがれ": null,
+     "まま": null,
+     "錆び付か": 108,
+     "鞘": 107
+    },
+    "key": "707400ca92c4"
+   }
+  ]
+ },
+ {
+  "box": "01331531#84",
+  "context": [
+   {
+    "pos": -1,
+    "text": "どうじゃ？　たまには思う存分、拳を振るってみるのも良いのではないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうじゃ？　たまには思う存分、"
+     },
+     {
+      "line": "拳を振るってみるのも良いのではないか？",
+      "literal": "Why not try putting those fists of yours to use?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……ま、ええやろ。相手がしわがれたオッサンっちゅうのがどうにも気になるところやが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ま、ええやろ。"
+     },
+     {
+      "line": "相手がしわがれたオッサンっちゅうのが",
+      "literal": "The fact that my opponent's a croaky old man",
+      "official": "Not too big on the idea of openin' up a can on a creaky old guy like you, though."
+     },
+     {
+      "line": "どうにも気になるところやが。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フフ、安心せい。衰えたとはいえ、まだまだ若い者には負けぬ。全力でかかってまいれ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ、安心せい。"
+     },
+     {
+      "line": "衰えたとはいえ、まだまだ若い者には負けぬ。",
+      "literal": "I may have declined, but I still won't lose to young folks.",
+      "official": "Even dulled, the edge left in me should prove sufficient to handle a pup like you."
+     },
+     {
+      "line": "全力でかかってまいれ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:123",
+    "word": "しわがれる",
+    "reading": "しゃがれる",
+    "line": "相手がしわがれたオッサンっちゅうのが",
+    "target": "しわがれた",
+    "untaught": [
+     "衰え"
+    ],
+    "taught_in": {
+     "衰え": 1
+    },
+    "key": "e61bf263ed6b"
+   }
+  ]
+ },
+ {
+  "box": "01331531#85",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ま、ええやろ。相手がしわがれたオッサンっちゅうのがどうにも気になるところやが。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ま、ええやろ。"
+     },
+     {
+      "line": "相手がしわがれたオッサンっちゅうのが",
+      "literal": "The fact that my opponent's a croaky old man",
+      "official": "Not too big on the idea of openin' up a can on a creaky old guy like you, though."
+     },
+     {
+      "line": "どうにも気になるところやが。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフ、安心せい。衰えたとはいえ、まだまだ若い者には負けぬ。全力でかかってまいれ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ、安心せい。"
+     },
+     {
+      "line": "衰えたとはいえ、まだまだ若い者には負けぬ。",
+      "literal": "I may have declined, but I still won't lose to young folks.",
+      "official": "Even dulled, the edge left in me should prove sufficient to handle a pup like you."
+     },
+     {
+      "line": "全力でかかってまいれ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そこのお主！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そこのお主！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:124",
+    "word": "衰える",
+    "reading": "おとろえる",
+    "line": "衰えたとはいえ、まだまだ若い者には負けぬ。",
+    "target": "衰えた",
+    "untaught": [
+     "しわがれ"
+    ],
+    "taught_in": {
+     "しわがれ": null
+    },
+    "key": "bca9fc3b920d"
+   }
+  ]
+ },
+ {
+  "box": "01331531#89",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ええ、そうですが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ、そうですが……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やはりそうか。歩き方ひとつとっても、隙のない、いい動きをしておる……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やはりそうか。歩き方ひとつとっても、"
+     },
+     {
+      "line": "隙のない、いい動きをしておる……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "失礼ですが、貴方は……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "失礼ですが、貴方は……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1300",
+    "word": "隙",
+    "reading": "すき",
+    "line": "隙のない、いい動きをしておる……",
+    "target": "隙",
+    "untaught": [],
+    "taught_in": {},
+    "key": "38fa0a6f953c"
+   }
+  ]
+ },
+ {
+  "box": "01331531#93",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……武術、やと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……武術、やと？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ワシは最近、闘いぶりに衰えを感じておってな。腕試しに東京を離れて武者修行に出てきておる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシは最近、闘いぶりに衰えを感じておってな。",
+      "literal": "Lately I've been feeling a decline in my fighting.",
+      "official": "Yes, but lately I've felt my technique slipping. My edge has been dulled."
+     },
+     {
+      "line": "腕試しに東京を離れて武者修行に出てきておる。",
+      "literal": "I've left Tokyo on a warrior's training journey to test my skill.",
+      "official": "So I left the lights of Tokyo in order to train."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "じゃが、近頃は飽食の時代などと言って、皆贅沢の限りを尽くしておるせいか、何かに飢えている男がおらんのじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃが、近頃は飽食の時代などと言って、",
+      "literal": "But lately, people go on about this being an age of plenty,",
+      "official": "Yet even here, I find this age of excess, gluttons and fools gorging on carnal pleasures."
+     },
+     {
+      "line": "皆贅沢の限りを尽くしておるせいか、"
+     },
+     {
+      "line": "何かに飢えている男がおらんのじゃ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:125",
+    "word": "衰え",
+    "reading": "おとろえ",
+    "line": "ワシは最近、闘いぶりに衰えを感じておってな。",
+    "target": "衰え",
+    "untaught": [
+     "武者修行",
+     "腕試し",
+     "近頃",
+     "飽食"
+    ],
+    "taught_in": {
+     "武者修行": 1,
+     "腕試し": 76,
+     "近頃": 106,
+     "飽食": 107
+    },
+    "key": "0181c98f46f4"
+   },
+   {
+    "id": "17:200",
+    "word": "腕試し",
+    "reading": "うでだめし",
+    "line": "腕試しに東京を離れて武者修行に出てきておる。",
+    "target": "腕試し",
+    "untaught": [
+     "近頃",
+     "飽食"
+    ],
+    "taught_in": {
+     "近頃": 30,
+     "飽食": 31
+    },
+    "key": "5a62336538d6"
+   }
+  ]
+ },
+ {
+  "box": "01331531#99",
+  "context": [
+   {
+    "pos": -1,
+    "text": "チッ。なんや、ウチの客とちゃうんか。なら、大事に扱う必要もないな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ。なんや、ウチの客とちゃうんか。"
+     },
+     {
+      "line": "なら、大事に扱う必要もないな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "で？　その武者修行しとるオッサンが俺に何の用や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で？　その武者修行しとるオッサンが",
+      "literal": "So? What does an old guy out on a warrior's training journey",
+      "official": "Besides, what's a washed up martial artist want with me?"
+     },
+     {
+      "line": "俺に何の用や？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "お主のその何かに飢えた様子……最近試合って来た者とは格別じゃ！……ワシと手合せせぬか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お主のその何かに飢えた様子……"
+     },
+     {
+      "line": "最近試合って来た者とは格別じゃ！",
+      "literal": "It's something else entirely compared to the men I've fought lately!",
+      "official": "It is far beyond the men I've fought in recent years."
+     },
+     {
+      "line": "……ワシと手合せせぬか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:126",
+    "word": "武者修行",
+    "reading": "むしゃしゅぎょう",
+    "line": "で？　その武者修行しとるオッサンが",
+    "target": "武者修行",
+    "untaught": [
+     "格別",
+     "試合っ"
+    ],
+    "taught_in": {
+     "格別": 111,
+     "試合っ": 110
+    },
+    "key": "87d1a8b6b6fd"
+   }
+  ]
+ },
+ {
+  "box": "01331531#102",
+  "context": [
+   {
+    "pos": -1,
+    "text": "手合せ……　アンタとケンカせい、ちゅうことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "手合せ……　アンタとケンカせい、ちゅうことか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いかにも！　お主にはまだ強さが眠っておる。その才覚、眠らせたままにしておくのは惜しい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いかにも！　お主にはまだ強さが眠っておる。"
+     },
+     {
+      "line": "その才覚、眠らせたままにしておくのは惜しい！",
+      "literal": "It'd be a waste to leave that talent of yours sleeping!",
+      "official": "A deeper strength sleeps within you. I refuse to let it lie dormant and unused any longer!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……アホくさ。一文の得にもならん話すんなや。俺は今忙しいんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……アホくさ。一文の得にもならん話すんなや。",
+      "literal": "...What a joke. Don't talk to me about stuff that won't earn a single yen.",
+      "official": null
+     },
+     {
+      "line": "俺は今忙しいんや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:127",
+    "word": "才覚",
+    "reading": "さいかく",
+    "line": "その才覚、眠らせたままにしておくのは惜しい！",
+    "target": "才覚",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0ac7061fce80"
+   }
+  ]
+ },
+ {
+  "box": "01331531#104",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……アホくさ。一文の得にもならん話すんなや。俺は今忙しいんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……アホくさ。一文の得にもならん話すんなや。",
+      "literal": "...What a joke. Don't talk to me about stuff that won't earn a single yen.",
+      "official": null
+     },
+     {
+      "line": "俺は今忙しいんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "商売人の皮を被っても無駄じゃ。ワシにはわかる。そんな真っ当な生業をしていても、お主の中におる“鬼”は全く満足しておるまい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "商売人の皮を被っても無駄じゃ。"
+     },
+     {
+      "line": "ワシにはわかる。そんな真っ当な生業をしていても、",
+      "literal": "I can tell. Even if you make an honest living like that,",
+      "official": "Whatever honest life you make a show of living,"
+     },
+     {
+      "line": "お主の中におる“鬼”は全く満足しておるまい。",
+      "literal": "the \"demon\" inside you can't be satisfied in the least.",
+      "official": "I can see the demon gnawing at you inside."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "その“鬼”を満足させる方法はただひとつ。それは強者と闘い、内に秘めた闘争本能を解き放たせることじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その“鬼”を満足させる方法はただひとつ。"
+     },
+     {
+      "line": "それは強者と闘い、内に秘めた闘争本能を",
+      "literal": "That means fighting the strong and letting the fighting instinct hidden inside you...",
+      "official": "Face the strong in combat and set loose those fighting instincts struggling to burst free."
+     },
+     {
+      "line": "解き放たせることじゃ。",
+      "literal": "...is to let it break loose.",
+      "official": "Face the strong in combat and set loose those fighting instincts struggling to burst free."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1301",
+    "word": "皮",
+    "reading": "かわ",
+    "line": "商売人の皮を被っても無駄じゃ。",
+    "target": "皮",
+    "untaught": [
+     "強者",
+     "本能",
+     "生業",
+     "秘め",
+     "解き放た",
+     "闘争",
+     "鬼"
+    ],
+    "taught_in": {
+     "強者": 4,
+     "本能": 111,
+     "生業": null,
+     "秘め": 110,
+     "解き放た": 3,
+     "闘争": null,
+     "鬼": 2
+    },
+    "key": "95cc247404ca"
+   },
+   {
+    "id": "17:128",
+    "word": "生業",
+    "reading": "なりわい",
+    "line": "ワシにはわかる。そんな真っ当な生業をしていても、",
+    "target": "生業",
+    "untaught": [
+     "強者",
+     "本能",
+     "秘め",
+     "解き放た",
+     "闘争",
+     "鬼"
+    ],
+    "taught_in": {
+     "強者": 3,
+     "本能": 110,
+     "秘め": 109,
+     "解き放た": 2,
+     "闘争": null,
+     "鬼": 1
+    },
+    "key": "d7fa01b1a4ad"
+   },
+   {
+    "id": "17:129",
+    "word": "鬼",
+    "reading": "おに",
+    "line": "お主の中におる“鬼”は全く満足しておるまい。",
+    "target": "鬼",
+    "untaught": [
+     "強者",
+     "本能",
+     "生業",
+     "秘め",
+     "解き放た",
+     "闘争"
+    ],
+    "taught_in": {
+     "強者": 2,
+     "本能": 109,
+     "生業": null,
+     "秘め": 108,
+     "解き放た": 1,
+     "闘争": null
+    },
+    "key": "4e97b8ccb4d2"
+   }
+  ]
+ },
+ {
+  "box": "01331531#105",
+  "context": [
+   {
+    "pos": -1,
+    "text": "商売人の皮を被っても無駄じゃ。ワシにはわかる。そんな真っ当な生業をしていても、お主の中におる“鬼”は全く満足しておるまい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "商売人の皮を被っても無駄じゃ。"
+     },
+     {
+      "line": "ワシにはわかる。そんな真っ当な生業をしていても、",
+      "literal": "I can tell. Even if you make an honest living like that,",
+      "official": "Whatever honest life you make a show of living,"
+     },
+     {
+      "line": "お主の中におる“鬼”は全く満足しておるまい。",
+      "literal": "the \"demon\" inside you can't be satisfied in the least.",
+      "official": "I can see the demon gnawing at you inside."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その“鬼”を満足させる方法はただひとつ。それは強者と闘い、内に秘めた闘争本能を解き放たせることじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その“鬼”を満足させる方法はただひとつ。"
+     },
+     {
+      "line": "それは強者と闘い、内に秘めた闘争本能を",
+      "literal": "That means fighting the strong and letting the fighting instinct hidden inside you...",
+      "official": "Face the strong in combat and set loose those fighting instincts struggling to burst free."
+     },
+     {
+      "line": "解き放たせることじゃ。",
+      "literal": "...is to let it break loose.",
+      "official": "Face the strong in combat and set loose those fighting instincts struggling to burst free."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……で？アンタがその強者って言いたいんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で？"
+     },
+     {
+      "line": "アンタがその強者って言いたいんか？",
+      "literal": "You sayin' you're that strong guy?",
+      "official": "And you're tellin' me you're that strong guy?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:130",
+    "word": "解き放つ",
+    "reading": "ときはなつ",
+    "line": "解き放たせることじゃ。",
+    "target": "解き放たせる",
+    "untaught": [
+     "強者",
+     "本能",
+     "生業",
+     "秘め",
+     "闘争"
+    ],
+    "taught_in": {
+     "強者": 1,
+     "本能": 108,
+     "生業": null,
+     "秘め": 107,
+     "闘争": null
+    },
+    "key": "7ca15c93ea45"
+   },
+   {
+    "id": "17:241",
+    "word": "秘める",
+    "reading": "ひめる",
+    "line": "それは強者と闘い、内に秘めた闘争本能を",
+    "target": "秘めた",
+    "untaught": [
+     "生業"
+    ],
+    "taught_in": {
+     "生業": null
+    },
+    "key": "afd10cbab8b3"
+   },
+   {
+    "id": "17:242",
+    "word": "本能",
+    "reading": "ほんのう",
+    "line": "それは強者と闘い、内に秘めた闘争本能を",
+    "target": "本能",
+    "untaught": [
+     "生業"
+    ],
+    "taught_in": {
+     "生業": null
+    },
+    "key": "37ebd77ebf52"
+   }
+  ]
+ },
+ {
+  "box": "01331531#106",
+  "context": [
+   {
+    "pos": -1,
+    "text": "その“鬼”を満足させる方法はただひとつ。それは強者と闘い、内に秘めた闘争本能を解き放たせることじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その“鬼”を満足させる方法はただひとつ。"
+     },
+     {
+      "line": "それは強者と闘い、内に秘めた闘争本能を",
+      "literal": "That means fighting the strong and letting the fighting instinct hidden inside you...",
+      "official": "Face the strong in combat and set loose those fighting instincts struggling to burst free."
+     },
+     {
+      "line": "解き放たせることじゃ。",
+      "literal": "...is to let it break loose.",
+      "official": "Face the strong in combat and set loose those fighting instincts struggling to burst free."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……で？アンタがその強者って言いたいんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で？"
+     },
+     {
+      "line": "アンタがその強者って言いたいんか？",
+      "literal": "You sayin' you're that strong guy?",
+      "official": "And you're tellin' me you're that strong guy?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フフフ、そういうことじゃ。これで拳を交わす理由はわかったな？それでは喧嘩を押し売りさせてもらうぞ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフフ、そういうことじゃ。"
+     },
+     {
+      "line": "これで拳を交わす理由はわかったな？",
+      "literal": "Now do you understand why we have to trade blows?",
+      "official": "Now do you see a reason to face me?"
+     },
+     {
+      "line": "それでは喧嘩を押し売りさせてもらうぞ！",
+      "literal": "Then I'll force this fight on you whether you like it or not!",
+      "official": "Not that it will stay my hand either way."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:131",
+    "word": "強者",
+    "reading": "きょうしゃ",
+    "line": "アンタがその強者って言いたいんか？",
+    "target": "強者",
+    "untaught": [
+     "押し売り",
+     "本能",
+     "秘め",
+     "闘争"
+    ],
+    "taught_in": {
+     "押し売り": 1,
+     "本能": 107,
+     "秘め": 106,
+     "闘争": null
+    },
+    "key": "76c4711fcfcc"
+   }
+  ]
+ },
+ {
+  "box": "01331531#108",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フフフ、そういうことじゃ。これで拳を交わす理由はわかったな？それでは喧嘩を押し売りさせてもらうぞ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフフ、そういうことじゃ。"
+     },
+     {
+      "line": "これで拳を交わす理由はわかったな？",
+      "literal": "Now do you understand why we have to trade blows?",
+      "official": "Now do you see a reason to face me?"
+     },
+     {
+      "line": "それでは喧嘩を押し売りさせてもらうぞ！",
+      "literal": "Then I'll force this fight on you whether you like it or not!",
+      "official": "Not that it will stay my hand either way."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "話の通じんオッサンやな……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "話の通じんオッサンやな……",
+      "literal": "You just can't get through to this old guy...",
+      "official": "There's no talkin' sense to you, is there?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……まぁええ。こっちも暴れたい気分だったとこや。……場所変えさせてもらうで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まぁええ。"
+     },
+     {
+      "line": "こっちも暴れたい気分だったとこや。"
+     },
+     {
+      "line": "……場所変えさせてもらうで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:133",
+    "word": "通じる",
+    "reading": "つうじる",
+    "line": "話の通じんオッサンやな……",
+    "target": "通じん",
+    "untaught": [
+     "こや",
+     "まぁ"
+    ],
+    "taught_in": {
+     "こや": null,
+     "まぁ": null
+    },
+    "key": "4ab8b481932c"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#5",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……それで？　ただの武具屋とちゃういうてたが、それは一体どういう意味や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……それで？　ただの武具屋とちゃういうてたが、"
+     },
+     {
+      "line": "それは一体どういう意味や？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "この店で主に取り扱っているのは、私自らが魂を込めて錬成した武器の数々。いわば、オーダーメイドの武器なのです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "この店で主に取り扱っているのは、",
+      "literal": "What this shop mainly deals in is",
+      "official": "Most of the products we sell here are meticulously hand-forged by me."
+     },
+     {
+      "line": "私自らが魂を込めて錬成した武器の数々。",
+      "literal": "A whole array of weapons that I forged myself, pouring my soul into each one.",
+      "official": "Most of the products we sell here are meticulously hand-forged by me."
+     },
+     {
+      "line": "いわば、オーダーメイドの武器なのです。",
+      "literal": "They're made-to-order weapons, so to speak.",
+      "official": "Bespoke arms, you might call them."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほど……　アンタは武器商人やのうて、武器職人やったっちゅうわけか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど……　アンタは武器商人やのうて、",
+      "literal": "I see... So you're not an arms dealer, but",
+      "official": "Made-to-order, huh? So you ain't an arms trader, you're a smith, is what you're sayin'."
+     },
+     {
+      "line": "武器職人やったっちゅうわけか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:135",
+    "word": "オーダーメイド",
+    "reading": "オーダーメイド",
+    "line": "いわば、オーダーメイドの武器なのです。",
+    "target": "オーダーメイド",
+    "untaught": [
+     "主",
+     "取り扱っ",
+     "数々",
+     "武器商人",
+     "込め",
+     "錬成",
+     "魂"
+    ],
+    "taught_in": {
+     "主": null,
+     "取り扱っ": 9,
+     "数々": 108,
+     "武器商人": 1,
+     "込め": null,
+     "錬成": 107,
+     "魂": 106
+    },
+    "key": "365e50d4d951"
+   },
+   {
+    "id": "17:201",
+    "word": "主",
+    "reading": "おも",
+    "line": "この店で主に取り扱っているのは、",
+    "target": "主",
+    "untaught": [
+     "数々",
+     "込め",
+     "錬成",
+     "魂"
+    ],
+    "taught_in": {
+     "数々": 42,
+     "込め": null,
+     "錬成": 41,
+     "魂": 40
+    },
+    "key": "5c337fb8e5af"
+   },
+   {
+    "id": "17:245",
+    "word": "魂",
+    "reading": "たましい",
+    "line": "私自らが魂を込めて錬成した武器の数々。",
+    "target": "魂",
+    "untaught": [
+     "主"
+    ],
+    "taught_in": {
+     "主": null
+    },
+    "key": "ccc5db118fcb"
+   },
+   {
+    "id": "17:246",
+    "word": "錬成",
+    "reading": "れんせい",
+    "line": "私自らが魂を込めて錬成した武器の数々。",
+    "target": "錬成",
+    "untaught": [
+     "主"
+    ],
+    "taught_in": {
+     "主": null
+    },
+    "key": "d439ed2942d1"
+   },
+   {
+    "id": "17:247",
+    "word": "数々",
+    "reading": "かずかず",
+    "line": "私自らが魂を込めて錬成した武器の数々。",
+    "target": "数々",
+    "untaught": [
+     "主"
+    ],
+    "taught_in": {
+     "主": null
+    },
+    "key": "1b9aefd6ed13"
+   }
+  ]
+ }
+]

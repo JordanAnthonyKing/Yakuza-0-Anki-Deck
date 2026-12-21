@@ -1,0 +1,1833 @@
+[
+ {
+  "box": "01331576#58",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あんなクソ強ぇ女、暴れないうちに皆でシメるのがコッチの為ってもんよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あんなクソ強ぇ女、暴れないうちに皆でシメるのが"
+     },
+     {
+      "line": "コッチの為ってもんよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "強かろうが弱かろうが女を殴るなんざ論外だ。しかも数に頼らねぇと何もできねぇようなダセェヤツは、男の風上にも置けねぇな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "強かろうが弱かろうが女を殴るなんざ論外だ。",
+      "literal": "Strong or weak, hitting a woman is out of the question.",
+      "official": "I don't care how tough she is, you don't hit a woman."
+     },
+     {
+      "line": "しかも数に頼らねぇと何もできねぇような"
+     },
+     {
+      "line": "ダセェヤツは、男の風上にも置けねぇな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ンだとコラ!?偉そうに説教垂れやがって！おい！　まずはコイツからシメてやろうぜ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ンだとコラ!?"
+     },
+     {
+      "line": "偉そうに説教垂れやがって！"
+     },
+     {
+      "line": "おい！　まずはコイツからシメてやろうぜ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:171",
+    "word": "論外",
+    "reading": "ろんがい",
+    "line": "強かろうが弱かろうが女を殴るなんざ論外だ。",
+    "target": "論外",
+    "untaught": [
+     "しかも"
+    ],
+    "taught_in": {
+     "しかも": null
+    },
+    "key": "7914e3ff5c23"
+   }
+  ]
+ },
+ {
+  "box": "01331576#60",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ンだとコラ!?偉そうに説教垂れやがって！おい！　まずはコイツからシメてやろうぜ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ンだとコラ!?"
+     },
+     {
+      "line": "偉そうに説教垂れやがって！"
+     },
+     {
+      "line": "おい！　まずはコイツからシメてやろうぜ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "やかましい！サッサと払いな！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やかましい！",
+      "literal": "Shut up!",
+      "official": "Shut your hole, fatass, and open your wallet!"
+     },
+     {
+      "line": "サッサと払いな！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんだ……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（なんだ……？）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:172",
+    "word": "やかましい",
+    "reading": "やかましい",
+    "line": "やかましい！",
+    "target": "やかましい",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d50dff6d15d7"
+   }
+  ]
+ },
+ {
+  "box": "01331576#64",
+  "context": [
+   {
+    "pos": -1,
+    "text": "嘘を言うんじゃないよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "嘘を言うんじゃないよ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アタシはね、ゆうべオマエがソープから出てきた所からずっと張ってたんだよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アタシはね、ゆうべオマエがソープから",
+      "literal": "Listen, last night I [saw] you [coming out] of a soapland",
+      "official": "I watched your sorry ass come out of that soapland last night!"
+     },
+     {
+      "line": "出てきた所からずっと張ってたんだよ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "えっ……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "えっ……!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:173",
+    "word": "ソープ",
+    "reading": "ソープ",
+    "line": "アタシはね、ゆうべオマエがソープから",
+    "target": "ソープ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "07ca39e55131"
+   }
+  ]
+ },
+ {
+  "box": "01331576#66",
+  "context": [
+   {
+    "pos": -1,
+    "text": "えっ……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "えっ……!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その後、大勢引き連れて行きつけのクラブをハシゴして飲み明かしたみたいだね？カネが無い割には大層なご身分じゃないか？　え？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その後、大勢引き連れて行きつけのクラブを"
+     },
+     {
+      "line": "ハシゴして飲み明かしたみたいだね？"
+     },
+     {
+      "line": "カネが無い割には大層なご身分じゃないか？　え？",
+      "literal": "Pretty high and mighty for someone with no money, aren't you? Huh?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……見てたのかよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……見てたのかよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1296",
+    "word": "身分",
+    "reading": "みぶん",
+    "line": "カネが無い割には大層なご身分じゃないか？　え？",
+    "target": "身分",
+    "untaught": [],
+    "taught_in": {},
+    "key": "86ff5b583372"
+   }
+  ]
+ },
+ {
+  "box": "01331576#68",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……見てたのかよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……見てたのかよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "当たり前さ！　オマエのおかげでどれだけの街金が泣きを見ているか知ってるのかい？今日こそはギタギタにしてやるよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "当たり前さ！　オマエのおかげでどれだけの街金が",
+      "literal": "Of course I was! Do you know how many loan sharks, thanks to you,",
+      "official": "You're goddamn right! You know how many different lenders you've dicked over, porkchop?"
+     },
+     {
+      "line": "泣きを見ているか知ってるのかい？",
+      "literal": "have ended up in tears?",
+      "official": "You know how many different lenders you've dicked over, porkchop?"
+     },
+     {
+      "line": "今日こそはギタギタにしてやるよ！",
+      "literal": "Today I'm finally gonna beat you to a pulp!",
+      "official": "It's collection day, and your ass is getting beat!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "女の借金取りとは、珍しいな。……しかし随分と荒くれた女だな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（女の借金取りとは、珍しいな。"
+     },
+     {
+      "line": "……しかし随分と荒くれた女だな ）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:174",
+    "word": "街金",
+    "reading": "まちきん",
+    "line": "当たり前さ！　オマエのおかげでどれだけの街金が",
+    "target": "街金",
+    "untaught": [
+     "しかし",
+     "ギタギタ",
+     "借金取り",
+     "泣きを見"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "ギタギタ": 2,
+     "借金取り": null,
+     "泣きを見": 1
+    },
+    "key": "cc96f5053640"
+   },
+   {
+    "id": "17:175",
+    "word": "泣きを見る",
+    "reading": "なきをみる",
+    "line": "泣きを見ているか知ってるのかい？",
+    "target": "泣きを見ている",
+    "untaught": [
+     "しかし",
+     "ギタギタ",
+     "借金取り"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "ギタギタ": 1,
+     "借金取り": null
+    },
+    "key": "3d6b5ff4d695"
+   },
+   {
+    "id": "17:176",
+    "word": "ギタギタ",
+    "reading": "ギタギタ",
+    "line": "今日こそはギタギタにしてやるよ！",
+    "target": "ギタギタ",
+    "untaught": [
+     "しかし",
+     "借金取り"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "借金取り": null
+    },
+    "key": "dbd90390d574"
+   }
+  ]
+ },
+ {
+  "box": "01331576#72",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……バッカス。あの女を知っているのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……バッカス。"
+     },
+     {
+      "line": "あの女を知っているのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "イエス！カノジョこそ、ハマで伝説の借金取り、タツ姐（ネエ）ですヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "イエス！"
+     },
+     {
+      "line": "カノジョこそ、ハマで伝説の借金取り、",
+      "literal": "She's none other than Yokohama's legendary debt collector,",
+      "official": "That there's Miss Tatsu the debt collector. She's a legend in Yokohama!"
+     },
+     {
+      "line": "タツ姐（ネエ）ですヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "借金取りの……　タツ姐？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "借金取りの……　タツ姐？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:177",
+    "word": "ハマ",
+    "reading": "はま",
+    "line": "カノジョこそ、ハマで伝説の借金取り、",
+    "target": "ハマ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d222bb8a1c02"
+   }
+  ]
+ },
+ {
+  "box": "01331576#74",
+  "context": [
+   {
+    "pos": -1,
+    "text": "借金取りの……　タツ姐？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "借金取りの……　タツ姐？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ソノ辺の借金取りでは取れないような、どんな困難な相手でも取り立てを成し遂げるレディだネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ソノ辺の借金取りでは取れないような、"
+     },
+     {
+      "line": "どんな困難な相手でも"
+     },
+     {
+      "line": "取り立てを成し遂げるレディだネ。",
+      "literal": "a lady who always pulls off the collection.",
+      "official": "and she always, ALWAYS gets the cash."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そのスタイルは強引で横暴で大胆ネ。相手を追い詰める執念深さも兼ね備えてるヨ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのスタイルは強引で横暴で大胆ネ。",
+      "literal": "Her style is pushy, high-handed, and bold.",
+      "official": "Her style's bold, blunt, and brutal."
+     },
+     {
+      "line": "相手を追い詰める執念深さも兼ね備えてるヨ。",
+      "literal": "She's also got the relentless tenacity to run her target into a corner.",
+      "official": "Add that to a bulldog's own tenacity and you get one mean bite, my boy."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:178",
+    "word": "成し遂げる",
+    "reading": "なしとげる",
+    "line": "取り立てを成し遂げるレディだネ。",
+    "target": "成し遂げる",
+    "untaught": [
+     "借金取り",
+     "兼ね備え",
+     "執念",
+     "強引",
+     "横暴"
+    ],
+    "taught_in": {
+     "借金取り": null,
+     "兼ね備え": 80,
+     "執念": 79,
+     "強引": 77,
+     "横暴": 78
+    },
+    "key": "2c3e7429471b"
+   }
+  ]
+ },
+ {
+  "box": "01331576#79",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やっぱりそういう事か……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やっぱりそういう事か……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オー！　ボーイ！　ルック！これからタツ姐の本当にスゴイ所が見れますヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オー！　ボーイ！　ルック！",
+      "literal": "Oh! Boy! Look!",
+      "official": "Hey! Look there, boy!"
+     },
+     {
+      "line": "これからタツ姐の本当にスゴイ所が見れますヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "へっ……　取り立てられるもんなら、取り立ててみろってんだ……！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "へっ……　取り立てられるもんなら、"
+     },
+     {
+      "line": "取り立ててみろってんだ……！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:179",
+    "word": "ルック",
+    "reading": "ルック",
+    "line": "オー！　ボーイ！　ルック！",
+    "target": "ルック",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7487f4d5f27c"
+   }
+  ]
+ },
+ {
+  "box": "01331583#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんやお前……　さっき巌橋でブレイクダンスっちゅうので対決しとったヤツやないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやお前……　さっき巌橋でブレイクダンス"
+     },
+     {
+      "line": "っちゅうので対決しとったヤツやないか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……どエラい感動した！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……どエラい感動した！",
+      "literal": "...I was seriously blown away!",
+      "official": "BOOM, son, I FELT that!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "はぁっ!?　なんや急に!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁっ!?　なんや急に!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:181",
+    "word": "感動",
+    "reading": "かんどう",
+    "line": "……どエラい感動した！",
+    "target": "感動",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3d5205a165f2"
+   }
+  ]
+ },
+ {
+  "box": "01331583#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "チーム？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チーム？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "せや、チーム「Ａ－ＲｅＳｉ（アレシ）」！アンタが加わってくれれば、蒼天堀でも１番のチームになれる！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せや、チーム「Ａ－ＲｅＳｉ（アレシ）」！",
+      "literal": "That's right, team \"A-ReShi\"!",
+      "official": "Yeah, A-ReShi Crew!"
+     },
+     {
+      "line": "アンタが加わってくれれば、",
+      "literal": "If you joined us,",
+      "official": "If you joined up, we'd be kings of Sotenbori, no question!"
+     },
+     {
+      "line": "蒼天堀でも１番のチームになれる！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、ちなみにアレシっちゅうのはチーム名であると同時に、オレのダンス名でもあるんや。よろしくな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ちなみにアレシっちゅうのは",
+      "literal": "Oh, and by the way, \"Areshi\" is",
+      "official": "A-ReShi's the crew's name, and Areshi's my name."
+     },
+     {
+      "line": "チーム名であると同時に、"
+     },
+     {
+      "line": "オレのダンス名でもあるんや。よろしくな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:182",
+    "word": "Ａ",
+    "reading": "エー",
+    "line": "せや、チーム「Ａ－ＲｅＳｉ（アレシ）」！",
+    "target": "Ａ",
+    "untaught": [
+     "ちなみ",
+     "加わっ"
+    ],
+    "taught_in": {
+     "ちなみ": 2,
+     "加わっ": 1
+    },
+    "key": "1fa03f7976a2"
+   },
+   {
+    "id": "17:183",
+    "word": "加わる",
+    "reading": "くわわる",
+    "line": "アンタが加わってくれれば、",
+    "target": "加わってくれれば",
+    "untaught": [
+     "ちなみ"
+    ],
+    "taught_in": {
+     "ちなみ": 1
+    },
+    "key": "590ec0416cac"
+   }
+  ]
+ },
+ {
+  "box": "01331583#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せや、チーム「Ａ－ＲｅＳｉ（アレシ）」！アンタが加わってくれれば、蒼天堀でも１番のチームになれる！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せや、チーム「Ａ－ＲｅＳｉ（アレシ）」！",
+      "literal": "That's right, team \"A-ReShi\"!",
+      "official": "Yeah, A-ReShi Crew!"
+     },
+     {
+      "line": "アンタが加わってくれれば、",
+      "literal": "If you joined us,",
+      "official": "If you joined up, we'd be kings of Sotenbori, no question!"
+     },
+     {
+      "line": "蒼天堀でも１番のチームになれる！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ、ちなみにアレシっちゅうのはチーム名であると同時に、オレのダンス名でもあるんや。よろしくな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、ちなみにアレシっちゅうのは",
+      "literal": "Oh, and by the way, \"Areshi\" is",
+      "official": "A-ReShi's the crew's name, and Areshi's my name."
+     },
+     {
+      "line": "チーム名であると同時に、"
+     },
+     {
+      "line": "オレのダンス名でもあるんや。よろしくな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アホか。なんで俺がお前らの遊びに付き合わなアカンのや。他あたれや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アホか。なんで俺がお前らの遊びに"
+     },
+     {
+      "line": "付き合わなアカンのや。他あたれや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:184",
+    "word": "ちなみ",
+    "reading": "ちなみ",
+    "line": "あ、ちなみにアレシっちゅうのは",
+    "target": "ちなみ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7599e4f4606f"
+   }
+  ]
+ },
+ {
+  "box": "01331583#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……まぁ、ありえん話やないか。俺の店の客にも芸能関係者は仰山おるからな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まぁ、ありえん話やないか。"
+     },
+     {
+      "line": "俺の店の客にも芸能関係者は仰山おるからな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オレはそういう芸能関係者の目に留まるために、この街で誰よりも目立ちたいんや。そしたら、テレビデビューも夢やない思うとる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オレはそういう芸能関係者の目に留まるために、"
+     },
+     {
+      "line": "この街で誰よりも目立ちたいんや。"
+     },
+     {
+      "line": "そしたら、テレビデビューも夢やない思うとる。",
+      "literal": "Then I reckon a TV debut isn't just a dream.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほぉ、なるほどな。……で、それが俺と何の関係があるんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほぉ、なるほどな。"
+     },
+     {
+      "line": "……で、それが俺と何の関係があるんや？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1297",
+    "word": "デビュー",
+    "reading": "デビュー",
+    "line": "そしたら、テレビデビューも夢やない思うとる。",
+    "target": "デビュー",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "8d98099beb8a"
+   }
+  ]
+ },
+ {
+  "box": "01331583#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ほぉ、なるほどな。……で、それが俺と何の関係があるんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほぉ、なるほどな。"
+     },
+     {
+      "line": "……で、それが俺と何の関係があるんや？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アンタのバトル見て閃いたんや。あれをもっとダンサブルに仕上げれば、他の奴らの何倍も目立てる、てな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタのバトル見て閃いたんや。",
+      "literal": "It hit me while I was watching you battle.",
+      "official": "It hit me while I was watchin' you battle, dog!"
+     },
+     {
+      "line": "あれをもっとダンサブルに仕上げれば、",
+      "literal": "If we polish that up to be more danceable,",
+      "official": "We take your ill moves and pump up the volume a bit"
+     },
+     {
+      "line": "他の奴らの何倍も目立てる、てな。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それに、俺はもっとゴッツい技も思いついとる。それをアンタがマスターしたら、もっとゴッツいダンスができるはずや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに、俺はもっとゴッツい技も思いついとる。"
+     },
+     {
+      "line": "それをアンタがマスターしたら、",
+      "literal": "Once you master those,",
+      "official": "You get those under yer belt, you'll be unstoppable, son!"
+     },
+     {
+      "line": "もっとゴッツいダンスができるはずや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:185",
+    "word": "閃く",
+    "reading": "ひらめく",
+    "line": "アンタのバトル見て閃いたんや。",
+    "target": "閃いた",
+    "untaught": [
+     "ダンサブル",
+     "仕上げれ"
+    ],
+    "taught_in": {
+     "ダンサブル": 73,
+     "仕上げれ": 74
+    },
+    "key": "d170a32e84a2"
+   },
+   {
+    "id": "17:264",
+    "word": "ダンサブル",
+    "reading": "ダンサブル",
+    "line": "あれをもっとダンサブルに仕上げれば、",
+    "target": "ダンサブル",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3f519aba8e88"
+   },
+   {
+    "id": "17:265",
+    "word": "仕上げる",
+    "reading": "しあげる",
+    "line": "あれをもっとダンサブルに仕上げれば、",
+    "target": "仕上げれば",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2cb1c605ebeb"
+   }
+  ]
+ },
+ {
+  "box": "01331583#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アンタのバトル見て閃いたんや。あれをもっとダンサブルに仕上げれば、他の奴らの何倍も目立てる、てな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アンタのバトル見て閃いたんや。",
+      "literal": "It hit me while I was watching you battle.",
+      "official": "It hit me while I was watchin' you battle, dog!"
+     },
+     {
+      "line": "あれをもっとダンサブルに仕上げれば、",
+      "literal": "If we polish that up to be more danceable,",
+      "official": "We take your ill moves and pump up the volume a bit"
+     },
+     {
+      "line": "他の奴らの何倍も目立てる、てな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それに、俺はもっとゴッツい技も思いついとる。それをアンタがマスターしたら、もっとゴッツいダンスができるはずや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それに、俺はもっとゴッツい技も思いついとる。"
+     },
+     {
+      "line": "それをアンタがマスターしたら、",
+      "literal": "Once you master those,",
+      "official": "You get those under yer belt, you'll be unstoppable, son!"
+     },
+     {
+      "line": "もっとゴッツいダンスができるはずや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ふ～む……　まぁ、ダンスをやる気はせぇへんが、さっきのあの闘い方は、俺も気にはなっとる……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ふ～む……　まぁ、ダンスをやる気はせぇへんが、"
+     },
+     {
+      "line": "さっきのあの闘い方は、俺も気にはなっとる……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:186",
+    "word": "マスター",
+    "reading": "マスター",
+    "line": "それをアンタがマスターしたら、",
+    "target": "マスター",
+    "untaught": [
+     "まぁ",
+     "ダンサブル",
+     "仕上げれ"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "ダンサブル": 72,
+     "仕上げれ": 73
+    },
+    "key": "e08d1f611616"
+   }
+  ]
+ },
+ {
+  "box": "01331583#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何や？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "先ほどの舞踊を見て何か思いついたんじゃろう？えらく眼差しが真剣じゃったぞ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "先ほどの舞踊を見て何か思いついたんじゃろう？",
+      "literal": "Watching that dance just now gave you an idea, didn't it?",
+      "official": "Watching them dance sparked something inside you, did it not?"
+     },
+     {
+      "line": "えらく眼差しが真剣じゃったぞ？",
+      "literal": "Your gaze was awfully serious, you know?",
+      "official": "The look in your eyes was hungry. Ravenous, even."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "察しがええのう……　まぁ、そうや。ただ、俺に出来るかわからんけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "察しがええのう……　まぁ、そうや。"
+     },
+     {
+      "line": "ただ、俺に出来るかわからんけどな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:187",
+    "word": "舞踊",
+    "reading": "ぶよう",
+    "line": "先ほどの舞踊を見て何か思いついたんじゃろう？",
+    "target": "舞踊",
+    "untaught": [
+     "まぁ",
+     "真剣",
+     "眼差し"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "真剣": 76,
+     "眼差し": 75
+    },
+    "key": "79bc62d92e4b"
+   },
+   {
+    "id": "17:270",
+    "word": "眼差し",
+    "reading": "まなざし",
+    "line": "えらく眼差しが真剣じゃったぞ？",
+    "target": "眼差し",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "c88e435f0e66"
+   },
+   {
+    "id": "17:271",
+    "word": "真剣",
+    "reading": "しんけん",
+    "line": "えらく眼差しが真剣じゃったぞ？",
+    "target": "真剣",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "a761b487b02b"
+   }
+  ]
+ },
+ {
+  "box": "01331583#34",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……俺は今、ちょっと忙しいんや。オッサンが手合わせしたい言うても、結構後になるかもしれへんで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……俺は今、ちょっと忙しいんや。"
+     },
+     {
+      "line": "オッサンが手合わせしたい言うても、"
+     },
+     {
+      "line": "結構後になるかもしれへんで？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ホッホッホ。若い娘とデェトなる行いをすることがか？お主も隅に置けんのぉ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホッホッホ。"
+     },
+     {
+      "line": "若い娘とデェトなる行いをすることがか？",
+      "literal": "Doing this thing called a \"date\" with a young girl?",
+      "official": "Ho ho! Out on one of these \"dates\" with a young lass, are you?"
+     },
+     {
+      "line": "お主も隅に置けんのぉ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ア、アホか！　そんなんちゃうで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ア、アホか！　そんなんちゃうで！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:188",
+    "word": "行い",
+    "reading": "おこない",
+    "line": "若い娘とデェトなる行いをすることがか？",
+    "target": "行い",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d859ea8705b5"
+   }
+  ]
+ },
+ {
+  "box": "01331583#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……騒ぎも収まったみたいやな。ほな、早いとこディスコに行くで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……騒ぎも収まったみたいやな。"
+     },
+     {
+      "line": "ほな、早いとこディスコに行くで。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……しつこいねん！ここは前からオレらのステージって決まっとるんや。さっさと場所空けんかい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……しつこいねん！"
+     },
+     {
+      "line": "ここは前からオレらのステージって決まっとるんや。",
+      "literal": "It's been settled for ages that this place is our stage.",
+      "official": "This is OUR patch, always has been."
+     },
+     {
+      "line": "さっさと場所空けんかい！",
+      "literal": "Hurry up and clear out of here!",
+      "official": "Now clear out my yard, son!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アホか！ここは俺が前から目ェ付けとったんや！先に踊ってたからって偉そうにすんなや！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アホか！"
+     },
+     {
+      "line": "ここは俺が前から目ェ付けとったんや！"
+     },
+     {
+      "line": "先に踊ってたからって偉そうにすんなや！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:189",
+    "word": "ステージ",
+    "reading": "ステージ",
+    "line": "ここは前からオレらのステージって決まっとるんや。",
+    "target": "ステージ",
+    "untaught": [
+     "けんかい"
+    ],
+    "taught_in": {
+     "けんかい": null
+    },
+    "key": "17e64c40934f"
+   }
+  ]
+ },
+ {
+  "box": "01331583#50",
+  "context": [
+   {
+    "pos": -1,
+    "text": "流儀やと……？　連中んこと、何か知ってるんか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "流儀やと……？　連中んこと、何か知ってるんか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あの風体、巷の若者踊りで主流になりつつある「ぶれいくだんす」なる流派の使い手たちじゃ。あ奴らは舞踊で決着をつける習わしと聞いておる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの風体、巷の若者踊りで主流になりつつある",
+      "literal": "Judging by that getup, they're from the style that's becoming mainstream in youth dance on the streets...",
+      "official": "Judging from their attire, they are practitioners of the new \"breaking dance\" the kids are so fascinated with these days."
+     },
+     {
+      "line": "「ぶれいくだんす」なる流派の使い手たちじゃ。",
+      "literal": "They're practitioners of a school known as \"breakdance.\"",
+      "official": "they are practitioners of the new \"breaking dance\" the kids are so fascinated with these days."
+     },
+     {
+      "line": "あ奴らは舞踊で決着をつける習わしと聞いておる。",
+      "literal": "I hear those fellows have a custom of settling matters through dance.",
+      "official": "It is their custom to settle disputes by dancing."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "踊りで決着て……どっかの色気づいた鳥やあるまいし、そんなんでどう勝負するっちゅうねん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "踊りで決着て……"
+     },
+     {
+      "line": "どっかの色気づいた鳥やあるまいし、",
+      "literal": "It's not like they're some birds in heat,",
+      "official": "What are they, some kinda horned-up birds?"
+     },
+     {
+      "line": "そんなんでどう勝負するっちゅうねん？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:191",
+    "word": "習わし",
+    "reading": "ならわし",
+    "line": "あ奴らは舞踊で決着をつける習わしと聞いておる。",
+    "target": "習わし",
+    "untaught": [
+     "だんす",
+     "ぶれ",
+     "主流",
+     "使い手",
+     "巷",
+     "流派",
+     "色気",
+     "若者",
+     "風体"
+    ],
+    "taught_in": {
+     "だんす": 79,
+     "ぶれ": null,
+     "主流": 78,
+     "使い手": 81,
+     "巷": 77,
+     "流派": 80,
+     "色気": 1,
+     "若者": 2,
+     "風体": 76
+    },
+    "key": "22867e6b5b3e"
+   },
+   {
+    "id": "17:274",
+    "word": "風体",
+    "reading": "ふうてい",
+    "line": "あの風体、巷の若者踊りで主流になりつつある",
+    "target": "風体",
+    "untaught": [
+     "だんす",
+     "ぶれ",
+     "使い手",
+     "流派"
+    ],
+    "taught_in": {
+     "だんす": 3,
+     "ぶれ": null,
+     "使い手": 5,
+     "流派": 4
+    },
+    "key": "7b3e2de2ac5e"
+   },
+   {
+    "id": "17:275",
+    "word": "巷",
+    "reading": "ちまた",
+    "line": "あの風体、巷の若者踊りで主流になりつつある",
+    "target": "巷",
+    "untaught": [
+     "だんす",
+     "ぶれ",
+     "使い手",
+     "流派"
+    ],
+    "taught_in": {
+     "だんす": 2,
+     "ぶれ": null,
+     "使い手": 4,
+     "流派": 3
+    },
+    "key": "1334808635c5"
+   },
+   {
+    "id": "17:276",
+    "word": "主流",
+    "reading": "しゅりゅう",
+    "line": "あの風体、巷の若者踊りで主流になりつつある",
+    "target": "主流",
+    "untaught": [
+     "だんす",
+     "ぶれ",
+     "使い手",
+     "流派"
+    ],
+    "taught_in": {
+     "だんす": 1,
+     "ぶれ": null,
+     "使い手": 3,
+     "流派": 2
+    },
+    "key": "035d75ae801c"
+   },
+   {
+    "id": "17:278",
+    "word": "だんす",
+    "reading": "たんす",
+    "line": "「ぶれいくだんす」なる流派の使い手たちじゃ。",
+    "target": "だんす",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9eefe4b41346"
+   },
+   {
+    "id": "17:279",
+    "word": "流派",
+    "reading": "りゅうは",
+    "line": "「ぶれいくだんす」なる流派の使い手たちじゃ。",
+    "target": "流派",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c2a730ddd102"
+   },
+   {
+    "id": "17:280",
+    "word": "使い手",
+    "reading": "つかいて",
+    "line": "「ぶれいくだんす」なる流派の使い手たちじゃ。",
+    "target": "使い手",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d3a736a6090a"
+   }
+  ]
+ },
+ {
+  "box": "01331583#51",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あの風体、巷の若者踊りで主流になりつつある「ぶれいくだんす」なる流派の使い手たちじゃ。あ奴らは舞踊で決着をつける習わしと聞いておる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの風体、巷の若者踊りで主流になりつつある",
+      "literal": "Judging by that getup, they're from the style that's becoming mainstream in youth dance on the streets...",
+      "official": "Judging from their attire, they are practitioners of the new \"breaking dance\" the kids are so fascinated with these days."
+     },
+     {
+      "line": "「ぶれいくだんす」なる流派の使い手たちじゃ。",
+      "literal": "They're practitioners of a school known as \"breakdance.\"",
+      "official": "they are practitioners of the new \"breaking dance\" the kids are so fascinated with these days."
+     },
+     {
+      "line": "あ奴らは舞踊で決着をつける習わしと聞いておる。",
+      "literal": "I hear those fellows have a custom of settling matters through dance.",
+      "official": "It is their custom to settle disputes by dancing."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "踊りで決着て……どっかの色気づいた鳥やあるまいし、そんなんでどう勝負するっちゅうねん？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "踊りで決着て……"
+     },
+     {
+      "line": "どっかの色気づいた鳥やあるまいし、",
+      "literal": "It's not like they're some birds in heat,",
+      "official": "What are they, some kinda horned-up birds?"
+     },
+     {
+      "line": "そんなんでどう勝負するっちゅうねん？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "見ておれば分かるというものじゃ。……ほれ、案の定始まったぞい。奴らの流儀、よく見ておくがよい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "見ておれば分かるというものじゃ。"
+     },
+     {
+      "line": "……ほれ、案の定始まったぞい。"
+     },
+     {
+      "line": "奴らの流儀、よく見ておくがよい。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:192",
+    "word": "色気",
+    "reading": "いろけ",
+    "line": "どっかの色気づいた鳥やあるまいし、",
+    "target": "色気",
+    "untaught": [
+     "だんす",
+     "ぶれ",
+     "主流",
+     "使い手",
+     "巷",
+     "流派",
+     "若者",
+     "風体"
+    ],
+    "taught_in": {
+     "だんす": 78,
+     "ぶれ": null,
+     "主流": 77,
+     "使い手": 80,
+     "巷": 76,
+     "流派": 79,
+     "若者": 1,
+     "風体": 75
+    },
+    "key": "aaccb28eb9e5"
+   }
+  ]
+ },
+ {
+  "box": "013315a1#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "立ち上がる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立ち上がる。",
+      "literal": "Stands up.",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:195",
+    "word": "立ち上がる",
+    "reading": "たちあがる",
+    "line": "立ち上がる。",
+    "target": "立ち上がる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "7c23f1cf4bc3"
+   }
+  ]
+ },
+ {
+  "box": "0133151c#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ジムにでも通えってことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ジムにでも通えってことか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ノーノー、それじゃ遊びにカネ使ってるのと同じヨ。文字通り、自分自身に投資しなきゃダメネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノーノー、それじゃ遊びにカネ使ってるのと同じヨ。"
+     },
+     {
+      "line": "文字通り、自分自身に投資しなきゃダメネ。",
+      "literal": "You've gotta literally invest in yourself.",
+      "official": "I'm talking about investing in yourself. Literally."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "自分自身に投資……　どういうことだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自分自身に投資……　どういうことだ？",
+      "literal": "Invest in myself... What do you mean?",
+      "official": "Literally? What's that even mean?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:196",
+    "word": "文字通り",
+    "reading": "もじどおり",
+    "line": "文字通り、自分自身に投資しなきゃダメネ。",
+    "target": "文字通り",
+    "untaught": [
+     "ジム",
+     "ノーノー"
+    ],
+    "taught_in": {
+     "ジム": null,
+     "ノーノー": null
+    },
+    "key": "4232ff83928d"
+   }
+  ]
+ },
+ {
+  "box": "01331531#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……どういうこっちゃ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……どういうこっちゃ？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まぁ、今はまだ心配なさそうじゃ。とりあえず気が向いたらあの店で武器を買ったり、探索の発注をしてやってくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ、今はまだ心配なさそうじゃ。"
+     },
+     {
+      "line": "とりあえず気が向いたらあの店で武器を買ったり、"
+     },
+     {
+      "line": "探索の発注をしてやってくれ。",
+      "literal": "Place orders for searches with them.",
+      "official": "send them out on a search"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……分かった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……分かった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:197",
+    "word": "発注",
+    "reading": "はっちゅう",
+    "line": "探索の発注をしてやってくれ。",
+    "target": "発注",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "15441845515f"
+   }
+  ]
+ },
+ {
+  "box": "01331583#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……分かった、仕方あらへん。けどな、これで終わりやない。もっと腕磨いて、また勝負しに来るで！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……分かった、仕方あらへん。"
+     },
+     {
+      "line": "けどな、これで終わりやない。"
+     },
+     {
+      "line": "もっと腕磨いて、また勝負しに来るで！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ホッホッホ。あの赤色の舞踊着を着た若者が勝ったようじゃな。踊りによって雌雄を決するのも面白かろう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホッホッホ。"
+     },
+     {
+      "line": "あの赤色の舞踊着を着た若者が勝ったようじゃな。",
+      "literal": "It seems the youngster in the red dance outfit won.",
+      "official": "Ho ho! Seems the boy in the red frock won."
+     },
+     {
+      "line": "踊りによって雌雄を決するのも面白かろう？",
+      "literal": "Settling who's the better man through dance is quite interesting, wouldn't you say?",
+      "official": "An intriguing way of establishing pecking order."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "まぁ……　大道芸としてはおもろかったわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ……　大道芸としてはおもろかったわ。",
+      "literal": "Well... it was entertaining as street performance goes.",
+      "official": "Yeah... Not bad, as street performances go."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:203",
+    "word": "赤色",
+    "reading": "あかいろ",
+    "line": "あの赤色の舞踊着を着た若者が勝ったようじゃな。",
+    "target": "赤色",
+    "untaught": [
+     "まぁ",
+     "大道芸",
+     "雌雄を決する"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "大道芸": 60,
+     "雌雄を決する": 59
+    },
+    "key": "310a9efec009"
+   },
+   {
+    "id": "17:266",
+    "word": "雌雄を決する",
+    "reading": "しゆうをけっする",
+    "line": "踊りによって雌雄を決するのも面白かろう？",
+    "target": "雌雄を決する",
+    "untaught": [
+     "まぁ",
+     "大道芸"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "大道芸": 1
+    },
+    "key": "35930d20c321"
+   }
+  ]
+ },
+ {
+  "box": "003314d0#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もうやり残したことはねえな？あれば今のうちに済ませとけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もうやり残したことはねえな？"
+     },
+     {
+      "line": "あれば今のうちに済ませとけ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これが最終決戦に向かう前の、最後の自由時間となります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これが最終決戦に向かう前の、",
+      "literal": "This is, before heading into the final decisive battle,",
+      "official": "This is your last chance to move about freely before the final battle begins."
+     },
+     {
+      "line": "最後の自由時間となります。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "錦山に話し掛けると選択肢が表示されるので、その際、「真島に切り替える」を選択すると、プレイヤーキャラクターを切り替えられます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦山に話し掛けると選択肢が表示されるので、"
+     },
+     {
+      "line": "その際、「真島に切り替える」を選択すると、"
+     },
+     {
+      "line": "プレイヤーキャラクターを切り替えられます。",
+      "literal": "You can switch the player character.",
+      "official": "Choose \"Switch to Majima\" from that list to change protagonists."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:205",
+    "word": "最終",
+    "reading": "さいしゅう",
+    "line": "これが最終決戦に向かう前の、",
+    "target": "最終",
+    "untaught": [],
+    "taught_in": {},
+    "key": "46d5ac598b21"
+   },
+   {
+    "id": "17:206",
+    "word": "決戦",
+    "reading": "けっせん",
+    "line": "これが最終決戦に向かう前の、",
+    "target": "決戦",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0dd96e0d19f2"
+   }
+  ]
+ },
+ {
+  "box": "013314b4#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何となく俺にはわかる。風間のカシラは……お前がこうやって本物の極道になるのをずっと抑えつづけていた……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何となく俺にはわかる。風間のカシラは……"
+     },
+     {
+      "line": "お前がこうやって本物の極道になるのを"
+     },
+     {
+      "line": "ずっと抑えつづけていた……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "その封印を、解いちまったんだよ。堂島組は……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "その封印を、解いちまったんだよ。堂島組は……",
+      "literal": "We went and broke that seal. The Dojima Family did...",
+      "official": "And we went and broke the seal. The Dojima Family did this."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だがお前の他にもうひとり……そいつも今、本物の極道になろうと必死にもがいている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だがお前の他にもうひとり……"
+     },
+     {
+      "line": "そいつも今、本物の極道になろうと"
+     },
+     {
+      "line": "必死にもがいている。",
+      "literal": "...is struggling desperately.",
+      "official": "There's another guy... fighting to become a real yakuza right now."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:208",
+    "word": "解く",
+    "reading": "とく",
+    "line": "その封印を、解いちまったんだよ。堂島組は……",
+    "target": "解いちまった",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c553f5b204e2"
+   }
+  ]
+ }
+]

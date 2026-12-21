@@ -1,0 +1,2053 @@
+[
+ {
+  "box": "0133142d#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "くそ……それより、立華の居所は本当にわかるのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "くそ……"
+     },
+     {
+      "line": "それより、立華の居所は本当にわかるのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "約束はできんが手は尽くしている。私は、あの子を後継者にとさえ考えていた。……本心から助けてやりたいと思っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "約束はできんが手は尽くしている。",
+      "literal": "I can't make any promises, but I'm doing everything I can.",
+      "official": "I can't promise anything, but we're doing all we can."
+     },
+     {
+      "line": "私は、あの子を後継者にとさえ考えていた。",
+      "literal": "I had even thought of making that boy my successor.",
+      "official": "I'd even considered naming the boy my successor."
+     },
+     {
+      "line": "……本心から助けてやりたいと思っている。",
+      "literal": "...I truly want to help him, from the bottom of my heart.",
+      "official": "I do want to help him. Truly."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ところで……　あなたは知っているかな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ところで……　あなたは知っているかな？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:151",
+    "word": "尽くす",
+    "reading": "つくす",
+    "line": "約束はできんが手は尽くしている。",
+    "target": "尽くしている",
+    "untaught": [
+     "後継者",
+     "本心"
+    ],
+    "taught_in": {
+     "後継者": 59,
+     "本心": 60
+    },
+    "key": "211d679d106c"
+   },
+   {
+    "id": "14:60",
+    "word": "後継者",
+    "reading": "こうけいしゃ",
+    "line": "私は、あの子を後継者にとさえ考えていた。",
+    "target": "後継者",
+    "untaught": [
+     "本心"
+    ],
+    "taught_in": {
+     "本心": 1
+    },
+    "key": "b795ee07372c"
+   },
+   {
+    "id": "14:61",
+    "word": "本心",
+    "reading": "ほんしん",
+    "line": "……本心から助けてやりたいと思っている。",
+    "target": "本心",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c133b126d855"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#58",
+  "context": [
+   {
+    "pos": -1,
+    "text": "探してどうするつもりかは決めていませんでした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "探してどうするつもりかは決めていませんでした。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ただ、私が中国を去った後、そのせいで彼女たちがどんな目に遭ったか、知らずにはいられなかったんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ、私が中国を去った後、",
+      "literal": "But after I left China,",
+      "official": null
+     },
+     {
+      "line": "そのせいで彼女たちがどんな目に遭ったか、"
+     },
+     {
+      "line": "知らずにはいられなかったんです。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でもわかったのは、ひと足違いで妹が神室町から姿を消していたこと。母も祖父もすでに亡くなっていたという事実でした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもわかったのは、ひと足違いで妹が",
+      "literal": "But all I learned was that, by just a step, my sister",
+      "official": "In the end, all I learned was that my sister had vanished from Kamurocho just before I could find her"
+     },
+     {
+      "line": "神室町から姿を消していたこと。母も祖父も"
+     },
+     {
+      "line": "すでに亡くなっていたという事実でした。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:150",
+    "word": "去る",
+    "reading": "さる",
+    "line": "ただ、私が中国を去った後、",
+    "target": "去った",
+    "untaught": [
+     "ひと足違い"
+    ],
+    "taught_in": {
+     "ひと足違い": 77
+    },
+    "key": "82e7d2d38cf0"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "利益が回収できたようですね。このタイミングで、ファイブビリオネアからマネーバトルを挑まれることがあります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "利益が回収できたようですね。"
+     },
+     {
+      "line": "このタイミングで、ファイブビリオネアから"
+     },
+     {
+      "line": "マネーバトルを挑まれることがあります。",
+      "literal": "You may get challenged to a Money Battle.",
+      "official": "This is exactly when you need to keep watch for one of the Five Billionaires picking a Money Battle."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "マネーバトルに負けると店舗を失ってしまうのでマネージャーの配置を忘れずにしておいてください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マネーバトルに負けると店舗を失ってしまうので"
+     },
+     {
+      "line": "マネージャーの配置を忘れずにしておいてください。",
+      "literal": "Please don't forget to assign managers.",
+      "official": "so be sure that you always appoint a manager."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:1",
+    "word": "挑む",
+    "reading": "いどむ",
+    "line": "マネーバトルを挑まれることがあります。",
+    "target": "挑まれる",
+    "untaught": [
+     "マネージャー",
+     "配置"
+    ],
+    "taught_in": {
+     "マネージャー": 93,
+     "配置": 94
+    },
+    "key": "dc5a21bf4d84"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ハハハ。まぁ、桐生さんならすぐに慣れますよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハハハ。まぁ、桐生さんならすぐに慣れますよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "とにかく、物件を増やして、成長させて、人材を増やす。そうすれば占有率は上がって、お金もたくさん儲けられるようになります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とにかく、物件を増やして、成長させて、",
+      "literal": "Anyway, increase your properties, help them grow,",
+      "official": "Basically, you want to expand your holdings, grow those properties,"
+     },
+     {
+      "line": "人材を増やす。そうすれば占有率は上がって、",
+      "literal": "Increase your personnel. Do that, and your occupancy rate goes up, and",
+      "official": "enhance your personnel roster. That will build your share"
+     },
+     {
+      "line": "お金もたくさん儲けられるようになります。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そうやって我々が大きくなっていけば、ファイブビリオネアを倒すことにもつながります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうやって我々が大きくなっていけば、"
+     },
+     {
+      "line": "ファイブビリオネアを倒すことにもつながります。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:2",
+    "word": "成長",
+    "reading": "せいちょう",
+    "line": "とにかく、物件を増やして、成長させて、",
+    "target": "成長",
+    "untaught": [
+     "まぁ",
+     "人材",
+     "占有率"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "人材": 94,
+     "占有率": 95
+    },
+    "key": "a8a6fb7fe7f2"
+   },
+   {
+    "id": "14:99",
+    "word": "人材",
+    "reading": "じんざい",
+    "line": "人材を増やす。そうすれば占有率は上がって、",
+    "target": "人材",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "4fe15b87d69f"
+   },
+   {
+    "id": "14:100",
+    "word": "占有率",
+    "reading": "せんゆうりつ",
+    "line": "人材を増やす。そうすれば占有率は上がって、",
+    "target": "占有率",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "843b62fba152"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ、わかった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、わかった。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ、そうだ。それと、増やした運用資金は好きに使ってもらって構いません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、そうだ。"
+     },
+     {
+      "line": "それと、増やした運用資金は",
+      "literal": "Also, the operating funds you've built up...",
+      "official": "Oh, one other thing. I'm leaving it up to you how to spend any profits and operating capital."
+     },
+     {
+      "line": "好きに使ってもらって構いません。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "こういう仕事をしていると色々な所でお金は必要になります。自身を高めるためにも、有効に使ってください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こういう仕事をしていると"
+     },
+     {
+      "line": "色々な所でお金は必要になります。"
+     },
+     {
+      "line": "自身を高めるためにも、有効に使ってください。",
+      "literal": "Please use them wisely, including to better yourself.",
+      "official": "Invest wisely. That includes investing in yourself."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:3",
+    "word": "運用",
+    "reading": "うんよう",
+    "line": "それと、増やした運用資金は",
+    "target": "運用",
+    "untaught": [
+     "高める"
+    ],
+    "taught_in": {
+     "高める": 1
+    },
+    "key": "00a91a00c0b8"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、そうだ。それと、増やした運用資金は好きに使ってもらって構いません。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、そうだ。"
+     },
+     {
+      "line": "それと、増やした運用資金は",
+      "literal": "Also, the operating funds you've built up...",
+      "official": "Oh, one other thing. I'm leaving it up to you how to spend any profits and operating capital."
+     },
+     {
+      "line": "好きに使ってもらって構いません。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "こういう仕事をしていると色々な所でお金は必要になります。自身を高めるためにも、有効に使ってください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こういう仕事をしていると"
+     },
+     {
+      "line": "色々な所でお金は必要になります。"
+     },
+     {
+      "line": "自身を高めるためにも、有効に使ってください。",
+      "literal": "Please use them wisely, including to better yourself.",
+      "official": "Invest wisely. That includes investing in yourself."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "こんな大金、すぐには使い道が思いつかないが……わかった、ありがたく使わせてもらう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こんな大金、すぐには使い道が思いつかないが……",
+      "literal": "I can't think of anything to use this much money on right away, but...",
+      "official": "I don't see how I'm going to spend this much money anytime soon, but thanks."
+     },
+     {
+      "line": "わかった、ありがたく使わせてもらう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:4",
+    "word": "高める",
+    "reading": "たかめる",
+    "line": "自身を高めるためにも、有効に使ってください。",
+    "target": "高める",
+    "untaught": [
+     "使い道"
+    ],
+    "taught_in": {
+     "使い道": 1
+    },
+    "key": "a6c1da5d3718"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "こういう仕事をしていると色々な所でお金は必要になります。自身を高めるためにも、有効に使ってください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こういう仕事をしていると"
+     },
+     {
+      "line": "色々な所でお金は必要になります。"
+     },
+     {
+      "line": "自身を高めるためにも、有効に使ってください。",
+      "literal": "Please use them wisely, including to better yourself.",
+      "official": "Invest wisely. That includes investing in yourself."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "こんな大金、すぐには使い道が思いつかないが……わかった、ありがたく使わせてもらう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こんな大金、すぐには使い道が思いつかないが……",
+      "literal": "I can't think of anything to use this much money on right away, but...",
+      "official": "I don't see how I'm going to spend this much money anytime soon, but thanks."
+     },
+     {
+      "line": "わかった、ありがたく使わせてもらう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ウフフ……　よろしくお願いしますね、社長!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウフフ……　よろしくお願いしますね、社長!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:5",
+    "word": "使い道",
+    "reading": "つかいみち",
+    "line": "こんな大金、すぐには使い道が思いつかないが……",
+    "target": "使い道",
+    "untaught": [],
+    "taught_in": {},
+    "key": "62e510142e27"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#21",
+  "context": [
+   {
+    "pos": -1,
+    "text": "う、うむ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "う、うむ……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "仕事はできそうだが、なかなか変な奴だな……先が思いやられるぜ。……とにかく、引き受けた以上は頑張るとしよう",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（仕事はできそうだが、なかなか変な奴だな……"
+     },
+     {
+      "line": "先が思いやられるぜ。",
+      "literal": "I can already tell the road ahead is going to be rough.",
+      "official": "I see a lot of headaches in my future."
+     },
+     {
+      "line": "……とにかく、引き受けた以上は頑張るとしよう）",
+      "literal": "...Anyway, now that I've taken this on, I'd better give it my all.",
+      "official": "Ah, well. I agreed to do this. I'm going all in."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、どこ行くんですか!?出かける前に、回収した利益の受け取りをお願いします！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、どこ行くんですか!?"
+     },
+     {
+      "line": "出かける前に、回収した利益の受け取りを"
+     },
+     {
+      "line": "お願いします！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:6",
+    "word": "思いやる",
+    "reading": "おもいやる",
+    "line": "先が思いやられるぜ。",
+    "target": "思いやられる",
+    "untaught": [
+     "変",
+     "引き受け"
+    ],
+    "taught_in": {
+     "変": null,
+     "引き受け": 1
+    },
+    "key": "8fa295d067a6"
+   },
+   {
+    "id": "14:7",
+    "word": "引き受ける",
+    "reading": "ひきうける",
+    "line": "……とにかく、引き受けた以上は頑張るとしよう",
+    "target": "引き受けた",
+    "untaught": [
+     "変"
+    ],
+    "taught_in": {
+     "変": null
+    },
+    "key": "05a81ce7d9fd"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ、どこ行くんですか!?出かける前に、回収した利益の受け取りをお願いします！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、どこ行くんですか!?"
+     },
+     {
+      "line": "出かける前に、回収した利益の受け取りを"
+     },
+     {
+      "line": "お願いします！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "利益回収の指示から一定時間が経つとエリアごとに利益の回収が可能になります。\nオフィスのテーブルからメニューを開き「マネーアイランド管理」から「娯楽王エリア」を選択し、で利益の受け取りを行いましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "利益回収の指示から一定時間が経つと",
+      "literal": "Once a set amount of time has passed after you order a profit collection,",
+      "official": "A set time after giving the order to begin collections in a given area, you'll be able to pick up those profits."
+     },
+     {
+      "line": "エリアごとに利益の回収が可能になります。"
+     },
+     {
+      "line": "オフィスのテーブルからメニューを開き"
+     },
+     {
+      "line": "「マネーアイランド管理」から「娯楽王エリア」を"
+     },
+     {
+      "line": "選択し、で利益の受け取りを行いましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あ、おかえりなさい。新しい物件が購入できたみたいですね！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、おかえりなさい。"
+     },
+     {
+      "line": "新しい物件が購入できたみたいですね！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:8",
+    "word": "一定",
+    "reading": "いってい",
+    "line": "利益回収の指示から一定時間が経つと",
+    "target": "一定",
+    "untaught": [
+     "王"
+    ],
+    "taught_in": {
+     "王": null
+    },
+    "key": "f2f72fcb6633"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "利益回収開始の指示はバッチリですね！これで、しばらくまってればお金が増えますよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "利益回収開始の指示はバッチリですね！"
+     },
+     {
+      "line": "これで、しばらくまってればお金が増えますよ！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あ、それと、初期の運営資金として山野井さんからお金を預かってます。お渡ししておきますね。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ、それと、初期の運営資金として",
+      "literal": "Oh, and also, as your initial operating funds,",
+      "official": "Oh, and Yamanoi-san left me some funds to serve as your initial operating capital."
+     },
+     {
+      "line": "山野井さんからお金を預かってます。"
+     },
+     {
+      "line": "お渡ししておきますね。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「１５００万円」を受け取った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「１５００万円」を受け取った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:9",
+    "word": "初期",
+    "reading": "しょき",
+    "line": "あ、それと、初期の運営資金として",
+    "target": "初期",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8abc72e80542"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "こんな大金……　いいのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こんな大金……　いいのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もちろんですとも。そのお金と、このビルの１階にある『百合酒』は私からの餞別ですので、どうぞ使ってください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろんですとも。"
+     },
+     {
+      "line": "そのお金と、このビルの１階にある『百合酒』は"
+     },
+     {
+      "line": "私からの餞別ですので、どうぞ使ってください。",
+      "literal": "It's a farewell gift from me, so please go ahead and use it.",
+      "official": "That nest egg and Yurizake down on the first floor of this building are my little sendoff to you. Please, use them with my blessing."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "とはいえ、１店舗の運営だけでは心許ない。今渡した資金で、他の店舗を購入してみては？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とはいえ、１店舗の運営だけでは心許ない。",
+      "literal": "That said, running just one shop is a bit precarious.",
+      "official": "Though relying on a single shop's profits is putting a lot of eggs in one basket."
+     },
+     {
+      "line": "今渡した資金で、他の店舗を購入してみては？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:10",
+    "word": "餞別",
+    "reading": "せんべつ",
+    "line": "私からの餞別ですので、どうぞ使ってください。",
+    "target": "餞別",
+    "untaught": [
+     "心許ない"
+    ],
+    "taught_in": {
+     "心許ない": 1
+    },
+    "key": "633b0b4d6e07"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "もちろんですとも。そのお金と、このビルの１階にある『百合酒』は私からの餞別ですので、どうぞ使ってください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろんですとも。"
+     },
+     {
+      "line": "そのお金と、このビルの１階にある『百合酒』は"
+     },
+     {
+      "line": "私からの餞別ですので、どうぞ使ってください。",
+      "literal": "It's a farewell gift from me, so please go ahead and use it.",
+      "official": "That nest egg and Yurizake down on the first floor of this building are my little sendoff to you. Please, use them with my blessing."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "とはいえ、１店舗の運営だけでは心許ない。今渡した資金で、他の店舗を購入してみては？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とはいえ、１店舗の運営だけでは心許ない。",
+      "literal": "That said, running just one shop is a bit precarious.",
+      "official": "Though relying on a single shop's profits is putting a lot of eggs in one basket."
+     },
+     {
+      "line": "今渡した資金で、他の店舗を購入してみては？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "最初に買うなら、天下一通りの「すき焼き　村中」あたりがおすすめですよ。人気の店舗ですが、比較的安価で購入できます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "最初に買うなら、天下一通りの"
+     },
+     {
+      "line": "「すき焼き　村中」あたりがおすすめですよ。",
+      "literal": "Somewhere like \"Sukiyaki Muranaka\" would be my recommendation.",
+      "official": "If you want a solid starter, I'd recommend Sukiyaki Muranaka, on Tenkaichi Street."
+     },
+     {
+      "line": "人気の店舗ですが、比較的安価で購入できます。",
+      "literal": "It's a popular shop, but you can buy it relatively cheaply.",
+      "official": "It's a pretty popular spot, but still a comparatively affordable acquisition."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:11",
+    "word": "心許ない",
+    "reading": "こころもとない",
+    "line": "とはいえ、１店舗の運営だけでは心許ない。",
+    "target": "心許ない",
+    "untaught": [
+     "安価",
+     "比較的"
+    ],
+    "taught_in": {
+     "安価": 88,
+     "比較的": 87
+    },
+    "key": "43716e474f53"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "とはいえ、１店舗の運営だけでは心許ない。今渡した資金で、他の店舗を購入してみては？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "とはいえ、１店舗の運営だけでは心許ない。",
+      "literal": "That said, running just one shop is a bit precarious.",
+      "official": "Though relying on a single shop's profits is putting a lot of eggs in one basket."
+     },
+     {
+      "line": "今渡した資金で、他の店舗を購入してみては？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "最初に買うなら、天下一通りの「すき焼き　村中」あたりがおすすめですよ。人気の店舗ですが、比較的安価で購入できます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "最初に買うなら、天下一通りの"
+     },
+     {
+      "line": "「すき焼き　村中」あたりがおすすめですよ。",
+      "literal": "Somewhere like \"Sukiyaki Muranaka\" would be my recommendation.",
+      "official": "If you want a solid starter, I'd recommend Sukiyaki Muranaka, on Tenkaichi Street."
+     },
+     {
+      "line": "人気の店舗ですが、比較的安価で購入できます。",
+      "literal": "It's a popular shop, but you can buy it relatively cheaply.",
+      "official": "It's a pretty popular spot, but still a comparatively affordable acquisition."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "天下一通りの「すき焼き　村中」か……わかった、その店を見に行ってみよう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "天下一通りの「すき焼き　村中」か……"
+     },
+     {
+      "line": "わかった、その店を見に行ってみよう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:13",
+    "word": "すすめる",
+    "reading": "すすめる",
+    "line": "「すき焼き　村中」あたりがおすすめですよ。",
+    "target": "すすめ",
+    "untaught": [
+     "安価",
+     "比較的"
+    ],
+    "taught_in": {
+     "安価": 87,
+     "比較的": 86
+    },
+    "key": "f8be5123ef18"
+   },
+   {
+    "id": "14:101",
+    "word": "比較的",
+    "reading": "ひかくてき",
+    "line": "人気の店舗ですが、比較的安価で購入できます。",
+    "target": "比較的",
+    "untaught": [],
+    "taught_in": {},
+    "key": "cdae86b541d8"
+   },
+   {
+    "id": "14:102",
+    "word": "安価",
+    "reading": "あんか",
+    "line": "人気の店舗ですが、比較的安価で購入できます。",
+    "target": "安価",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3718e4c2933a"
+   }
+  ]
+ },
+ {
+  "box": "00331696#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "新しい楽曲が必要なようだな。こいつを使うといい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "新しい楽曲が必要なようだな。",
+      "literal": "Looks like you need some new music.",
+      "official": "Thought you could use some new music!"
+     },
+     {
+      "line": "こいつを使うといい。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "再生する楽曲は、アジトや自分の家の中にあるラジカセを調べれば編集できるぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "再生する楽曲は、アジトや自分の家の中にある",
+      "literal": "The music that plays is set with the boombox in your hideout or your home.",
+      "official": "Use the boombox in your home or hideout to change the music on the tape."
+     },
+     {
+      "line": "ラジカセを調べれば編集できるぜ。",
+      "literal": "You can edit it by checking the boombox.",
+      "official": "Use the boombox in your home or hideout to change the music on the tape."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:14",
+    "word": "楽曲",
+    "reading": "がっきょく",
+    "line": "新しい楽曲が必要なようだな。",
+    "target": "楽曲",
+    "untaught": [
+     "ラジカセ",
+     "編集"
+    ],
+    "taught_in": {
+     "ラジカセ": 87,
+     "編集": 88
+    },
+    "key": "9be0aeafddb7"
+   }
+  ]
+ },
+ {
+  "box": "00331696#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "再生する楽曲は、アジトや自分の家の中にあるラジカセを調べれば編集できるぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "再生する楽曲は、アジトや自分の家の中にある",
+      "literal": "The music that plays is set with the boombox in your hideout or your home.",
+      "official": "Use the boombox in your home or hideout to change the music on the tape."
+     },
+     {
+      "line": "ラジカセを調べれば編集できるぜ。",
+      "literal": "You can edit it by checking the boombox.",
+      "official": "Use the boombox in your home or hideout to change the music on the tape."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ウォークマンがあれば、街を歩いている時に自分の好きな曲を聴くことができます。を長押しすると表示される操作パネルで、曲の再生や停止などが可能です。\nウォークマンで聴ける曲は、アジトや家などにあるラジカセにアクセスすることで、編集が可能です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウォークマンがあれば、街を歩いている時に自分の好きな曲を聴くことができます。",
+      "literal": "With a Walkman, you can listen to your favorite songs while walking around town.",
+      "official": "A Walkman lets you listen to your favorite music as you walk around town."
+     },
+     {
+      "line": "を長押しすると表示される操作パネルで、曲の再生や停止などが可能です。",
+      "literal": "Hold the button down to bring up a control panel where you can play and stop songs, and so on.",
+      "official": "Press and hold to display the Walkman's controls."
+     },
+     {
+      "line": "ウォークマンで聴ける曲は、"
+     },
+     {
+      "line": "アジトや家などにあるラジカセにアクセスすることで、編集が可能です。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おう、ボブ宇都宮０だ。アンタには……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう、ボブ宇都宮０だ。"
+     },
+     {
+      "line": "アンタには……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:16",
+    "word": "ウォークマン",
+    "reading": "ウォークマン",
+    "line": "ウォークマンがあれば、街を歩いている時に自分の好きな曲を聴くことができます。",
+    "target": "ウォークマン",
+    "untaught": [
+     "ラジカセ",
+     "停止",
+     "操作パネル",
+     "編集"
+    ],
+    "taught_in": {
+     "ラジカセ": 86,
+     "停止": 89,
+     "操作パネル": 88,
+     "編集": 87
+    },
+    "key": "a8f3c176c059"
+   },
+   {
+    "id": "14:106",
+    "word": "操作パネル",
+    "reading": "そうさぱねる",
+    "line": "を長押しすると表示される操作パネルで、曲の再生や停止などが可能です。",
+    "target": "操作パネル",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9534cffa91f4"
+   },
+   {
+    "id": "14:107",
+    "word": "停止",
+    "reading": "ていし",
+    "line": "を長押しすると表示される操作パネルで、曲の再生や停止などが可能です。",
+    "target": "停止",
+    "untaught": [],
+    "taught_in": {},
+    "key": "179b4de16a70"
+   }
+  ]
+ },
+ {
+  "box": "00331696#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「マスターボウル」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「マスターボウル」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「ルンギー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ルンギー」を貰った",
+      "literal": "Received a \"Lungi.\"",
+      "official": "You got a Sarong."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「ふんばり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ふんばり石」を貰った",
+      "literal": "Received a \"Stone of Holding Firm.\"",
+      "official": "You got a Stone of Enduring."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:17",
+    "word": "ルンギー",
+    "reading": "ルンギー",
+    "line": "「ルンギー」を貰った",
+    "target": "ルンギー",
+    "untaught": [
+     "ふんばり",
+     "石"
+    ],
+    "taught_in": {
+     "ふんばり": 1,
+     "石": null
+    },
+    "key": "1c06b4adcd69"
+   }
+  ]
+ },
+ {
+  "box": "00331696#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「ルンギー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ルンギー」を貰った",
+      "literal": "Received a \"Lungi.\"",
+      "official": "You got a Sarong."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「ふんばり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ふんばり石」を貰った",
+      "literal": "Received a \"Stone of Holding Firm.\"",
+      "official": "You got a Stone of Enduring."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "着替え衣装「般若の刺青」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「般若の刺青」を貰った",
+      "literal": "Received the \"Hannya Tattoo\" change-of-clothes outfit.",
+      "official": "You got the Hannya Tattoo outfit."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:18",
+    "word": "ふんばり",
+    "reading": "ふんばり",
+    "line": "「ふんばり石」を貰った",
+    "target": "ふんばり",
+    "untaught": [
+     "着替え",
+     "衣装"
+    ],
+    "taught_in": {
+     "着替え": null,
+     "衣装": 1
+    },
+    "key": "4fabd73fd80e"
+   }
+  ]
+ },
+ {
+  "box": "00331696#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「ふんばり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ふんばり石」を貰った",
+      "literal": "Received a \"Stone of Holding Firm.\"",
+      "official": "You got a Stone of Enduring."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "着替え衣装「般若の刺青」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「般若の刺青」を貰った",
+      "literal": "Received the \"Hannya Tattoo\" change-of-clothes outfit.",
+      "official": "You got the Hannya Tattoo outfit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「タフネスエンペラー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「タフネスエンペラー」を貰った",
+      "literal": "You got a \"Toughness Emperor.\"",
+      "official": "You got a Toughness Emperor."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:19",
+    "word": "衣装",
+    "reading": "いしょう",
+    "line": "着替え衣装「般若の刺青」を貰った",
+    "target": "衣装",
+    "untaught": [
+     "エンペラー",
+     "タフネス",
+     "石"
+    ],
+    "taught_in": {
+     "エンペラー": 92,
+     "タフネス": 91,
+     "石": null
+    },
+    "key": "59f480715884"
+   }
+  ]
+ },
+ {
+  "box": "00331696#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「金の皿」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「金の皿」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "着替え衣装「龍の刺青」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「龍の刺青」を貰った",
+      "literal": "Received the \"Dragon Tattoo\" change-of-clothes outfit.",
+      "official": "You got the Dragon Tattoo outfit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「タフネスエンペラー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「タフネスエンペラー」を貰った",
+      "literal": "You got a \"Toughness Emperor.\"",
+      "official": "You got a Toughness Emperor."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:20",
+    "word": "龍",
+    "reading": "りゅう",
+    "line": "着替え衣装「龍の刺青」を貰った",
+    "target": "龍",
+    "untaught": [
+     "エンペラー",
+     "タフネス"
+    ],
+    "taught_in": {
+     "エンペラー": 91,
+     "タフネス": 90
+    },
+    "key": "3a2427a45ecc"
+   }
+  ]
+ },
+ {
+  "box": "00331696#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "着替え衣装「嶋野の狂犬」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「嶋野の狂犬」を貰った",
+      "literal": "Received the \"Mad Dog of Shimano\" change-of-clothes outfit.",
+      "official": "You got the Mad Dog of Shimano outfit."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「ぬるぬるショット」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ぬるぬるショット」を貰った",
+      "literal": "Received a \"Slimy Shot.\"",
+      "official": "You got a Slime Gun."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「バールの様なバール」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「バールの様なバール」を貰った",
+      "literal": "Received a \"Crowbar-like Crowbar.\"",
+      "official": "You got a Steel Crowbar."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:22",
+    "word": "ぬるぬる",
+    "reading": "ヌルヌル",
+    "line": "「ぬるぬるショット」を貰った",
+    "target": "ぬるぬる",
+    "untaught": [
+     "バール",
+     "着替え"
+    ],
+    "taught_in": {
+     "バール": 1,
+     "着替え": null
+    },
+    "key": "1e3c4df8db94"
+   }
+  ]
+ },
+ {
+  "box": "00331696#29",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「ぬるぬるショット」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ぬるぬるショット」を貰った",
+      "literal": "Received a \"Slimy Shot.\"",
+      "official": "You got a Slime Gun."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「バールの様なバール」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「バールの様なバール」を貰った",
+      "literal": "Received a \"Crowbar-like Crowbar.\"",
+      "official": "You got a Steel Crowbar."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「テキ屋の腹巻」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「テキ屋の腹巻」を貰った",
+      "literal": "You got a \"Stall-Keeper's Belly Band.\"",
+      "official": "You got a Hawker's Belly Warmer."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:23",
+    "word": "バール",
+    "reading": "バール",
+    "line": "「バールの様なバール」を貰った",
+    "target": "バール",
+    "untaught": [
+     "テキ屋",
+     "腹巻"
+    ],
+    "taught_in": {
+     "テキ屋": 90,
+     "腹巻": 91
+    },
+    "key": "6f30a3575b84"
+   }
+  ]
+ },
+ {
+  "box": "00331696#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「ふんばり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ふんばり石」を貰った",
+      "literal": "Received a \"Stone of Holding Firm.\"",
+      "official": "You got a Stone of Enduring."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "着替え衣装「JUDGEMENT-審判-」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「JUDGEMENT-審判-」を貰った",
+      "literal": "Received the \"JUDGEMENT\" change-of-clothes outfit.",
+      "official": "You got the Judgement outfit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「ハイパーミドルモーター」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ハイパーミドルモーター」を貰った",
+      "literal": "You got a \"Hyper Middle Motor.\"",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:24",
+    "word": "審判",
+    "reading": "しんぱん",
+    "line": "着替え衣装「JUDGEMENT-審判-」を貰った",
+    "target": "審判",
+    "untaught": [
+     "ハイパー",
+     "ミドル",
+     "石"
+    ],
+    "taught_in": {
+     "ハイパー": 91,
+     "ミドル": 92,
+     "石": null
+    },
+    "key": "44eccf06fce3"
+   }
+  ]
+ },
+ {
+  "box": "00331696#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「スーパースピードフィン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スーパースピードフィン」を貰った",
+      "literal": "You got a \"Super Speed Fin.\"",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「サイドステー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「サイドステー」を貰った",
+      "literal": "Received a \"Side Stay.\"",
+      "official": "You got a Side Stabilizer."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「スタンガン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スタンガン」を貰った",
+      "literal": "Received a \"Stun Gun.\"",
+      "official": "You got a Stun Gun."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:25",
+    "word": "ステー",
+    "reading": "ステイ",
+    "line": "「サイドステー」を貰った",
+    "target": "ステー",
+    "untaught": [
+     "スタンガン",
+     "スピード",
+     "フィン"
+    ],
+    "taught_in": {
+     "スタンガン": 1,
+     "スピード": 92,
+     "フィン": 93
+    },
+    "key": "3420130beda1"
+   }
+  ]
+ },
+ {
+  "box": "00331696#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「サイドステー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「サイドステー」を貰った",
+      "literal": "Received a \"Side Stay.\"",
+      "official": "You got a Side Stabilizer."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「スタンガン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スタンガン」を貰った",
+      "literal": "Received a \"Stun Gun.\"",
+      "official": "You got a Stun Gun."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「フォトンブレード試作型」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「フォトンブレード試作型」を貰った",
+      "literal": "You got a \"Photon Blade Prototype.\"",
+      "official": "You got a Photon Blade Prototype."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:26",
+    "word": "スタンガン",
+    "reading": "スタンガン",
+    "line": "「スタンガン」を貰った",
+    "target": "スタンガン",
+    "untaught": [
+     "フォトン",
+     "ブレード",
+     "試作"
+    ],
+    "taught_in": {
+     "フォトン": 93,
+     "ブレード": 94,
+     "試作": 95
+    },
+    "key": "3482351ec8cc"
+   }
+  ]
+ },
+ {
+  "box": "00331696#41",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「身代わり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「身代わり石」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "着替え衣装「２４時間王子様」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「２４時間王子様」を貰った",
+      "literal": "Received the \"24-Hour Prince\" change-of-clothes outfit.",
+      "official": "You got the 24-hour Prince outfit."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「鉄材」を１００個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「鉄材」を１００個貰った",
+      "literal": "Received 100 pieces of \"Iron Material.\"",
+      "official": "You got 100 pieces of Iron."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:27",
+    "word": "王子様",
+    "reading": "おうじさま",
+    "line": "着替え衣装「２４時間王子様」を貰った",
+    "target": "王子様",
+    "untaught": [
+     "石",
+     "鉄材"
+    ],
+    "taught_in": {
+     "石": null,
+     "鉄材": 1
+    },
+    "key": "cb6b5d8f9ddf"
+   }
+  ]
+ },
+ {
+  "box": "00331696#42",
+  "context": [
+   {
+    "pos": -1,
+    "text": "着替え衣装「２４時間王子様」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「２４時間王子様」を貰った",
+      "literal": "Received the \"24-Hour Prince\" change-of-clothes outfit.",
+      "official": "You got the 24-hour Prince outfit."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「鉄材」を１００個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「鉄材」を１００個貰った",
+      "literal": "Received 100 pieces of \"Iron Material.\"",
+      "official": "You got 100 pieces of Iron."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「材木」を１００本貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「材木」を１００本貰った",
+      "literal": "Received 100 pieces of \"Timber.\"",
+      "official": "You got 100 pieces of Timber."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:28",
+    "word": "鉄材",
+    "reading": "てつざい",
+    "line": "「鉄材」を１００個貰った",
+    "target": "鉄材",
+    "untaught": [
+     "材木",
+     "着替え"
+    ],
+    "taught_in": {
+     "材木": 1,
+     "着替え": null
+    },
+    "key": "4646a0d1e7b3"
+   }
+  ]
+ },
+ {
+  "box": "00331696#43",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「鉄材」を１００個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「鉄材」を１００個貰った",
+      "literal": "Received 100 pieces of \"Iron Material.\"",
+      "official": "You got 100 pieces of Iron."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「材木」を１００本貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「材木」を１００本貰った",
+      "literal": "Received 100 pieces of \"Timber.\"",
+      "official": "You got 100 pieces of Timber."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「良質な鉄」を５０個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「良質な鉄」を５０個貰った",
+      "literal": "Received 50 pieces of \"High-Quality Iron.\"",
+      "official": "You got 50 pieces of Quality Iron."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:29",
+    "word": "材木",
+    "reading": "ざいもく",
+    "line": "「材木」を１００本貰った",
+    "target": "材木",
+    "untaught": [
+     "良質"
+    ],
+    "taught_in": {
+     "良質": 1
+    },
+    "key": "33e5d72bc833"
+   }
+  ]
+ },
+ {
+  "box": "00331696#44",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「材木」を１００本貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「材木」を１００本貰った",
+      "literal": "Received 100 pieces of \"Timber.\"",
+      "official": "You got 100 pieces of Timber."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「良質な鉄」を５０個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「良質な鉄」を５０個貰った",
+      "literal": "Received 50 pieces of \"High-Quality Iron.\"",
+      "official": "You got 50 pieces of Quality Iron."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「血染めの布」を５枚貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「血染めの布」を５枚貰った",
+      "literal": "You got five pieces of \"Bloodstained Cloth.\"",
+      "official": "You got five scraps of Bloodied Cloth."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:30",
+    "word": "良質",
+    "reading": "りょうしつ",
+    "line": "「良質な鉄」を５０個貰った",
+    "target": "良質",
+    "untaught": [
+     "布",
+     "血染め"
+    ],
+    "taught_in": {
+     "布": 93,
+     "血染め": 92
+    },
+    "key": "4a75053bcb69"
+   }
+  ]
+ },
+ {
+  "box": "00331696#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「血染めの布」を５枚貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「血染めの布」を５枚貰った",
+      "literal": "You got five pieces of \"Bloodstained Cloth.\"",
+      "official": "You got five scraps of Bloodied Cloth."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「鬼面石」を３個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「鬼面石」を３個貰った",
+      "literal": "Received 3 \"Demon Mask Stones.\"",
+      "official": "You got three Demon Face Stones."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「激辛ナイフ」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「激辛ナイフ」を貰った",
+      "literal": "Received a \"Fiery Hot Knife.\"",
+      "official": "You got a Super Spicy Knife."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:31",
+    "word": "鬼面",
+    "reading": "きめん",
+    "line": "「鬼面石」を３個貰った",
+    "target": "鬼面",
+    "untaught": [
+     "布",
+     "激辛",
+     "血染め"
+    ],
+    "taught_in": {
+     "布": 92,
+     "激辛": 1,
+     "血染め": 91
+    },
+    "key": "ba374e243984"
+   }
+  ]
+ },
+ {
+  "box": "00331696#47",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「鬼面石」を３個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「鬼面石」を３個貰った",
+      "literal": "Received 3 \"Demon Mask Stones.\"",
+      "official": "You got three Demon Face Stones."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「激辛ナイフ」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「激辛ナイフ」を貰った",
+      "literal": "Received a \"Fiery Hot Knife.\"",
+      "official": "You got a Super Spicy Knife."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「骨董品の銃」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「骨董品の銃」を貰った",
+      "literal": "Received an \"Antique Gun.\"",
+      "official": "You got an Antique Gun."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:32",
+    "word": "激辛",
+    "reading": "げきから",
+    "line": "「激辛ナイフ」を貰った",
+    "target": "激辛",
+    "untaught": [
+     "骨董品"
+    ],
+    "taught_in": {
+     "骨董品": 1
+    },
+    "key": "9f37ce4ed918"
+   }
+  ]
+ },
+ {
+  "box": "00331696#48",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「激辛ナイフ」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「激辛ナイフ」を貰った",
+      "literal": "Received a \"Fiery Hot Knife.\"",
+      "official": "You got a Super Spicy Knife."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「骨董品の銃」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「骨董品の銃」を貰った",
+      "literal": "Received an \"Antique Gun.\"",
+      "official": "You got an Antique Gun."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「身代わり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「身代わり石」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:33",
+    "word": "骨董品",
+    "reading": "こっとうひん",
+    "line": "「骨董品の銃」を貰った",
+    "target": "骨董品",
+    "untaught": [
+     "石"
+    ],
+    "taught_in": {
+     "石": null
+    },
+    "key": "44e78a4a2214"
+   }
+  ]
+ }
+]

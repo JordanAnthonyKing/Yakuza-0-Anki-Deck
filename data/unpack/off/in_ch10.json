@@ -1,0 +1,171 @@
+[
+ {
+  "id": "10:0",
+  "span": "もうやり残したことはねえか？",
+  "literal": "Is there anything you've left undone?",
+  "candidates": [
+   "Get down to Sotenbori. No unfinished business left here?"
+  ]
+ },
+ {
+  "id": "10:1",
+  "span": "凍え死ななけりゃなんでもいい。",
+  "literal": "Anything's fine, as long as I don't freeze to death.",
+  "candidates": [
+   "Any chance you know of a place I could sleep for the night? As long as I don't freeze, I'm not picky."
+  ]
+ },
+ {
+  "id": "10:28",
+  "span": "セコい商売しようとした報いだ。",
+  "literal": "That's what you get for trying to run a cheap scam.",
+  "candidates": [
+   "You're blaming me for your shady business deal going bust? Get a life."
+  ]
+ },
+ {
+  "id": "10:178",
+  "span": "……俺を恨むのはお門違いだろ？",
+  "literal": "...Holding a grudge against me is barking up the wrong tree, isn't it?",
+  "candidates": [
+   "You're blaming me for your shady business deal going bust? Get a life."
+  ]
+ },
+ {
+  "id": "10:179",
+  "span": "……俺を恨むのはお門違いだろ？",
+  "literal": "...Holding a grudge against me is barking up the wrong tree, isn't it?",
+  "candidates": [
+   "You're blaming me for your shady business deal going bust? Get a life."
+  ]
+ },
+ {
+  "id": "10:32",
+  "span": "どうしても避けきれなくて危ない時には、手を使って相手を捌くのもいい方法だぁよ。",
+  "literal": "When you really can't avoid it and it's dangerous, using your hands to handle the opponent is a good method too.",
+  "candidates": [
+   "Shoving the enemy is another option."
+  ]
+ },
+ {
+  "id": "10:185",
+  "span": "常に距離を取って正面に立たないようにすればちゃんと避けるだぁよ？",
+  "literal": "If you always keep your distance and avoid standing in front of them, you'll dodge properly, right?",
+  "candidates": [
+   "Just keep your distance and don't stand in front of them"
+  ]
+ },
+ {
+  "id": "10:68",
+  "span": "つまり、賞金目当ての腕自慢というよりも",
+  "literal": "So rather than tough guys proud of their strength who are after the prize money,",
+  "candidates": [
+   "So most challengers are guys looking to blow off steam by hitting someone, and not tough guys looking to win some cash, huh?"
+  ]
+ },
+ {
+  "id": "10:78",
+  "span": "まずは１万円でお客さんの募集を始めて、そのお客さんの攻撃が避けきれたら１０万円の募集。",
+  "literal": "First we start recruiting customers at 10,000 yen, and if you can dodge that customer's attacks, we recruit at 100,000 yen.",
+  "candidates": [
+   "We starts by looking for a ¥10,000 mark,"
+  ]
+ },
+ {
+  "id": "10:91",
+  "span": "けど、ウチはここの顔役にリスク以上の金を払ってる。",
+  "literal": "But we pay the local boss here more than the risk is worth.",
+  "candidates": [
+   "No doubt about that. But we're paying the guy who runs things here more than enough to offset that risk."
+  ]
+ },
+ {
+  "id": "10:97",
+  "span": "西公園に行ったら、今夜だけはそこでしのいでください。",
+  "literal": "Once you get to West Park, please make do there, just for tonight.",
+  "candidates": [
+   "Head to West Park and weather the night there. I will return for you tomorrow."
+  ]
+ },
+ {
+  "id": "10:98",
+  "span": "ただ、どちらにしろ大阪は近江連合のお膝元……長い時間匿えるものじゃありません。",
+  "literal": "Still, either way, Osaka is the Omi Alliance's home turf... it's not a place where we can hide out for long.",
+  "candidates": [
+   "However, Osaka is the Omi Alliance's backyard."
+  ]
+ },
+ {
+  "id": "10:105",
+  "span": "堂島宗兵や風間新太郎が力でおさえつけた。",
+  "literal": "Sohei Dojima and Shintaro Kazama held it down by force.",
+  "candidates": [
+   "That was until your bosses, Sohei Dojima and Shintaro Kazama, broke that balance with force."
+  ]
+ },
+ {
+  "id": "10:137",
+  "span": "つまり、あなたは会長代行までのぼりつめながら、",
+  "literal": "In other words, even after climbing all the way to Acting Chairman,",
+  "candidates": [
+   "Put frankly, your long years spent climbing to the top will only earn you a retirement spent impotent and forgotten."
+  ]
+ },
+ {
+  "id": "10:145",
+  "span": "昨晩……ようやく「カラの一坪」の所有者を押さえました。",
+  "literal": "Last night... I finally got hold of the owner of the \"Empty Lot.\"",
+  "candidates": [
+   "I was at last able to locate the owner of the Empty Lot.",
+   "There has been movement on that front. Last night,"
+  ]
+ },
+ {
+  "id": "10:147",
+  "span": "少なくとももっと状況が把握できるまで",
+  "literal": "At least until we can get a better grasp of the situation,",
+  "candidates": [
+   "At the very least, any action on our part will have to wait until we have a clearer picture of the situation."
+  ]
+ },
+ {
+  "id": "10:148",
+  "span": "行動は控えるべきでしょう。",
+  "literal": "we should hold back from taking action.",
+  "candidates": [
+   "At the very least, any action on our part will have to wait until we have a clearer picture of the situation."
+  ]
+ },
+ {
+  "id": "10:149",
+  "span": "ビジネスにリスクは付き物だってな。",
+  "literal": "Risk comes with the territory in business, he said.",
+  "candidates": [
+   "Any business proposition has its share of risks. Wasn't it you who taught him that?"
+  ]
+ },
+ {
+  "id": "10:153",
+  "span": "次はいよいよ賞金１億円だぁ！",
+  "literal": "Next up, at last, is the 100 million yen prize!",
+  "candidates": [
+   "Next up is the 100 million yen prize! I'll be waiting."
+  ]
+ },
+ {
+  "id": "10:164",
+  "span": "相手を完膚なきまで叩きのめすには、まずは相手の攻撃をキレイに避けるんだぁ！",
+  "literal": "To beat your opponent down so thoroughly they can't get up, first dodge their attacks cleanly!",
+  "candidates": [
+   "To completely pulverize the enemy,"
+  ]
+ },
+ {
+  "id": "10:165",
+  "span": "相手を完膚なきまで叩きのめすには、まずは相手の攻撃をキレイに避けるんだぁ！",
+  "literal": "To beat your opponent down so thoroughly they can't get up, first dodge their attacks cleanly!",
+  "candidates": [
+   "To completely pulverize the enemy,"
+  ]
+ }
+]

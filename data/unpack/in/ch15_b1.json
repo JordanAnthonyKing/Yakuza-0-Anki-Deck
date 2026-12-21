@@ -1,0 +1,2187 @@
+[
+ {
+  "box": "01331445#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そりゃそうだよ。だってお前……本気で探してやしねんだもんなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そりゃそうだよ。だってお前……"
+     },
+     {
+      "line": "本気で探してやしねんだもんなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もう女を見つけて殺すしかお前に生きる道はねえ。そいつは納得ずくのはずだろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もう女を見つけて殺すしかお前に生きる道はねえ。"
+     },
+     {
+      "line": "そいつは納得ずくのはずだろ？",
+      "literal": "That guy was supposed to be on board with it, right?",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "蒼天堀からマキムラマコトが消えてもう丸１日だ。早えとこ立華不動産から取り戻さねえと完全に見失っちまうぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "蒼天堀からマキムラマコトが消えてもう丸１日だ。"
+     },
+     {
+      "line": "早えとこ立華不動産から取り戻さねえと"
+     },
+     {
+      "line": "完全に見失っちまうぞ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:56",
+    "word": "納得ずく",
+    "reading": "なっとくずく",
+    "line": "そいつは納得ずくのはずだろ？",
+    "target": "納得ずく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b8272dc5df6c"
+   }
+  ]
+ },
+ {
+  "box": "0033144e#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そうか……　おおきにな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうか……　おおきにな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……結局ここも空振りっちゅうわけか。いったい、あの娘はどこにおるんや……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……結局ここも空振りっちゅうわけか。",
+      "literal": "...So this place was a swing and a miss too, huh.",
+      "official": "Another swing and a miss..."
+     },
+     {
+      "line": "いったい、あの娘はどこにおるんや……）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:0",
+    "word": "空振り",
+    "reading": "からぶり",
+    "line": "……結局ここも空振りっちゅうわけか。",
+    "target": "空振り",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e7b321fc1841"
+   }
+  ]
+ },
+ {
+  "box": "01331445#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "……収穫はあったか？　真島ちゃん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……収穫はあったか？　真島ちゃん。",
+      "literal": "...Did you get anything out of it, Majima-chan?",
+      "official": "You got any news for me, Majima-chan?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……ただ街歩き回ったとこでどうにもならんわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ただ街歩き回ったとこでどうにもならんわ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:1",
+    "word": "収穫",
+    "reading": "しゅうかく",
+    "line": "……収穫はあったか？　真島ちゃん。",
+    "target": "収穫",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8523dec1fc28"
+   }
+  ]
+ },
+ {
+  "box": "01331445#9",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だったらもっとやる気出してもよさそうなもんじゃない？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だったらもっとやる気出しても"
+     },
+     {
+      "line": "よさそうなもんじゃない？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺だってこんな狭いとこに缶詰んなって我慢してんだ。近江の人間が神室町で幅きかしてたら事なんでね。お前に動いてもらうしかねんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺だってこんな狭いとこに缶詰んなって"
+     },
+     {
+      "line": "我慢してんだ。近江の人間が神室町で幅きかしてたら",
+      "literal": "I'm putting up with it. If someone from the Omi goes throwing his weight around in Kamurocho,",
+      "official": "I'm putting up with the sardine treatment here in this tiny room. An Omi man goes strutting around Kamurocho and it's suddenly a thing."
+     },
+     {
+      "line": "事なんでね。お前に動いてもらうしかねんだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやったら、嶋野の親父にも手ぇ借りたらええやないか。正直に女に逃げられたいうてな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったら、嶋野の親父にも"
+     },
+     {
+      "line": "手ぇ借りたらええやないか。"
+     },
+     {
+      "line": "正直に女に逃げられたいうてな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:2",
+    "word": "幅をきかす",
+    "reading": "はばをきかす",
+    "line": "我慢してんだ。近江の人間が神室町で幅きかしてたら",
+    "target": "幅きかしてたら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9c1bd9033e23"
+   }
+  ]
+ },
+ {
+  "box": "01331445#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "マキムラマコトの一件は……近江連合の上層部と嶋野の“共同作戦”なんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マキムラマコトの一件は……"
+     },
+     {
+      "line": "近江連合の上層部と嶋野の“共同作戦”なんだよ。",
+      "literal": "It's a \"joint operation\" between the Omi Alliance's upper ranks and Shimano.",
+      "official": "This business with Makoto Makimura's a joint operation between the Omi Alliance brass and Shimano."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "近江連合には嶋野から「カラの一坪」を１００億で買いとる用意がある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "近江連合には嶋野から「カラの一坪」を"
+     },
+     {
+      "line": "１００億で買いとる用意がある。",
+      "literal": "They're prepared to buy it out for ten billion yen.",
+      "official": "The Omi's got a deal to buy the Empty Lot from Shimano for ten billion."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんやと……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんやと……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:3",
+    "word": "買い取る",
+    "reading": "かいとる",
+    "line": "１００億で買いとる用意がある。",
+    "target": "買いとる",
+    "untaught": [
+     "上層部",
+     "作戦",
+     "共同"
+    ],
+    "taught_in": {
+     "上層部": 38,
+     "作戦": 40,
+     "共同": 39
+    },
+    "key": "acad4e6ab212"
+   }
+  ]
+ },
+ {
+  "box": "01331445#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そいつを近江が押さえちまえば再開発に絡む東城会のシマを一気に奪える。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そいつを近江が押さえちまえば"
+     },
+     {
+      "line": "再開発に絡む東城会のシマを一気に奪える。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そうなりゃ近江は山ほど兵隊を神室町に送り込めるんだよ。東城会が抵抗する間もなくな。１００億ぐらいはすぐに回収できる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そうなりゃ近江は山ほど兵隊を神室町に",
+      "literal": "Once that happens, the Omi can send a whole mountain of troops into Kamurocho",
+      "official": "Then it's just a matter of the Omi Alliance flooding into Kamurocho with ground troops"
+     },
+     {
+      "line": "送り込めるんだよ。東城会が抵抗する間もなくな。",
+      "literal": "...they can send them in. Before the Tojo Clan even has a chance to resist.",
+      "official": "Then it's just a matter of the Omi Alliance flooding into Kamurocho with ground troops before the Tojo even knows what hit 'em."
+     },
+     {
+      "line": "１００億ぐらいはすぐに回収できる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そしたら親父は、東城会を裏切るつもりか？あの人はそれを承知で近江に「カラの一坪」を売るっちゅうんか……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そしたら親父は、東城会を裏切るつもりか？"
+     },
+     {
+      "line": "あの人はそれを承知で近江に「カラの一坪」を"
+     },
+     {
+      "line": "売るっちゅうんか……!?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:4",
+    "word": "兵隊",
+    "reading": "へいたい",
+    "line": "そうなりゃ近江は山ほど兵隊を神室町に",
+    "target": "兵隊",
+    "untaught": [
+     "送り込める"
+    ],
+    "taught_in": {
+     "送り込める": 1
+    },
+    "key": "da555c6b15bb"
+   },
+   {
+    "id": "15:5",
+    "word": "送り込む",
+    "reading": "おくりこむ",
+    "line": "送り込めるんだよ。東城会が抵抗する間もなくな。",
+    "target": "送り込める",
+    "untaught": [],
+    "taught_in": {},
+    "key": "dd57ff5d8cb8"
+   }
+  ]
+ },
+ {
+  "box": "01331445#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そしたら親父は、東城会を裏切るつもりか？あの人はそれを承知で近江に「カラの一坪」を売るっちゅうんか……!?",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そしたら親父は、東城会を裏切るつもりか？"
+     },
+     {
+      "line": "あの人はそれを承知で近江に「カラの一坪」を"
+     },
+     {
+      "line": "売るっちゅうんか……!?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そっ。嶋野は東京に進出してきた近江の兵隊を後ろ盾にして東城会を獲るって肚なんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっ。嶋野は東京に進出してきた近江の兵隊を",
+      "literal": "Yep. Shimano's going to take the Omi troops who've advanced into Tokyo and",
+      "official": "Yup. Shimano's end-game is to use those Omi troops as muscle to take over the Tojo Clan for himself."
+     },
+     {
+      "line": "後ろ盾にして東城会を獲るって肚なんだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "近江の東京進出を許す見返りに兄弟は東城会のトップになれる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "近江の東京進出を許す見返りに",
+      "literal": "In return for letting the Omi expand into Tokyo,",
+      "official": "He gives the Omi a slice of Tokyo in exchange for getting to sit on the Tojo Clan throne."
+     },
+     {
+      "line": "兄弟は東城会のトップになれる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:6",
+    "word": "進出",
+    "reading": "しんしゅつ",
+    "line": "そっ。嶋野は東京に進出してきた近江の兵隊を",
+    "target": "進出",
+    "untaught": [
+     "見返り"
+    ],
+    "taught_in": {
+     "見返り": 1
+    },
+    "key": "e3ce1f622b3b"
+   }
+  ]
+ },
+ {
+  "box": "01331445#23",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そっ。嶋野は東京に進出してきた近江の兵隊を後ろ盾にして東城会を獲るって肚なんだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そっ。嶋野は東京に進出してきた近江の兵隊を",
+      "literal": "Yep. Shimano's going to take the Omi troops who've advanced into Tokyo and",
+      "official": "Yup. Shimano's end-game is to use those Omi troops as muscle to take over the Tojo Clan for himself."
+     },
+     {
+      "line": "後ろ盾にして東城会を獲るって肚なんだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "近江の東京進出を許す見返りに兄弟は東城会のトップになれる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "近江の東京進出を許す見返りに",
+      "literal": "In return for letting the Omi expand into Tokyo,",
+      "official": "He gives the Omi a slice of Tokyo in exchange for getting to sit on the Tojo Clan throne."
+     },
+     {
+      "line": "兄弟は東城会のトップになれる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そん時、嶋野と近江連合は神室町の取り分を話し合うことになる。だから俺が今、嶋野に弱みを見せたらそこにつけこまれちまうってわけ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そん時、嶋野と近江連合は神室町の取り分を話し合う",
+      "literal": "When that time comes, Shimano and the Omi Alliance will sit down and discuss their shares of Kamurocho.",
+      "official": "When the time comes, Shimano and the Omi will have to work out how they split Kamurocho."
+     },
+     {
+      "line": "ことになる。だから俺が今、嶋野に弱みを見せたら"
+     },
+     {
+      "line": "そこにつけこまれちまうってわけ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:7",
+    "word": "見返り",
+    "reading": "みかえり",
+    "line": "近江の東京進出を許す見返りに",
+    "target": "見返り",
+    "untaught": [
+     "取り分",
+     "話し合う"
+    ],
+    "taught_in": {
+     "取り分": 37,
+     "話し合う": 38
+    },
+    "key": "aa537f03107b"
+   }
+  ]
+ },
+ {
+  "box": "01331448#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ん？　ここは……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……ん？　ここは……？）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「カラの一坪」は七福通りと泰平通りにはさまれた一帯にある、端切れの土地や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」は七福通りと泰平通りにはさまれた"
+     },
+     {
+      "line": "一帯にある、端切れの土地や。",
+      "literal": "It's a leftover scrap of land in that area.",
+      "official": "The Empty Lot's a shit stripe of land sandwiched 'tween Shichifuku Street and Taihei Boulevard."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "この先に「カラの一坪」があるっちゅうことか……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（この先に「カラの一坪」がある"
+     },
+     {
+      "line": "っちゅうことか……？）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:8",
+    "word": "端切れ",
+    "reading": "はぎれ",
+    "line": "一帯にある、端切れの土地や。",
+    "target": "端切れ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9fdb603f32ae"
+   }
+  ]
+ },
+ {
+  "box": "01331448#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "…………よし、行くで！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（…………よし、行くで！）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや、もう少し準備してからにしとこか。ここはあの風間組や……　他の組とは一味違う。用心しとくに越したことない……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（いや、もう少し準備してからにしとこか。"
+     },
+     {
+      "line": "ここはあの風間組や……　他の組とは一味違う。",
+      "literal": "This is the Kazama Family we're talking about... They're a different breed from the other families.",
+      "official": "'Specially seein' as this is Kazama's people. They're a different breed than those other Dojima jokers"
+     },
+     {
+      "line": "用心しとくに越したことない……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……風間組事務所。ここやな……錦山いう男が入り浸っとるいう話やが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……風間組事務所。ここやな……"
+     },
+     {
+      "line": "錦山いう男が入り浸っとるいう話やが……）",
+      "literal": "Word is a guy named Nishikiyama is always hanging around here...",
+      "official": "This Nishikiyama guy's s'posed to be a regular here."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:9",
+    "word": "一味違う",
+    "reading": "ひとあじちがう",
+    "line": "ここはあの風間組や……　他の組とは一味違う。",
+    "target": "一味違う",
+    "untaught": [
+     "入り浸っ"
+    ],
+    "taught_in": {
+     "入り浸っ": 1
+    },
+    "key": "80361d7170c3"
+   }
+  ]
+ },
+ {
+  "box": "01331448#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや、もう少し準備してからにしとこか。ここはあの風間組や……　他の組とは一味違う。用心しとくに越したことない……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（いや、もう少し準備してからにしとこか。"
+     },
+     {
+      "line": "ここはあの風間組や……　他の組とは一味違う。",
+      "literal": "This is the Kazama Family we're talking about... They're a different breed from the other families.",
+      "official": "'Specially seein' as this is Kazama's people. They're a different breed than those other Dojima jokers"
+     },
+     {
+      "line": "用心しとくに越したことない……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……風間組事務所。ここやな……錦山いう男が入り浸っとるいう話やが……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……風間組事務所。ここやな……"
+     },
+     {
+      "line": "錦山いう男が入り浸っとるいう話やが……）",
+      "literal": "Word is a guy named Nishikiyama is always hanging around here...",
+      "official": "This Nishikiyama guy's s'posed to be a regular here."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ま、本人がおるにせよ、おらんにせよ、穏便に済むはずはないやろうな……どうする、もう行くか……？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（ま、本人がおるにせよ、おらんにせよ、"
+     },
+     {
+      "line": "穏便に済むはずはないやろうな……"
+     },
+     {
+      "line": "どうする、もう行くか……？）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:10",
+    "word": "入り浸る",
+    "reading": "いりびたる",
+    "line": "錦山いう男が入り浸っとるいう話やが……",
+    "target": "入り浸っとる",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2b73b217ec19"
+   }
+  ]
+ },
+ {
+  "box": "01331448#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや、もう少し準備してからにしとこか。ここはあの風間組や……　他の組とは一味違う。用心しとくに越したことない……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（いや、もう少し準備してからにしとこか。"
+     },
+     {
+      "line": "ここはあの風間組や……　他の組とは一味違う。",
+      "literal": "This is the Kazama Family we're talking about... They're a different breed from the other families.",
+      "official": "'Specially seein' as this is Kazama's people. They're a different breed than those other Dojima jokers"
+     },
+     {
+      "line": "用心しとくに越したことない……）"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……ウダウダ考えとってもしゃあない。とにかくあの娘探さな……",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……ウダウダ考えとってもしゃあない。",
+      "literal": "...No use going around in circles thinking about it.",
+      "official": "...Mopin' about it won't get me anywhere."
+     },
+     {
+      "line": "とにかくあの娘探さな……）"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……風間組の事務所で錦山をあたる。そいつに桐生の居所を吐かせるんや",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……風間組の事務所で錦山をあたる。"
+     },
+     {
+      "line": "そいつに桐生の居所を吐かせるんや）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:11",
+    "word": "ウダウダ",
+    "reading": "うだうだ",
+    "line": "……ウダウダ考えとってもしゃあない。",
+    "target": "ウダウダ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0d88548ffc96"
+   }
+  ]
+ },
+ {
+  "box": "01331448#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あ……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "若いモンのご無礼をお許しください。このお詫びに、お連れしたいところがあります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "若いモンのご無礼をお許しください。",
+      "literal": "Please forgive the rudeness of our young guys.",
+      "official": "I hope you'll cut the young blood some slack."
+     },
+     {
+      "line": "このお詫びに、お連れしたいところがあります。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……こいつらにも言うたんやけどな、俺は今、急ぎの用があるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……こいつらにも言うたんやけどな、"
+     },
+     {
+      "line": "俺は今、急ぎの用があるんや。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:12",
+    "word": "無礼",
+    "reading": "ぶれい",
+    "line": "若いモンのご無礼をお許しください。",
+    "target": "無礼",
+    "untaught": [],
+    "taught_in": {},
+    "key": "17a930db1f34"
+   }
+  ]
+ },
+ {
+  "box": "01331448#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "お前ら、嶋野組の……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前ら、嶋野組の……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "街のモンからあんたを見たって知らせがあってな。今頃蒼天堀でのたれ死んでんのかと思ってたがよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "街のモンからあんたを見たって知らせがあってな。",
+      "literal": "We got word from people around town that they'd seen you.",
+      "official": "Word from our guys on the street was that you were back in town."
+     },
+     {
+      "line": "今頃蒼天堀でのたれ死んでんのかと思ってたがよ。",
+      "literal": "I figured you'd be dead in a ditch somewhere in Sotenbori by now.",
+      "official": "Figured you'd be rotting in a Sotenbori ditch by now."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "組から消されたあんたが神室町で何してる？ちょっと話聞かせろや。事務所までツラ貸せ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "組から消されたあんたが神室町で何してる？"
+     },
+     {
+      "line": "ちょっと話聞かせろや。事務所までツラ貸せ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:13",
+    "word": "知らせ",
+    "reading": "しらせ",
+    "line": "街のモンからあんたを見たって知らせがあってな。",
+    "target": "知らせ",
+    "untaught": [
+     "のたれ死ん"
+    ],
+    "taught_in": {
+     "のたれ死ん": 1
+    },
+    "key": "90fcf73fb670"
+   },
+   {
+    "id": "15:14",
+    "word": "のたれ死ぬ",
+    "reading": "のたれじぬ",
+    "line": "今頃蒼天堀でのたれ死んでんのかと思ってたがよ。",
+    "target": "のたれ死ん",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ae56331d3d06"
+   }
+  ]
+ },
+ {
+  "box": "01331448#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いや、悪いけど急いどるんや。また次、顔出さしてもらいますわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや、悪いけど急いどるんや。"
+     },
+     {
+      "line": "また次、顔出さしてもらいますわ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ツレねえこと言うなよ。……それにあんた、自由に街を歩いてていい身分じゃねえだろ。親父から許しが出たなんて話は聞いてねえぞ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ツレねえこと言うなよ。……それにあんた、"
+     },
+     {
+      "line": "自由に街を歩いてていい身分じゃねえだろ。",
+      "literal": "You're not exactly in a position to be walking the streets freely.",
+      "official": "Besides, these streets are off limits to you."
+     },
+     {
+      "line": "親父から許しが出たなんて話は聞いてねえぞ。",
+      "literal": "I haven't heard a word about the boss granting you a pardon.",
+      "official": "I don't recall hearing the boss give you permission to walk free."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "何黙ってんだよ、おら!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何黙ってんだよ、おら!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:15",
+    "word": "いい身分",
+    "reading": "いいみぶん",
+    "line": "自由に街を歩いてていい身分じゃねえだろ。",
+    "target": "いい身分",
+    "untaught": [
+     "許し"
+    ],
+    "taught_in": {
+     "許し": 1
+    },
+    "key": "5c97ddfef343"
+   },
+   {
+    "id": "15:16",
+    "word": "許し",
+    "reading": "ゆるし",
+    "line": "親父から許しが出たなんて話は聞いてねえぞ。",
+    "target": "許し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ff622b41e56e"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そらこっちのセリフやろぉ？兄弟こそ神室町には何の用で来たんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そらこっちのセリフやろぉ？"
+     },
+     {
+      "line": "兄弟こそ神室町には何の用で来たんや？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……ったく、負けたよ。どうせ全部お見通しなんだろ？でなきゃこんなお膳立てはしねえもんな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ったく、負けたよ。"
+     },
+     {
+      "line": "どうせ全部お見通しなんだろ？"
+     },
+     {
+      "line": "でなきゃこんなお膳立てはしねえもんな。",
+      "literal": "Otherwise you wouldn't have set the table like this.",
+      "official": "You already know, or you wouldn't have bothered with the fancy dinner."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フフ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:17",
+    "word": "お膳立て",
+    "reading": "おぜんだて",
+    "line": "でなきゃこんなお膳立てはしねえもんな。",
+    "target": "お膳立て",
+    "untaught": [],
+    "taught_in": {},
+    "key": "532772b9908b"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ぐふふ。分かるやろぉ、真島ぁ？　ワシは、お前以上にお前っちゅう男をよう知っとるんや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ぐふふ。分かるやろぉ、真島ぁ？　ワシは、"
+     },
+     {
+      "line": "お前以上にお前っちゅう男をよう知っとるんや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "目に浮かぶでぇ？　殺しの命令を受けたお前は、女殺せんと、どっかに匿ったんやろ。……ワシの狙い通りになぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "目に浮かぶでぇ？　殺しの命令を受けたお前は、",
+      "literal": "I can see it now, can't I? You, after getting the order to kill her,",
+      "official": "I can just picture it. You get orders to whack the girl,"
+     },
+     {
+      "line": "女殺せんと、どっかに匿ったんやろ。"
+     },
+     {
+      "line": "……ワシの狙い通りになぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "な、なんやと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "な、なんやと？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:18",
+    "word": "浮かぶ",
+    "reading": "うかぶ",
+    "line": "目に浮かぶでぇ？　殺しの命令を受けたお前は、",
+    "target": "浮かぶ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "afc55a611eeb"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「カラの一坪」は七福通りと泰平通りにはさまれた一帯にある、端切れの土地や。そんな土地が今、東城会の鍵をにぎっとる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」は七福通りと泰平通りにはさまれた"
+     },
+     {
+      "line": "一帯にある、端切れの土地や。"
+     },
+     {
+      "line": "そんな土地が今、東城会の鍵をにぎっとる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島組の連中が大金つぎ込んできた神室町再開発計画……　その生き死にが「カラの一坪」にかかっとんのや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島組の連中が大金つぎ込んできた"
+     },
+     {
+      "line": "神室町再開発計画……　その生き死にが",
+      "literal": "The Kamurocho Revitalization Project... whether it lives or dies",
+      "official": "Dojima's been pourin' fucktons of money into this Kamurocho Revitalization Project. And that Empty Lot's got the power to shit the bed on the whole deal."
+     },
+     {
+      "line": "「カラの一坪」にかかっとんのや。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もし堂島宗兵がその土地を手にしてみい。そっから生まれる再開発の利権を手土産に東城会の跡目や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もし堂島宗兵がその土地を手にしてみい。"
+     },
+     {
+      "line": "そっから生まれる再開発の利権を手土産に"
+     },
+     {
+      "line": "東城会の跡目や。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:19",
+    "word": "生き死に",
+    "reading": "いきしに",
+    "line": "神室町再開発計画……　その生き死にが",
+    "target": "生き死に",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4d15703501bf"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "桐生一馬……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "桐生一馬……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "風間も、親の堂島には表立って楯突けん。せやから立華不動産っちゅう兵隊を使こてるっちゅうこっちゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間も、親の堂島には表立って楯突けん。",
+      "literal": "Even Kazama can't openly defy Dojima, his own parent.",
+      "official": "Not even Kazama can openly dick with Dojima, though."
+     },
+     {
+      "line": "せやから立華不動産っちゅう兵隊を"
+     },
+     {
+      "line": "使こてるっちゅうこっちゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、それ言ったら兄弟も同じだ。今は直系の嶋野組も元をただしゃ堂島組の系列。堂島宗兵ってかつての親に弓は引けねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、それ言ったら兄弟も同じだ。"
+     },
+     {
+      "line": "今は直系の嶋野組も元をただしゃ堂島組の系列。",
+      "literal": "The Shimano Family may be a direct affiliate now, but if you trace it back, it's part of the Dojima Family line.",
+      "official": "The Shimano Family may be Tojo Clan direct now, but you used to be a Dojima branch yourself."
+     },
+     {
+      "line": "堂島宗兵ってかつての親に弓は引けねえ。",
+      "literal": "You can't draw your bow against your former parent, Sohei Dojima.",
+      "official": "Can't just turn your guns on ol' Sohei."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:20",
+    "word": "表立つ",
+    "reading": "おもてだつ",
+    "line": "風間も、親の堂島には表立って楯突けん。",
+    "target": "表立って",
+    "untaught": [
+     "元をただしゃ",
+     "弓",
+     "系列"
+    ],
+    "taught_in": {
+     "元をただしゃ": 27,
+     "弓": 1,
+     "系列": 28
+    },
+    "key": "d834e713f94e"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "風間も、親の堂島には表立って楯突けん。せやから立華不動産っちゅう兵隊を使こてるっちゅうこっちゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間も、親の堂島には表立って楯突けん。",
+      "literal": "Even Kazama can't openly defy Dojima, his own parent.",
+      "official": "Not even Kazama can openly dick with Dojima, though."
+     },
+     {
+      "line": "せやから立華不動産っちゅう兵隊を"
+     },
+     {
+      "line": "使こてるっちゅうこっちゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、それ言ったら兄弟も同じだ。今は直系の嶋野組も元をただしゃ堂島組の系列。堂島宗兵ってかつての親に弓は引けねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、それ言ったら兄弟も同じだ。"
+     },
+     {
+      "line": "今は直系の嶋野組も元をただしゃ堂島組の系列。",
+      "literal": "The Shimano Family may be a direct affiliate now, but if you trace it back, it's part of the Dojima Family line.",
+      "official": "The Shimano Family may be Tojo Clan direct now, but you used to be a Dojima branch yourself."
+     },
+     {
+      "line": "堂島宗兵ってかつての親に弓は引けねえ。",
+      "literal": "You can't draw your bow against your former parent, Sohei Dojima.",
+      "official": "Can't just turn your guns on ol' Sohei."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "だから組から名前消した真島ちゃんを使うしかねぇんだろ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だから組から名前消した真島ちゃんを"
+     },
+     {
+      "line": "使うしかねぇんだろ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:21",
+    "word": "弓",
+    "reading": "ゆみ",
+    "line": "堂島宗兵ってかつての親に弓は引けねえ。",
+    "target": "弓",
+    "untaught": [
+     "元をただしゃ",
+     "系列"
+    ],
+    "taught_in": {
+     "元をただしゃ": 26,
+     "系列": 27
+    },
+    "key": "be33c79f834b"
+   },
+   {
+    "id": "15:49",
+    "word": "元をただす",
+    "reading": "もとをただす",
+    "line": "今は直系の嶋野組も元をただしゃ堂島組の系列。",
+    "target": "元をただしゃ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f1a6a8ed57bd"
+   },
+   {
+    "id": "15:50",
+    "word": "系列",
+    "reading": "けいれつ",
+    "line": "今は直系の嶋野組も元をただしゃ堂島組の系列。",
+    "target": "系列",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c1b2c15b58ca"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フッ、せやなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、せやなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "で？　兄弟の狙いはなんなんだ。殺せと命令してまでマキムラに真島ちゃんを近づかせた理由は？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で？　兄弟の狙いはなんなんだ。"
+     },
+     {
+      "line": "殺せと命令してまでマキムラに",
+      "literal": "Going so far as to order him to kill her, just to get Makimura to",
+      "official": "Why send Majima-chan off to kill-but-not-actually-kill Makimura?"
+     },
+     {
+      "line": "真島ちゃんを近づかせた理由は？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "信頼を得るためや。口約束とは違う「ホンモノの信頼」をなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "信頼を得るためや。"
+     },
+     {
+      "line": "口約束とは違う「ホンモノの信頼」をなぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:22",
+    "word": "マキ",
+    "reading": "まき",
+    "line": "殺せと命令してまでマキムラに",
+    "target": "マキ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "956e5dcbba8a"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "信頼を得るためや。口約束とは違う「ホンモノの信頼」をなぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "信頼を得るためや。"
+     },
+     {
+      "line": "口約束とは違う「ホンモノの信頼」をなぁ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、なるほど……　愛か。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、なるほど……　愛か。",
+      "literal": "Heh, I see... Love, huh.",
+      "official": "Ha, I'm seeing it now... Love."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せや。女から見れば、殺し屋のくせに自分を助けてくれる真島ほど信頼できる男はおらん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せや。女から見れば、殺し屋のくせに"
+     },
+     {
+      "line": "自分を助けてくれる真島ほど信頼できる男はおらん。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:23",
+    "word": "愛",
+    "reading": "あい",
+    "line": "フッ、なるほど……　愛か。",
+    "target": "愛",
+    "untaught": [],
+    "taught_in": {},
+    "key": "20fd3183e543"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "いずれ真島の言うことやったらなんでも聞くようになる。それがワシに土地を売れ、いう話でもな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いずれ真島の言うことやったら"
+     },
+     {
+      "line": "なんでも聞くようになる。"
+     },
+     {
+      "line": "それがワシに土地を売れ、いう話でもな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "女は好きになればなんでもする。愛は盲目ってやつか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "女は好きになればなんでもする。"
+     },
+     {
+      "line": "愛は盲目ってやつか。",
+      "literal": "Love is blind, as they say.",
+      "official": "I guess love is as blind as her."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そしてもうひとつ。マキムラマコトには別の理由でしばらく身ぃ隠してもらう必要があった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そしてもうひとつ。マキムラマコトには別の理由で"
+     },
+     {
+      "line": "しばらく身ぃ隠してもらう必要があった。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:24",
+    "word": "盲目",
+    "reading": "もうもく",
+    "line": "愛は盲目ってやつか。",
+    "target": "盲目",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c4e3ce62e02c"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何のために？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何のために？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "東城会内部の風間派を全部あぶり出すためや。それを知っとかんうちにはワシも東城会は獲れん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会内部の風間派を全部あぶり出すためや。",
+      "literal": "To smoke out every last member of Kazama's faction inside the Tojo Clan.",
+      "official": "To flush out all of Kazama's little shits in the Tojo Clan."
+     },
+     {
+      "line": "それを知っとかんうちにはワシも東城会は獲れん。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フッ、女が消えたら案の定動き出した東城会の人間がおった。それが……　日侠連の世良や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、女が消えたら案の定動き出した",
+      "literal": "Heh, sure enough, once the girl vanished, he started making moves",
+      "official": "Heh, and no sooner than the girl goes missin', one Tojo rat crawls outta his hole."
+     },
+     {
+      "line": "東城会の人間がおった。"
+     },
+     {
+      "line": "それが……　日侠連の世良や。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:25",
+    "word": "あぶり出す",
+    "reading": "あぶりだす",
+    "line": "東城会内部の風間派を全部あぶり出すためや。",
+    "target": "あぶり出す",
+    "untaught": [
+     "案の定"
+    ],
+    "taught_in": {
+     "案の定": 1
+    },
+    "key": "d292190574d9"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "東城会内部の風間派を全部あぶり出すためや。それを知っとかんうちにはワシも東城会は獲れん。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "東城会内部の風間派を全部あぶり出すためや。",
+      "literal": "To smoke out every last member of Kazama's faction inside the Tojo Clan.",
+      "official": "To flush out all of Kazama's little shits in the Tojo Clan."
+     },
+     {
+      "line": "それを知っとかんうちにはワシも東城会は獲れん。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フッ、女が消えたら案の定動き出した東城会の人間がおった。それが……　日侠連の世良や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フッ、女が消えたら案の定動き出した",
+      "literal": "Heh, sure enough, once the girl vanished, he started making moves",
+      "official": "Heh, and no sooner than the girl goes missin', one Tojo rat crawls outta his hole."
+     },
+     {
+      "line": "東城会の人間がおった。"
+     },
+     {
+      "line": "それが……　日侠連の世良や。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あの世良を動かしたんはお前の手柄やで、真島ぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの世良を動かしたんはお前の手柄やで、真島ぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:26",
+    "word": "案の定",
+    "reading": "あんのじょう",
+    "line": "フッ、女が消えたら案の定動き出した",
+    "target": "案の定",
+    "untaught": [
+     "内部"
+    ],
+    "taught_in": {
+     "内部": null
+    },
+    "key": "a27fca31845f"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#53",
+  "context": [
+   {
+    "pos": -1,
+    "text": "女連れて逃げとんのは立華不動産の桐生や。せやったら、その兄弟分の錦山いうのから居所辿ったらええ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "女連れて逃げとんのは立華不動産の桐生や。"
+     },
+     {
+      "line": "せやったら、その兄弟分の錦山いうのから"
+     },
+     {
+      "line": "居所辿ったらええ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "錦山も風間の子飼いや。風間組の事務所によう出入りしとる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦山も風間の子飼いや。",
+      "literal": "Nishikiyama's another one Kazama raised himself.",
+      "official": "Nishikiyama's another one of Kazama's charity cases."
+     },
+     {
+      "line": "風間組の事務所によう出入りしとる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "チッ、やれやれ。よかったなぁ、真島ちゃん。女は殺さなくていい。東城会にも戻れる。与えられた仕事さえ完璧にこなせばな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、やれやれ。よかったなぁ、真島ちゃん。"
+     },
+     {
+      "line": "女は殺さなくていい。東城会にも戻れる。"
+     },
+     {
+      "line": "与えられた仕事さえ完璧にこなせばな。",
+      "literal": "As long as you pull off the job you've been given perfectly, that is.",
+      "official": "Just as long as you don't screw this up."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:27",
+    "word": "子飼い",
+    "reading": "こがい",
+    "line": "錦山も風間の子飼いや。",
+    "target": "子飼い",
+    "untaught": [
+     "与え"
+    ],
+    "taught_in": {
+     "与え": 1
+    },
+    "key": "bd64e14f4814"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#54",
+  "context": [
+   {
+    "pos": -1,
+    "text": "錦山も風間の子飼いや。風間組の事務所によう出入りしとる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "錦山も風間の子飼いや。",
+      "literal": "Nishikiyama's another one Kazama raised himself.",
+      "official": "Nishikiyama's another one of Kazama's charity cases."
+     },
+     {
+      "line": "風間組の事務所によう出入りしとる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "チッ、やれやれ。よかったなぁ、真島ちゃん。女は殺さなくていい。東城会にも戻れる。与えられた仕事さえ完璧にこなせばな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、やれやれ。よかったなぁ、真島ちゃん。"
+     },
+     {
+      "line": "女は殺さなくていい。東城会にも戻れる。"
+     },
+     {
+      "line": "与えられた仕事さえ完璧にこなせばな。",
+      "literal": "As long as you pull off the job you've been given perfectly, that is.",
+      "official": "Just as long as you don't screw this up."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いいことずくめじゃねえか。これでみんなハッピーってわけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいことずくめじゃねえか。"
+     },
+     {
+      "line": "これでみんなハッピーってわけだ。",
+      "literal": "So this way everybody's happy.",
+      "official": "It's happily-ever-after for everyone involved."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:28",
+    "word": "与える",
+    "reading": "あたえる",
+    "line": "与えられた仕事さえ完璧にこなせばな。",
+    "target": "与えられた",
+    "untaught": [
+     "ハッピー"
+    ],
+    "taught_in": {
+     "ハッピー": 1
+    },
+    "key": "186fda5df49b"
+   }
+  ]
+ },
+ {
+  "box": "0133145e#55",
+  "context": [
+   {
+    "pos": -1,
+    "text": "チッ、やれやれ。よかったなぁ、真島ちゃん。女は殺さなくていい。東城会にも戻れる。与えられた仕事さえ完璧にこなせばな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ、やれやれ。よかったなぁ、真島ちゃん。"
+     },
+     {
+      "line": "女は殺さなくていい。東城会にも戻れる。"
+     },
+     {
+      "line": "与えられた仕事さえ完璧にこなせばな。",
+      "literal": "As long as you pull off the job you've been given perfectly, that is.",
+      "official": "Just as long as you don't screw this up."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いいことずくめじゃねえか。これでみんなハッピーってわけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いいことずくめじゃねえか。"
+     },
+     {
+      "line": "これでみんなハッピーってわけだ。",
+      "literal": "So this way everybody's happy.",
+      "official": "It's happily-ever-after for everyone involved."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "せやから、ええ話がある言うたやろ？　真島ぁ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやから、ええ話がある言うたやろ？　真島ぁ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:29",
+    "word": "ハッピー",
+    "reading": "ハッピー",
+    "line": "これでみんなハッピーってわけだ。",
+    "target": "ハッピー",
+    "untaught": [],
+    "taught_in": {},
+    "key": "14ca534ac05e"
+   }
+  ]
+ },
+ {
+  "box": "01331465#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……真島、いうもんや。堂島組の錦山、来とるか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……真島、いうもんや。"
+     },
+     {
+      "line": "堂島組の錦山、来とるか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "え？　錦山さんの……　お知り合いですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　錦山さんの……　お知り合いですか？",
+      "literal": "Huh? Are you... an acquaintance of Nishikiyama-san's?",
+      "official": "Huh? Are you... a friend of Nishikiyama-san's?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "いや。これから初対面や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや。これから初対面や。",
+      "literal": "Nope. We're about to meet face-to-face for the first time.",
+      "official": "Nah. We're about to get acquainted."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:30",
+    "word": "知り合い",
+    "reading": "しりあい",
+    "line": "え？　錦山さんの……　お知り合いですか？",
+    "target": "知り合い",
+    "untaught": [
+     "初対面"
+    ],
+    "taught_in": {
+     "初対面": 1
+    },
+    "key": "8985196d9d24"
+   }
+  ]
+ },
+ {
+  "box": "01331465#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "え？　錦山さんの……　お知り合いですか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "え？　錦山さんの……　お知り合いですか？",
+      "literal": "Huh? Are you... an acquaintance of Nishikiyama-san's?",
+      "official": "Huh? Are you... a friend of Nishikiyama-san's?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "いや。これから初対面や。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "いや。これから初対面や。",
+      "literal": "Nope. We're about to meet face-to-face for the first time.",
+      "official": "Nah. We're about to get acquainted."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あぁ!?　……てめえ、フザけてんのか？何モンだ、こら。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あぁ!?　……てめえ、フザけてんのか？"
+     },
+     {
+      "line": "何モンだ、こら。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:31",
+    "word": "初対面",
+    "reading": "しょたいめん",
+    "line": "いや。これから初対面や。",
+    "target": "初対面",
+    "untaught": [
+     "フザ"
+    ],
+    "taught_in": {
+     "フザ": null
+    },
+    "key": "2d42dbb664f6"
+   }
+  ]
+ },
+ {
+  "box": "01331465#16",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……なんやと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……なんやと？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前は東城会から抹消されてる。ここはお前が来ていい場所じゃねえ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前は東城会から抹消されてる。",
+      "literal": "You've been struck off the Tojo Clan's rolls.",
+      "official": "You've been erased from the Tojo Clan."
+     },
+     {
+      "line": "ここはお前が来ていい場所じゃねえ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ええ加減にせえ……俺は錦山出せ言うとるだけやで。……さっさと出さんかい、ボケがぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ加減にせえ……"
+     },
+     {
+      "line": "俺は錦山出せ言うとるだけやで。"
+     },
+     {
+      "line": "……さっさと出さんかい、ボケがぁ!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:32",
+    "word": "抹消",
+    "reading": "まっしょう",
+    "line": "お前は東城会から抹消されてる。",
+    "target": "抹消",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0b410ea30154"
+   }
+  ]
+ },
+ {
+  "box": "01331465#22",
+  "context": [
+   {
+    "pos": -1,
+    "text": "真島……　場所、かえさせてもらうぜ。この神聖な事務所を……お前の血で汚されちゃかなわねんでな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島……　場所、かえさせてもらうぜ。"
+     },
+     {
+      "line": "この神聖な事務所を……"
+     },
+     {
+      "line": "お前の血で汚されちゃかなわねんでな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "こない小汚い事務所でよう言うわ。……ま、ええやろ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こない小汚い事務所でよう言うわ。",
+      "literal": "Big words for such a grubby little office.",
+      "official": "Yeah, hate to get blood on all the dusty office supplies."
+     },
+     {
+      "line": "……ま、ええやろ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:33",
+    "word": "小汚い",
+    "reading": "こぎたない",
+    "line": "こない小汚い事務所でよう言うわ。",
+    "target": "小汚い",
+    "untaught": [
+     "神聖"
+    ],
+    "taught_in": {
+     "神聖": null
+    },
+    "key": "a16ba74d82a0"
+   }
+  ]
+ },
+ {
+  "box": "01331469#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんや、ここは？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんや、ここは？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺が面倒みてるビルでな。好きに使わせてもらってる。お前の死体が転がってもすぐに始末できるってわけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺が面倒みてるビルでな。好きに使わせて"
+     },
+     {
+      "line": "もらってる。お前の死体が転がっても",
+      "literal": "...I'm allowed to use it. Even if your dead body ends up rolling around on the floor,",
+      "official": "In return, I'm free to use it as I like. Excellent janitorial staff. A dead body would get tidied up in no time at all."
+     },
+     {
+      "line": "すぐに始末できるってわけだ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "フン、ほんまにアンタ１人でよかったんか？今からでも遅ない。手下呼んでもかまへんのやで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フン、ほんまにアンタ１人でよかったんか？"
+     },
+     {
+      "line": "今からでも遅ない。"
+     },
+     {
+      "line": "手下呼んでもかまへんのやで？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:34",
+    "word": "転がる",
+    "reading": "ころがる",
+    "line": "もらってる。お前の死体が転がっても",
+    "target": "転がって",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c1ff36347dae"
+   }
+  ]
+ },
+ {
+  "box": "01331469#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "フン、ほんまにアンタ１人でよかったんか？今からでも遅ない。手下呼んでもかまへんのやで？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フン、ほんまにアンタ１人でよかったんか？"
+     },
+     {
+      "line": "今からでも遅ない。"
+     },
+     {
+      "line": "手下呼んでもかまへんのやで？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それじゃつまんねえだろ。俺もお前とは一度やり合ってみたかったんだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃつまんねえだろ。"
+     },
+     {
+      "line": "俺もお前とは一度やり合ってみたかったんだ。",
+      "literal": "I've wanted to go at it with you at least once myself.",
+      "official": "I always wanted the chance to try you one-on-one."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おかげでさっきから血が騒いで仕方ねんだよ。……極道の性ってやつか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おかげでさっきから血が騒いで仕方ねんだよ。"
+     },
+     {
+      "line": "……極道の性ってやつか。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:36",
+    "word": "やり合う",
+    "reading": "やりあう",
+    "line": "俺もお前とは一度やり合ってみたかったんだ。",
+    "target": "やり合ってみたかった",
+    "untaught": [
+     "つまん"
+    ],
+    "taught_in": {
+     "つまん": null
+    },
+    "key": "d80a70464df1"
+   }
+  ]
+ },
+ {
+  "box": "01331469#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "おかげでさっきから血が騒いで仕方ねんだよ。……極道の性ってやつか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おかげでさっきから血が騒いで仕方ねんだよ。"
+     },
+     {
+      "line": "……極道の性ってやつか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "派手に行こうじゃねえか。……おっぱじめようぜ、真島ぁ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "派手に行こうじゃねえか。"
+     },
+     {
+      "line": "……おっぱじめようぜ、真島ぁ!!",
+      "literal": "...Let's get this started, Majima!!",
+      "official": "Let's see where this goes... Come at me, Majima!!"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:37",
+    "word": "おっぱじめる",
+    "reading": "おっぱじめる",
+    "line": "……おっぱじめようぜ、真島ぁ!!",
+    "target": "おっぱじめよう",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a7ee67accd20"
+   }
+  ]
+ }
+]

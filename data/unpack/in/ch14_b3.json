@@ -1,0 +1,1722 @@
+[
+ {
+  "box": "0133142d#56",
+  "context": [
+   {
+    "pos": -1,
+    "text": "そして日々の善悪を振り返る気も失せた、そんな頃でした。母と妹が日本、この神室町にいると知ったのは。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そして日々の善悪を振り返る気も失せた、",
+      "literal": "and I lost even the will to look back on the right and wrong of each day,",
+      "official": "lost all sense of good or evil, or any interest in the difference..."
+     },
+     {
+      "line": "そんな頃でした。"
+     },
+     {
+      "line": "母と妹が日本、この神室町にいると知ったのは。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私は彼女たちを探すため、蒼天堀を出ると、持てる力を使って神室町に“情報”の根を張りました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は彼女たちを探すため、蒼天堀を出ると、"
+     },
+     {
+      "line": "持てる力を使って神室町に“情報”の"
+     },
+     {
+      "line": "根を張りました。",
+      "literal": "I put down roots.",
+      "official": "used whatever power and influence I'd won to set down roots in Kamurocho."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "探してどうするつもりかは決めていませんでした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "探してどうするつもりかは決めていませんでした。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:79",
+    "word": "根",
+    "reading": "ね",
+    "line": "根を張りました。",
+    "target": "根",
+    "untaught": [
+     "善悪",
+     "振り返る",
+     "日々"
+    ],
+    "taught_in": {
+     "善悪": 64,
+     "振り返る": 65,
+     "日々": 63
+    },
+    "key": "57507f1a6126"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ただ、私が中国を去った後、そのせいで彼女たちがどんな目に遭ったか、知らずにはいられなかったんです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただ、私が中国を去った後、",
+      "literal": "But after I left China,",
+      "official": null
+     },
+     {
+      "line": "そのせいで彼女たちがどんな目に遭ったか、"
+     },
+     {
+      "line": "知らずにはいられなかったんです。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でもわかったのは、ひと足違いで妹が神室町から姿を消していたこと。母も祖父もすでに亡くなっていたという事実でした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもわかったのは、ひと足違いで妹が",
+      "literal": "But all I learned was that, by just a step, my sister",
+      "official": "In the end, all I learned was that my sister had vanished from Kamurocho just before I could find her"
+     },
+     {
+      "line": "神室町から姿を消していたこと。母も祖父も"
+     },
+     {
+      "line": "すでに亡くなっていたという事実でした。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それともうひとつ。……妹に相続権のあるたった一坪の土地が、やがて神室町再開発計画にとって致命的な障害になり得るということです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それともうひとつ。……妹に相続権のある"
+     },
+     {
+      "line": "たった一坪の土地が、やがて神室町再開発計画にとって"
+     },
+     {
+      "line": "致命的な障害になり得るということです。",
+      "literal": "...is that it could become a fatal obstacle.",
+      "official": "had the potential to become a fatal obstacle to the Kamurocho Revitalization Project."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:80",
+    "word": "ひと足違い",
+    "reading": "ひとあしちがい",
+    "line": "でもわかったのは、ひと足違いで妹が",
+    "target": "ひと足違い",
+    "untaught": [
+     "致命的",
+     "障害"
+    ],
+    "taught_in": {
+     "致命的": 1,
+     "障害": null
+    },
+    "key": "8f680dc0b174"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#60",
+  "context": [
+   {
+    "pos": -1,
+    "text": "でもわかったのは、ひと足違いで妹が神室町から姿を消していたこと。母も祖父もすでに亡くなっていたという事実でした。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でもわかったのは、ひと足違いで妹が",
+      "literal": "But all I learned was that, by just a step, my sister",
+      "official": "In the end, all I learned was that my sister had vanished from Kamurocho just before I could find her"
+     },
+     {
+      "line": "神室町から姿を消していたこと。母も祖父も"
+     },
+     {
+      "line": "すでに亡くなっていたという事実でした。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "それともうひとつ。……妹に相続権のあるたった一坪の土地が、やがて神室町再開発計画にとって致命的な障害になり得るということです。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それともうひとつ。……妹に相続権のある"
+     },
+     {
+      "line": "たった一坪の土地が、やがて神室町再開発計画にとって"
+     },
+     {
+      "line": "致命的な障害になり得るということです。",
+      "literal": "...is that it could become a fatal obstacle.",
+      "official": "had the potential to become a fatal obstacle to the Kamurocho Revitalization Project."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それが、「カラの一坪」……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それが、「カラの一坪」……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:81",
+    "word": "致命的",
+    "reading": "ちめいてき",
+    "line": "致命的な障害になり得るということです。",
+    "target": "致命的",
+    "untaught": [],
+    "taught_in": {},
+    "key": "09327bd50dbc"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#62",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それが、「カラの一坪」……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それが、「カラの一坪」……"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ええ。……堂島組は再開発計画を巡って莫大な金を地上げにつぎ込んでいました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ええ。……堂島組は再開発計画を巡って"
+     },
+     {
+      "line": "莫大な金を地上げにつぎ込んでいました。",
+      "literal": "They were pouring enormous sums of money into land buyouts.",
+      "official": "The Dojima Family began funneling tremendous sums of money into real estate acquisitions for the project."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "彼らの計画通りすべてがうまくいけばその金は何倍にもなって堂島組に戻ってくる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼らの計画通りすべてがうまくいけば"
+     },
+     {
+      "line": "その金は何倍にもなって堂島組に戻ってくる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:82",
+    "word": "つぎ込む",
+    "reading": "つぎこむ",
+    "line": "莫大な金を地上げにつぎ込んでいました。",
+    "target": "つぎ込んでいました",
+    "untaught": [],
+    "taught_in": {},
+    "key": "97504ce6b70b"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#64",
+  "context": [
+   {
+    "pos": -1,
+    "text": "彼らの計画通りすべてがうまくいけばその金は何倍にもなって堂島組に戻ってくる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "彼らの計画通りすべてがうまくいけば"
+     },
+     {
+      "line": "その金は何倍にもなって堂島組に戻ってくる。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "しかし「カラの一坪」が原因となり彼らの計画が行き詰まることがわかれば……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし「カラの一坪」が原因となり"
+     },
+     {
+      "line": "彼らの計画が行き詰まることがわかれば……",
+      "literal": "If it became clear that their plans had hit a dead end...",
+      "official": "But if their plans met with an obstacle due to the existence of the Empty Lot..."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "妹は、ヤクザたちの争奪戦に巻き込まれる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "妹は、ヤクザたちの争奪戦に巻き込まれる。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:83",
+    "word": "行き詰まる",
+    "reading": "いきづまる",
+    "line": "彼らの計画が行き詰まることがわかれば……",
+    "target": "行き詰まる",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "b534cc2f4a31"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#71",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なに？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なに？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "堂島宗兵の力は、すでに自分の器の許容範囲を大きく超えていました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島宗兵の力は、すでに自分の器の許容範囲を",
+      "literal": "Sohei Dojima's power has already gone beyond the limits of what his capacity can handle.",
+      "official": "Dojima's influence already far exceeds the bounds of both his intelligence and judgment."
+     },
+     {
+      "line": "大きく超えていました。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "小者が大きすぎる力を持った時の暴走を、風間さんは恐れました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "小者が大きすぎる力を持った時の暴走を、",
+      "literal": "The rampage of a small man who holds too much power,",
+      "official": "Kazama-san feared the sort of rampage unique to small men drunk on disproportionately large power."
+     },
+     {
+      "line": "風間さんは恐れました。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:84",
+    "word": "許容範囲",
+    "reading": "きょようはんい",
+    "line": "堂島宗兵の力は、すでに自分の器の許容範囲を",
+    "target": "許容範囲",
+    "untaught": [
+     "小者",
+     "暴走"
+    ],
+    "taught_in": {
+     "小者": null,
+     "暴走": 1
+    },
+    "key": "4326b180feea"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#72",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島宗兵の力は、すでに自分の器の許容範囲を大きく超えていました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島宗兵の力は、すでに自分の器の許容範囲を",
+      "literal": "Sohei Dojima's power has already gone beyond the limits of what his capacity can handle.",
+      "official": "Dojima's influence already far exceeds the bounds of both his intelligence and judgment."
+     },
+     {
+      "line": "大きく超えていました。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "小者が大きすぎる力を持った時の暴走を、風間さんは恐れました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "小者が大きすぎる力を持った時の暴走を、",
+      "literal": "The rampage of a small man who holds too much power,",
+      "official": "Kazama-san feared the sort of rampage unique to small men drunk on disproportionately large power."
+     },
+     {
+      "line": "風間さんは恐れました。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "堂島宗兵が「カラの一坪」を手にすれば……それを手土産に東城会本家若頭の座につくでしょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島宗兵が「カラの一坪」を手にすれば……"
+     },
+     {
+      "line": "それを手土産に東城会本家若頭の座につくでしょう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:85",
+    "word": "暴走",
+    "reading": "ぼうそう",
+    "line": "小者が大きすぎる力を持った時の暴走を、",
+    "target": "暴走",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c32601496c94"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#74",
+  "context": [
+   {
+    "pos": -1,
+    "text": "堂島宗兵が「カラの一坪」を手にすれば……それを手土産に東城会本家若頭の座につくでしょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "堂島宗兵が「カラの一坪」を手にすれば……"
+     },
+     {
+      "line": "それを手土産に東城会本家若頭の座につくでしょう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そしてゆくゆくは東城会の三代目です。そうなれば、もはや風間さんの手に負えなくなる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そしてゆくゆくは東城会の三代目です。",
+      "literal": "And eventually, the Tojo Clan's Third Chairman.",
+      "official": "In time, he would become the Tojo Clan's Third Chairman."
+     },
+     {
+      "line": "そうなれば、もはや風間さんの手に負えなくなる。",
+      "literal": "If that happened, it would be beyond even Kazama-san's ability to handle.",
+      "official": "Even Kazama-san would be unable to stop him."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "風間さんは、私の持つ神室町の情報網を基に……不動産会社を作るよう言いました。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "風間さんは、私の持つ神室町の情報網を基に……"
+     },
+     {
+      "line": "不動産会社を作るよう言いました。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:86",
+    "word": "ゆくゆく",
+    "reading": "ゆくゆく",
+    "line": "そしてゆくゆくは東城会の三代目です。",
+    "target": "ゆくゆく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "886c011c9041"
+   },
+   {
+    "id": "14:87",
+    "word": "手に負えない",
+    "reading": "てにおえない",
+    "line": "そうなれば、もはや風間さんの手に負えなくなる。",
+    "target": "手に負えなく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "178b41543447"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#78",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それじゃ立華不動産は……親っさんの指示で作ったのか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それじゃ立華不動産は……"
+     },
+     {
+      "line": "親っさんの指示で作ったのか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "立華不動産の誕生、そしてカラの一坪にまつわるこれまでの出来事は全て、風間新太郎という天才が描いたシナリオの上で起こったものだという事です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華不動産の誕生、そしてカラの一坪にまつわる",
+      "literal": "The birth of Tachibana Real Estate, and everything surrounding the Empty Lot,",
+      "official": "The birth of Tachibana Real Estate, as well as these events revolving around the Empty Lot,"
+     },
+     {
+      "line": "これまでの出来事は全て、風間新太郎という天才が",
+      "literal": "Everything that has happened so far, a genius named Shintaro Kazama",
+      "official": "have played out according to Kazama, Shintaro... the perfect play, penned by a genius."
+     },
+     {
+      "line": "描いたシナリオの上で起こったものだという事です。",
+      "literal": "...all happened according to the scenario he drew up.",
+      "official": "have played out according to Kazama, Shintaro... the perfect play, penned by a genius."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "私は妹に会うため、風間さんは裏から東城会という組織をコントロールするため互いに手を取り合ったというのが、あなたと私が今ここにいる理由です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は妹に会うため、風間さんは裏から東城会という"
+     },
+     {
+      "line": "組織をコントロールするため互いに手を取り合った",
+      "literal": "we joined hands with each other in order to control the organization",
+      "official": "he and I joined hands. Me to find my sister, and Kazama-san to control the Tojo Clan from behind the scenes."
+     },
+     {
+      "line": "というのが、あなたと私が今ここにいる理由です。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:88",
+    "word": "まつわる",
+    "reading": "まつわる",
+    "line": "立華不動産の誕生、そしてカラの一坪にまつわる",
+    "target": "まつわる",
+    "untaught": [
+     "シナリオ",
+     "出来事",
+     "取り合っ",
+     "天才"
+    ],
+    "taught_in": {
+     "シナリオ": 1,
+     "出来事": 58,
+     "取り合っ": 2,
+     "天才": 59
+    },
+    "key": "bc98b1bda208"
+   },
+   {
+    "id": "14:89",
+    "word": "シナリオ",
+    "reading": "シナリオ",
+    "line": "描いたシナリオの上で起こったものだという事です。",
+    "target": "シナリオ",
+    "untaught": [
+     "出来事",
+     "取り合っ",
+     "天才"
+    ],
+    "taught_in": {
+     "出来事": 57,
+     "取り合っ": 1,
+     "天才": 58
+    },
+    "key": "d30ad7908573"
+   },
+   {
+    "id": "14:148",
+    "word": "出来事",
+    "reading": "できごと",
+    "line": "これまでの出来事は全て、風間新太郎という天才が",
+    "target": "出来事",
+    "untaught": [],
+    "taught_in": {},
+    "key": "86ee26b6cdb8"
+   },
+   {
+    "id": "14:149",
+    "word": "天才",
+    "reading": "てんさい",
+    "line": "これまでの出来事は全て、風間新太郎という天才が",
+    "target": "天才",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d6b760f9efcf"
+   }
+  ]
+ },
+ {
+  "box": "0133142d#79",
+  "context": [
+   {
+    "pos": -1,
+    "text": "立華不動産の誕生、そしてカラの一坪にまつわるこれまでの出来事は全て、風間新太郎という天才が描いたシナリオの上で起こったものだという事です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華不動産の誕生、そしてカラの一坪にまつわる",
+      "literal": "The birth of Tachibana Real Estate, and everything surrounding the Empty Lot,",
+      "official": "The birth of Tachibana Real Estate, as well as these events revolving around the Empty Lot,"
+     },
+     {
+      "line": "これまでの出来事は全て、風間新太郎という天才が",
+      "literal": "Everything that has happened so far, a genius named Shintaro Kazama",
+      "official": "have played out according to Kazama, Shintaro... the perfect play, penned by a genius."
+     },
+     {
+      "line": "描いたシナリオの上で起こったものだという事です。",
+      "literal": "...all happened according to the scenario he drew up.",
+      "official": "have played out according to Kazama, Shintaro... the perfect play, penned by a genius."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "私は妹に会うため、風間さんは裏から東城会という組織をコントロールするため互いに手を取り合ったというのが、あなたと私が今ここにいる理由です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "私は妹に会うため、風間さんは裏から東城会という"
+     },
+     {
+      "line": "組織をコントロールするため互いに手を取り合った",
+      "literal": "we joined hands with each other in order to control the organization",
+      "official": "he and I joined hands. Me to find my sister, and Kazama-san to control the Tojo Clan from behind the scenes."
+     },
+     {
+      "line": "というのが、あなたと私が今ここにいる理由です。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:90",
+    "word": "取り合う",
+    "reading": "とりあう",
+    "line": "組織をコントロールするため互いに手を取り合った",
+    "target": "取り合った",
+    "untaught": [
+     "出来事",
+     "天才"
+    ],
+    "taught_in": {
+     "出来事": 56,
+     "天才": 57
+    },
+    "key": "9f44c0092289"
+   }
+  ]
+ },
+ {
+  "box": "01331443#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "……クレッシェンドビル。この中に、立華がいるんだな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……クレッシェンドビル。",
+      "literal": "...The Crescendo Building.",
+      "official": "Here's the Crescendo Building..."
+     },
+     {
+      "line": "この中に、立華がいるんだな？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ。このビルの地下室らしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。このビルの地下室らしい。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:91",
+    "word": "クレッシェンド",
+    "reading": "クレッシェンド",
+    "line": "……クレッシェンドビル。",
+    "target": "クレッシェンド",
+    "untaught": [],
+    "taught_in": {},
+    "key": "6b2cbdf010fc"
+   }
+  ]
+ },
+ {
+  "box": "03331695#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "現在のプレイデータを基に、クリアデータの作成を行うことができます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "現在のプレイデータを基に、"
+     },
+     {
+      "line": "クリアデータの作成を行うことができます。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ただし、一度クリアデータ作成画面に移行した後は、必ずタイトルに戻ることになります。クリアデータの作成を行う前に、現在のプレイデータをセーブしておくことを強くお勧めいたします。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ただし、一度クリアデータ作成画面に移行した後は、"
+     },
+     {
+      "line": "必ずタイトルに戻ることになります。",
+      "literal": "You will be returned to the title screen without fail.",
+      "official": "you will have to go back to the title screen."
+     },
+     {
+      "line": "クリアデータの作成を行う前に、"
+     },
+     {
+      "line": "現在のプレイデータをセーブしておくことを"
+     },
+     {
+      "line": "強くお勧めいたします。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "クリアデータを作成しますか？「作成する」を選ぶとセーブ画面に移行した後、必ずタイトルに戻ります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クリアデータを作成しますか？"
+     },
+     {
+      "line": "「作成する」を選ぶとセーブ画面に移行した後、"
+     },
+     {
+      "line": "必ずタイトルに戻ります。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:92",
+    "word": "タイトル",
+    "reading": "タイトル",
+    "line": "必ずタイトルに戻ることになります。",
+    "target": "タイトル",
+    "untaught": [
+     "移行"
+    ],
+    "taught_in": {
+     "移行": null
+    },
+    "key": "47d21b55e699"
+   }
+  ]
+ },
+ {
+  "box": "033317ae#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "陳さん、立華の居所はつかめたか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "陳さん、立華の居所はつかめたか？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「カラの一坪」に隣接してる廃ビルだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」に隣接してる廃ビルだ。",
+      "literal": "It's an abandoned building next to the \"Empty Lot.\"",
+      "official": "In an abandoned building next to the Empty Lot."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "七福通り沿いにあるクレッシェンドビル。そこの地下室に連れ込まれたらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "七福通り沿いにあるクレッシェンドビル。"
+     },
+     {
+      "line": "そこの地下室に連れ込まれたらしい。",
+      "literal": "It seems he was dragged into the basement there.",
+      "official": "They are holding him in the basement."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:93",
+    "word": "隣接",
+    "reading": "りんせつ",
+    "line": "「カラの一坪」に隣接してる廃ビルだ。",
+    "target": "隣接",
+    "untaught": [
+     "連れ込ま"
+    ],
+    "taught_in": {
+     "連れ込ま": 2
+    },
+    "key": "9f1561770487"
+   },
+   {
+    "id": "14:152",
+    "word": "廃ビル",
+    "reading": "はいびる",
+    "line": "「カラの一坪」に隣接してる廃ビルだ。",
+    "target": "廃ビル",
+    "untaught": [
+     "連れ込ま"
+    ],
+    "taught_in": {
+     "連れ込ま": 1
+    },
+    "key": "719423df1f80"
+   }
+  ]
+ },
+ {
+  "box": "033317ae#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「カラの一坪」に隣接してる廃ビルだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「カラの一坪」に隣接してる廃ビルだ。",
+      "literal": "It's an abandoned building next to the \"Empty Lot.\"",
+      "official": "In an abandoned building next to the Empty Lot."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "七福通り沿いにあるクレッシェンドビル。そこの地下室に連れ込まれたらしい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "七福通り沿いにあるクレッシェンドビル。"
+     },
+     {
+      "line": "そこの地下室に連れ込まれたらしい。",
+      "literal": "It seems he was dragged into the basement there.",
+      "official": "They are holding him in the basement."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "クレッシェンドビルだな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "クレッシェンドビルだな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:94",
+    "word": "連れ込む",
+    "reading": "つれこむ",
+    "line": "そこの地下室に連れ込まれたらしい。",
+    "target": "連れ込まれた",
+    "untaught": [],
+    "taught_in": {},
+    "key": "972a339f83ee"
+   }
+  ]
+ },
+ {
+  "box": "033317ae#17",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ああ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ああ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "久瀬は渋澤の命令で動いているようだ。その前は阿波野についてたが鞍替えしたと見える。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "久瀬は渋澤の命令で動いているようだ。"
+     },
+     {
+      "line": "その前は阿波野についてたが鞍替えしたと見える。",
+      "literal": "He was with Awano before that, but it looks like he's switched sides.",
+      "official": "It looks like he has started following Shibusawa rather than Awano."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "よほど後がないらしい。だがそういう男ほど危険だ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "よほど後がないらしい。だがそういう男ほど危険だ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:95",
+    "word": "鞍替え",
+    "reading": "くらがえ",
+    "line": "その前は阿波野についてたが鞍替えしたと見える。",
+    "target": "鞍替え",
+    "untaught": [
+     "よほど"
+    ],
+    "taught_in": {
+     "よほど": null
+    },
+    "key": "7613097b4b18"
+   }
+  ]
+ },
+ {
+  "box": "0033164e#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "利益が回収できたようですね。このタイミングで、ファイブビリオネアからマネーバトルを挑まれることがあります。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "利益が回収できたようですね。"
+     },
+     {
+      "line": "このタイミングで、ファイブビリオネアから"
+     },
+     {
+      "line": "マネーバトルを挑まれることがあります。",
+      "literal": "You may get challenged to a Money Battle.",
+      "official": "This is exactly when you need to keep watch for one of the Five Billionaires picking a Money Battle."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "マネーバトルに負けると店舗を失ってしまうのでマネージャーの配置を忘れずにしておいてください。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "マネーバトルに負けると店舗を失ってしまうので"
+     },
+     {
+      "line": "マネージャーの配置を忘れずにしておいてください。",
+      "literal": "Please don't forget to assign managers.",
+      "official": "so be sure that you always appoint a manager."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ああ、わかった。……しかし、色々と覚えることが多いな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ、わかった。"
+     },
+     {
+      "line": "……しかし、色々と覚えることが多いな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:97",
+    "word": "マネージャー",
+    "reading": "マネージャー",
+    "line": "マネージャーの配置を忘れずにしておいてください。",
+    "target": "マネージャー",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "0c13c026d625"
+   },
+   {
+    "id": "14:98",
+    "word": "配置",
+    "reading": "はいち",
+    "line": "マネージャーの配置を忘れずにしておいてください。",
+    "target": "配置",
+    "untaught": [
+     "しかし"
+    ],
+    "taught_in": {
+     "しかし": null
+    },
+    "key": "7dda998b0785"
+   }
+  ]
+ },
+ {
+  "box": "00331696#1",
+  "context": [
+   {
+    "pos": -1,
+    "text": "新しい楽曲が必要なようだな。こいつを使うといい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "新しい楽曲が必要なようだな。",
+      "literal": "Looks like you need some new music.",
+      "official": "Thought you could use some new music!"
+     },
+     {
+      "line": "こいつを使うといい。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "再生する楽曲は、アジトや自分の家の中にあるラジカセを調べれば編集できるぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "再生する楽曲は、アジトや自分の家の中にある",
+      "literal": "The music that plays is set with the boombox in your hideout or your home.",
+      "official": "Use the boombox in your home or hideout to change the music on the tape."
+     },
+     {
+      "line": "ラジカセを調べれば編集できるぜ。",
+      "literal": "You can edit it by checking the boombox.",
+      "official": "Use the boombox in your home or hideout to change the music on the tape."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ウォークマンがあれば、街を歩いている時に自分の好きな曲を聴くことができます。を長押しすると表示される操作パネルで、曲の再生や停止などが可能です。\nウォークマンで聴ける曲は、アジトや家などにあるラジカセにアクセスすることで、編集が可能です。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ウォークマンがあれば、街を歩いている時に自分の好きな曲を聴くことができます。",
+      "literal": "With a Walkman, you can listen to your favorite songs while walking around town.",
+      "official": "A Walkman lets you listen to your favorite music as you walk around town."
+     },
+     {
+      "line": "を長押しすると表示される操作パネルで、曲の再生や停止などが可能です。",
+      "literal": "Hold the button down to bring up a control panel where you can play and stop songs, and so on.",
+      "official": "Press and hold to display the Walkman's controls."
+     },
+     {
+      "line": "ウォークマンで聴ける曲は、"
+     },
+     {
+      "line": "アジトや家などにあるラジカセにアクセスすることで、編集が可能です。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:103",
+    "word": "ラジカセ",
+    "reading": "ラジカセ",
+    "line": "ラジカセを調べれば編集できるぜ。",
+    "target": "ラジカセ",
+    "untaught": [
+     "停止",
+     "操作パネル"
+    ],
+    "taught_in": {
+     "停止": 3,
+     "操作パネル": 2
+    },
+    "key": "9f7e78d47318"
+   },
+   {
+    "id": "14:104",
+    "word": "編集",
+    "reading": "へんしゅう",
+    "line": "ラジカセを調べれば編集できるぜ。",
+    "target": "編集",
+    "untaught": [
+     "停止",
+     "操作パネル"
+    ],
+    "taught_in": {
+     "停止": 2,
+     "操作パネル": 1
+    },
+    "key": "d90d6df06cc5"
+   }
+  ]
+ },
+ {
+  "box": "00331696#6",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「１億円」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「１億円」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "金をくれてやるのは１人につき１度だけだが、惜しまずジャンジャン使った方がいいぜ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "金をくれてやるのは１人につき１度だけだが、"
+     },
+     {
+      "line": "惜しまずジャンジャン使った方がいいぜ。",
+      "literal": "You'd better spend it freely, without holding back.",
+      "official": "go wild and spend it on whatever you want."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おう、ボブ宇都宮０だ。アンタには……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう、ボブ宇都宮０だ。"
+     },
+     {
+      "line": "アンタには……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:108",
+    "word": "惜しむ",
+    "reading": "おしむ",
+    "line": "惜しまずジャンジャン使った方がいいぜ。",
+    "target": "惜しまず",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f48e17a48f83"
+   },
+   {
+    "id": "14:109",
+    "word": "ジャンジャン",
+    "reading": "じゃんじゃん",
+    "line": "惜しまずジャンジャン使った方がいいぜ。",
+    "target": "ジャンジャン",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b8f7aa7971e2"
+   }
+  ]
+ },
+ {
+  "box": "00331696#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "着替え衣装「堂島の龍」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「堂島の龍」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「改造モデルガン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「改造モデルガン」を貰った",
+      "literal": "You got a \"Modified Model Gun.\"",
+      "official": "You got a Modified Model Gun."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「マスターボウル」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「マスターボウル」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:110",
+    "word": "改造",
+    "reading": "かいぞう",
+    "line": "「改造モデルガン」を貰った",
+    "target": "改造",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "b2500b832c52"
+   },
+   {
+    "id": "14:111",
+    "word": "モデルガン",
+    "reading": "モデルガン",
+    "line": "「改造モデルガン」を貰った",
+    "target": "モデルガン",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "c70132bc4dcf"
+   }
+  ]
+ },
+ {
+  "box": "00331696#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "着替え衣装「般若の刺青」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「般若の刺青」を貰った",
+      "literal": "Received the \"Hannya Tattoo\" change-of-clothes outfit.",
+      "official": "You got the Hannya Tattoo outfit."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「タフネスエンペラー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「タフネスエンペラー」を貰った",
+      "literal": "You got a \"Toughness Emperor.\"",
+      "official": "You got a Toughness Emperor."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「タウリナー＋＋」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「タウリナー＋＋」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:112",
+    "word": "タフネス",
+    "reading": "タフネス",
+    "line": "「タフネスエンペラー」を貰った",
+    "target": "タフネス",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "e33727ef5ea8"
+   },
+   {
+    "id": "14:113",
+    "word": "エンペラー",
+    "reading": "エンペラー",
+    "line": "「タフネスエンペラー」を貰った",
+    "target": "エンペラー",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "89d94f99b3be"
+   }
+  ]
+ },
+ {
+  "box": "00331696#30",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「バールの様なバール」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「バールの様なバール」を貰った",
+      "literal": "Received a \"Crowbar-like Crowbar.\"",
+      "official": "You got a Steel Crowbar."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「テキ屋の腹巻」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「テキ屋の腹巻」を貰った",
+      "literal": "You got a \"Stall-Keeper's Belly Band.\"",
+      "official": "You got a Hawker's Belly Warmer."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「ふんばり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ふんばり石」を貰った",
+      "literal": "Received a \"Stone of Holding Firm.\"",
+      "official": "You got a Stone of Enduring."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:114",
+    "word": "テキ屋",
+    "reading": "てきや",
+    "line": "「テキ屋の腹巻」を貰った",
+    "target": "テキ屋",
+    "untaught": [
+     "石"
+    ],
+    "taught_in": {
+     "石": null
+    },
+    "key": "a560b7a1abc0"
+   },
+   {
+    "id": "14:115",
+    "word": "腹巻",
+    "reading": "はらまき",
+    "line": "「テキ屋の腹巻」を貰った",
+    "target": "腹巻",
+    "untaught": [
+     "石"
+    ],
+    "taught_in": {
+     "石": null
+    },
+    "key": "fdf1cd6113c5"
+   }
+  ]
+ },
+ {
+  "box": "00331696#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "着替え衣装「JUDGEMENT-審判-」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "着替え衣装「JUDGEMENT-審判-」を貰った",
+      "literal": "Received the \"JUDGEMENT\" change-of-clothes outfit.",
+      "official": "You got the Judgement outfit."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「ハイパーミドルモーター」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ハイパーミドルモーター」を貰った",
+      "literal": "You got a \"Hyper Middle Motor.\"",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「ハイパーバレルタイヤ」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ハイパーバレルタイヤ」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:116",
+    "word": "ハイパー",
+    "reading": "ハイパー",
+    "line": "「ハイパーミドルモーター」を貰った",
+    "target": "ハイパー",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "833566e46b87"
+   },
+   {
+    "id": "14:117",
+    "word": "ミドル",
+    "reading": "ミドル",
+    "line": "「ハイパーミドルモーター」を貰った",
+    "target": "ミドル",
+    "untaught": [
+     "着替え"
+    ],
+    "taught_in": {
+     "着替え": null
+    },
+    "key": "1295638e18b1"
+   }
+  ]
+ },
+ {
+  "box": "00331696#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「ダッシュギア」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「ダッシュギア」を貰った"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「スーパースピードフィン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スーパースピードフィン」を貰った",
+      "literal": "You got a \"Super Speed Fin.\"",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「サイドステー」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「サイドステー」を貰った",
+      "literal": "Received a \"Side Stay.\"",
+      "official": "You got a Side Stabilizer."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:118",
+    "word": "スピード",
+    "reading": "スピード",
+    "line": "「スーパースピードフィン」を貰った",
+    "target": "スピード",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0c65bc25a9e4"
+   },
+   {
+    "id": "14:119",
+    "word": "フィン",
+    "reading": "フィン",
+    "line": "「スーパースピードフィン」を貰った",
+    "target": "フィン",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0a0aa0a35a33"
+   }
+  ]
+ },
+ {
+  "box": "00331696#39",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「スタンガン」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「スタンガン」を貰った",
+      "literal": "Received a \"Stun Gun.\"",
+      "official": "You got a Stun Gun."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「フォトンブレード試作型」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「フォトンブレード試作型」を貰った",
+      "literal": "You got a \"Photon Blade Prototype.\"",
+      "official": "You got a Photon Blade Prototype."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「身代わり石」を貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「身代わり石」を貰った"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:120",
+    "word": "フォトン",
+    "reading": "フォトン",
+    "line": "「フォトンブレード試作型」を貰った",
+    "target": "フォトン",
+    "untaught": [
+     "石"
+    ],
+    "taught_in": {
+     "石": null
+    },
+    "key": "14654e44e1e3"
+   },
+   {
+    "id": "14:121",
+    "word": "ブレード",
+    "reading": "ブレード",
+    "line": "「フォトンブレード試作型」を貰った",
+    "target": "ブレード",
+    "untaught": [
+     "石"
+    ],
+    "taught_in": {
+     "石": null
+    },
+    "key": "2ef59b218568"
+   },
+   {
+    "id": "14:122",
+    "word": "試作",
+    "reading": "しさく",
+    "line": "「フォトンブレード試作型」を貰った",
+    "target": "試作",
+    "untaught": [
+     "石"
+    ],
+    "taught_in": {
+     "石": null
+    },
+    "key": "4a3a92aa838b"
+   }
+  ]
+ },
+ {
+  "box": "00331696#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "「良質な鉄」を５０個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「良質な鉄」を５０個貰った",
+      "literal": "Received 50 pieces of \"High-Quality Iron.\"",
+      "official": "You got 50 pieces of Quality Iron."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "「血染めの布」を５枚貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「血染めの布」を５枚貰った",
+      "literal": "You got five pieces of \"Bloodstained Cloth.\"",
+      "official": "You got five scraps of Bloodied Cloth."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "「鬼面石」を３個貰った",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "「鬼面石」を３個貰った",
+      "literal": "Received 3 \"Demon Mask Stones.\"",
+      "official": "You got three Demon Face Stones."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:123",
+    "word": "血染め",
+    "reading": "ちぞめ",
+    "line": "「血染めの布」を５枚貰った",
+    "target": "血染め",
+    "untaught": [],
+    "taught_in": {},
+    "key": "bc0d4d089521"
+   },
+   {
+    "id": "14:124",
+    "word": "布",
+    "reading": "ぬの",
+    "line": "「血染めの布」を５枚貰った",
+    "target": "布",
+    "untaught": [],
+    "taught_in": {},
+    "key": "fffd6757a1ce"
+   }
+  ]
+ }
+]

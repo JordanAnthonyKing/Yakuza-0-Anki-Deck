@@ -1,0 +1,1365 @@
+[
+ {
+  "box": "013314bd#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……それじゃ、彼女は目が見えるようになっていた？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……それじゃ、彼女は目が見えるようになっていた？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "少し光を感じる程度だがな……　それより幸い、堂島組はもう彼女を殺せたものと思っている。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "少し光を感じる程度だがな……　それより幸い、",
+      "literal": "She can only sense a little light... but more fortunately,",
+      "official": "Her eyes can detect light and shadow, not much more. Better news is though,"
+     },
+     {
+      "line": "堂島組はもう彼女を殺せたものと思っている。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "早速、神室町再開発計画の本格着手に動き出した。しばらく彼女に危険はないだろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "早速、神室町再開発計画の本格着手に動き出した。",
+      "literal": "They've wasted no time and started moving to get the Kamurocho redevelopment project underway in earnest.",
+      "official": "They're back to work on the Kamurocho Revitalization Project in earnest now."
+     },
+     {
+      "line": "しばらく彼女に危険はないだろう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:209",
+    "word": "光",
+    "reading": "ひかり",
+    "line": "少し光を感じる程度だがな……　それより幸い、",
+    "target": "光",
+    "untaught": [],
+    "taught_in": {},
+    "key": "18bf87f9932e"
+   }
+  ]
+ },
+ {
+  "box": "013314db#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "本気でそない思うとるんやったら……俺に言い訳する前にさっさとかかってきたらどないや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本気でそない思うとるんやったら……"
+     },
+     {
+      "line": "俺に言い訳する前にさっさとかかってきたら",
+      "literal": "Instead of making excuses to me, why don't you hurry up and come at me...",
+      "official": "If that's what ya really think, why don't ya come try me, 'stead of wastin' both our time with sorry excuses?"
+     },
+     {
+      "line": "どないや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "自分のくだらん生き方をにやけヅラでごまかさんで済むで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自分のくだらん生き方を"
+     },
+     {
+      "line": "にやけヅラでごまかさんで済むで。",
+      "literal": "You won't have to cover it up with that smirking face.",
+      "official": "Save ya the trouble of justifyin' your weak-ass way of livin' through that smarmy-ass grin."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なるほど、そうかもしれねえな。お前みてえな“熱”のある男にはついごまかそうって頭が働いちまう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なるほど、そうかもしれねえな。"
+     },
+     {
+      "line": "お前みてえな“熱”のある男には"
+     },
+     {
+      "line": "ついごまかそうって頭が働いちまう……",
+      "literal": "my head just automatically starts working on how to talk my way around it...",
+      "official": "My brain starts spinning up the speeches."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:213",
+    "word": "にやける",
+    "reading": "にやける",
+    "line": "にやけヅラでごまかさんで済むで。",
+    "target": "にやけ",
+    "untaught": [
+     "くだら"
+    ],
+    "taught_in": {
+     "くだら": null
+    },
+    "key": "af6b7a351d5e"
+   },
+   {
+    "id": "17:214",
+    "word": "ヅラ",
+    "reading": "ヅラ",
+    "line": "にやけヅラでごまかさんで済むで。",
+    "target": "ヅラ",
+    "untaught": [
+     "くだら"
+    ],
+    "taught_in": {
+     "くだら": null
+    },
+    "key": "588969deabd3"
+   }
+  ]
+ },
+ {
+  "box": "013314db#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "せやったら……　最期にお楽しみができてよかったやないか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "せやったら……　最期にお楽しみができて"
+     },
+     {
+      "line": "よかったやないか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お前らは「カラの一坪」っちゅう戯言のために群れんなってマコトを引き裂いた……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お前らは「カラの一坪」っちゅう戯言のために"
+     },
+     {
+      "line": "群れんなってマコトを引き裂いた……",
+      "literal": "You ganged up like a pack and tore Makoto apart...",
+      "official": "The Empty Lot had you bastards droolin' like animals, and you tore Makoto to pieces over it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もう二度とあの娘をお前らの戯言には付き合わせん。ここで俺が全部しまいにしたる……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もう二度とあの娘をお前らの戯言には付き合わせん。"
+     },
+     {
+      "line": "ここで俺が全部しまいにしたる……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:217",
+    "word": "群れる",
+    "reading": "むれる",
+    "line": "群れんなってマコトを引き裂いた……",
+    "target": "群れん",
+    "untaught": [
+     "付き合わせ"
+    ],
+    "taught_in": {
+     "付き合わせ": null
+    },
+    "key": "9d434298dfd0"
+   },
+   {
+    "id": "17:218",
+    "word": "引き裂く",
+    "reading": "ひきさく",
+    "line": "群れんなってマコトを引き裂いた……",
+    "target": "引き裂いた",
+    "untaught": [
+     "付き合わせ"
+    ],
+    "taught_in": {
+     "付き合わせ": null
+    },
+    "key": "f2c81f75b6d6"
+   }
+  ]
+ },
+ {
+  "box": "01331504#33",
+  "context": [
+   {
+    "pos": -1,
+    "text": "う、うおおおお！　金だ!!",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "う、うおおおお！　金だ!!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "す、すげぇ……！俺、こんな大量のお札、見たの初めてだ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "す、すげぇ……！"
+     },
+     {
+      "line": "俺、こんな大量のお札、見たの初めてだ！",
+      "literal": "This is the first time I've ever seen this many bills!",
+      "official": "I've never seen so much dough in one place!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あっ、テメェ、それ俺が先触ったろうが！手ぇ出してんじゃねぇよ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あっ、テメェ、それ俺が先触ったろうが！"
+     },
+     {
+      "line": "手ぇ出してんじゃねぇよ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:219",
+    "word": "大量",
+    "reading": "たいりょう",
+    "line": "俺、こんな大量のお札、見たの初めてだ！",
+    "target": "大量",
+    "untaught": [
+     "テメェ"
+    ],
+    "taught_in": {
+     "テメェ": null
+    },
+    "key": "52cf8f280828"
+   },
+   {
+    "id": "17:220",
+    "word": "札",
+    "reading": "さつ",
+    "line": "俺、こんな大量のお札、見たの初めてだ！",
+    "target": "札",
+    "untaught": [
+     "テメェ"
+    ],
+    "taught_in": {
+     "テメェ": null
+    },
+    "key": "36ca5b4cc743"
+   }
+  ]
+ },
+ {
+  "box": "01331504#45",
+  "context": [
+   {
+    "pos": -1,
+    "text": "なんだと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだと？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あのね、ボクみたいな「超！」お金持ちになるとね？お金なんて掃いて捨てるほど持ってるわけ！あんなはした金、いくら払っても痛くも痒くもない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あのね、ボクみたいな「超！」お金持ちになるとね？"
+     },
+     {
+      "line": "お金なんて掃いて捨てるほど持ってるわけ！"
+     },
+     {
+      "line": "あんなはした金、いくら払っても痛くも痒くもない。",
+      "literal": "A pittance like that doesn't hurt me in the slightest, no matter how much I pay.",
+      "official": "That was loose change. I won't miss it."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "それよりも、ああいう連中と関わって時間をロスしちゃうことの方が痛いんだ。それを避けられるなら、いくらでも金を払うよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それよりも、ああいう連中と関わって"
+     },
+     {
+      "line": "時間をロスしちゃうことの方が痛いんだ。",
+      "literal": "Losing time hurts a lot more.",
+      "official": "having my precious time wasted by base ruffians like them is a serious loss."
+     },
+     {
+      "line": "それを避けられるなら、いくらでも金を払うよ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:221",
+    "word": "はした金",
+    "reading": "はしたがね",
+    "line": "あんなはした金、いくら払っても痛くも痒くもない。",
+    "target": "はした金",
+    "untaught": [
+     "掃いて捨てるほど"
+    ],
+    "taught_in": {
+     "掃いて捨てるほど": null
+    },
+    "key": "574744bb8326"
+   },
+   {
+    "id": "17:222",
+    "word": "痛くも痒くもない",
+    "reading": "いたくもかゆくもない",
+    "line": "あんなはした金、いくら払っても痛くも痒くもない。",
+    "target": "痛くも痒くもない",
+    "untaught": [
+     "掃いて捨てるほど"
+    ],
+    "taught_in": {
+     "掃いて捨てるほど": null
+    },
+    "key": "0e0e23b4c608"
+   }
+  ]
+ },
+ {
+  "box": "01331504#54",
+  "context": [
+   {
+    "pos": -1,
+    "text": "それは……　まぁ、少しくらいは。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "それは……　まぁ、少しくらいは。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "でしょ？　じゃあ試しに今ここでやってみなよ。きっと、邪魔な通行人をどかすことの快感ってのがわかるはずだからさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でしょ？　じゃあ試しに今ここでやってみなよ。"
+     },
+     {
+      "line": "きっと、邪魔な通行人をどかすことの快感ってのが",
+      "literal": "I'm sure the thrill of clearing pedestrians out of your way...",
+      "official": "I'm sure you'll feel the thrill of sending those human hurdles scattering."
+     },
+     {
+      "line": "わかるはずだからさ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "しかし、そうはいっても手持ちの金が……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "しかし、そうはいっても手持ちの金が……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:223",
+    "word": "どかす",
+    "reading": "どかす",
+    "line": "きっと、邪魔な通行人をどかすことの快感ってのが",
+    "target": "どかす",
+    "untaught": [
+     "しかし",
+     "まぁ"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "まぁ": null
+    },
+    "key": "2cb1fb2cf727"
+   },
+   {
+    "id": "17:224",
+    "word": "快感",
+    "reading": "かいかん",
+    "line": "きっと、邪魔な通行人をどかすことの快感ってのが",
+    "target": "快感",
+    "untaught": [
+     "しかし",
+     "まぁ"
+    ],
+    "taught_in": {
+     "しかし": null,
+     "まぁ": null
+    },
+    "key": "afc2438c1fb8"
+   }
+  ]
+ },
+ {
+  "box": "0133151c#2",
+  "context": [
+   {
+    "pos": -1,
+    "text": "才能……？　……見ての通り、酔っ払い達の目を覚まさせてやっただけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "才能……？　……見ての通り、"
+     },
+     {
+      "line": "酔っ払い達の目を覚まさせてやっただけだ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ふーん……　呑み残しの酒みたいにもったいないネ。せっかくの才能をそんなコトに使うなんて。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふーん……　呑み残しの酒みたいにもったいないネ。",
+      "literal": "Hmm... That's a waste, like liquor left undrunk in the glass.",
+      "official": "You're like taking one swig from a vintage bottle and tossing the rest!"
+     },
+     {
+      "line": "せっかくの才能をそんなコトに使うなんて。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……で、見たところアナタは「ジャパニーズマフィア」ネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で、見たところアナタは"
+     },
+     {
+      "line": "「ジャパニーズマフィア」ネ？",
+      "literal": "You're \"Japanese mafia,\" yes?",
+      "official": "Going from the look of you, you're Japanese mafia, yeah?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:227",
+    "word": "飲み残す",
+    "reading": "のみのこす",
+    "line": "ふーん……　呑み残しの酒みたいにもったいないネ。",
+    "target": "呑み残し",
+    "untaught": [],
+    "taught_in": {},
+    "key": "596be3653aea"
+   }
+  ]
+ },
+ {
+  "box": "01331531#82",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ふむ……　やけに素直に従ったのう。どうやらお主も、なかなか人に言えん事情があって実力を隠しておるみたいじゃな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふむ……　やけに素直に従ったのう。"
+     },
+     {
+      "line": "どうやらお主も、なかなか人に言えん事情があって"
+     },
+     {
+      "line": "実力を隠しておるみたいじゃな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "じゃが、拳とは刀のようなもの。鞘にしまったまま錆び付かせてしまっては、いざという時、抜くに抜けなくなってしまう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃが、拳とは刀のようなもの。"
+     },
+     {
+      "line": "鞘にしまったまま錆び付かせてしまっては、",
+      "literal": "If you keep it put away in its sheath and let it rust,",
+      "official": "Leave it in its sheath to rust, and you will not be able to draw it when it's needed."
+     },
+     {
+      "line": "いざという時、抜くに抜けなくなってしまう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうじゃ？　たまには思う存分、拳を振るってみるのも良いのではないか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうじゃ？　たまには思う存分、"
+     },
+     {
+      "line": "拳を振るってみるのも良いのではないか？",
+      "literal": "Why not try putting those fists of yours to use?",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:231",
+    "word": "鞘",
+    "reading": "さや",
+    "line": "鞘にしまったまま錆び付かせてしまっては、",
+    "target": "鞘",
+    "untaught": [],
+    "taught_in": {},
+    "key": "543a7daca7c1"
+   },
+   {
+    "id": "17:232",
+    "word": "錆び付く",
+    "reading": "さびつく",
+    "line": "鞘にしまったまま錆び付かせてしまっては、",
+    "target": "錆び付かせてしまって",
+    "untaught": [],
+    "taught_in": {},
+    "key": "451df77f6a49"
+   }
+  ]
+ },
+ {
+  "box": "01331531#91",
+  "context": [
+   {
+    "pos": -1,
+    "text": "失礼ですが、貴方は……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "失礼ですが、貴方は……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ワシは米木染太郎（こめき そめたろう）と申す。とある武術を継承し、今に受け継ぐ者じゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシは米木染太郎（こめき そめたろう）と申す。"
+     },
+     {
+      "line": "とある武術を継承し、今に受け継ぐ者じゃ。",
+      "literal": "I am one who inherited a certain martial art and carries it on to this day.",
+      "official": "heir to a certain form of martial arts and its present master."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……武術、やと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……武術、やと？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:233",
+    "word": "継承",
+    "reading": "けいしょう",
+    "line": "とある武術を継承し、今に受け継ぐ者じゃ。",
+    "target": "継承",
+    "untaught": [
+     "こめ"
+    ],
+    "taught_in": {
+     "こめ": null
+    },
+    "key": "76e906c2d240"
+   },
+   {
+    "id": "17:234",
+    "word": "受け継ぐ",
+    "reading": "うけつぐ",
+    "line": "とある武術を継承し、今に受け継ぐ者じゃ。",
+    "target": "受け継ぐ",
+    "untaught": [
+     "こめ"
+    ],
+    "taught_in": {
+     "こめ": null
+    },
+    "key": "b7021b4dabe9"
+   }
+  ]
+ },
+ {
+  "box": "01331531#94",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ワシは最近、闘いぶりに衰えを感じておってな。腕試しに東京を離れて武者修行に出てきておる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシは最近、闘いぶりに衰えを感じておってな。",
+      "literal": "Lately I've been feeling a decline in my fighting.",
+      "official": "Yes, but lately I've felt my technique slipping. My edge has been dulled."
+     },
+     {
+      "line": "腕試しに東京を離れて武者修行に出てきておる。",
+      "literal": "I've left Tokyo on a warrior's training journey to test my skill.",
+      "official": "So I left the lights of Tokyo in order to train."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "じゃが、近頃は飽食の時代などと言って、皆贅沢の限りを尽くしておるせいか、何かに飢えている男がおらんのじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "じゃが、近頃は飽食の時代などと言って、",
+      "literal": "But lately, people go on about this being an age of plenty,",
+      "official": "Yet even here, I find this age of excess, gluttons and fools gorging on carnal pleasures."
+     },
+     {
+      "line": "皆贅沢の限りを尽くしておるせいか、"
+     },
+     {
+      "line": "何かに飢えている男がおらんのじゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "そんな折、グランドという飲み屋に、腕の立つなかなか面白い男がいるという噂を聞いてな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そんな折、グランドという飲み屋に、腕の立つ"
+     },
+     {
+      "line": "なかなか面白い男がいるという噂を聞いてな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:235",
+    "word": "近頃",
+    "reading": "ちかごろ",
+    "line": "じゃが、近頃は飽食の時代などと言って、",
+    "target": "近頃",
+    "untaught": [
+     "グランド",
+     "折"
+    ],
+    "taught_in": {
+     "グランド": null,
+     "折": null
+    },
+    "key": "c7e09d940c78"
+   },
+   {
+    "id": "17:236",
+    "word": "飽食",
+    "reading": "ほうしょく",
+    "line": "じゃが、近頃は飽食の時代などと言って、",
+    "target": "飽食",
+    "untaught": [
+     "グランド",
+     "折"
+    ],
+    "taught_in": {
+     "グランド": null,
+     "折": null
+    },
+    "key": "42089d79db7d"
+   }
+  ]
+ },
+ {
+  "box": "01331531#97",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あの、当店をご利用されたことは……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの、当店をご利用されたことは……？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "何を申す！オナゴを侍らせて酒を飲むなど堕落の極み。あるわけがなかろう！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何を申す！"
+     },
+     {
+      "line": "オナゴを侍らせて酒を飲むなど堕落の極み。",
+      "literal": "Drinking with women waiting on you is the height of depravity.",
+      "official": "Guzzling booze with painted ladies hanging all over you? Bah! Wanton excess!"
+     },
+     {
+      "line": "あるわけがなかろう！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "チッ。なんや、ウチの客とちゃうんか。なら、大事に扱う必要もないな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ。なんや、ウチの客とちゃうんか。"
+     },
+     {
+      "line": "なら、大事に扱う必要もないな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:237",
+    "word": "侍る",
+    "reading": "はべる",
+    "line": "オナゴを侍らせて酒を飲むなど堕落の極み。",
+    "target": "侍らせて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "3848878990c3"
+   },
+   {
+    "id": "17:238",
+    "word": "堕落",
+    "reading": "だらく",
+    "line": "オナゴを侍らせて酒を飲むなど堕落の極み。",
+    "target": "堕落",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c5cc8208344f"
+   },
+   {
+    "id": "17:289",
+    "word": "オナゴ",
+    "reading": "おなご",
+    "line": "オナゴを侍らせて酒を飲むなど堕落の極み。",
+    "target": "オナゴ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "105c08a70df9"
+   }
+  ]
+ },
+ {
+  "box": "01331531#100",
+  "context": [
+   {
+    "pos": -1,
+    "text": "で？　その武者修行しとるオッサンが俺に何の用や？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "で？　その武者修行しとるオッサンが",
+      "literal": "So? What does an old guy out on a warrior's training journey",
+      "official": "Besides, what's a washed up martial artist want with me?"
+     },
+     {
+      "line": "俺に何の用や？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お主のその何かに飢えた様子……最近試合って来た者とは格別じゃ！……ワシと手合せせぬか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お主のその何かに飢えた様子……"
+     },
+     {
+      "line": "最近試合って来た者とは格別じゃ！",
+      "literal": "It's something else entirely compared to the men I've fought lately!",
+      "official": "It is far beyond the men I've fought in recent years."
+     },
+     {
+      "line": "……ワシと手合せせぬか？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "手合せ……　アンタとケンカせい、ちゅうことか？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "手合せ……　アンタとケンカせい、ちゅうことか？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:239",
+    "word": "試合う",
+    "reading": "しあう",
+    "line": "最近試合って来た者とは格別じゃ！",
+    "target": "試合って来た",
+    "untaught": [],
+    "taught_in": {},
+    "key": "d246e559f638"
+   },
+   {
+    "id": "17:240",
+    "word": "格別",
+    "reading": "かくべつ",
+    "line": "最近試合って来た者とは格別じゃ！",
+    "target": "格別",
+    "untaught": [],
+    "taught_in": {},
+    "key": "c732f4183b21"
+   }
+  ]
+ },
+ {
+  "box": "0133153b#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "ここが私達の店、龍虎飯店です。表向きは妻と２人で中国料理店を営んでいます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ここが私達の店、龍虎飯店です。",
+      "literal": "This is our shop, the Dragon & Tiger Chinese Restaurant.",
+      "official": "This is our shop, the Dragon & Tiger."
+     },
+     {
+      "line": "表向きは妻と２人で中国料理店を営んでいます。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ほう……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ほう……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:243",
+    "word": "龍虎",
+    "reading": "りゅうこ",
+    "line": "ここが私達の店、龍虎飯店です。",
+    "target": "龍虎",
+    "untaught": [],
+    "taught_in": {},
+    "key": "9d37b143aa9c"
+   },
+   {
+    "id": "17:244",
+    "word": "飯店",
+    "reading": "はんてん",
+    "line": "ここが私達の店、龍虎飯店です。",
+    "target": "飯店",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e01a31d940a8"
+   }
+  ]
+ },
+ {
+  "box": "01331576#37",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ああ。だが、あんまり呑み過ぎるなよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ああ。"
+     },
+     {
+      "line": "だが、あんまり呑み過ぎるなよ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "“バッカス”が酔いつぶれたら笑い者ヨ！……じゃあ、ボーイ！ウッカリ刺されないように気を付けるんだヨ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "“バッカス”が酔いつぶれたら笑い者ヨ！",
+      "literal": "\"Bacchus\" would be a laughingstock if he drank himself under the table!",
+      "official": "You think a guy called Bacchus can't hold his wine? Hah!"
+     },
+     {
+      "line": "……じゃあ、ボーイ！"
+     },
+     {
+      "line": "ウッカリ刺されないように気を付けるんだヨ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "うるせえな、分かってるよ。またな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "うるせえな、分かってるよ。"
+     },
+     {
+      "line": "またな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:255",
+    "word": "酔いつぶれる",
+    "reading": "よいつぶれる",
+    "line": "“バッカス”が酔いつぶれたら笑い者ヨ！",
+    "target": "酔いつぶれたら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4de00e76f01d"
+   },
+   {
+    "id": "17:256",
+    "word": "笑い者",
+    "reading": "わらいもの",
+    "line": "“バッカス”が酔いつぶれたら笑い者ヨ！",
+    "target": "笑い者",
+    "untaught": [],
+    "taught_in": {},
+    "key": "571023d31cc1"
+   }
+  ]
+ },
+ {
+  "box": "01331576#46",
+  "context": [
+   {
+    "pos": -1,
+    "text": "何だと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "何だと？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ホラ！　向こうからバッドガイのフレンドが来たみたいヨ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホラ！　向こうからバッドガイのフレンドが",
+      "literal": "Look! The bad guy's friends are coming from over there...",
+      "official": "Look over yonder! Looks like our bad guy here's got some friends."
+     },
+     {
+      "line": "来たみたいヨ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "あーあ、ジン君、タコ殴りにされてんなぁ。まぁ、昨日もジン君におごってもらったし、あの女、皆で後ろからシメちまうか！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あーあ、ジン君、タコ殴りにされてんなぁ。",
+      "literal": "Aww, Jin-kun's getting beaten to a pulp.",
+      "official": "Aw, shit, Jin-kun's getting beat to hell."
+     },
+     {
+      "line": "まぁ、昨日もジン君におごってもらったし、"
+     },
+     {
+      "line": "あの女、皆で後ろからシメちまうか！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:257",
+    "word": "バッド",
+    "reading": "バッド",
+    "line": "ホラ！　向こうからバッドガイのフレンドが",
+    "target": "バッド",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "987dae2bd443"
+   },
+   {
+    "id": "17:258",
+    "word": "ガイ",
+    "reading": "ガイ",
+    "line": "ホラ！　向こうからバッドガイのフレンドが",
+    "target": "ガイ",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "fb0111686be7"
+   },
+   {
+    "id": "17:259",
+    "word": "フレンド",
+    "reading": "フレンド",
+    "line": "ホラ！　向こうからバッドガイのフレンドが",
+    "target": "フレンド",
+    "untaught": [
+     "まぁ"
+    ],
+    "taught_in": {
+     "まぁ": null
+    },
+    "key": "9aad505e8fe6"
+   }
+  ]
+ },
+ {
+  "box": "01331576#75",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ソノ辺の借金取りでは取れないような、どんな困難な相手でも取り立てを成し遂げるレディだネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ソノ辺の借金取りでは取れないような、"
+     },
+     {
+      "line": "どんな困難な相手でも"
+     },
+     {
+      "line": "取り立てを成し遂げるレディだネ。",
+      "literal": "a lady who always pulls off the collection.",
+      "official": "and she always, ALWAYS gets the cash."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "そのスタイルは強引で横暴で大胆ネ。相手を追い詰める執念深さも兼ね備えてるヨ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "そのスタイルは強引で横暴で大胆ネ。",
+      "literal": "Her style is pushy, high-handed, and bold.",
+      "official": "Her style's bold, blunt, and brutal."
+     },
+     {
+      "line": "相手を追い詰める執念深さも兼ね備えてるヨ。",
+      "literal": "She's also got the relentless tenacity to run her target into a corner.",
+      "official": "Add that to a bulldog's own tenacity and you get one mean bite, my boy."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ずいぶん詳しいな。……まさか、アンタも？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ずいぶん詳しいな。"
+     },
+     {
+      "line": "……まさか、アンタも？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:260",
+    "word": "強引",
+    "reading": "ごういん",
+    "line": "そのスタイルは強引で横暴で大胆ネ。",
+    "target": "強引",
+    "untaught": [
+     "レディ",
+     "借金取り",
+     "兼ね備え",
+     "執念"
+    ],
+    "taught_in": {
+     "レディ": null,
+     "借金取り": null,
+     "兼ね備え": 3,
+     "執念": 2
+    },
+    "key": "b461b0d3c4ab"
+   },
+   {
+    "id": "17:261",
+    "word": "横暴",
+    "reading": "おうぼう",
+    "line": "そのスタイルは強引で横暴で大胆ネ。",
+    "target": "横暴",
+    "untaught": [
+     "レディ",
+     "借金取り",
+     "兼ね備え",
+     "執念"
+    ],
+    "taught_in": {
+     "レディ": null,
+     "借金取り": null,
+     "兼ね備え": 2,
+     "執念": 1
+    },
+    "key": "98121ebaa651"
+   },
+   {
+    "id": "17:262",
+    "word": "執念",
+    "reading": "しゅうねん",
+    "line": "相手を追い詰める執念深さも兼ね備えてるヨ。",
+    "target": "執念",
+    "untaught": [
+     "レディ",
+     "借金取り"
+    ],
+    "taught_in": {
+     "レディ": null,
+     "借金取り": null
+    },
+    "key": "4d0a83e8e38d"
+   },
+   {
+    "id": "17:263",
+    "word": "兼ね備える",
+    "reading": "かねそなえる",
+    "line": "相手を追い詰める執念深さも兼ね備えてるヨ。",
+    "target": "兼ね備えてる",
+    "untaught": [
+     "レディ",
+     "借金取り"
+    ],
+    "taught_in": {
+     "レディ": null,
+     "借金取り": null
+    },
+    "key": "b2ffaf2f031e"
+   }
+  ]
+ },
+ {
+  "box": "01331583#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ホッホッホ。あの赤色の舞踊着を着た若者が勝ったようじゃな。踊りによって雌雄を決するのも面白かろう？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホッホッホ。"
+     },
+     {
+      "line": "あの赤色の舞踊着を着た若者が勝ったようじゃな。",
+      "literal": "It seems the youngster in the red dance outfit won.",
+      "official": "Ho ho! Seems the boy in the red frock won."
+     },
+     {
+      "line": "踊りによって雌雄を決するのも面白かろう？",
+      "literal": "Settling who's the better man through dance is quite interesting, wouldn't you say?",
+      "official": "An intriguing way of establishing pecking order."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "まぁ……　大道芸としてはおもろかったわ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "まぁ……　大道芸としてはおもろかったわ。",
+      "literal": "Well... it was entertaining as street performance goes.",
+      "official": "Yeah... Not bad, as street performances go."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ところで真島よ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ところで真島よ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:268",
+    "word": "大道芸",
+    "reading": "だいどうげい",
+    "line": "まぁ……　大道芸としてはおもろかったわ。",
+    "target": "大道芸",
+    "untaught": [],
+    "taught_in": {},
+    "key": "52858d814e39"
+   }
+  ]
+ },
+ {
+  "box": "01331583#38",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あしたば公園か…………暇ができたら行くで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あしたば公園か……"
+     },
+     {
+      "line": "……暇ができたら行くで。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "おお、待っておるぞ。ワシもそこで鍛錬に励んでおくとしよう。さらばじゃ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おお、待っておるぞ。"
+     },
+     {
+      "line": "ワシもそこで鍛錬に励んでおくとしよう。",
+      "literal": "I'll devote myself to my training there in the meantime.",
+      "official": "I will have my training to occupy me until then."
+     },
+     {
+      "line": "さらばじゃ！"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……騒ぎも収まったみたいやな。ほな、早いとこディスコに行くで。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……騒ぎも収まったみたいやな。"
+     },
+     {
+      "line": "ほな、早いとこディスコに行くで。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:272",
+    "word": "鍛錬",
+    "reading": "たんれん",
+    "line": "ワシもそこで鍛錬に励んでおくとしよう。",
+    "target": "鍛錬",
+    "untaught": [],
+    "taught_in": {},
+    "key": "4b18c29c0e33"
+   },
+   {
+    "id": "17:273",
+    "word": "励む",
+    "reading": "はげむ",
+    "line": "ワシもそこで鍛錬に励んでおくとしよう。",
+    "target": "励んでおく",
+    "untaught": [],
+    "taught_in": {},
+    "key": "e77f2e9ae8fe"
+   }
+  ]
+ }
+]

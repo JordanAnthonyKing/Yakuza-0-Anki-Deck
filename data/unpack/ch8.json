@@ -1,0 +1,875 @@
+{
+ "8:0": {
+  "key": "affb584dd4e0",
+  "span": "俺が捨てたもんを拾ったんや……　公園のゴミ箱から。",
+  "start": 18,
+  "bold": [
+   19,
+   22
+  ],
+  "literal": "He picked up what I threw away... from the trash can in the park.",
+  "official": "He musta picked it up after I threw it out. Pulled it from the park trash can.",
+  "unpacked": "俺が捨てたものを拾ったのだ……　公園の<b>ゴミ箱</b>から。",
+  "untaught_in_span": []
+ },
+ "8:1": {
+  "key": "f378a6db5c31",
+  "span": "俺があんたから取ったほぐし快館の制服……身代わりにするつもりやった女の写真。",
+  "start": 0,
+  "bold": [
+   16,
+   18
+  ],
+  "literal": "The Hogushi Kaikan uniform I took from you... and the photo of the woman I was going to use as a stand-in.",
+  "official": "The Hogushi Kaikan uniform I got from you... and the photos of the girl.",
+  "unpacked": "俺があんたから取ったほぐし快館の<b>制服</b>……身代わりにするつもりだった女の写真。",
+  "untaught_in_span": [
+   "身代わり"
+  ]
+ },
+ "8:2": {
+  "key": "3467109f9dcd",
+  "span": "俺があんたから取ったほぐし快館の制服……身代わりにするつもりやった女の写真。",
+  "start": 0,
+  "bold": [
+   20,
+   24
+  ],
+  "literal": "The Hogushi Kaikan uniform I took from you... and the photo of the woman I was going to use as a stand-in.",
+  "official": "The Hogushi Kaikan uniform I got from you... and the photos of the girl.",
+  "unpacked": "俺があんたから取ったほぐし快館の制服……<b>身代わり</b>にするつもりだった女の写真。",
+  "untaught_in_span": []
+ },
+ "8:3": {
+  "key": "7670bca67ad1",
+  "span": "……電話の男は別口や。",
+  "start": 26,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "...The guy on the phone is someone else entirely.",
+  "official": "This guy was someone else.",
+  "unpacked": "……電話の男は<b>別口</b>だ。",
+  "untaught_in_span": []
+ },
+ "8:4": {
+  "key": "dea0750040f6",
+  "span": "けど俺が……　マコトの殺し命じられとんのは承知しとる口ぶりやった。",
+  "start": 0,
+  "bold": [
+   13,
+   19
+  ],
+  "literal": "But he spoke as though he knew I'd been ordered to kill Makoto.",
+  "official": "Though from the way he talked, he knew I'd been ordered to kill Makoto.",
+  "unpacked": "けど俺が……　マコトの殺しを<b>命じられている</b>のは承知している口ぶりだった。",
+  "untaught_in_span": []
+ },
+ "8:5": {
+  "key": "defcfd1589b6",
+  "span": "やつに聞けばあの娘が方々から狙われとるワケもわかるはずや。",
+  "start": 6,
+  "bold": [
+   10,
+   12
+  ],
+  "literal": "If I ask him, he should be able to tell me why that girl is being targeted from all sides.",
+  "official": "Besides, he's gotta know the reason why everybody's after her.",
+  "unpacked": "やつに聞けばあの娘が<b>方々</b>から狙われているワケもわかるはずだ。",
+  "untaught_in_span": []
+ },
+ "8:6": {
+  "key": "b8c07f2ca80d",
+  "span": "そろそろケリつけたる。",
+  "start": 35,
+  "bold": [
+   4,
+   6
+  ],
+  "literal": "It's about time I settled this.",
+  "official": "I'm way past ready to get that nailed down.",
+  "unpacked": "そろそろ<b>ケリ</b>をつけてやる。",
+  "untaught_in_span": []
+ },
+ "8:7": {
+  "key": "4ddebca0c9ff",
+  "span": "クソッ、待ちぶせされとったか……",
+  "start": 0,
+  "bold": [
+   4,
+   8
+  ],
+  "literal": "Damn, they were lying in wait for me...",
+  "official": "(Shit, an ambush...)",
+  "unpacked": "クソッ、<b>待ちぶせ</b>されていたか……",
+  "untaught_in_span": []
+ },
+ "8:8": {
+  "key": "d796f7d641f2",
+  "span": "李さん、どこにいる!?　私、李さんに急ぎの用ある！",
+  "start": 0,
+  "bold": [
+   18,
+   20
+  ],
+  "literal": "Where is Lee-san!? I have urgent business with Lee-san!",
+  "official": "Where Lee-san now!? I must see Lee-san right away!",
+  "unpacked": "李さん、どこにいる!?　私、李さんに<b>急ぎ</b>の用がある！",
+  "untaught_in_span": []
+ },
+ "8:9": {
+  "key": "96c0bd8439e2",
+  "span": "薬届けたい。李さん、痛み止めの薬きれる。",
+  "start": 0,
+  "bold": [
+   10,
+   14
+  ],
+  "literal": "I want to deliver his medicine. Lee-san's painkillers are running out.",
+  "official": "He need drugs. Lee-san run out of painkiller soon.",
+  "unpacked": "薬を届けたい。李さん、<b>痛み止め</b>の薬がきれる。",
+  "untaught_in_span": []
+ },
+ "8:10": {
+  "key": "4c8711f25b4e",
+  "span": "その節はお世話になりました。",
+  "start": 0,
+  "bold": [
+   0,
+   3
+  ],
+  "literal": "Thank you for everything that time.",
+  "official": "The last couple times have been a real pleasure...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:11": {
+  "key": "2698330cdd5d",
+  "span": "ええ。……さきほど組長からお電話差し上げたかと。",
+  "start": 0,
+  "bold": [
+   16,
+   21
+  ],
+  "literal": "Yes... I believe the boss gave you a call a little while ago.",
+  "official": "Yes. I believe you received a phone call from him?",
+  "unpacked": "ええ。……さきほど組長からお電話を<b>差し上げた</b>かと。",
+  "untaught_in_span": []
+ },
+ "8:12": {
+  "key": "55ab4e906831",
+  "span": "マキムラマコトの死体、お受け取りになられましたよね？",
+  "start": 24,
+  "bold": [
+   12,
+   16
+  ],
+  "literal": "You received Makoto Makimura's corpse, didn't you?",
+  "official": null,
+  "unpacked": "マキムラマコトの死体を、お<b>受け取り</b>になられましたよね？",
+  "untaught_in_span": []
+ },
+ "8:13": {
+  "key": "f7d9efb837c7",
+  "span": "そのツラ、拝ませてもらおうやないか……！",
+  "start": 18,
+  "bold": [
+   5,
+   13
+  ],
+  "literal": "I'm gonna get a good look at that face of his...!",
+  "official": null,
+  "unpacked": "そのツラを、<b>拝ませてもらおう</b>じゃないか……！",
+  "untaught_in_span": []
+ },
+ "8:14": {
+  "key": "a9d16531da4e",
+  "span": "……にしても、ずいぶん騒がしかったなあ。え？",
+  "start": 13,
+  "bold": [
+   11,
+   17
+  ],
+  "literal": "...Anyway, it sure was noisy down there, huh?",
+  "official": "Pretty wild scene down there on the floor, eh?",
+  "unpacked": "……にしても、ずいぶん<b>騒がしかった</b>な。え？",
+  "untaught_in_span": []
+ },
+ "8:15": {
+  "key": "2d4c431b1506",
+  "span": "蒼天堀に浮かべるなんて、ずいぶん派手じゃないの。",
+  "start": 26,
+  "bold": [
+   4,
+   8
+  ],
+  "literal": "Leaving her floating in Sotenbori — that's pretty flashy of you.",
+  "official": "Leaving her floating down Sotenbori, now that was a bold move.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:16": {
+  "key": "4fb9779f3aea",
+  "span": "うっかりしてたんや。これから連絡するとこやった。",
+  "start": 0,
+  "bold": [
+   0,
+   4
+  ],
+  "literal": "It slipped my mind. I was just about to get in touch.",
+  "official": "Look, I forgot. Till just now--I came up here to call you.",
+  "unpacked": "<b>うっかり</b>していたのだ。これから連絡するところだった。",
+  "untaught_in_span": []
+ },
+ "8:17": {
+  "key": "e31459dc7c4f",
+  "span": "俺ぁ、なんか腑に落ちねんだよ。",
+  "start": 18,
+  "bold": [
+   6,
+   11
+  ],
+  "literal": "Something about this just doesn't sit right with me.",
+  "official": "I just can't figure it out.",
+  "unpacked": "俺は、なんか<b>腑に落ちない</b>のだよ。",
+  "untaught_in_span": []
+ },
+ "8:18": {
+  "key": "b51bfd2488bb",
+  "span": "お前さ……　なんでわざわざ死体の顔潰したの？",
+  "start": 0,
+  "bold": [
+   17,
+   20
+  ],
+  "literal": "Say... why'd you go to the trouble of smashing the body's face?",
+  "official": "Why go through the trouble of smashing her face in?",
+  "unpacked": "お前さ……　なんでわざわざ死体の顔を<b>潰した</b>の？",
+  "untaught_in_span": []
+ },
+ "8:62": {
+  "key": "df399e1bc185",
+  "span": "そのくせ死体にゃ、女の働き先の服着せたままだ。",
+  "start": 22,
+  "bold": [
+   11,
+   13
+  ],
+  "literal": "And yet you left the body dressed in the clothes from the woman's workplace.",
+  "official": "And then you turn around and leave her in her uniform?",
+  "unpacked": "そのくせ死体には、女の<b>働き</b>先の服を着せたままだ。",
+  "untaught_in_span": []
+ },
+ "8:63": {
+  "key": "ccad578bb978",
+  "span": "そのくせ死体にゃ、女の働き先の服着せたままだ。",
+  "start": 22,
+  "bold": [
+   16,
+   19
+  ],
+  "literal": "And yet you left the body dressed in the clothes from the woman's workplace.",
+  "official": "And then you turn around and leave her in her uniform?",
+  "unpacked": "そのくせ死体には、女の働き先の服を<b>着せた</b>ままだ。",
+  "untaught_in_span": []
+ },
+ "8:19": {
+  "key": "d5f547cdebec",
+  "span": "死体の身元隠してえのか、隠したくねえのか",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Do you want to hide the body's identity or not?",
+  "official": "Can't tell if you're trying to hide who she is or broadcast it.",
+  "unpacked": "死体の<b>身元</b>を隠したいのか、隠したくねえのか",
+  "untaught_in_span": []
+ },
+ "8:20": {
+  "key": "dcf730fcc970",
+  "span": "気が動転してたって？",
+  "start": 0,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "You say you were shaken up?",
+  "official": "Still in shock?",
+  "unpacked": "気が<b>動転</b>していたって？",
+  "untaught_in_span": []
+ },
+ "8:21": {
+  "key": "335e1c09fa69",
+  "span": "あれでも俺と同じ……　近江連合の直参だ。",
+  "start": 15,
+  "bold": [
+   16,
+   18
+  ],
+  "literal": "Believe it or not, he's just like me... a direct member of the Omi Alliance.",
+  "official": "You wouldn't know it to look at him, but he's Omi Alliance brass, same as me.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:23": {
+  "key": "f84da64fe79b",
+  "span": "どこの縄張りだろうと好き勝手やらかす。",
+  "start": 0,
+  "bold": [
+   3,
+   6
+  ],
+  "literal": "They do whatever they please, no matter whose turf it is.",
+  "official": "They'll roll in on anybody's turf and do whatever they like.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:24": {
+  "key": "d0f664bb7c82",
+  "span": "蒼天堀のトラブルメーカーってやつだ。",
+  "start": 19,
+  "bold": [
+   4,
+   12
+  ],
+  "literal": "They're what you'd call Sotenbori's troublemakers.",
+  "official": "Sotenbori's little band of troublemakers...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:25": {
+  "key": "9bb77aaf2a39",
+  "span": "なんでお前にちょっかい出してきてんだ？",
+  "start": 11,
+  "bold": [
+   6,
+   16
+  ],
+  "literal": "Why have they been messing with you?",
+  "official": "Why's the Kijin Clan throwing down in your club?",
+  "unpacked": "なんでお前に<b>ちょっかいを出してきて</b>いるのだ？",
+  "untaught_in_span": []
+ },
+ "8:26": {
+  "key": "abf3ed416213",
+  "span": "ええ酒飲み慣れてなかったんとちゃうか？",
+  "start": 13,
+  "bold": [
+   2,
+   5
+  ],
+  "literal": "Maybe he just wasn't used to drinking the good stuff?",
+  "official": "Maybe the guy wasn't used to drinkin' the good stuff.",
+  "unpacked": "いい<b>酒を飲み</b>慣れていなかったのとちがうか？",
+  "untaught_in_span": []
+ },
+ "8:27": {
+  "key": "11bd64b38c11",
+  "span": "お前が俺に隠し事なんかできるわけがねえ。",
+  "start": 21,
+  "bold": [
+   5,
+   8
+  ],
+  "literal": "There's no way you could keep secrets from me.",
+  "official": "But you're right, there's no way you could keep something from me.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:28": {
+  "key": "889655382a59",
+  "span": "どうなるか身に染みて分かってるはずだもんな。",
+  "start": 13,
+  "bold": [
+   7,
+   10
+  ],
+  "literal": "After all, you know firsthand what would happen if you did.",
+  "official": "...Because you've still got the scars to remind you what would happen to you if you did.",
+  "unpacked": "どうなるか身に<b>染みて</b>分かっているはずだものな。",
+  "untaught_in_span": []
+ },
+ "8:29": {
+  "key": "47c4fc5513de",
+  "span": "ああ……　たまらんでぇ……",
+  "start": 0,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "Ahh... I can't get enough of this...",
+  "official": "Ahh... That was fuckin' amazing...",
+  "unpacked": "ああ……　<b>たまらない</b>で……",
+  "untaught_in_span": []
+ },
+ "8:30": {
+  "key": "73b93892183f",
+  "span": "……しぶとい男やな。",
+  "start": 0,
+  "bold": [
+   2,
+   6
+  ],
+  "literal": "...You're one tough bastard to put down.",
+  "official": "How are you even still talkin'?",
+  "unpacked": "……<b>しぶとい</b>男だな。",
+  "untaught_in_span": []
+ },
+ "8:31": {
+  "key": "0e7ae2057c7c",
+  "span": "なんやぁ……　もう時間切れかいな。",
+  "start": 0,
+  "bold": [
+   9,
+   13
+  ],
+  "literal": "Aww... time's up already?",
+  "official": "Aww, man... Time's up already?",
+  "unpacked": "なんだ……　もう<b>時間切れ</b>のか。",
+  "untaught_in_span": []
+ },
+ "8:32": {
+  "key": "df4da42089e0",
+  "span": "サツの旦那方ぁ！",
+  "start": 0,
+  "bold": [
+   3,
+   5
+  ],
+  "literal": "Officers!",
+  "official": "Alright, copper!",
+  "unpacked": "サツの<b>旦那</b>方！",
+  "untaught_in_span": []
+ },
+ "8:56": {
+  "key": "8d80568eb120",
+  "span": "ワシがこの店押し込んだ強盗ですわ！",
+  "start": 8,
+  "bold": [
+   6,
+   11
+  ],
+  "literal": "I'm the robber who broke into this place!",
+  "official": "I'm the big, bad robber who busted in on this place!",
+  "unpacked": "ワシがこの店に<b>押し込んだ</b>強盗ですわ！",
+  "untaught_in_span": []
+ },
+ "8:33": {
+  "key": "42def6b89a78",
+  "span": "どっからの命令や……！",
+  "start": 21,
+  "bold": [
+   5,
+   7
+  ],
+  "literal": "Who's giving you your orders...!",
+  "official": "Who's givin' the order!?",
+  "unpacked": "どこからの<b>命令</b>だ……！",
+  "untaught_in_span": []
+ },
+ "8:35": {
+  "key": "a66358b6e093",
+  "span": "貸切のお客様は……？",
+  "start": 21,
+  "bold": [
+   0,
+   2
+  ],
+  "literal": "What about the customer who reserved the place...?",
+  "official": "That was the customer who rented the club out, is he...?",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:36": {
+  "key": "38a0e1c77656",
+  "span": "……ええから、お前はサツの応対しとけ。",
+  "start": 0,
+  "bold": [
+   13,
+   15
+  ],
+  "literal": "...Never mind that, you just handle the cops.",
+  "official": "...You just deal with the police, would ya?",
+  "unpacked": "……いいから、お前はサツの<b>応対</b>をしておけ。",
+  "untaught_in_span": []
+ },
+ "8:37": {
+  "key": "32295450b308",
+  "span": "他のモンには開店準備させろ。今から通常営業や。",
+  "start": 19,
+  "bold": [
+   17,
+   19
+  ],
+  "literal": "Have the others get ready to open. We're back to regular business as of now.",
+  "official": "And tell the others to get ready to open. We're back to regular business.",
+  "unpacked": "他のモンには開店準備をさせろ。今から<b>通常</b>営業だ。",
+  "untaught_in_span": []
+ },
+ "8:38": {
+  "key": "599aa44fe1e4",
+  "span": "わ、わかりました。準備でき次第、店開けます。",
+  "start": 0,
+  "bold": [
+   13,
+   15
+  ],
+  "literal": "U-Understood. We'll open the club as soon as we're ready.",
+  "official": "U-Understood, sir. We'll have the doors open as soon as we're ready.",
+  "unpacked": "わ、わかりました。準備でき<b>次第</b>、店を開けます。",
+  "untaught_in_span": []
+ },
+ "8:39": {
+  "key": "760ffd8b46b7",
+  "span": "せやけどあんたが手に負えんいうてなぁ……",
+  "start": 31,
+  "bold": [
+   8,
+   13
+  ],
+  "literal": "But they said you were too much for them to handle...",
+  "official": "But they came back sayin' you were too hot to handle.",
+  "unpacked": "そうだけどあんたが<b>手に負えない</b>と言ってな……",
+  "untaught_in_span": []
+ },
+ "8:40": {
+  "key": "234045805c80",
+  "span": "お前があのぼんくらどもの頭っちゅうわけか。",
+  "start": 0,
+  "bold": [
+   5,
+   9
+  ],
+  "literal": "So you're the head of those numbskulls.",
+  "official": "You're the one leadin' that idiot parade?",
+  "unpacked": "お前があの<b>ぼんくら</b>どもの頭というわけか。",
+  "untaught_in_span": []
+ },
+ "8:41": {
+  "key": "fa6bf425b611",
+  "span": "まあカリカリせんと聞いてぇ。",
+  "start": 0,
+  "bold": [
+   2,
+   6
+  ],
+  "literal": "Now, don't get all worked up — just hear me out.",
+  "official": "No call for gettin' snotty, now. Hear me out.",
+  "unpacked": "まあ<b>カリカリ</b>しないで聞いて。",
+  "untaught_in_span": []
+ },
+ "8:42": {
+  "key": "02e8b4988fe2",
+  "span": "あのアホに死体が別人やなんてバレやせん。",
+  "start": 0,
+  "bold": [
+   8,
+   10
+  ],
+  "literal": "That idiot will never find out the body is someone else.",
+  "official": "That braindead chimpanzee ain't gonna figure out the body's a fake.",
+  "unpacked": "あのアホに死体が<b>別人</b>だなんてバレはしない。",
+  "untaught_in_span": []
+ },
+ "8:43": {
+  "key": "ec8c67e70d64",
+  "span": "もうおさまりつかんで!?",
+  "start": 39,
+  "bold": [
+   2,
+   6
+  ],
+  "literal": "There's no settling this down now, is there!?",
+  "official": "But isn't this a predicament!?",
+  "unpacked": "もう<b>おさまり</b>がつかないぞ!?",
+  "untaught_in_span": []
+ },
+ "8:44": {
+  "key": "1322e96f76b0",
+  "span": "店でドス抜いてますねん！",
+  "start": 13,
+  "bold": [
+   2,
+   4
+  ],
+  "literal": "He's pulled a knife in my club!",
+  "official": "I got this whack job of a yakuza in here right now wavin' a big ol' knife around!",
+  "unpacked": "店で<b>ドス</b>を抜いているのです！",
+  "untaught_in_span": []
+ },
+ "8:45": {
+  "key": "4d2f7c549315",
+  "span": "サツも認める立派な強盗やでぇ？",
+  "start": 24,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "I'm a genuine robber, certified by the cops, y'know?",
+  "official": "I'm a bona fide robber! Just ask the cops...",
+  "unpacked": "サツも認める立派な<b>強盗</b>だぞ？",
+  "untaught_in_span": []
+ },
+ "8:46": {
+  "key": "6064e6280b1e",
+  "span": "ワシゃもう仕事抜きや。",
+  "start": 19,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "I'm leaving work out of it now.",
+  "official": null,
+  "unpacked": "ワシはもう仕事<b>抜き</b>だ。",
+  "untaught_in_span": []
+ },
+ "8:47": {
+  "key": "1622a14173df",
+  "span": "がっかりさせんなやぁ!!",
+  "start": 13,
+  "bold": [
+   7,
+   9
+  ],
+  "literal": "Don't you let me down!!",
+  "official": "Don't go lettin' me down, now!",
+  "unpacked": "がっかりさせる<b>なよ</b>!!",
+  "untaught_in_span": []
+ },
+ "8:48": {
+  "key": "a70f95ce2dab",
+  "span": "……中国人同士の絆より、金か……",
+  "start": 0,
+  "bold": [
+   8,
+   9
+  ],
+  "literal": "...Money over the bond between fellow Chinese, huh...",
+  "official": "Take money over your countrymen...",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:49": {
+  "key": "94b7bd6241e5",
+  "span": "そいつはほっとけ。",
+  "start": 38,
+  "bold": [
+   4,
+   8
+  ],
+  "literal": "Leave him alone.",
+  "official": null,
+  "unpacked": "そいつは<b>ほうっておけ</b>。",
+  "untaught_in_span": []
+ },
+ "8:50": {
+  "key": "0791db3b023e",
+  "span": "ただずっとここに篭もって守られてるだけなんて、",
+  "start": 20,
+  "bold": [
+   8,
+   12
+  ],
+  "literal": "Just staying shut away in here the whole time, being protected...",
+  "official": "Staying shut in here while you two put yourselves in danger for me is... I can't.",
+  "unpacked": "ただずっとここに<b>篭もって</b>守られているだけなんて、",
+  "untaught_in_span": []
+ },
+ "8:52": {
+  "key": "576ca0533d68",
+  "span": "西谷って男や。鬼仁会いう組率いとる。",
+  "start": 18,
+  "bold": [
+   13,
+   17
+  ],
+  "literal": "A man named Nishitani. He leads a clan called the Kijin Clan.",
+  "official": "Went by Nishitani. He runs an outfit called the Kijin Clan.",
+  "unpacked": "西谷という男だ。鬼仁会という組を<b>率いている</b>。",
+  "untaught_in_span": []
+ },
+ "8:1069": {
+  "key": "e22a9a46a315",
+  "span": "どうやら近江ん中でもマキムラマコトをさらう派と殺す派で別々に動いとるらしい。",
+  "start": 0,
+  "bold": [
+   21,
+   22
+  ],
+  "literal": "Apparently, even within Omi, they're acting separately: a faction that kidnaps Makoto Makimura and a faction that kills her.",
+  "official": null,
+  "unpacked": "どうやら近江の中でもマキムラマコトをさらう<b>派</b>と殺す派で別々に動いているらしい。",
+  "untaught_in_span": []
+ },
+ "8:53": {
+  "key": "c3df901ebc78",
+  "span": "あいつは多分……　俺がみすみすこの娘殺さんかったこと勘づいとる。",
+  "start": 19,
+  "bold": [
+   11,
+   15
+  ],
+  "literal": "He probably... has caught on that I let this girl slip away without killing her.",
+  "official": "I'm pretty sure he's wise to the fact I didn't kill his girl.",
+  "unpacked": "あいつは多分……　俺が<b>みすみす</b>この娘を殺さなかったことに勘づいている。",
+  "untaught_in_span": []
+ },
+ "8:54": {
+  "key": "788fbae1800c",
+  "span": "この娘は、いつまでビクビクせなあかんのや？",
+  "start": 37,
+  "bold": [
+   9,
+   13
+  ],
+  "literal": "How long is this girl gonna have to live in fear?",
+  "official": "She gonna have to live the rest of her life waitin' for a bullet?",
+  "unpacked": "この娘は、いつまで<b>ビクビク</b>しなければならないのだ？",
+  "untaught_in_span": []
+ },
+ "8:55": {
+  "key": "982dc3e71f55",
+  "span": "俺は……　この街に囚われの身や。",
+  "start": 0,
+  "bold": [
+   9,
+   12
+  ],
+  "literal": "I'm... a prisoner of this town.",
+  "official": "This town's my prison.",
+  "unpacked": "俺は……　この街に<b>囚われ</b>の身だ。",
+  "untaught_in_span": []
+ },
+ "8:57": {
+  "key": "1e19b8794f22",
+  "span": "強盗ですわ！　早よ助けに来てください!!",
+  "start": 14,
+  "bold": [
+   9,
+   11
+  ],
+  "literal": "He's a robber! Please hurry and come help!!",
+  "official": "He's a robber! Get down here quick, okay!?",
+  "unpacked": "強盗ですわ！　早く<b>助け</b>に来てください!!",
+  "untaught_in_span": []
+ },
+ "8:59": {
+  "key": "28cc23b98374",
+  "span": "それ使こて、マコトの死体を偽装したんやな？",
+  "start": 11,
+  "bold": [
+   13,
+   15
+  ],
+  "literal": "So he used that to disguise the body as Makoto's?",
+  "official": "So then he takes that, whacks the girl, and plays Makoto dress-up with the body?",
+  "unpacked": "それ使って、マコトの死体を<b>偽装</b>したのだな？",
+  "untaught_in_span": []
+ },
+ "8:60": {
+  "key": "c4bacd5ebbe3",
+  "span": "……これ以上、うろちょろされたら目障りやからな。",
+  "start": 0,
+  "bold": [
+   7,
+   12
+  ],
+  "literal": "...If he keeps sniffing around any longer, he'll just be an eyesore.",
+  "official": "Better than having him sneakin' around me.",
+  "unpacked": "……これ以上、<b>うろちょろ</b>されたら目障りだからな。",
+  "untaught_in_span": []
+ },
+ "8:61": {
+  "key": "4e23727c5cee",
+  "span": "……これ以上、うろちょろされたら目障りやからな。",
+  "start": 0,
+  "bold": [
+   16,
+   19
+  ],
+  "literal": "...If he keeps sniffing around any longer, he'll just be an eyesore.",
+  "official": "Better than having him sneakin' around me.",
+  "unpacked": "……これ以上、うろちょろされたら<b>目障り</b>だからな。",
+  "untaught_in_span": []
+ },
+ "8:64": {
+  "key": "ce14020d58df",
+  "span": "鬼仁会は他の誰ともつるまねえ跳ねっかえりだ。",
+  "start": 18,
+  "bold": [
+   9,
+   14
+  ],
+  "literal": "The Kijin Clan are mavericks who don't team up with anyone.",
+  "official": "Omi's got all kinds, but even by that standard, the Kijin Clan are loose cannons. Not exactly team players.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:65": {
+  "key": "5968c76d78f3",
+  "span": "鬼仁会は他の誰ともつるまねえ跳ねっかえりだ。",
+  "start": 18,
+  "bold": [
+   14,
+   16
+  ],
+  "literal": "The Kijin Clan are mavericks who don't team up with anyone.",
+  "official": "Omi's got all kinds, but even by that standard, the Kijin Clan are loose cannons. Not exactly team players.",
+  "unpacked": "",
+  "untaught_in_span": []
+ },
+ "8:66": {
+  "key": "51c1d72ec8df",
+  "span": "誰にも秘密は明かさん。墓まで持ってったるわ。",
+  "start": 19,
+  "bold": [
+   6,
+   10
+  ],
+  "literal": "I won't reveal the secret to anyone. I'll take it to my grave.",
+  "official": "that secret stays with me. I'll carry it to the grave.",
+  "unpacked": "誰にも秘密は<b>明かさない</b>。墓まで持っていってやるわ。",
+  "untaught_in_span": []
+ },
+ "8:67": {
+  "key": "c1c032ba216d",
+  "span": "誰にも秘密は明かさん。墓まで持ってったるわ。",
+  "start": 19,
+  "bold": [
+   11,
+   12
+  ],
+  "literal": "I won't reveal the secret to anyone. I'll take it to my grave.",
+  "official": "that secret stays with me. I'll carry it to the grave.",
+  "unpacked": "誰にも秘密は明かさない。<b>墓</b>まで持っていってやるわ。",
+  "untaught_in_span": []
+ },
+ "8:68": {
+  "key": "5ad543e82c1d",
+  "span": "西谷も、俺の雇い主の佐川いう男も元をたどれば同じ近江連合や。",
+  "start": 0,
+  "bold": [
+   16,
+   17
+  ],
+  "literal": "Both Nishitani and the man Sagawa who hired me are, traced back, the same Omi Alliance.",
+  "official": "Nishitani's part of the same group as the guy who hired me, Sagawa. The Omi Alliance.",
+  "unpacked": "西谷も、俺の雇い主の佐川という男も<b>元</b>をたどれば同じ近江連合だ。",
+  "untaught_in_span": []
+ },
+ "8:69": {
+  "key": "eaa6b74f91e1",
+  "span": "西谷も、俺の雇い主の佐川いう男も元をたどれば同じ近江連合や。",
+  "start": 0,
+  "bold": [
+   18,
+   22
+  ],
+  "literal": "Both Nishitani and the man Sagawa who hired me are, traced back, the same Omi Alliance.",
+  "official": "Nishitani's part of the same group as the guy who hired me, Sagawa. The Omi Alliance.",
+  "unpacked": "西谷も、俺の雇い主の佐川という男も元を<b>たどれば</b>同じ近江連合だ。",
+  "untaught_in_span": []
+ }
+}

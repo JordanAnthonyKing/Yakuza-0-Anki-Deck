@@ -1,0 +1,1959 @@
+[
+ {
+  "box": "01331504#58",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……わかった。それじゃお言葉に甘えて、試させてもらうとしよう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……わかった。それじゃお言葉に甘えて、",
+      "literal": "...All right. Then I'll take you up on your kind offer,",
+      "official": "Okay, deal. If you're really going to pay for it, I'll give it a go."
+     },
+     {
+      "line": "試させてもらうとしよう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "アドベンチャー中を押すと、所持金を消費して周囲にお金をばらまくことができます。\nその際、近くに人がいると、お金に反応して集まってきます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アドベンチャー中を押すと、所持金を消費して",
+      "literal": "Press it during adventure mode to spend some of your money and",
+      "official": "Press while walking around the city to take a handful of your money and fling it into the air."
+     },
+     {
+      "line": "周囲にお金をばらまくことができます。"
+     },
+     {
+      "line": "その際、近くに人がいると、"
+     },
+     {
+      "line": "お金に反応して集まってきます。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "試しに、後方の女性たちを自分の周囲に集めてみましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "試しに、後方の女性たちを",
+      "literal": "As a test, try it on the women behind you",
+      "official": "Try using it to attract the women behind you."
+     },
+     {
+      "line": "自分の周囲に集めてみましょう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:73",
+    "word": "消費",
+    "reading": "しょうひ",
+    "line": "アドベンチャー中を押すと、所持金を消費して",
+    "target": "消費",
+    "untaught": [
+     "後方"
+    ],
+    "taught_in": {
+     "後方": 1
+    },
+    "key": "c95bd8037cc6"
+   }
+  ]
+ },
+ {
+  "box": "01331504#59",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アドベンチャー中を押すと、所持金を消費して周囲にお金をばらまくことができます。\nその際、近くに人がいると、お金に反応して集まってきます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アドベンチャー中を押すと、所持金を消費して",
+      "literal": "Press it during adventure mode to spend some of your money and",
+      "official": "Press while walking around the city to take a handful of your money and fling it into the air."
+     },
+     {
+      "line": "周囲にお金をばらまくことができます。"
+     },
+     {
+      "line": "その際、近くに人がいると、"
+     },
+     {
+      "line": "お金に反応して集まってきます。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "試しに、後方の女性たちを自分の周囲に集めてみましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "試しに、後方の女性たちを",
+      "literal": "As a test, try it on the women behind you",
+      "official": "Try using it to attract the women behind you."
+     },
+     {
+      "line": "自分の周囲に集めてみましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "アドベンチャー中を押すと、所持金を消費して周囲にお金をばらまくことができます。\nその際、近くに人がいると、お金に反応して集まってきます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アドベンチャー中を押すと、所持金を消費して",
+      "literal": "Press it during adventure mode to spend some of your money and",
+      "official": "Press while walking around the city to take a handful of your money and fling it into the air."
+     },
+     {
+      "line": "周囲にお金をばらまくことができます。"
+     },
+     {
+      "line": "その際、近くに人がいると、"
+     },
+     {
+      "line": "お金に反応して集まってきます。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:74",
+    "word": "後方",
+    "reading": "こうほう",
+    "line": "試しに、後方の女性たちを",
+    "target": "後方",
+    "untaught": [],
+    "taught_in": {},
+    "key": "150954b1f20c"
+   }
+  ]
+ },
+ {
+  "box": "01331504#61",
+  "context": [
+   {
+    "pos": -1,
+    "text": "アドベンチャー中を押すと、所持金を消費して周囲にお金をばらまくことができます。\nその際、近くに人がいると、お金に反応して集まってきます。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アドベンチャー中を押すと、所持金を消費して",
+      "literal": "Press it during adventure mode to spend some of your money and",
+      "official": "Press while walking around the city to take a handful of your money and fling it into the air."
+     },
+     {
+      "line": "周囲にお金をばらまくことができます。"
+     },
+     {
+      "line": "その際、近くに人がいると、"
+     },
+     {
+      "line": "お金に反応して集まってきます。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "狭い路地では、道を塞ぐようにチンピラたちがたむろしていることが多く、バトルを回避して進むのが難しい場合があります。\nそんな時には、周囲にお金をばらまくことで、チンピラたちの注意を逸らすことができます。\n試しにお金をばらまいてみましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "狭い路地では、道を塞ぐように",
+      "literal": "In narrow alleys, as if blocking the way,",
+      "official": null
+     },
+     {
+      "line": "チンピラたちがたむろしていることが多く、"
+     },
+     {
+      "line": "バトルを回避して進むのが難しい場合があります。"
+     },
+     {
+      "line": "そんな時には、周囲にお金をばらまくことで、"
+     },
+     {
+      "line": "チンピラたちの注意を逸らすことができます。",
+      "literal": "You can divert the punks' attention.",
+      "official": "Distracting them with a mountain of cash, however, is."
+     },
+     {
+      "line": "試しにお金をばらまいてみましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "チンピラたちがお金に夢中になっている隙に脇を通り抜けましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チンピラたちがお金に夢中になっている隙に",
+      "literal": "While the punks are absorbed in grabbing the money,",
+      "official": "Now simply strut past them while they're busy scrabbling over each other to pick it all up."
+     },
+     {
+      "line": "脇を通り抜けましょう。",
+      "literal": "Slip past them along the side.",
+      "official": "Now simply strut past them while they're busy scrabbling over each other to pick it all up."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1291",
+    "word": "路地",
+    "reading": "ろじ",
+    "line": "狭い路地では、道を塞ぐように",
+    "target": "路地",
+    "untaught": [
+     "夢中",
+     "脇",
+     "通り抜け",
+     "逸らす"
+    ],
+    "taught_in": {
+     "夢中": 2,
+     "脇": 152,
+     "通り抜け": 153,
+     "逸らす": 1
+    },
+    "key": "24450f5ecbfa"
+   },
+   {
+    "id": "17:75",
+    "word": "逸らす",
+    "reading": "そらす",
+    "line": "チンピラたちの注意を逸らすことができます。",
+    "target": "逸らす",
+    "untaught": [
+     "夢中",
+     "脇",
+     "通り抜け"
+    ],
+    "taught_in": {
+     "夢中": 1,
+     "脇": 151,
+     "通り抜け": 152
+    },
+    "key": "145551bd4b13"
+   }
+  ]
+ },
+ {
+  "box": "01331504#62",
+  "context": [
+   {
+    "pos": -1,
+    "text": "狭い路地では、道を塞ぐようにチンピラたちがたむろしていることが多く、バトルを回避して進むのが難しい場合があります。\nそんな時には、周囲にお金をばらまくことで、チンピラたちの注意を逸らすことができます。\n試しにお金をばらまいてみましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "狭い路地では、道を塞ぐように",
+      "literal": "In narrow alleys, as if blocking the way,",
+      "official": null
+     },
+     {
+      "line": "チンピラたちがたむろしていることが多く、"
+     },
+     {
+      "line": "バトルを回避して進むのが難しい場合があります。"
+     },
+     {
+      "line": "そんな時には、周囲にお金をばらまくことで、"
+     },
+     {
+      "line": "チンピラたちの注意を逸らすことができます。",
+      "literal": "You can divert the punks' attention.",
+      "official": "Distracting them with a mountain of cash, however, is."
+     },
+     {
+      "line": "試しにお金をばらまいてみましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "チンピラたちがお金に夢中になっている隙に脇を通り抜けましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チンピラたちがお金に夢中になっている隙に",
+      "literal": "While the punks are absorbed in grabbing the money,",
+      "official": "Now simply strut past them while they're busy scrabbling over each other to pick it all up."
+     },
+     {
+      "line": "脇を通り抜けましょう。",
+      "literal": "Slip past them along the side.",
+      "official": "Now simply strut past them while they're busy scrabbling over each other to pick it all up."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "このように、お金をうまくばらまくことで、無用なバトルを回避することが出来ます。\n急いでいる時などに活用してみましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "このように、お金をうまくばらまくことで、"
+     },
+     {
+      "line": "無用なバトルを回避することが出来ます。"
+     },
+     {
+      "line": "急いでいる時などに活用してみましょう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:76",
+    "word": "夢中",
+    "reading": "むちゅう",
+    "line": "チンピラたちがお金に夢中になっている隙に",
+    "target": "夢中",
+    "untaught": [
+     "脇",
+     "通り抜け"
+    ],
+    "taught_in": {
+     "脇": 150,
+     "通り抜け": 151
+    },
+    "key": "e3e3fec6f8f5"
+   },
+   {
+    "id": "17:225",
+    "word": "脇",
+    "reading": "わき",
+    "line": "脇を通り抜けましょう。",
+    "target": "脇",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b50c4e6c09e7"
+   },
+   {
+    "id": "17:226",
+    "word": "通り抜ける",
+    "reading": "とおりぬける",
+    "line": "脇を通り抜けましょう。",
+    "target": "通り抜けましょう",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8b52b76d1f56"
+   }
+  ]
+ },
+ {
+  "box": "0133151c#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "アナタ、なかなかナイスパンチを打つが……それがヨッパライ相手だなんて……ファイティングの才能を何だと思っているのかネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "アナタ、なかなかナイスパンチを打つが……",
+      "literal": "You throw a pretty nice punch, but...",
+      "official": "You've got a punch like a two-ton gorilla, and you go wasting it on drunks?"
+     },
+     {
+      "line": "それがヨッパライ相手だなんて……"
+     },
+     {
+      "line": "ファイティングの才能を何だと思っているのかネ？"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "才能……？　……見ての通り、酔っ払い達の目を覚まさせてやっただけだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "才能……？　……見ての通り、"
+     },
+     {
+      "line": "酔っ払い達の目を覚まさせてやっただけだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:77",
+    "word": "ナイス",
+    "reading": "ナイス",
+    "line": "アナタ、なかなかナイスパンチを打つが……",
+    "target": "ナイス",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8c1fd0deb9f5"
+   }
+  ]
+ },
+ {
+  "box": "0133151c#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ふーん……　呑み残しの酒みたいにもったいないネ。せっかくの才能をそんなコトに使うなんて。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ふーん……　呑み残しの酒みたいにもったいないネ。",
+      "literal": "Hmm... That's a waste, like liquor left undrunk in the glass.",
+      "official": "You're like taking one swig from a vintage bottle and tossing the rest!"
+     },
+     {
+      "line": "せっかくの才能をそんなコトに使うなんて。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……で、見たところアナタは「ジャパニーズマフィア」ネ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で、見たところアナタは"
+     },
+     {
+      "line": "「ジャパニーズマフィア」ネ？",
+      "literal": "You're \"Japanese mafia,\" yes?",
+      "official": "Going from the look of you, you're Japanese mafia, yeah?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……まぁ、そうだ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……まぁ、そうだ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:78",
+    "word": "ジャパニーズ",
+    "reading": "ジャパニーズ",
+    "line": "「ジャパニーズマフィア」ネ？",
+    "target": "ジャパニーズ",
+    "untaught": [
+     "まぁ",
+     "もったいない",
+     "呑み残し"
+    ],
+    "taught_in": {
+     "まぁ": null,
+     "もったいない": null,
+     "呑み残し": 150
+    },
+    "key": "6469d57a592c"
+   }
+  ]
+ },
+ {
+  "box": "0133151c#7",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……ボーイだと？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……ボーイだと？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ハッハッハ！　そんなに怒らないデ！ワタシから見たら生まれたてと変わらないヨ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ハッハッハ！　そんなに怒らないデ！"
+     },
+     {
+      "line": "ワタシから見たら生まれたてと変わらないヨ。",
+      "literal": "From where I stand, you're no different from a newborn.",
+      "official": "Compared to me, you're practically a toddler."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どうした桐生！　何やってんだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どうした桐生！　何やってんだ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:79",
+    "word": "生まれたて",
+    "reading": "うまれたて",
+    "line": "ワタシから見たら生まれたてと変わらないヨ。",
+    "target": "生まれたて",
+    "untaught": [],
+    "taught_in": {},
+    "key": "ec6b43657527"
+   }
+  ]
+ },
+ {
+  "box": "0133151c#14",
+  "context": [
+   {
+    "pos": -1,
+    "text": "チッ……　こっちはダチを待たせてるんだ！用があるなら早く言ってくれねぇか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "チッ……　こっちはダチを待たせてるんだ！"
+     },
+     {
+      "line": "用があるなら早く言ってくれねぇか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "オゥ！　これからダチと一緒に夜遊びですか。ワタシもボーイぐらい若かったころは、いっぱいいっぱい遊んだよ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オゥ！　これからダチと一緒に夜遊びですか。",
+      "literal": "Oh! You're heading out for a night on the town with your buddy now?",
+      "official": "Oh ho! Out for a night with your main dog?"
+     },
+     {
+      "line": "ワタシもボーイぐらい若かったころは、"
+     },
+     {
+      "line": "いっぱいいっぱい遊んだよ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "でも……　遊びにばっかりお金を使ってちゃ、いつまでたっても強くなれないね！自分自身に、もっとお金を使わなきゃ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "でも……　遊びにばっかりお金を使ってちゃ、"
+     },
+     {
+      "line": "いつまでたっても強くなれないね！"
+     },
+     {
+      "line": "自分自身に、もっとお金を使わなきゃ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:81",
+    "word": "夜遊び",
+    "reading": "よあそび",
+    "line": "オゥ！　これからダチと一緒に夜遊びですか。",
+    "target": "夜遊び",
+    "untaught": [],
+    "taught_in": {},
+    "key": "b82f90c087d4"
+   }
+  ]
+ },
+ {
+  "box": "0133151c#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ノーノー、それじゃ遊びにカネ使ってるのと同じヨ。文字通り、自分自身に投資しなきゃダメネ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ノーノー、それじゃ遊びにカネ使ってるのと同じヨ。"
+     },
+     {
+      "line": "文字通り、自分自身に投資しなきゃダメネ。",
+      "literal": "You've gotta literally invest in yourself.",
+      "official": "I'm talking about investing in yourself. Literally."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "自分自身に投資……　どういうことだ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "自分自身に投資……　どういうことだ？",
+      "literal": "Invest in myself... What do you mean?",
+      "official": "Literally? What's that even mean?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "オーケイ、それじゃボーイのために、おカネの使い方、レクチャーしてあげるネ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "オーケイ、それじゃボーイのために、"
+     },
+     {
+      "line": "おカネの使い方、レクチャーしてあげるネ！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:82",
+    "word": "投資",
+    "reading": "とうし",
+    "line": "自分自身に投資……　どういうことだ？",
+    "target": "投資",
+    "untaught": [
+     "オーケイ",
+     "ノーノー",
+     "文字通り"
+    ],
+    "taught_in": {
+     "オーケイ": null,
+     "ノーノー": null,
+     "文字通り": 120
+    },
+    "key": "a722729d23a3"
+   }
+  ]
+ },
+ {
+  "box": "0133151c#26",
+  "context": [
+   {
+    "pos": -1,
+    "text": "今行く！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今行く！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……真面目なコト言ったら酒が醒めちゃったネ！呑み直しに行ってくるヨ！　グッナイ、ボーイ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……真面目なコト言ったら酒が醒めちゃったネ！"
+     },
+     {
+      "line": "呑み直しに行ってくるヨ！　グッナイ、ボーイ！",
+      "literal": "I'm off to start drinking all over again! Good night, boy!",
+      "official": "Time for round two! You have a good night, my boy!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "変なオッサンだったな……　何者なんだ？",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（変なオッサンだったな……　何者なんだ？）"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:83",
+    "word": "直し",
+    "reading": "なおし",
+    "line": "呑み直しに行ってくるヨ！　グッナイ、ボーイ！",
+    "target": "直し",
+    "untaught": [
+     "変"
+    ],
+    "taught_in": {
+     "変": null
+    },
+    "key": "92f8aa8324ee"
+   }
+  ]
+ },
+ {
+  "box": "01331531#0",
+  "context": [
+   {
+    "pos": 0,
+    "text": "真島とやら……お主にひとつ、頼みがある。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "真島とやら……"
+     },
+     {
+      "line": "お主にひとつ、頼みがある。",
+      "literal": "I have a favor to ask of you.",
+      "official": "Majima... There's a favor I would ask of you."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……何や、急に。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……何や、急に。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:84",
+    "word": "頼み",
+    "reading": "たのみ",
+    "line": "お主にひとつ、頼みがある。",
+    "target": "頼み",
+    "untaught": [],
+    "taught_in": {},
+    "key": "28b5af419266"
+   },
+   {
+    "id": "17:1298",
+    "word": "お主",
+    "reading": "おぬし",
+    "line": "お主にひとつ、頼みがある。",
+    "target": "お主",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0a2d33f71149"
+   }
+  ]
+ },
+ {
+  "box": "01331531#3",
+  "context": [
+   {
+    "pos": -1,
+    "text": "あの店の事は他言無用なのはもちろんじゃが、あの２人の様子には注意しておいて欲しいのじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あの店の事は他言無用なのはもちろんじゃが、"
+     },
+     {
+      "line": "あの２人の様子には注意しておいて欲しいのじゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "はぁ？　あの夫婦になんか問題でもあるんかいな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁ？　あの夫婦になんか問題でもあるんかいな？",
+      "literal": "Huh? Is there some kind of problem with that couple?",
+      "official": "Why's that? The happy couple in some kinda trouble?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "今はまだ詳しくは言えぬが、あの店はそのうち、とんでもない相手を敵に回すかもしれんのじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今はまだ詳しくは言えぬが、"
+     },
+     {
+      "line": "あの店はそのうち、とんでもない相手を",
+      "literal": "Sooner or later, that shop is going to [attract] an outrageous kind of opponent",
+      "official": "in time their shop may draw the ire of a terrible foe."
+     },
+     {
+      "line": "敵に回すかもしれんのじゃ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:85",
+    "word": "夫婦",
+    "reading": "ふうふ",
+    "line": "はぁ？　あの夫婦になんか問題でもあるんかいな？",
+    "target": "夫婦",
+    "untaught": [
+     "とんでも"
+    ],
+    "taught_in": {
+     "とんでも": 1
+    },
+    "key": "6b3afd865f07"
+   }
+  ]
+ },
+ {
+  "box": "01331531#4",
+  "context": [
+   {
+    "pos": -1,
+    "text": "はぁ？　あの夫婦になんか問題でもあるんかいな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "はぁ？　あの夫婦になんか問題でもあるんかいな？",
+      "literal": "Huh? Is there some kind of problem with that couple?",
+      "official": "Why's that? The happy couple in some kinda trouble?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "今はまだ詳しくは言えぬが、あの店はそのうち、とんでもない相手を敵に回すかもしれんのじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "今はまだ詳しくは言えぬが、"
+     },
+     {
+      "line": "あの店はそのうち、とんでもない相手を",
+      "literal": "Sooner or later, that shop is going to [attract] an outrageous kind of opponent",
+      "official": "in time their shop may draw the ire of a terrible foe."
+     },
+     {
+      "line": "敵に回すかもしれんのじゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……どういうこっちゃ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……どういうこっちゃ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:86",
+    "word": "とんでも",
+    "reading": "トンデモ",
+    "line": "あの店はそのうち、とんでもない相手を",
+    "target": "とんでも",
+    "untaught": [],
+    "taught_in": {},
+    "key": "8f4313ee430f"
+   }
+  ]
+ },
+ {
+  "box": "01331531#8",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……分かった。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……分かった。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ワシはこれから野に出て鍛えて参る。お主もせいぜい精進せえよ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシはこれから野に出て鍛えて参る。",
+      "literal": "I shall now head out into the field to train.",
+      "official": "I'm headed into the wilderness to train."
+     },
+     {
+      "line": "お主もせいぜい精進せえよ？",
+      "literal": "You keep working hard at your training too, eh?",
+      "official": "Don't go letting that edge of yours dull, either."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "バットを武器として使いこなすとは……アンタ、なかなか面白い事をするな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "バットを武器として使いこなすとは……"
+     },
+     {
+      "line": "アンタ、なかなか面白い事をするな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:87",
+    "word": "精進",
+    "reading": "しょうじん",
+    "line": "お主もせいぜい精進せえよ？",
+    "target": "精進",
+    "untaught": [
+     "野",
+     "鍛え"
+    ],
+    "taught_in": {
+     "野": 116,
+     "鍛え": 77
+    },
+    "key": "3886565fc72e"
+   },
+   {
+    "id": "17:198",
+    "word": "野",
+    "reading": "の",
+    "line": "ワシはこれから野に出て鍛えて参る。",
+    "target": "野",
+    "untaught": [],
+    "taught_in": {},
+    "key": "f02daa6ff70f"
+   }
+  ]
+ },
+ {
+  "box": "01331531#10",
+  "context": [
+   {
+    "pos": -1,
+    "text": "バットを武器として使いこなすとは……アンタ、なかなか面白い事をするな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "バットを武器として使いこなすとは……"
+     },
+     {
+      "line": "アンタ、なかなか面白い事をするな。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……カチコミで使ってたのを思い出しただけや。昔より良く振れとったと思うけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……カチコミで使ってたのを思い出しただけや。",
+      "literal": "...I just remembered using one back in my raiding days.",
+      "official": "Just remembered usin' one back when I was runnin' raids on the competition."
+     },
+     {
+      "line": "昔より良く振れとったと思うけどな。",
+      "literal": "I think I swung it better than I used to, though.",
+      "official": "Think I've improved since then, though."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "ワシもビックリしたわい。さすがのお主でもフェイフウ相手に付け焼刃では辛いかと思ったが……　杞憂じゃったか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシもビックリしたわい。"
+     },
+     {
+      "line": "さすがのお主でもフェイフウ相手に付け焼刃では",
+      "literal": "Even for someone like you, against Fei Hu with makeshift skills,",
+      "official": "I did not think a spur-of-the-moment selection like that would get you far against Fei Hu."
+     },
+     {
+      "line": "辛いかと思ったが……　杞憂じゃったか。",
+      "literal": "I thought it would be tough for you... but it seems I worried for nothing.",
+      "official": "Shows what I know."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:88",
+    "word": "カチコミ",
+    "reading": "カチこみ",
+    "line": "……カチコミで使ってたのを思い出しただけや。",
+    "target": "カチコミ",
+    "untaught": [
+     "振れ",
+     "杞憂",
+     "焼刃"
+    ],
+    "taught_in": {
+     "振れ": 1,
+     "杞憂": 3,
+     "焼刃": 2
+    },
+    "key": "86dd839ca5d6"
+   },
+   {
+    "id": "17:89",
+    "word": "振れる",
+    "reading": "ふれる",
+    "line": "昔より良く振れとったと思うけどな。",
+    "target": "振れとった",
+    "untaught": [
+     "杞憂",
+     "焼刃"
+    ],
+    "taught_in": {
+     "杞憂": 2,
+     "焼刃": 1
+    },
+    "key": "b5539f1a7ab0"
+   }
+  ]
+ },
+ {
+  "box": "01331531#11",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……カチコミで使ってたのを思い出しただけや。昔より良く振れとったと思うけどな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……カチコミで使ってたのを思い出しただけや。",
+      "literal": "...I just remembered using one back in my raiding days.",
+      "official": "Just remembered usin' one back when I was runnin' raids on the competition."
+     },
+     {
+      "line": "昔より良く振れとったと思うけどな。",
+      "literal": "I think I swung it better than I used to, though.",
+      "official": "Think I've improved since then, though."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ワシもビックリしたわい。さすがのお主でもフェイフウ相手に付け焼刃では辛いかと思ったが……　杞憂じゃったか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシもビックリしたわい。"
+     },
+     {
+      "line": "さすがのお主でもフェイフウ相手に付け焼刃では",
+      "literal": "Even for someone like you, against Fei Hu with makeshift skills,",
+      "official": "I did not think a spur-of-the-moment selection like that would get you far against Fei Hu."
+     },
+     {
+      "line": "辛いかと思ったが……　杞憂じゃったか。",
+      "literal": "I thought it would be tough for you... but it seems I worried for nothing.",
+      "official": "Shows what I know."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……で、フェイフウ言うたか？俺のバットさばきはどないやったんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で、フェイフウ言うたか？"
+     },
+     {
+      "line": "俺のバットさばきはどないやったんや？",
+      "literal": "So how was my bat-handling?",
+      "official": "So, uh... Fei Hu, right? What'd ya think of my bat work?"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:90",
+    "word": "焼刃",
+    "reading": "やきば",
+    "line": "さすがのお主でもフェイフウ相手に付け焼刃では",
+    "target": "焼刃",
+    "untaught": [
+     "さばき",
+     "杞憂"
+    ],
+    "taught_in": {
+     "さばき": 2,
+     "杞憂": 1
+    },
+    "key": "5f53810384c2"
+   },
+   {
+    "id": "17:91",
+    "word": "杞憂",
+    "reading": "きゆう",
+    "line": "辛いかと思ったが……　杞憂じゃったか。",
+    "target": "杞憂",
+    "untaught": [
+     "さばき"
+    ],
+    "taught_in": {
+     "さばき": 1
+    },
+    "key": "fef938429863"
+   }
+  ]
+ },
+ {
+  "box": "01331531#12",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ワシもビックリしたわい。さすがのお主でもフェイフウ相手に付け焼刃では辛いかと思ったが……　杞憂じゃったか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ワシもビックリしたわい。"
+     },
+     {
+      "line": "さすがのお主でもフェイフウ相手に付け焼刃では",
+      "literal": "Even for someone like you, against Fei Hu with makeshift skills,",
+      "official": "I did not think a spur-of-the-moment selection like that would get you far against Fei Hu."
+     },
+     {
+      "line": "辛いかと思ったが……　杞憂じゃったか。",
+      "literal": "I thought it would be tough for you... but it seems I worried for nothing.",
+      "official": "Shows what I know."
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……で、フェイフウ言うたか？俺のバットさばきはどないやったんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で、フェイフウ言うたか？"
+     },
+     {
+      "line": "俺のバットさばきはどないやったんや？",
+      "literal": "So how was my bat-handling?",
+      "official": "So, uh... Fei Hu, right? What'd ya think of my bat work?"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "もちろん合格です。あなたのような人にこそ、私の店の顧客になっていただきたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん合格です。あなたのような人にこそ、",
+      "literal": "You pass, of course. It's precisely people like you who",
+      "official": "You passed with flying colors, of course. You are precisely the sort of person my business exists to serve."
+     },
+     {
+      "line": "私の店の顧客になっていただきたい。",
+      "literal": "I'd like you to become a customer of my shop.",
+      "official": null
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:92",
+    "word": "さばき",
+    "reading": "さばき",
+    "line": "俺のバットさばきはどないやったんや？",
+    "target": "さばき",
+    "untaught": [
+     "合格",
+     "顧客"
+    ],
+    "taught_in": {
+     "合格": 1,
+     "顧客": 2
+    },
+    "key": "e788604d6f2c"
+   }
+  ]
+ },
+ {
+  "box": "01331531#13",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……で、フェイフウ言うたか？俺のバットさばきはどないやったんや？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……で、フェイフウ言うたか？"
+     },
+     {
+      "line": "俺のバットさばきはどないやったんや？",
+      "literal": "So how was my bat-handling?",
+      "official": "So, uh... Fei Hu, right? What'd ya think of my bat work?"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "もちろん合格です。あなたのような人にこそ、私の店の顧客になっていただきたい。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "もちろん合格です。あなたのような人にこそ、",
+      "literal": "You pass, of course. It's precisely people like you who",
+      "official": "You passed with flying colors, of course. You are precisely the sort of person my business exists to serve."
+     },
+     {
+      "line": "私の店の顧客になっていただきたい。",
+      "literal": "I'd like you to become a customer of my shop.",
+      "official": null
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "店って、武器のかいな？そんなん言われても、今の闘い方みればわかる通り、俺は普通の武器には興味ない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "店って、武器のかいな？"
+     },
+     {
+      "line": "そんなん言われても、今の闘い方みればわかる通り、"
+     },
+     {
+      "line": "俺は普通の武器には興味ない。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:93",
+    "word": "合格",
+    "reading": "ごうかく",
+    "line": "もちろん合格です。あなたのような人にこそ、",
+    "target": "合格",
+    "untaught": [
+     "顧客"
+    ],
+    "taught_in": {
+     "顧客": 1
+    },
+    "key": "0d42fc47d201"
+   },
+   {
+    "id": "17:1292",
+    "word": "顧客",
+    "reading": "こきゃく",
+    "line": "私の店の顧客になっていただきたい。",
+    "target": "顧客",
+    "untaught": [],
+    "taught_in": {},
+    "key": "90d6d89e1df1"
+   }
+  ]
+ },
+ {
+  "box": "01331531#15",
+  "context": [
+   {
+    "pos": -1,
+    "text": "店って、武器のかいな？そんなん言われても、今の闘い方みればわかる通り、俺は普通の武器には興味ない。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "店って、武器のかいな？"
+     },
+     {
+      "line": "そんなん言われても、今の闘い方みればわかる通り、"
+     },
+     {
+      "line": "俺は普通の武器には興味ない。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "フフッ、むしろ好都合です。私はただ武器を横流ししているだけの売人ではないのですから。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "フフッ、むしろ好都合です。私はただ武器を横流し",
+      "literal": "Heheh, if anything, that suits me fine. After all, I'm not someone who just funnels weapons onto the black market",
+      "official": "Heh, so much the better. I'm not a common dealer pawning off weapons I've scavenged."
+     },
+     {
+      "line": "しているだけの売人ではないのですから。",
+      "literal": "...like some mere dealer.",
+      "official": "I'm not a common dealer pawning off weapons I've scavenged."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "どういうこっちゃ？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "どういうこっちゃ？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:94",
+    "word": "横流し",
+    "reading": "よこながし",
+    "line": "フフッ、むしろ好都合です。私はただ武器を横流し",
+    "target": "横流し",
+    "untaught": [
+     "売人"
+    ],
+    "taught_in": {
+     "売人": 1
+    },
+    "key": "cde629d4cf81"
+   },
+   {
+    "id": "17:95",
+    "word": "売人",
+    "reading": "ばいにん",
+    "line": "しているだけの売人ではないのですから。",
+    "target": "売人",
+    "untaught": [],
+    "taught_in": {},
+    "key": "45271526ab2a"
+   }
+  ]
+ },
+ {
+  "box": "01331531#18",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……これからお時間はありますか？私の店はこの近くにあるので、ご案内します。そこで詳しいことをご説明しましょう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……これからお時間はありますか？"
+     },
+     {
+      "line": "私の店はこの近くにあるので、ご案内します。"
+     },
+     {
+      "line": "そこで詳しいことをご説明しましょう。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ホッホッホ！これはまた面白い対決になりそうじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ホッホッホ！"
+     },
+     {
+      "line": "これはまた面白い対決になりそうじゃ。",
+      "literal": "This looks like it'll be another interesting showdown.",
+      "official": "Ho ho! This should be quite an entertaining match."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "では早速……　始めい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "では早速……　始めい！"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:96",
+    "word": "対決",
+    "reading": "たいけつ",
+    "line": "これはまた面白い対決になりそうじゃ。",
+    "target": "対決",
+    "untaught": [],
+    "taught_in": {},
+    "key": "617437fda4c2"
+   }
+  ]
+ },
+ {
+  "box": "01331531#20",
+  "context": [
+   {
+    "pos": -1,
+    "text": "では早速……　始めい！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "では早速……　始めい！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "なんや、今の棒さばきは……！まともな武術とちゃうのに、相手の刀の動きを完全に封じとったで……！",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（なんや、今の棒さばきは……！"
+     },
+     {
+      "line": "まともな武術とちゃうのに、相手の刀の動きを",
+      "literal": "It's not any proper martial art, yet the movements of his opponent's sword",
+      "official": "That's no martial art I've ever seen, but he's got the other dude's sword lookin' like a damn chopstick!"
+     },
+     {
+      "line": "完全に封じとったで……！）",
+      "literal": "...he had them completely shut down...!",
+      "official": "he's got the other dude's sword lookin' like a damn chopstick!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "く、クソがぁ……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "く、クソがぁ……"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:97",
+    "word": "武術",
+    "reading": "ぶじゅつ",
+    "line": "まともな武術とちゃうのに、相手の刀の動きを",
+    "target": "武術",
+    "untaught": [
+     "封じ",
+     "棒"
+    ],
+    "taught_in": {
+     "封じ": 1,
+     "棒": null
+    },
+    "key": "a9e65176c57b"
+   },
+   {
+    "id": "17:98",
+    "word": "封じる",
+    "reading": "ふうじる",
+    "line": "完全に封じとったで……！",
+    "target": "封じ",
+    "untaught": [
+     "棒"
+    ],
+    "taught_in": {
+     "棒": null
+    },
+    "key": "89fee8a0271f"
+   }
+  ]
+ },
+ {
+  "box": "01331531#24",
+  "context": [
+   {
+    "pos": -1,
+    "text": "こ、こないクソみたいな刀使わせといて、何言うてんねん！そっちの棒の方が、よっぽどええ武器やないか！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "こ、こないクソみたいな刀使わせといて、"
+     },
+     {
+      "line": "何言うてんねん！"
+     },
+     {
+      "line": "そっちの棒の方が、よっぽどええ武器やないか！"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "これはどこにでもあるただの棍だ。むしろその刀の方こそ、私が特別に拵えた業物だったのだが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "これはどこにでもあるただの棍だ。",
+      "literal": "This is just an ordinary staff you could find anywhere.",
+      "official": "This is merely a piece of lumber."
+     },
+     {
+      "line": "むしろその刀の方こそ、私が特別に拵えた",
+      "literal": "If anything, it's that sword that I specially crafted,",
+      "official": "The sword you hold, on the other hand, is a masterwork I painstakingly crafted."
+     },
+     {
+      "line": "業物だったのだが……",
+      "literal": "a fine blade, and yet...",
+      "official": "The sword you hold, on the other hand, is a masterwork I painstakingly crafted."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "な、なんやとぉ……？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "な、なんやとぉ……？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:99",
+    "word": "棍",
+    "reading": "こん",
+    "line": "これはどこにでもあるただの棍だ。",
+    "target": "棍",
+    "untaught": [
+     "拵え",
+     "棒",
+     "業物"
+    ],
+    "taught_in": {
+     "拵え": 1,
+     "棒": null,
+     "業物": 2
+    },
+    "key": "f39d828af5cb"
+   },
+   {
+    "id": "17:100",
+    "word": "拵える",
+    "reading": "こしらえる",
+    "line": "むしろその刀の方こそ、私が特別に拵えた",
+    "target": "拵えた",
+    "untaught": [
+     "棒",
+     "業物"
+    ],
+    "taught_in": {
+     "棒": null,
+     "業物": 1
+    },
+    "key": "97ae236c7be8"
+   },
+   {
+    "id": "17:101",
+    "word": "業物",
+    "reading": "わざもの",
+    "line": "業物だったのだが……",
+    "target": "業物",
+    "untaught": [
+     "棒"
+    ],
+    "taught_in": {
+     "棒": null
+    },
+    "key": "f547d7973451"
+   }
+  ]
+ },
+ {
+  "box": "01331531#27",
+  "context": [
+   {
+    "pos": -1,
+    "text": "やはりアンタでは使いこなせなかったようだな。二度と私の店には来ないでくれ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "やはりアンタでは使いこなせなかったようだな。"
+     },
+     {
+      "line": "二度と私の店には来ないでくれ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "だ、誰がこないな店、二度と来るか！まったく、腕利きの武具屋がおるっちゅう噂聞いてわざわざ来たのに、詐欺もええとこやったわ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だ、誰がこないな店、二度と来るか！"
+     },
+     {
+      "line": "まったく、腕利きの武具屋がおるっちゅう噂聞いて",
+      "literal": "Jeez, I heard a rumor there was a skilled arms dealer here,",
+      "official": "Rumors said you were the dealer to beat, so I went to the bother of trackin' you down,"
+     },
+     {
+      "line": "わざわざ来たのに、詐欺もええとこやったわ！",
+      "literal": "and I went out of my way to come, but it was a total scam!",
+      "official": "so I went to the bother of trackin' you down, and for what? You fraud!"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……アカン、思わず見とれてしもたが、武器の取引やなんて厄介事に巻き込まれるのはゴメンや。見つからんうちに早いとこ立ち去らな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……アカン、思わず見とれてしもたが、"
+     },
+     {
+      "line": "武器の取引やなんて厄介事に巻き込まれるのは"
+     },
+     {
+      "line": "ゴメンや。見つからんうちに早いとこ立ち去らな）",
+      "literal": "No thanks. I'd better get out of here quick before they spot me.",
+      "official": "Don't wanna get dragged into somebody else's dirty dealin'. I'm outta here."
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:102",
+    "word": "腕利き",
+    "reading": "うできき",
+    "line": "まったく、腕利きの武具屋がおるっちゅう噂聞いて",
+    "target": "腕利き",
+    "untaught": [
+     "立ち去ら",
+     "詐欺"
+    ],
+    "taught_in": {
+     "立ち去ら": 2,
+     "詐欺": 1
+    },
+    "key": "e69f0ffe8700"
+   },
+   {
+    "id": "17:103",
+    "word": "詐欺",
+    "reading": "さぎ",
+    "line": "わざわざ来たのに、詐欺もええとこやったわ！",
+    "target": "詐欺",
+    "untaught": [
+     "立ち去ら"
+    ],
+    "taught_in": {
+     "立ち去ら": 1
+    },
+    "key": "9dab91d87fd6"
+   }
+  ]
+ },
+ {
+  "box": "01331531#28",
+  "context": [
+   {
+    "pos": -1,
+    "text": "だ、誰がこないな店、二度と来るか！まったく、腕利きの武具屋がおるっちゅう噂聞いてわざわざ来たのに、詐欺もええとこやったわ！",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "だ、誰がこないな店、二度と来るか！"
+     },
+     {
+      "line": "まったく、腕利きの武具屋がおるっちゅう噂聞いて",
+      "literal": "Jeez, I heard a rumor there was a skilled arms dealer here,",
+      "official": "Rumors said you were the dealer to beat, so I went to the bother of trackin' you down,"
+     },
+     {
+      "line": "わざわざ来たのに、詐欺もええとこやったわ！",
+      "literal": "and I went out of my way to come, but it was a total scam!",
+      "official": "so I went to the bother of trackin' you down, and for what? You fraud!"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……アカン、思わず見とれてしもたが、武器の取引やなんて厄介事に巻き込まれるのはゴメンや。見つからんうちに早いとこ立ち去らな",
+    "monologue": true,
+    "lines": [
+     {
+      "line": "（……アカン、思わず見とれてしもたが、"
+     },
+     {
+      "line": "武器の取引やなんて厄介事に巻き込まれるのは"
+     },
+     {
+      "line": "ゴメンや。見つからんうちに早いとこ立ち去らな）",
+      "literal": "No thanks. I'd better get out of here quick before they spot me.",
+      "official": "Don't wanna get dragged into somebody else's dirty dealin'. I'm outta here."
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "おう、真島。奇遇じゃな。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "おう、真島。"
+     },
+     {
+      "line": "奇遇じゃな。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:104",
+    "word": "立ち去る",
+    "reading": "たちさる",
+    "line": "ゴメンや。見つからんうちに早いとこ立ち去らな",
+    "target": "立ち去らな",
+    "untaught": [],
+    "taught_in": {},
+    "key": "0ab132a9948a"
+   }
+  ]
+ },
+ {
+  "box": "01331531#31",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……オッサンか。ビビらせんなや。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……オッサンか。ビビらせんなや。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ちょうど今、お主と存分に手合せできる場所を探しておったところじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょうど今、お主と存分に手合せできる場所を",
+      "literal": "Just now, I was looking for a place where I could spar with you to my heart's content",
+      "official": "I was merely wandering about, in search of a place where the two of us could spar uninterrupted."
+     },
+     {
+      "line": "探しておったところじゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……そうかいな。あっちには先客がおるで。何だかヤバそうなやっちゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そうかいな。"
+     },
+     {
+      "line": "あっちには先客がおるで。",
+      "literal": "Somebody's already there.",
+      "official": "Well, the riverside's occupied at the moment."
+     },
+     {
+      "line": "何だかヤバそうなやっちゃ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:105",
+    "word": "手合せ",
+    "reading": "てあわせ",
+    "line": "ちょうど今、お主と存分に手合せできる場所を",
+    "target": "手合せ",
+    "untaught": [
+     "んな",
+     "先客"
+    ],
+    "taught_in": {
+     "んな": null,
+     "先客": 1
+    },
+    "key": "9d2ff9e3dfdf"
+   }
+  ]
+ },
+ {
+  "box": "01331531#32",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ちょうど今、お主と存分に手合せできる場所を探しておったところじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ちょうど今、お主と存分に手合せできる場所を",
+      "literal": "Just now, I was looking for a place where I could spar with you to my heart's content",
+      "official": "I was merely wandering about, in search of a place where the two of us could spar uninterrupted."
+     },
+     {
+      "line": "探しておったところじゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "……そうかいな。あっちには先客がおるで。何だかヤバそうなやっちゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……そうかいな。"
+     },
+     {
+      "line": "あっちには先客がおるで。",
+      "literal": "Somebody's already there.",
+      "official": "Well, the riverside's occupied at the moment."
+     },
+     {
+      "line": "何だかヤバそうなやっちゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "……あの男は飛虎（フェイフウ）という者じゃ。武具屋を営んでおる。武器で闘わせたらなかなかの者じゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……あの男は飛虎（フェイフウ）という者じゃ。",
+      "literal": "...That man is called Fei Hu.",
+      "official": "His name is Fei Hu."
+     },
+     {
+      "line": "武具屋を営んでおる。"
+     },
+     {
+      "line": "武器で闘わせたらなかなかの者じゃ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:106",
+    "word": "先客",
+    "reading": "せんきゃく",
+    "line": "あっちには先客がおるで。",
+    "target": "先客",
+    "untaught": [
+     "ちょうど今"
+    ],
+    "taught_in": {
+     "ちょうど今": null
+    },
+    "key": "a1251077e2bd"
+   }
+  ]
+ },
+ {
+  "box": "01331531#35",
+  "context": [
+   {
+    "pos": -1,
+    "text": "!?オッサン、あの男を知っとるんかいな？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "!?"
+     },
+     {
+      "line": "オッサン、あの男を知っとるんかいな？"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "あやつの死んだ親父とは古い付き合いでな。蒼天堀に来たのは、あやつの顔を見に来るのも目的だったんじゃ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "あやつの死んだ親父とは古い付き合いでな。",
+      "literal": "I go way back with that one's late father.",
+      "official": null
+     },
+     {
+      "line": "蒼天堀に来たのは、あやつの顔を見に来るのも"
+     },
+     {
+      "line": "目的だったんじゃ。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "折角じゃ。フェイフウに紹介してやろう。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "折角じゃ。フェイフウに紹介してやろう。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "17:1299",
+    "word": "あやつ",
+    "reading": "あやつ",
+    "line": "あやつの死んだ親父とは古い付き合いでな。",
+    "target": "あやつ",
+    "untaught": [],
+    "taught_in": {},
+    "key": "2a332e6ef824"
+   }
+  ]
+ }
+]
