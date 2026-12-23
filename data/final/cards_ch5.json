@@ -7987,21 +7987,19 @@
   "kind": "grp2",
   "standalone": false,
   "sentence": "お互い<b>ぶっちゃけ</b>たら、あとはさっさと話進めよう",
-  "word": "打ち明ける",
-  "reading": "ぶちあける",
-  "meaning": "to confide; to reveal; to disclose; to lay bare",
+  "word": "ぶっちゃける",
+  "reading": "ぶっちゃける",
+  "meaning": "to speak frankly; to come clean (slangy form of 打ち明ける)",
   "pos": "verb",
   "chapter": 5,
   "speaker": "尾田",
   "uid": "01331210",
   "candidates": [
-   "(verb) to forcefully open up (a hole; in a wall, etc.)",
-   "(verb) to speak frankly; to open one's heart",
-   "(verb) to throw out (everything inside); to empty (e.g. a box)"
+   "(verb) to confide; to reveal; to disclose; to lay bare"
   ],
   "id": "5:296",
-  "status": "keep",
-  "why": "",
+  "status": "repoint",
+  "why": "override: user 2026-12-23: teach ぶっちゃける as its own word, not 打ち明ける read ぶちあける",
   "old_word": "打ち明ける",
   "old_reading": "うちあける",
   "kanji": "",
@@ -8036,7 +8034,9 @@
   "kanji": "",
   "unit_kind": "word",
   "needs_gloss": false,
-  "extra_new": []
+  "extra_new": [
+   "打ち明ける"
+  ]
  },
  {
   "order": 298,

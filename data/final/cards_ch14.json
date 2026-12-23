@@ -1978,6 +1978,28 @@
   "extra_new": []
  },
  {
+  "order": 1153,
+  "kind": "i+1",
+  "standalone": false,
+  "sentence": "<b>打ち明ける</b>つもりでした。",
+  "word": "打ち明ける",
+  "kanji": "",
+  "reading": "うちあける",
+  "meaning": "",
+  "pos": "verb",
+  "chapter": 14,
+  "speaker": "立華",
+  "uid": "0133142d",
+  "candidates": [
+   "(verb) to confide; to reveal; to disclose; to lay bare"
+  ],
+  "id": "14:1153",
+  "status": "new",
+  "why": "",
+  "unit_kind": "word",
+  "needs_gloss": true
+ },
+ {
   "order": 75,
   "kind": "i+1",
   "standalone": false,

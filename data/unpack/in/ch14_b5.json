@@ -1,0 +1,60 @@
+[
+ {
+  "box": "0133142d#36",
+  "context": [
+   {
+    "pos": -1,
+    "text": "……尾田さんから、聞いたんですね？彼女が、私の妹だと。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "……尾田さんから、聞いたんですね？"
+     },
+     {
+      "line": "彼女が、私の妹だと。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "お詫びします……　あなたにはすべて片付いてから打ち明けるつもりでした。尾田さんにもそう言っといたんですが……",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "お詫びします……　あなたにはすべて片付いてから",
+      "literal": "I apologize... I meant to tell you once everything was settled.",
+      "official": "Then I owe you a second apology. I was planning to tell you everything once this was settled."
+     },
+     {
+      "line": "打ち明けるつもりでした。"
+     },
+     {
+      "line": "尾田さんにもそう言っといたんですが……"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "立華。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "立華。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "14:1153",
+    "word": "打ち明ける",
+    "reading": "うちあける",
+    "line": "打ち明けるつもりでした。",
+    "target": "打ち明ける",
+    "untaught": [],
+    "taught_in": {},
+    "key": "1d47b8c82324"
+   }
+  ]
+ }
+]

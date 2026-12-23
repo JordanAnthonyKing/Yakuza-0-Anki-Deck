@@ -1,0 +1,51 @@
+[
+ {
+  "box": "01331470#40",
+  "context": [
+   {
+    "pos": -1,
+    "text": "ああ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "俺がこの世界に入る前、嶋野組に真島って人がいたらしい。下手打って左目えぐられたって聞いてるよ。それ以来、街から姿消したってさ。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "俺がこの世界に入る前、嶋野組に真島って人が"
+     },
+     {
+      "line": "いたらしい。下手打って左目えぐられたって",
+      "literal": "...there was one, apparently. They say he screwed up and got his left eye gouged out",
+      "official": "I hear he screwed up so royally, they carved out an eye and erased him."
+     },
+     {
+      "line": "聞いてるよ。それ以来、街から姿消したってさ。"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "15:55",
+    "word": "下手を打つ",
+    "reading": "へたをうつ",
+    "line": "いたらしい。下手打って左目えぐられたって",
+    "target": "下手打って",
+    "untaught": [
+     "以来"
+    ],
+    "taught_in": {
+     "以来": null
+    },
+    "key": "78a84b33a490"
+   }
+  ]
+ }
+]

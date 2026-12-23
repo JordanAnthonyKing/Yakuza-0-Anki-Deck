@@ -23377,11 +23377,11 @@
    "old_reading": "うちあける",
    "line": "お互いぶっちゃけたら、あとはさっさと話進めよう",
    "kind": "grp2",
-   "status": "keep",
-   "why": "",
+   "status": "repoint",
+   "why": "override: user 2026-12-23: teach ぶっちゃける as its own word, not 打ち明ける read ぶちあける",
    "flag": "",
-   "new": "打ち明ける",
-   "new_reading": "ぶちあける",
+   "new": "ぶっちゃける",
+   "new_reading": "ぶっちゃける",
    "unit_kind": "word"
   },
   {
@@ -24271,16 +24271,6 @@
    "after": 168
   },
   {
-   "id": "5:1374",
-   "status": "new",
-   "new": "異常",
-   "new_reading": "いじょう",
-   "line": "……この異常な景気で、日本は豊かになったように",
-   "unit_kind": "word",
-   "why": "",
-   "after": 173
-  },
-  {
    "id": "5:1375",
    "status": "new",
    "new": "一切",
@@ -24289,6 +24279,16 @@
    "unit_kind": "word",
    "why": "",
    "after": 170
+  },
+  {
+   "id": "5:1374",
+   "status": "new",
+   "new": "異常",
+   "new_reading": "いじょう",
+   "line": "……この異常な景気で、日本は豊かになったように",
+   "unit_kind": "word",
+   "why": "",
+   "after": 173
   },
   {
    "id": "5:1376",
@@ -37842,6 +37842,16 @@
    "new": "天才",
    "new_reading": "てんさい",
    "unit_kind": "word"
+  },
+  {
+   "id": "14:1153",
+   "status": "new",
+   "new": "打ち明ける",
+   "new_reading": "うちあける",
+   "line": "打ち明けるつもりでした。",
+   "unit_kind": "word",
+   "why": "",
+   "after": 76
   }
  ],
  "15": [
@@ -38553,11 +38563,11 @@
    "old_reading": "うつ",
    "line": "いたらしい。下手打って左目えぐられたって",
    "kind": "grp1",
-   "status": "keep",
-   "why": "sense-divergent reteach",
+   "status": "repoint",
+   "why": "override: user 2026-12-23: teach the idiom 下手を打つ, not bare 打つ (を dropped in speech), as with 手を打つ",
    "flag": "",
-   "new": "打つ",
-   "new_reading": "うつ",
+   "new": "下手を打つ",
+   "new_reading": "へたをうつ",
    "unit_kind": "word"
   }
  ],

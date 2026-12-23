@@ -1,0 +1,57 @@
+[
+ {
+  "box": "01331210#102",
+  "context": [
+   {
+    "pos": -1,
+    "text": "本物の交渉相手……　バックにいるヤクザか。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "本物の交渉相手……　バックにいるヤクザか。"
+     }
+    ]
+   },
+   {
+    "pos": 0,
+    "text": "ああ。結局、向こうも金が目当てなんだからよ。お互いぶっちゃけたら、あとはさっさと話進めようってことになる。",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "ああ。結局、向こうも金が目当てなんだからよ。"
+     },
+     {
+      "line": "お互いぶっちゃけたら、あとはさっさと話進めよう",
+      "literal": "Once we've both been upfront with each other, let's move the talks along quickly.",
+      "official": "Once we can get past pretenses, we should both be eager to get this deal done."
+     },
+     {
+      "line": "ってことになる。"
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "text": "なんだ、こいつらは？",
+    "monologue": false,
+    "lines": [
+     {
+      "line": "なんだ、こいつらは？"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "id": "5:296",
+    "word": "ぶっちゃける",
+    "reading": "ぶっちゃける",
+    "line": "お互いぶっちゃけたら、あとはさっさと話進めよう",
+    "target": "ぶっちゃけたら",
+    "untaught": [],
+    "taught_in": {},
+    "key": "a457931fdfea"
+   }
+  ]
+ }
+]
